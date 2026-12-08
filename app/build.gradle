@@ -7,7 +7,7 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.zygisk_enc.RecorderX"
+        applicationId "com.zygisk_enc.RecorderX.xnick"
         minSdk 29
         targetSdk 34
         versionCode 8

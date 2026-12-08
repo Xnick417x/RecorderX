@@ -51,6 +51,17 @@ public class ControlCenterWidgetProvider extends AppWidgetProvider {
             } else {
                 boolean nextState = !settingsManager.isFloatingControlEnabled();
                 settingsManager.setFloatingControlEnabled(nextState);
+                Intent bubbleSvc = new Intent(localizedContext, RecorderService.class);
+                bubbleSvc.setAction(nextState ? RecorderService.ACTION_SHOW_BUBBLE : RecorderService.ACTION_HIDE_BUBBLE);
+                try {
+                    if (nextState && Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                        localizedContext.startForegroundService(bubbleSvc);
+                    } else if (!nextState && RecorderService.getInstance() != null) {
+                        localizedContext.startService(bubbleSvc);
+                    } else if (nextState) {
+                        localizedContext.startService(bubbleSvc);
+                    }
+                } catch (Exception ignored) {}
                 Toast.makeText(localizedContext, nextState ? R.string.toast_bubble_on : R.string.toast_bubble_off, Toast.LENGTH_SHORT).show();
             }
             updateAllWidgets(localizedContext);

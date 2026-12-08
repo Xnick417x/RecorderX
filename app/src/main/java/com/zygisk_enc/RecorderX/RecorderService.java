@@ -26,6 +26,7 @@ public class RecorderService extends Service {
     private static final int SAVED_NOTIFICATION_ID = 2;
     private static final String CHANNEL_ID = "recorder_channel";
     private static final String SAVED_CHANNEL_ID = "saved_channel";
+    private static final String IDLE_CHANNEL_ID = "bubble_channel_v2";
 
     public static final String ACTION_START = "ACTION_START";
     public static final String ACTION_STOP = "ACTION_STOP";
@@ -33,6 +34,8 @@ public class RecorderService extends Service {
     public static final String ACTION_RESUME = "ACTION_RESUME";
     public static final String ACTION_DELETE = "ACTION_DELETE";
     public static final String ACTION_TOGGLE_BUBBLE = "ACTION_TOGGLE_BUBBLE";
+    public static final String ACTION_SHOW_BUBBLE = "ACTION_SHOW_BUBBLE";
+    public static final String ACTION_HIDE_BUBBLE = "ACTION_HIDE_BUBBLE";
     public static final String EXTRA_RESULT_CODE = "EXTRA_RESULT_CODE";
     public static final String EXTRA_DATA = "EXTRA_DATA";
 
@@ -170,6 +173,10 @@ public class RecorderService extends Service {
             resumeRecording();
         } else if (ACTION_TOGGLE_BUBBLE.equals(action)) {
             toggleBubbleVisibility();
+        } else if (ACTION_SHOW_BUBBLE.equals(action)) {
+            showBubble();
+        } else if (ACTION_HIDE_BUBBLE.equals(action)) {
+            hideBubble();
         } else if (ACTION_DELETE.equals(action)) {
             String deleteUriStr = intent.getStringExtra("delete_uri");
             String deletePath = intent.getStringExtra("delete_path");
@@ -178,7 +185,7 @@ public class RecorderService extends Service {
             if (manager != null) {
                 manager.cancel(SAVED_NOTIFICATION_ID);
             }
-            if (!isRecording) {
+            if (!isRecording && floatingController == null) {
                 stopForeground(true);
                 stopSelf();
             }
@@ -205,6 +212,94 @@ public class RecorderService extends Service {
             }
         }
         updateNotificationPaused(recordingSession != null && recordingSession.isPaused());
+    }
+
+    private void showBubble() {
+        SettingsManager settings = new SettingsManager(this);
+        if (!settings.isFloatingControlEnabled()) {
+            if (!isRecording) stopSelf();
+            return;
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !android.provider.Settings.canDrawOverlays(this)) {
+            Log.w(TAG, "Cannot show floating control: overlay permission not granted");
+            if (!isRecording) stopSelf();
+            return;
+        }
+
+        if (!isRecording) enterIdleForeground();
+
+        if (floatingController == null) {
+            floatingController = new FloatingController(this);
+        }
+        isBubbleHidden = false;
+        floatingController.show();
+        floatingController.onRecordingStateChanged(isRecording);
+    }
+
+    private void hideBubble() {
+        if (floatingController != null) {
+            floatingController.dismiss();
+            floatingController = null;
+        }
+        isBubbleHidden = false;
+        if (!isRecording) {
+            stopForeground(true);
+            stopSelf();
+        }
+    }
+
+    private void enterIdleForeground() {
+        createNotificationChannels();
+        try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                startForeground(NOTIFICATION_ID, createIdleNotification(), ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
+            } else {
+                startForeground(NOTIFICATION_ID, createIdleNotification());
+            }
+        } catch (Exception e) {
+            Log.e(TAG, "Could not enter idle foreground state", e);
+        }
+    }
+
+    private Notification createIdleNotification() {
+        Intent hideIntent = new Intent(this, RecorderService.class);
+        hideIntent.setAction(ACTION_HIDE_BUBBLE);
+        PendingIntent hidePendingIntent = PendingIntent.getService(
+            this, 3, hideIntent, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+
+        Intent openIntent = new Intent(this, MainActivity.class);
+        openIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        PendingIntent openPendingIntent = PendingIntent.getActivity(
+            this, 4, openIntent, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+
+        return new Notification.Builder(this, IDLE_CHANNEL_ID)
+            .setContentTitle(getString(R.string.notification_idle_title))
+            .setSmallIcon(R.drawable.ic_record)
+            .setOngoing(true)
+            .setPriority(Notification.PRIORITY_MIN)
+            .setVisibility(Notification.VISIBILITY_SECRET)
+            .setContentIntent(openPendingIntent)
+            .addAction(new Notification.Action.Builder(
+                getOrCreateTextIcon("HIDE"), getString(R.string.notification_action_hide), hidePendingIntent
+            ).build())
+            .build();
+    }
+
+    // Own task and no animation keep consent prompt from pulling MainActivity forward
+    public void requestStartRecording() {
+        Intent intent = new Intent(this, RequestCaptureActivity.class);
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_NO_ANIMATION);
+        startActivity(intent);
+    }
+
+    public void openMainApp() {
+        Intent intent = new Intent(this, MainActivity.class);
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        startActivity(intent);
+    }
+
+    public void dismissBubble() {
+        hideBubble();
     }
 
     private void startRecording(Intent intent) {
@@ -244,8 +339,11 @@ public class RecorderService extends Service {
                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !android.provider.Settings.canDrawOverlays(this)) {
                         Log.w(TAG, "Cannot show floating control: overlay permission not granted");
                     } else {
-                        floatingController = new FloatingController(this);
+                        if (floatingController == null) {
+                            floatingController = new FloatingController(this);
+                        }
                         floatingController.show();
+                        floatingController.onRecordingStateChanged(true);
                     }
                 }
 
@@ -262,13 +360,23 @@ public class RecorderService extends Service {
                     recordingSession.stop();
                     recordingSession = null;
                 }
-                stopForeground(true);
-                stopSelf();
+                if (floatingController != null && settings.isFloatingControlEnabled()) {
+                    floatingController.onRecordingStateChanged(false);
+                    enterIdleForeground();
+                } else {
+                    stopForeground(true);
+                    stopSelf();
+                }
             }
         } else {
             Log.e(TAG, "MediaProjection unavailable, aborting");
-            stopForeground(true);
-            stopSelf();
+            if (floatingController != null && new SettingsManager(this).isFloatingControlEnabled()) {
+                floatingController.onRecordingStateChanged(false);
+                enterIdleForeground();
+            } else {
+                stopForeground(true);
+                stopSelf();
+            }
         }
     }
 
@@ -276,10 +384,6 @@ public class RecorderService extends Service {
         if (!isRecording && recordingSession == null && floatingController == null) return;
         Log.i(TAG, "Stopping recording service...");
 
-        if (floatingController != null) {
-            floatingController.dismiss();
-            floatingController = null;
-        }
         if (CameraOverlayController.isOverlayShowing()) {
             CameraOverlayController.getInstance(this).dismiss();
         }
@@ -299,12 +403,25 @@ public class RecorderService extends Service {
         isRecording = false;
         notifyStateChanged();
         releaseWakeLock();
-        stopForeground(true);
-        stopSelf();
 
         if (isTaskRemovedFromRecents || !MainActivity.isActivityVisible()) {
             MainActivity.finishIfOpen();
         }
+
+        // Keep persistent bubble alive by dropping back to idle foreground mode
+        if (floatingController != null && new SettingsManager(this).isFloatingControlEnabled()) {
+            floatingController.show();
+            floatingController.onRecordingStateChanged(false);
+            enterIdleForeground();
+            return;
+        }
+
+        if (floatingController != null) {
+            floatingController.dismiss();
+            floatingController = null;
+        }
+        stopForeground(true);
+        stopSelf();
     }
 
     public boolean isPaused() {
@@ -328,7 +445,7 @@ public class RecorderService extends Service {
                 if (onCompleted != null) onCompleted.run();
             } else {
                 new android.os.Handler(android.os.Looper.getMainLooper()).post(() -> {
-                    android.widget.Toast.makeText(this, R.string.toast_accessibility_permission_screenshot, android.widget.Toast.LENGTH_LONG).show();
+                    android.widget.Toast.makeText(this, R.string.toast_accessibility_permission_screenshot, android.widget.Toast.LENGTH_SHORT).show();
                     try {
                         Intent intent = new Intent(android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS);
                         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
@@ -343,6 +460,8 @@ public class RecorderService extends Service {
             if (recordingSession != null) {
                 recordingSession.takeScreenshot(onCompleted);
             } else {
+                new android.os.Handler(android.os.Looper.getMainLooper()).post(() ->
+                        android.widget.Toast.makeText(this, R.string.toast_screenshot_needs_recording, android.widget.Toast.LENGTH_SHORT).show());
                 if (onCompleted != null) onCompleted.run();
             }
         }
@@ -511,6 +630,15 @@ public class RecorderService extends Service {
             
             NotificationChannel savedChannel = new NotificationChannel(SAVED_CHANNEL_ID, getString(R.string.channel_recording_saved), NotificationManager.IMPORTANCE_HIGH);
             manager.createNotificationChannel(savedChannel);
+
+            // Versioned MIN secret channel keeps idle bubble off lock screen
+            NotificationChannel idleChannel = new NotificationChannel(IDLE_CHANNEL_ID, getString(R.string.channel_floating_controls), NotificationManager.IMPORTANCE_MIN);
+            idleChannel.setShowBadge(false);
+            idleChannel.setSound(null, null);
+            idleChannel.enableVibration(false);
+            idleChannel.setLockscreenVisibility(Notification.VISIBILITY_SECRET);
+            manager.createNotificationChannel(idleChannel);
+            manager.deleteNotificationChannel("bubble_channel");
         }
     }
 
@@ -677,12 +805,22 @@ public class RecorderService extends Service {
     }
 
     @Override
+    public void onConfigurationChanged(android.content.res.Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        if (floatingController != null) {
+            floatingController.onConfigurationChanged();
+        }
+    }
+
+    @Override
     public void onTaskRemoved(Intent rootIntent) {
         super.onTaskRemoved(rootIntent);
         Log.d(TAG, "onTaskRemoved: Task removed from Recents.");
         if (isRecording) {
             isTaskRemovedFromRecents = true;
             Log.i(TAG, "onTaskRemoved: App swiped from Recents while recording.");
+        } else if (floatingController != null && new SettingsManager(this).isFloatingControlEnabled()) {
+            Log.i(TAG, "onTaskRemoved: Keeping persistent floating controls alive.");
         } else {
             Log.i(TAG, "onTaskRemoved: Not recording, stopping service.");
             stopForeground(true);

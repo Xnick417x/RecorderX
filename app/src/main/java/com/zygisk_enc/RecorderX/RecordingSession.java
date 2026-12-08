@@ -77,9 +77,17 @@ public class RecordingSession {
     private String outputFilePath;
     private Uri outputUri;
     
+    private static final int SOFTWARE_SHORT_EDGE = 1080;
+    private static final int SOFTWARE_FPS = 60;
+    private static final int FIT_NONE = 0;
+    private static final int FIT_ORIENTATION_AWARE = 1;
+    private static final int FIT_STRICT = 2;
+
     private int activeWidth;
     private int activeHeight;
     private String activeMime;
+    private int activeFps;
+    private int requestedFps;
     private MediaProjection.Callback projectionCallback;
     
     private volatile int videoFrameCount = 0;
@@ -174,6 +182,7 @@ public class RecordingSession {
 
             setupVideoEncoder();
             warnIfCodecChanged(settings.getVideoMimeType());
+            warnIfFpsChanged();
 
             if (settings.getAudioSource() != 0) {
                 try {
@@ -235,10 +244,38 @@ public class RecordingSession {
         }
     }
 
-    private boolean tryConfigureVideoEncoder(String mime, int width, int height, int fps, int bitrate, int bitrateMode, boolean useHighProfile, boolean requireHardware) {
+    private boolean tryConfigureVideoEncoder(String mime, int width, int height, int fps, int bitrate, int bitrateMode, boolean useHighProfile, boolean requireHardware, int fitMode) {
         try {
-            int maxCodecCap = MediaFormat.MIMETYPE_VIDEO_HEVC.equals(mime) ? 18000000 : 24000000;
-            bitrate = Math.min(bitrate, maxCodecCap);
+            videoEncoder = pickEncoder(mime, requireHardware);
+
+            MediaCodecInfo.CodecCapabilities caps = videoEncoder.getCodecInfo().getCapabilitiesForType(mime);
+            MediaCodecInfo.VideoCapabilities videoCaps = caps != null ? caps.getVideoCapabilities() : null;
+            if (videoCaps != null) {
+                width = alignDown(width, videoCaps.getWidthAlignment());
+                height = alignDown(height, videoCaps.getHeightAlignment());
+
+                if (fitMode != FIT_NONE) {
+                    int[] fitted = fitToEncoder(videoCaps, width, height, fitMode == FIT_ORIENTATION_AWARE);
+                    if (fitted == null) {
+                        videoEncoder.release();
+                        videoEncoder = null;
+                        return false;
+                    }
+                    width = fitted[0];
+                    height = fitted[1];
+                }
+
+                Log.i(TAG, "Encoder " + videoEncoder.getCodecInfo().getName()
+                        + " alignment " + videoCaps.getWidthAlignment() + "x" + videoCaps.getHeightAlignment()
+                        + " -> capture size " + width + "x" + height);
+
+                if (!videoCaps.getBitrateRange().contains(bitrate)) {
+                    int clampedBitrate = Math.max(videoCaps.getBitrateRange().getLower(), Math.min(bitrate, videoCaps.getBitrateRange().getUpper()));
+                    Log.w(TAG, "Bitrate " + bitrate + " not supported. Clamping to " + clampedBitrate);
+                    bitrate = clampedBitrate;
+                }
+            }
+
             MediaFormat format = MediaFormat.createVideoFormat(mime, width, height);
             format.setInteger(MediaFormat.KEY_COLOR_FORMAT, MediaCodecInfo.CodecCapabilities.COLOR_FormatSurface);
             format.setInteger(MediaFormat.KEY_BIT_RATE, bitrate);
@@ -259,53 +296,90 @@ public class RecordingSession {
                 }
             }
 
-            videoEncoder = MediaCodec.createEncoderByType(mime);
-
-            // Handle AV1 Software Encoding (v3.0.0 behavior + Toast warning) vs hardware requirement
-            boolean isAv1 = MediaFormat.MIMETYPE_VIDEO_AV1.equals(mime);
-            boolean isSwEncoder = !videoEncoder.getCodecInfo().isHardwareAccelerated();
-
-            if (isAv1 && isSwEncoder) {
-                Log.i(TAG, "Hardware AV1 not found. Operating in Software AV1 mode (" + videoEncoder.getCodecInfo().getName() + ")");
-                new Handler(Looper.getMainLooper()).post(() ->
-                        android.widget.Toast.makeText(context, R.string.toast_hardware_av1_not_found, android.widget.Toast.LENGTH_LONG).show());
-            } else if (requireHardware && isSwEncoder) {
-                Log.w(TAG, "Rejecting software encoder " + videoEncoder.getCodecInfo().getName() + " for " + mime);
-                throw new IllegalStateException("no hardware encoder for " + mime);
-            }
-
-            // Proactive hardware capabilities check to prevent silent encoder failures
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
-                MediaCodecInfo.CodecCapabilities caps = videoEncoder.getCodecInfo().getCapabilitiesForType(mime);
-                if (caps != null) {
-                    MediaCodecInfo.VideoCapabilities videoCaps = caps.getVideoCapabilities();
-                    if (videoCaps != null) {
-                        if (!videoCaps.getBitrateRange().contains(bitrate)) {
-                            int clampedBitrate = Math.max(videoCaps.getBitrateRange().getLower(), Math.min(bitrate, videoCaps.getBitrateRange().getUpper()));
-                            Log.w(TAG, "Bitrate " + bitrate + " not supported. Clamping to " + clampedBitrate);
-                            bitrate = clampedBitrate;
-                            format.setInteger(MediaFormat.KEY_BIT_RATE, bitrate);
-                        }
-                    }
-                }
-            }
-
             videoEncoder.configure(format, null, null, MediaCodec.CONFIGURE_FLAG_ENCODE);
             inputSurface = videoEncoder.createInputSurface();
-            
+
             this.activeWidth = width;
             this.activeHeight = height;
             this.activeMime = mime;
+            this.activeFps = fps;
 
             return true;
         } catch (Exception e) {
-            Log.w(TAG, "Encoder fallback: Rejected " + width + "x" + height + "@" + fps + "fps (" + mime + ")");
+            Log.w(TAG, "Encoder fallback: Rejected " + width + "x" + height + "@" + fps + "fps (" + mime + "): " + e);
             if (videoEncoder != null) {
                 try { videoEncoder.release(); } catch (Exception ignored) {}
                 videoEncoder = null;
             }
             return false;
         }
+    }
+
+    // Walk the codec list to prefer hardware over software instead of first-listed
+    private MediaCodec pickEncoder(String mime, boolean requireHardware) throws IOException {
+        android.media.MediaCodecList list = new android.media.MediaCodecList(android.media.MediaCodecList.REGULAR_CODECS);
+        String software = null;
+
+        for (MediaCodecInfo info : list.getCodecInfos()) {
+            if (!info.isEncoder() || info.isAlias()) continue;
+
+            boolean supports = false;
+            for (String type : info.getSupportedTypes()) {
+                if (type.equalsIgnoreCase(mime)) { supports = true; break; }
+            }
+            if (!supports) continue;
+
+            if (info.isHardwareAccelerated() && !info.isSoftwareOnly()) {
+                return MediaCodec.createByCodecName(info.getName());
+            }
+            if (software == null) software = info.getName();
+        }
+
+        if (!requireHardware && software != null) {
+            Log.w(TAG, "Falling back to software encoder " + software + " for " + mime);
+            return MediaCodec.createByCodecName(software);
+        }
+
+        throw new IOException("No hardware encoder for " + mime);
+    }
+
+    // Keep fallback rungs matched to the screen shape so black bars do not return
+    private int[] scaleToShortEdge(int width, int height, int shortEdge) {
+        int shortSide = Math.min(width, height);
+        if (shortSide <= shortEdge) return new int[]{width & ~1, height & ~1};
+        float k = (float) shortEdge / shortSide;
+        return new int[]{((int) (width * k)) & ~1, ((int) (height * k)) & ~1};
+    }
+
+    private int alignDown(int value, int alignment) {
+        return alignment <= 1 ? value : (value / alignment) * alignment;
+    }
+
+    // Shrink reactively only after configure() rejects the size; honor portrait swaps
+    private int[] fitToEncoder(MediaCodecInfo.VideoCapabilities caps, int width, int height, boolean orientationAware) {
+        int maxW = caps.getSupportedWidths().getUpper();
+        int maxH = caps.getSupportedHeights().getUpper();
+        int limitW = maxW;
+        int limitH = maxH;
+        if (orientationAware && height > width && maxW > maxH) {
+            limitW = maxH;
+            limitH = maxW;
+        }
+
+        float k = Math.min((float) limitW / width, (float) limitH / height);
+        if (k >= 1f) return null;
+
+        int alignW = Math.max(2, caps.getWidthAlignment());
+        int alignH = Math.max(2, caps.getHeightAlignment());
+        int fittedWidth = alignDown((int) (width * k), alignW);
+        int fittedHeight = alignDown((int) (height * k), alignH);
+        if (fittedWidth <= 0 || fittedHeight <= 0 || (fittedWidth == width && fittedHeight == height)) {
+            return null;
+        }
+
+        Log.i(TAG, "Encoder rejected " + width + "x" + height
+                + ", retrying fitted " + fittedWidth + "x" + fittedHeight);
+        return new int[]{fittedWidth, fittedHeight};
     }
 
     private String codecLabel(String mime) {
@@ -320,7 +394,16 @@ public class RecordingSession {
         final String message = context.getString(R.string.toast_codec_fallback, codecLabel(requestedMime), codecLabel(activeMime));
         Log.w(TAG, message);
         new Handler(Looper.getMainLooper()).post(() ->
-                android.widget.Toast.makeText(context, message, android.widget.Toast.LENGTH_LONG).show());
+                android.widget.Toast.makeText(context, message, android.widget.Toast.LENGTH_SHORT).show());
+    }
+
+    // Report when the encoder had to cap the frame rate below the requested value
+    private void warnIfFpsChanged() {
+        if (activeFps <= 0 || activeFps >= requestedFps) return;
+        final String message = context.getString(R.string.toast_fps_capped, activeFps, activeWidth, activeHeight);
+        Log.w(TAG, message);
+        new Handler(Looper.getMainLooper()).post(() ->
+                android.widget.Toast.makeText(context, message, android.widget.Toast.LENGTH_SHORT).show());
     }
 
     // A flat bitrate starves high-resolution captures, so scale a floor from pixels per second
@@ -335,63 +418,89 @@ public class RecordingSession {
         int originalWidth = settings.getResolutionWidth();
         int originalHeight = settings.getResolutionHeight();
         int originalFps = settings.getFpsValue();
-        int calculatedBitrate = Math.max(settings.getBitrateValue(),
+
+        // Cap software AV1 to 1080p short edge and 60fps so CPU encoding stays smooth
+        boolean allowSoftware = settings.isSoftwareCodecAllowed();
+        if (allowSoftware) {
+            int shortSide = Math.min(originalWidth, originalHeight);
+            if (shortSide > SOFTWARE_SHORT_EDGE) {
+                float k = (float) SOFTWARE_SHORT_EDGE / shortSide;
+                originalWidth = ((int) (originalWidth * k)) & ~1;
+                originalHeight = ((int) (originalHeight * k)) & ~1;
+            }
+            originalFps = Math.min(originalFps, SOFTWARE_FPS);
+        }
+
+        requestedFps = originalFps;
+
+        int originalBitrate = Math.max(settings.getBitrateValue(),
                 minimumBitrate(originalWidth, originalHeight, originalFps, originalMime));
-        int maxAllowedBitrate = MediaFormat.MIMETYPE_VIDEO_HEVC.equals(originalMime) ? 18000000 : 24000000;
-        int originalBitrate = Math.min(calculatedBitrate, maxAllowedBitrate);
-        int originalBitrateMode = settings.getBitrateMode() == 0 ? 
-                MediaCodecInfo.EncoderCapabilities.BITRATE_MODE_VBR : 
+        int originalBitrateMode = settings.getBitrateMode() == 0 ?
+                MediaCodecInfo.EncoderCapabilities.BITRATE_MODE_VBR :
                 MediaCodecInfo.EncoderCapabilities.BITRATE_MODE_CBR;
 
         String safeMime = MediaFormat.MIMETYPE_VIDEO_AVC;
 
-        String[] mimesToTry = originalMime.equals(safeMime) ? 
-                              new String[]{originalMime} : 
+        String[] mimesToTry = originalMime.equals(safeMime) ?
+                              new String[]{originalMime} :
                               new String[]{originalMime, safeMime};
+
+        int[] size1080 = scaleToShortEdge(originalWidth, originalHeight, 1080);
+        int[] size720 = scaleToShortEdge(originalWidth, originalHeight, 720);
+        int w1080 = size1080[0], h1080 = size1080[1];
+        int w720 = size720[0], h720 = size720[1];
 
         for (String mime : mimesToTry) {
             boolean isOriginal = mime.equals(originalMime);
-            int mode = originalBitrateMode; // Always keep user's VBR/CBR preference
+            int mode = originalBitrateMode;
+            boolean needHardware = !(allowSoftware && isOriginal);
 
-            // Step 1: Request with requested/safe settings
-            if (tryConfigureVideoEncoder(mime, originalWidth, originalHeight, originalFps, originalBitrate, mode, isOriginal, true)) {
+            // Step 1: Exact aligned requested size directly before any shrinking
+            if (tryConfigureVideoEncoder(mime, originalWidth, originalHeight, originalFps, originalBitrate, mode, isOriginal, needHardware, FIT_NONE)) {
                 return;
             }
 
-            boolean isLandscape = originalWidth > originalHeight;
+            // Step 1b: Retry requested size without high profile or >60fps
+            if (isOriginal || originalFps > 60) {
+                if (tryConfigureVideoEncoder(mime, originalWidth, originalHeight, Math.min(originalFps, 60), originalBitrate, mode, false, needHardware, FIT_NONE)) {
+                    return;
+                }
+            }
 
-            // Dimensions for 1080p and 720p
-            int w1080 = isLandscape ? 1920 : 1080;
-            int h1080 = isLandscape ? 1080 : 1920;
-            int w720 = isLandscape ? 1280 : 720;
-            int h720 = isLandscape ? 720 : 1280;
-
-            // Step 2: 1080p @ Max 60 FPS (12 Mbps)
-            if (tryConfigureVideoEncoder(mime, w1080, h1080, Math.min(originalFps, 60), 12000000, mode, false, true)) {
+            // Step 1c: Reactive proportional fit after encoder rejects size
+            if (tryConfigureVideoEncoder(mime, originalWidth, originalHeight, originalFps, originalBitrate, mode, false, needHardware, FIT_ORIENTATION_AWARE)) {
+                return;
+            }
+            if (originalFps > 60 && tryConfigureVideoEncoder(mime, originalWidth, originalHeight, 60, originalBitrate, mode, false, needHardware, FIT_ORIENTATION_AWARE)) {
+                return;
+            }
+            if (tryConfigureVideoEncoder(mime, originalWidth, originalHeight, Math.min(originalFps, 60), originalBitrate, mode, false, needHardware, FIT_STRICT)) {
                 return;
             }
 
-            // Step 3: 720p @ Max 60 FPS (12 Mbps)
-            if (tryConfigureVideoEncoder(mime, w720, h720, Math.min(originalFps, 60), 12000000, mode, false, true)) {
+            // Step 2: Screen-shaped 1080p @ Max 60 FPS (12 Mbps)
+            if (tryConfigureVideoEncoder(mime, w1080, h1080, Math.min(originalFps, 60), 12000000, mode, false, needHardware, FIT_NONE)) {
                 return;
             }
 
-            // Step 4: 1080p @ Max 30 FPS (12 Mbps)
-            if (tryConfigureVideoEncoder(mime, w1080, h1080, Math.min(originalFps, 30), 12000000, mode, false, true)) {
+            // Step 3: Screen-shaped 720p @ Max 60 FPS (12 Mbps)
+            if (tryConfigureVideoEncoder(mime, w720, h720, Math.min(originalFps, 60), 12000000, mode, false, needHardware, FIT_NONE)) {
                 return;
             }
 
-            // Step 5: 720p @ Max 30 FPS (12 Mbps)
-            if (tryConfigureVideoEncoder(mime, w720, h720, Math.min(originalFps, 30), 12000000, mode, false, true)) {
+            // Step 4: Screen-shaped 1080p @ Max 30 FPS (12 Mbps)
+            if (tryConfigureVideoEncoder(mime, w1080, h1080, Math.min(originalFps, 30), 12000000, mode, false, needHardware, FIT_NONE)) {
+                return;
+            }
+
+            // Step 5: Screen-shaped 720p @ Max 30 FPS (12 Mbps)
+            if (tryConfigureVideoEncoder(mime, w720, h720, Math.min(originalFps, 30), 12000000, mode, false, needHardware, FIT_NONE)) {
                 return;
             }
         }
 
-        // Rock Bottom (720p 30fps safe fallback with safeMime)
-        int safeWidth = originalWidth > originalHeight ? 1280 : 720;
-        int safeHeight = originalWidth > originalHeight ? 720 : 1280;
         // Last resort only: accept a software encoder rather than fail to record at all
-        if (tryConfigureVideoEncoder(safeMime, safeWidth, safeHeight, 30, 4000000, originalBitrateMode, false, false)) {
+        if (tryConfigureVideoEncoder(safeMime, w720, h720, 30, 4000000, originalBitrateMode, false, false, FIT_NONE)) {
             return;
         }
 
@@ -757,7 +866,7 @@ public class RecordingSession {
         // Index 0 is Native, 1 is 4K — stepping 0->1 would raise it, so send Native straight to 1080p
         settings.setResolution(currentRes == 0 ? 3 : currentRes + 1);
         new Handler(Looper.getMainLooper()).post(() -> {
-            android.widget.Toast.makeText(context, R.string.toast_hardware_overloaded, android.widget.Toast.LENGTH_LONG).show();
+            android.widget.Toast.makeText(context, R.string.toast_hardware_overloaded, android.widget.Toast.LENGTH_SHORT).show();
         });
 
         new Thread(() -> {

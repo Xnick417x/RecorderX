@@ -436,6 +436,21 @@ public class BrushController {
         } catch (Exception ignored) {}
     }
 
+    // Re-seat the brush toolbar on rotation so a dragged position stays on screen
+    public void onConfigurationChanged() {
+        if (rootContainer == null || toolbarParams == null) return;
+        Point screen = getScreenSize();
+        int w = rootContainer.getWidth() > 0 ? rootContainer.getWidth() : dpToPx(160);
+        int h = rootContainer.getHeight() > 0 ? rootContainer.getHeight() : dpToPx(180);
+        if (isDocked) {
+            toolbarParams.x = isDockedOnRight ? (screen.x - w) : 0;
+        } else {
+            toolbarParams.x = clampX(toolbarParams.x, w);
+        }
+        toolbarParams.y = clampY(toolbarParams.y, h);
+        try { windowManager.updateViewLayout(rootContainer, toolbarParams); } catch (Exception ignored) {}
+    }
+
     public void dismiss() {
         if (!isShowing && drawingView == null) return;
 

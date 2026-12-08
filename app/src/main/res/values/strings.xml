@@ -14,6 +14,7 @@
     <string name="btn_guide">GUIDE</string>
     <string name="btn_open_recordings">OPEN LAST\nRECORDING</string>
     <string name="floating_controls_label">FLOATING BUBBLE CONTROLS</string>
+    <string name="bubble_gear_label">SETTINGS BUTTON IN BUBBLE</string>
     <string name="header_video_subsystem">VIDEO SUBSYSTEM</string>
     <string name="header_audio_subsystem">AUDIO SUBSYSTEM</string>
 
@@ -43,8 +44,8 @@
         <item>4M</item>
         <item>8M</item>
         <item>12M</item>
-        <item>16M</item>
-        <item>18M</item>
+        <item>20M</item>
+        <item>40M</item>
     </string-array>
     
     <string-array name="fps_options">
@@ -59,6 +60,7 @@
         <item>H.264</item>
         <item>H.265</item>
         <item>AV1</item>
+        <item>AV1 (SOFTWARE)</item>
     </string-array>
 
     <string-array name="bitrate_mode_options">
@@ -118,7 +120,7 @@
 
     <!-- AV1 Software Warning Dialog -->
     <string name="dialog_av1_software_title">⚠  AV1 Software Encoding</string>
-    <string name="dialog_av1_software_message">Hardware AV1 encoding is not supported on this device.\n\nRecording will be performed using Software AV1 (CPU encoding). This may cause increased CPU usage, higher battery consumption, and potential frame drops on higher resolutions.</string>
+    <string name="dialog_av1_software_message">Software AV1 encodes on the CPU rather than dedicated video hardware.\n\nCapture is capped at 1080p (short edge) and 60fps. Expect higher CPU load, warmer thermals, and extra battery drain; slower chips may drop frames.</string>
     <string name="dialog_av1_software_button">I UNDERSTAND</string>
 
     <!-- Language Dialog -->
@@ -152,6 +154,8 @@
     <!-- Notifications -->
     <string name="channel_recorder_service">Recorder Service</string>
     <string name="channel_recording_saved">Recording Saved</string>
+    <string name="channel_floating_controls">Floating Controls</string>
+    <string name="notification_idle_title">RecorderX controls ready</string>
     <string name="notification_saved_title">Recording Saved</string>
     <string name="notification_saved_text">Tap to view your recording in /Movies/RecorderX</string>
     <string name="notification_action_delete">Delete</string>
@@ -180,6 +184,8 @@
     <string name="toast_recording_deleted">Recording deleted</string>
     <string name="toast_hardware_av1_not_found">Hardware AV1 not found. Recording in Software AV1 mode…</string>
     <string name="toast_codec_fallback">%1$s has no hardware encoder here, recording in %2$s instead.</string>
+    <string name="toast_fps_capped">Capped to %1$dfps at %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Screenshots require an active recording on Android 13 and below</string>
     <string name="toast_hardware_overloaded">Hardware overloaded. Auto-downgrading…</string>
     <string name="toast_screenshot_saved">Screenshot saved to Pictures/RecorderX</string>
 

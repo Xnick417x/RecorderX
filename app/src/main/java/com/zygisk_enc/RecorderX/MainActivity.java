@@ -33,6 +33,8 @@ public class MainActivity extends AppCompatActivity {
     private Runnable titleToggleRunnable;
     private boolean isShowingTitleText = true;
 
+    private static final int DEFAULT_ACCENT_INDEX = 6; // Cyan
+
     private static final int[] ACCENT_COLORS = {
         android.graphics.Color.parseColor("#9575CD"), // 0: Lavender (Default)
         android.graphics.Color.parseColor("#FBBF24"), // 1: Amber Yellow (2nd color)
@@ -397,7 +399,7 @@ public class MainActivity extends AppCompatActivity {
         });
             
         findViewById(R.id.btnViewSource).setOnClickListener(v -> {
-            Intent intent = new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/snap24/RecorderX"));
+            Intent intent = new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/Xnick417x/RecorderX"));
             startActivity(intent);
         });
 
@@ -424,7 +426,7 @@ public class MainActivity extends AppCompatActivity {
                             float threshold = 8 * density; // Super sensitive 8dp threshold for quick little swipes!
                             
                             if (Math.abs(deltaX) > threshold) {
-                                int currentIdx = themePrefs.getInt("accent_color_index", 1);
+                                int currentIdx = themePrefs.getInt("accent_color_index", DEFAULT_ACCENT_INDEX);
                                 int newIdx;
                                 if (deltaX > 0) {
                                     // Swipe Right -> Next Color
@@ -446,8 +448,11 @@ public class MainActivity extends AppCompatActivity {
             });
         }
 
-        // Apply saved accent color on startup (default to Yellow: index 1)
-        int savedColorIndex = themePrefs.getInt("accent_color_index", 1);
+        // Apply saved accent color on startup (default to Cyan)
+        int savedColorIndex = themePrefs.getInt("accent_color_index", DEFAULT_ACCENT_INDEX);
+        if (savedColorIndex < 0 || savedColorIndex >= ACCENT_COLORS.length) {
+            savedColorIndex = DEFAULT_ACCENT_INDEX;
+        }
         applyAccentColor(ACCENT_COLORS[savedColorIndex]);
 
         // Localize option tick labels dynamically from string arrays
@@ -500,16 +505,15 @@ public class MainActivity extends AppCompatActivity {
         codecSlider.addOnChangeListener((sl, value, fromUser) -> {
             if (!fromUser) return;
             int selected = (int) value;
-            settingsManager.setCodec(selected);
-            if (selected == 2) { // AV1
-                if (!isHardwareAv1EncoderAvailable()) {
-                    android.content.SharedPreferences warnPrefs = getSharedPreferences("ui_prefs", MODE_PRIVATE);
-                    boolean warned = warnPrefs.getBoolean("av1_sw_warned", false);
-                    if (!warned && !isWarningDialogShowing) {
-                        showAv1SoftwareWarningDialog(warnPrefs);
-                    }
+            if (selected == 3) {
+                android.content.SharedPreferences warnPrefs = getSharedPreferences("ui_prefs", MODE_PRIVATE);
+                if (!warnPrefs.getBoolean("av1_sw_warned", false) && !isWarningDialogShowing) {
+                    sl.setValue(settingsManager.getCodec());
+                    showAv1SoftwareWarningDialog(warnPrefs, codecSlider);
+                    return;
                 }
             }
+            settingsManager.setCodec(selected);
         });
         // Orientation slider — with first-time AUTO mode warning
         Slider orientationSlider = findViewById(R.id.orientationSlider);
@@ -679,12 +683,26 @@ public class MainActivity extends AppCompatActivity {
                         .show();
                 } else {
                     settingsManager.setFloatingControlEnabled(true);
+                    setBubbleVisible(true);
                 }
             } else {
                 settingsManager.setFloatingControlEnabled(false);
+                setBubbleVisible(false);
             }
             ControlCenterWidgetProvider.updateAllWidgets(MainActivity.this);
         });
+
+        com.google.android.material.switchmaterial.SwitchMaterial switchBubbleGear = findViewById(R.id.switchBubbleGear);
+        if (switchBubbleGear != null) {
+            switchBubbleGear.setChecked(settingsManager.isBubbleGearEnabled());
+            switchBubbleGear.setOnCheckedChangeListener((buttonView, isChecked) -> {
+                settingsManager.setBubbleGearEnabled(isChecked);
+                RecorderService svc = RecorderService.getInstance();
+                if (svc != null && svc.getFloatingController() != null) {
+                    svc.getFloatingController().onRecordingStateChanged(RecorderService.isRecording());
+                }
+            });
+        }
 
         // Output Settings
         TextInputEditText namingInput = findViewById(R.id.namingTemplateEditText);
@@ -825,6 +843,20 @@ public class MainActivity extends AppCompatActivity {
         btnRecord.setText(R.string.start_recording);
     }
 
+    private void setBubbleVisible(boolean visible) {
+        Intent intent = new Intent(this, RecorderService.class);
+        intent.setAction(visible ? RecorderService.ACTION_SHOW_BUBBLE : RecorderService.ACTION_HIDE_BUBBLE);
+        try {
+            if (visible) {
+                ContextCompat.startForegroundService(this, intent);
+            } else if (RecorderService.getInstance() != null) {
+                startService(intent);
+            }
+        } catch (Exception e) {
+            android.util.Log.e("RecorderX_Main", "Could not update floating bubble state", e);
+        }
+    }
+
     @Override
     protected void onResume() {
         super.onResume();
@@ -837,13 +869,16 @@ public class MainActivity extends AppCompatActivity {
                 if (hasPermission) {
                     if (settingsManager.isFloatingControlEnabled()) {
                         switchFloating.setChecked(true);
+                        setBubbleVisible(true);
                     }
                 } else {
                     settingsManager.setFloatingControlEnabled(false);
                     switchFloating.setChecked(false);
                 }
             } else {
-                switchFloating.setChecked(settingsManager.isFloatingControlEnabled());
+                boolean enabled = settingsManager.isFloatingControlEnabled();
+                switchFloating.setChecked(enabled);
+                if (enabled) setBubbleVisible(true);
             }
         }
         
@@ -905,6 +940,10 @@ public class MainActivity extends AppCompatActivity {
         if (switchFloating != null) {
             switchFloating.setTrackTintList(android.content.res.ColorStateList.valueOf(color));
         }
+        com.google.android.material.switchmaterial.SwitchMaterial switchBubbleGear = findViewById(R.id.switchBubbleGear);
+        if (switchBubbleGear != null) {
+            switchBubbleGear.setTrackTintList(android.content.res.ColorStateList.valueOf(color));
+        }
 
         // 5b. Language Button Border
         com.google.android.material.button.MaterialButton btnLanguage = findViewById(R.id.btnLanguage);
@@ -935,9 +974,9 @@ public class MainActivity extends AppCompatActivity {
 
     private int getActiveAccentColor() {
         android.content.SharedPreferences themePrefs = getSharedPreferences("theme_prefs", MODE_PRIVATE);
-        int index = themePrefs.getInt("accent_color_index", 1); // Default to Yellow (index 1)
+        int index = themePrefs.getInt("accent_color_index", DEFAULT_ACCENT_INDEX);
         if (index < 0 || index >= ACCENT_COLORS.length) {
-            index = 1;
+            index = DEFAULT_ACCENT_INDEX;
         }
         return ACCENT_COLORS[index];
     }
@@ -1060,30 +1099,13 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    private boolean isHardwareAv1EncoderAvailable() {
-        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.Q) return false;
-        try {
-            android.media.MediaCodecList list = new android.media.MediaCodecList(android.media.MediaCodecList.REGULAR_CODECS);
-            for (android.media.MediaCodecInfo info : list.getCodecInfos()) {
-                if (!info.isEncoder()) continue;
-                for (String type : info.getSupportedTypes()) {
-                    if (android.media.MediaFormat.MIMETYPE_VIDEO_AV1.equalsIgnoreCase(type)) {
-                        if (info.isHardwareAccelerated()) {
-                            return true;
-                        }
-                    }
-                }
-            }
-        } catch (Exception ignored) {}
-        return false;
-    }
-
-    private void showAv1SoftwareWarningDialog(android.content.SharedPreferences warnPrefs) {
+    private void showAv1SoftwareWarningDialog(android.content.SharedPreferences warnPrefs, Slider codecSlider) {
         isWarningDialogShowing = true;
         android.app.Dialog warningDialog = new android.app.Dialog(this);
         warningDialog.requestWindowFeature(android.view.Window.FEATURE_NO_TITLE);
-        warningDialog.setCancelable(false);
-        warningDialog.setCanceledOnTouchOutside(false);
+        warningDialog.setCancelable(true);
+        warningDialog.setCanceledOnTouchOutside(true);
+        warningDialog.setOnDismissListener(d -> isWarningDialogShowing = false);
 
         android.widget.LinearLayout layout = new android.widget.LinearLayout(this);
         layout.setOrientation(android.widget.LinearLayout.VERTICAL);
@@ -1127,6 +1149,8 @@ public class MainActivity extends AppCompatActivity {
         btnOk.setOnClickListener(v -> {
             isWarningDialogShowing = false;
             warnPrefs.edit().putBoolean("av1_sw_warned", true).apply();
+            settingsManager.setCodec(3);
+            codecSlider.setValue(3);
             warningDialog.dismiss();
         });
         layout.addView(btnOk, new android.widget.LinearLayout.LayoutParams(

@@ -51,9 +51,27 @@ public class RecordingSession {
     private AudioRecord audioRecord;
     private AudioRecord audioRecordSecondary;
     private final Object audioRecordLock = new Object();
+    private final Object muxerLock = new Object();
+    private final java.util.ArrayList<PendingSample> pendingVideoSamples = new java.util.ArrayList<>();
     private VirtualDisplay virtualDisplay;
     private Surface inputSurface;
     private ParcelFileDescriptor pfd;
+
+    private static final class PendingSample {
+        final ByteBuffer data;
+        final MediaCodec.BufferInfo info;
+
+        PendingSample(ByteBuffer src, MediaCodec.BufferInfo srcInfo) {
+            data = ByteBuffer.allocate(srcInfo.size);
+            ByteBuffer dup = src.duplicate();
+            dup.position(srcInfo.offset);
+            dup.limit(srcInfo.offset + srcInfo.size);
+            data.put(dup);
+            data.flip();
+            info = new MediaCodec.BufferInfo();
+            info.set(0, srcInfo.size, srcInfo.presentationTimeUs, srcInfo.flags);
+        }
+    }
 
     
     private int videoTrackIndex = -1;
@@ -285,7 +303,7 @@ public class RecordingSession {
             }
             int iFrameInterval = MediaFormat.MIMETYPE_VIDEO_HEVC.equals(mime) ? 3 : 2;
             format.setInteger(MediaFormat.KEY_I_FRAME_INTERVAL, iFrameInterval);
-            format.setLong(MediaFormat.KEY_REPEAT_PREVIOUS_FRAME_AFTER, 1000000L / fps);
+            format.setLong(MediaFormat.KEY_REPEAT_PREVIOUS_FRAME_AFTER, 100000L);
             format.setInteger(MediaFormat.KEY_BITRATE_MODE, bitrateMode);
 
             if (useHighProfile) {
@@ -570,6 +588,12 @@ public class RecordingSession {
 
     private void startEncodingThreads() {
         videoFrameCount = 0;
+        videoStartTimeUs = -1;
+        lastVideoPtsUs = -1;
+        videoEosSignaled = false;
+        synchronized (muxerLock) {
+            pendingVideoSamples.clear();
+        }
         
         videoThread = new Thread(() -> {
             drainEncoder(videoEncoder, true);
@@ -613,8 +637,9 @@ public class RecordingSession {
                     }
                 } catch (Exception e) {
                     Log.e(TAG, "Fatal audio thread error", e);
-                    synchronized (muxer) {
+                    synchronized (muxerLock) {
                         audioEncoder = null;
+                        startMuxerIfReadyLocked();
                     }
                 }
             }, "AudioEncoderThread");
@@ -623,64 +648,109 @@ public class RecordingSession {
     }
 
     private long videoStartTimeUs = -1;
+    private long lastVideoPtsUs = -1;
+    private volatile boolean videoEosSignaled = false;
+
+    // Start muxer once ready, flush buffered video frames, and request a sync frame
+    private void startMuxerIfReadyLocked() {
+        if (muxerStarted || muxer == null) return;
+        if (videoTrackIndex == -1 || (audioEncoder != null && audioTrackIndex == -1)) return;
+        Log.i(TAG, "Starting muxer... (Video: " + videoTrackIndex + ", Audio: " + audioTrackIndex + ")");
+        try {
+            muxer.start();
+            muxerStarted = true;
+            flushPendingVideoLocked();
+            requestVideoSyncFrame();
+        } catch (Exception e) {
+            Log.e(TAG, "Muxer start failed", e);
+        }
+    }
+
+    private void flushPendingVideoLocked() {
+        if (!muxerStarted || muxer == null || videoTrackIndex == -1) return;
+        for (PendingSample sample : pendingVideoSamples) {
+            writeVideoSampleLocked(sample.data, sample.info);
+        }
+        pendingVideoSamples.clear();
+    }
+
+    private void writeVideoSampleLocked(ByteBuffer buffer, MediaCodec.BufferInfo info) {
+        if (!muxerStarted || muxer == null || videoTrackIndex == -1 || info.size <= 0) return;
+        if (videoStartTimeUs == -1) videoStartTimeUs = info.presentationTimeUs;
+        long pts = info.presentationTimeUs - (videoStartTimeUs + totalPauseDurationUs);
+        if (pts < 0) pts = 0;
+        if (lastVideoPtsUs != -1 && pts <= lastVideoPtsUs) pts = lastVideoPtsUs + 1;
+        lastVideoPtsUs = pts;
+        info.presentationTimeUs = pts;
+        muxer.writeSampleData(videoTrackIndex, buffer, info);
+    }
+
+    private void requestVideoSyncFrame() {
+        if (videoEncoder == null) return;
+        try {
+            android.os.Bundle params = new android.os.Bundle();
+            params.putInt(MediaCodec.PARAMETER_KEY_REQUEST_SYNC_FRAME, 0);
+            videoEncoder.setParameters(params);
+        } catch (Exception ignored) {}
+    }
 
     private void drainEncoder(MediaCodec encoder, boolean isVideo) {
         MediaCodec.BufferInfo bufferInfo = new MediaCodec.BufferInfo();
         int frameCount = 0;
+        long eosDeadlineMs = 0;
         try {
-            while (isRecording.get()) {
+            while (isRecording.get() || (isVideo && videoEosSignaled)) {
+                if (!isRecording.get()) {
+                    if (eosDeadlineMs == 0) eosDeadlineMs = System.currentTimeMillis() + 500;
+                    if (System.currentTimeMillis() > eosDeadlineMs) break;
+                }
                 int outputIndex = encoder.dequeueOutputBuffer(bufferInfo, 10000);
                 if (outputIndex == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
-                    synchronized (muxer) {
-                        MediaFormat newFormat = encoder.getOutputFormat();
-                        Log.d(TAG, (isVideo ? "Video" : "Audio") + " format changed: " + newFormat);
-                        if (isVideo) videoTrackIndex = muxer.addTrack(newFormat);
-                        else audioTrackIndex = muxer.addTrack(newFormat);
-                        
-                        if (videoTrackIndex != -1 && (audioEncoder == null || audioTrackIndex != -1)) {
-                            if (!muxerStarted) {
-                                Log.i(TAG, "Starting muxer... (Video: " + videoTrackIndex + ", Audio: " + audioTrackIndex + ")");
-                                try {
-                                    muxer.start();
-                                    muxerStarted = true;
-                                } catch (Exception e) {
-                                    Log.e(TAG, "Muxer start failed", e);
-                                }
-                            }
+                    synchronized (muxerLock) {
+                        if (muxer != null && !muxerStarted) {
+                            MediaFormat newFormat = encoder.getOutputFormat();
+                            Log.d(TAG, (isVideo ? "Video" : "Audio") + " format changed: " + newFormat);
+                            if (isVideo) videoTrackIndex = muxer.addTrack(newFormat);
+                            else audioTrackIndex = muxer.addTrack(newFormat);
+                            startMuxerIfReadyLocked();
                         }
                     }
                 } else if (outputIndex >= 0) {
                     ByteBuffer outputBuffer = encoder.getOutputBuffer(outputIndex);
+                    boolean isEos = (bufferInfo.flags & MediaCodec.BUFFER_FLAG_END_OF_STREAM) != 0;
 
                     if ((bufferInfo.flags & MediaCodec.BUFFER_FLAG_CODEC_CONFIG) != 0) {
                         bufferInfo.size = 0;
                     }
 
-                    if (muxerStarted && bufferInfo.size > 0) {
-                        // NORMALIZE PTS: Most hardware encoders use system uptime which causes huge offsets
-                        if (isVideo) {
-                            if (videoStartTimeUs == -1) videoStartTimeUs = bufferInfo.presentationTimeUs;
-                            bufferInfo.presentationTimeUs -= (videoStartTimeUs + totalPauseDurationUs);
+                    if (isVideo && outputBuffer != null && bufferInfo.size > 0) {
+                        synchronized (muxerLock) {
+                            if (muxerStarted) {
+                                writeVideoSampleLocked(outputBuffer, bufferInfo);
+                            } else {
+                                // Buffer pre-muxer video starting from latest keyframe for static screens
+                                if ((bufferInfo.flags & MediaCodec.BUFFER_FLAG_KEY_FRAME) != 0) {
+                                    pendingVideoSamples.clear();
+                                }
+                                if (pendingVideoSamples.size() < 120) {
+                                    pendingVideoSamples.add(new PendingSample(outputBuffer, bufferInfo));
+                                }
+                            }
                         }
-
-                        if (bufferInfo.presentationTimeUs < 0) bufferInfo.presentationTimeUs = 0;
-                        
-                        muxer.writeSampleData(videoTrackIndex, outputBuffer, bufferInfo);
-                    }
-                    
-                    if (isVideo) {
                         frameCount++;
                         videoFrameCount++;
                     }
                     encoder.releaseOutputBuffer(outputIndex, false);
+                    if (isEos) break;
                 } else if (outputIndex == MediaCodec.INFO_TRY_AGAIN_LATER) {
                     if (isVideo && !muxerStarted && audioEncoder != null && frameCount > 300) {
                         Log.w(TAG, "Video frames Produced: " + frameCount + " but Audio track not ready. Forcing video-only muxer start.");
-                        synchronized (muxer) {
-                            if (!muxerStarted) {
+                        synchronized (muxerLock) {
+                            if (!muxerStarted && muxer != null && videoTrackIndex != -1) {
                                 try {
                                     muxer.start();
                                     muxerStarted = true;
+                                    flushPendingVideoLocked();
                                 } catch (Exception e) {
                                     Log.e(TAG, "Force-start muxer failed", e);
                                 }
@@ -785,22 +855,25 @@ public class RecordingSession {
         int outputIndex = audioEncoder.dequeueOutputBuffer(bufferInfo, 0);
         while (outputIndex >= 0 || outputIndex == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
             if (outputIndex == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
-                synchronized (muxer) {
-                    if (muxerStarted) return;
+                synchronized (muxerLock) {
+                    if (muxerStarted || muxer == null) return;
                     MediaFormat format = audioEncoder.getOutputFormat();
                     try {
                         audioTrackIndex = muxer.addTrack(format);
-                        if (videoTrackIndex != -1 && !muxerStarted) {
-                            muxer.start();
-                            muxerStarted = true;
-                        }
+                        startMuxerIfReadyLocked();
                     } catch (Exception ignored) {}
                 }
             } else {
                 ByteBuffer outputBuffer = audioEncoder.getOutputBuffer(outputIndex);
-                if (muxerStarted && bufferInfo.size > 0 && audioTrackIndex != -1) {
-                    // Audio PTS is already normalized (starts at 0) from drainAudio()
-                    muxer.writeSampleData(audioTrackIndex, outputBuffer, bufferInfo);
+                if ((bufferInfo.flags & MediaCodec.BUFFER_FLAG_CODEC_CONFIG) != 0) {
+                    bufferInfo.size = 0;
+                }
+                if (outputBuffer != null && bufferInfo.size > 0) {
+                    synchronized (muxerLock) {
+                        if (muxerStarted && muxer != null && audioTrackIndex != -1) {
+                            muxer.writeSampleData(audioTrackIndex, outputBuffer, bufferInfo);
+                        }
+                    }
                 }
                 audioEncoder.releaseOutputBuffer(outputIndex, false);
             }
@@ -810,6 +883,12 @@ public class RecordingSession {
 
     public void stop() {
         if (!released.compareAndSet(false, true)) return;
+
+        // Signal EOS first so buffered encoder frames drain before stopping muxer
+        if (videoEncoder != null) {
+            videoEosSignaled = true;
+            try { videoEncoder.signalEndOfInputStream(); } catch (Exception ignored) {}
+        }
         isRecording.set(false);
 
         if (projectionCallback != null) {
@@ -832,11 +911,25 @@ public class RecordingSession {
         try { if (audioEncoder != null) { audioEncoder.stop(); audioEncoder.release(); } } catch (Exception ignored) {}
         try { if (audioRecord != null) { audioRecord.stop(); audioRecord.release(); } } catch (Exception ignored) {}
         try { if (audioRecordSecondary != null) { audioRecordSecondary.stop(); audioRecordSecondary.release(); } } catch (Exception ignored) {}
-        
-        if (muxer != null) { 
-            try { if (muxerStarted) muxer.stop(); } catch (Exception ignored) {}
-            try { muxer.release(); } catch (Exception ignored) {}
-            muxer = null;
+
+        synchronized (muxerLock) {
+            if (muxer != null) {
+                // Flush video-only if stopped before audio initialized
+                if (!muxerStarted && videoTrackIndex != -1 && !pendingVideoSamples.isEmpty()) {
+                    try {
+                        muxer.start();
+                        muxerStarted = true;
+                        flushPendingVideoLocked();
+                    } catch (Exception e) {
+                        Log.e(TAG, "Final video-only muxer start failed", e);
+                    }
+                }
+                pendingVideoSamples.clear();
+                try { if (muxerStarted) muxer.stop(); } catch (Exception ignored) {}
+                try { muxer.release(); } catch (Exception ignored) {}
+                muxer = null;
+            }
+            muxerStarted = false;
         }
 
         try { if (pfd != null) { pfd.close(); pfd = null; } } catch (Exception ignored) {}

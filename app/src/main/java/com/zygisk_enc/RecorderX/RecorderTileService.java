@@ -38,7 +38,10 @@ public class RecorderTileService extends TileService {
             startService(intent);
         } else {
             Intent intent = new Intent(this, RequestCaptureActivity.class);
-            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_MULTIPLE_TASK);
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                    | Intent.FLAG_ACTIVITY_MULTIPLE_TASK
+                    | Intent.FLAG_ACTIVITY_NO_USER_ACTION
+                    | Intent.FLAG_ACTIVITY_NO_ANIMATION);
             
             if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
                 // Android 14+ needs a PendingIntent for TileService to launch activities

@@ -504,9 +504,7 @@ public class BrushController {
     }
 
     private Point getScreenSize() {
-        Point size = new Point();
-        windowManager.getDefaultDisplay().getRealSize(size);
-        return size;
+        return SettingsManager.getDisplaySize(context);
     }
 
     private int clampX(int x, int viewWidth) {
@@ -526,7 +524,7 @@ public class BrushController {
         int orientPref = settings.getOrientation(); // 0=Auto, 1=Portrait, 2=Landscape
         if (orientPref == 1) return false;
         if (orientPref == 2) return true;
-        return context.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+        return SettingsManager.isDeviceLandscape(context);
     }
 
     private void setDrawingTouchable(boolean touchable) {

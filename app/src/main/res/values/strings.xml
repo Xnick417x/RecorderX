@@ -107,10 +107,10 @@
     <string name="guide_audio_quality_desc">Adjust audio sample rate and encoding bitrate. Higher tiers provide cleaner, noise-free sound details.</string>
 
     <!-- Auto Orientation Warning Dialog -->
-    <string name="dialog_auto_orientation_title">⚠  Auto Orientation Warning</string>
-    <string name="dialog_auto_orientation_message">Auto Orientation is a gimmick and will degrade your recording quality.\n\nAndroid dynamically rotates the virtual display mid-recording, often causing resolution mismatches, black bars, and encoder instability.\n\nWe strongly recommend manually selecting Portrait or Landscape to match the primary orientation of the app you intend to record — this produces the best, most consistent output.</string>
+    <string name="dialog_auto_orientation_title">Auto Orientation</string>
+    <string name="dialog_auto_orientation_message">Auto matches your screen\'s orientation when recording starts (Portrait or Landscape), so you can start recording from the floating bubble without switching settings.\n\nOnce recording begins, the video stays in that starting orientation — rotating mid-recording will letterbox inside the frame.</string>
     <string name="dialog_auto_orientation_button_timer">I Understand (%d)</string>
-    <string name="dialog_auto_orientation_button">I Understand</string>
+    <string name="dialog_auto_orientation_button">Got It</string>
 
     <!-- Overlay Permission Dialog -->
     <string name="dialog_overlay_permission_title">Overlay Permission Required</string>

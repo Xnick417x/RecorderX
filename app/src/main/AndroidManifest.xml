@@ -47,6 +47,7 @@
         <activity 
             android:name=".RequestCaptureActivity"
             android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:screenOrientation="behind"
             android:excludeFromRecents="true"
             android:taskAffinity=""
             android:noHistory="true"

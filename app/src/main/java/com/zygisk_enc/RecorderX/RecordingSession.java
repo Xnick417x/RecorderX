@@ -590,6 +590,7 @@ public class RecordingSession {
         videoFrameCount = 0;
         videoStartTimeUs = -1;
         lastVideoPtsUs = -1;
+        lastAudioPtsUs = -1;
         videoEosSignaled = false;
         synchronized (muxerLock) {
             pendingVideoSamples.clear();
@@ -649,6 +650,7 @@ public class RecordingSession {
 
     private long videoStartTimeUs = -1;
     private long lastVideoPtsUs = -1;
+    private long lastAudioPtsUs = -1;
     private volatile boolean videoEosSignaled = false;
 
     // Start muxer once ready, flush buffered video frames, and request a sync frame
@@ -779,6 +781,7 @@ public class RecordingSession {
             while (isRecording.get()) {
                 pcmBuffer.clear();
                 int read = audioRecord.read(pcmBuffer, bufferSize);
+                if (!isRecording.get()) break;
                 
                 if (isPaused.get()) {
                     continue;
@@ -798,6 +801,7 @@ public class RecordingSession {
                         }
                     }
                 }
+                if (!isRecording.get()) break;
 
                 if (read > 0 || readSec > 0) {
                     // Mix audio if both are present
@@ -871,6 +875,11 @@ public class RecordingSession {
                 if (outputBuffer != null && bufferInfo.size > 0) {
                     synchronized (muxerLock) {
                         if (muxerStarted && muxer != null && audioTrackIndex != -1) {
+                            long pts = bufferInfo.presentationTimeUs;
+                            if (pts < 0) pts = 0;
+                            if (lastAudioPtsUs != -1 && pts <= lastAudioPtsUs) pts = lastAudioPtsUs + 1;
+                            lastAudioPtsUs = pts;
+                            bufferInfo.presentationTimeUs = pts;
                             muxer.writeSampleData(audioTrackIndex, outputBuffer, bufferInfo);
                         }
                     }
@@ -884,12 +893,16 @@ public class RecordingSession {
     public void stop() {
         if (!released.compareAndSet(false, true)) return;
 
-        // Signal EOS first so buffered encoder frames drain before stopping muxer
+        // Signal EOS and stop AudioRecord first so reads unblock before join
         if (videoEncoder != null) {
             videoEosSignaled = true;
             try { videoEncoder.signalEndOfInputStream(); } catch (Exception ignored) {}
         }
         isRecording.set(false);
+        try { if (audioRecord != null) audioRecord.stop(); } catch (Exception ignored) {}
+        synchronized (audioRecordLock) {
+            try { if (audioRecordSecondary != null) audioRecordSecondary.stop(); } catch (Exception ignored) {}
+        }
 
         if (projectionCallback != null) {
             try { mediaProjection.unregisterCallback(projectionCallback); } catch (Exception ignored) {}
@@ -897,8 +910,8 @@ public class RecordingSession {
         }
 
         try {
-            if (videoThread != null) videoThread.join(1000);
-            if (audioThread != null) audioThread.join(1000);
+            if (videoThread != null) videoThread.join(1500);
+            if (audioThread != null) audioThread.join(1500);
         } catch (InterruptedException ignored) {}
 
         if (virtualDisplay != null) {
@@ -909,8 +922,10 @@ public class RecordingSession {
         try { if (videoEncoder != null) { videoEncoder.stop(); videoEncoder.release(); } } catch (Exception ignored) {}
         try { if (inputSurface != null) { inputSurface.release(); inputSurface = null; } } catch (Exception ignored) {}
         try { if (audioEncoder != null) { audioEncoder.stop(); audioEncoder.release(); } } catch (Exception ignored) {}
-        try { if (audioRecord != null) { audioRecord.stop(); audioRecord.release(); } } catch (Exception ignored) {}
-        try { if (audioRecordSecondary != null) { audioRecordSecondary.stop(); audioRecordSecondary.release(); } } catch (Exception ignored) {}
+        try { if (audioRecord != null) { audioRecord.release(); audioRecord = null; } } catch (Exception ignored) {}
+        synchronized (audioRecordLock) {
+            try { if (audioRecordSecondary != null) { audioRecordSecondary.release(); audioRecordSecondary = null; } } catch (Exception ignored) {}
+        }
 
         synchronized (muxerLock) {
             if (muxer != null) {
@@ -925,7 +940,11 @@ public class RecordingSession {
                     }
                 }
                 pendingVideoSamples.clear();
-                try { if (muxerStarted) muxer.stop(); } catch (Exception ignored) {}
+                try {
+                    if (muxerStarted) muxer.stop();
+                } catch (Exception e) {
+                    Log.e(TAG, "Muxer stop failed", e);
+                }
                 try { muxer.release(); } catch (Exception ignored) {}
                 muxer = null;
             }
@@ -997,7 +1016,9 @@ public class RecordingSession {
                 
                 // Fire standard clickable Notification to bypass background restrictions smoothly
                 Intent promptIntent = new Intent(context, RequestCaptureActivity.class);
-                promptIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+                promptIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                        | Intent.FLAG_ACTIVITY_CLEAR_TOP
+                        | Intent.FLAG_ACTIVITY_NO_USER_ACTION);
                 
                 PendingIntent pendingIntent = PendingIntent.getActivity(context, 0, promptIntent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
                 

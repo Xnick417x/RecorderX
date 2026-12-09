@@ -202,6 +202,7 @@ public class RecorderService extends Service {
             }
             floatingController = new FloatingController(this);
             floatingController.show();
+            floatingController.onRecordingStateChanged(isRecording);
             isBubbleHidden = false;
         } else {
             isBubbleHidden = !isBubbleHidden;
@@ -234,6 +235,9 @@ public class RecorderService extends Service {
         isBubbleHidden = false;
         floatingController.show();
         floatingController.onRecordingStateChanged(isRecording);
+        if (isRecording) {
+            updateNotificationPaused(isPaused());
+        }
     }
 
     private void hideBubble() {
@@ -241,11 +245,14 @@ public class RecorderService extends Service {
             floatingController.dismiss();
             floatingController = null;
         }
-        isBubbleHidden = false;
-        if (!isRecording) {
-            stopForeground(true);
-            stopSelf();
+        if (isRecording) {
+            isBubbleHidden = true;
+            updateNotificationPaused(isPaused());
+            return;
         }
+        isBubbleHidden = false;
+        stopForeground(true);
+        stopSelf();
     }
 
     private void enterIdleForeground() {
@@ -285,10 +292,12 @@ public class RecorderService extends Service {
             .build();
     }
 
-    // Own task and no animation keep consent prompt from pulling MainActivity forward
+    // No-user-action keeps YouTube and PiP apps fullscreen during capture consent
     public void requestStartRecording() {
         Intent intent = new Intent(this, RequestCaptureActivity.class);
-        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_NO_ANIMATION);
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                | Intent.FLAG_ACTIVITY_NO_ANIMATION
+                | Intent.FLAG_ACTIVITY_NO_USER_ACTION);
         startActivity(intent);
     }
 
@@ -675,6 +684,7 @@ public class RecorderService extends Service {
             .setContentTitle(title)
             .setSmallIcon(R.drawable.ic_record)
             .setOngoing(true)
+            .setDeleteIntent(stopPendingIntent)
             .addAction(new Notification.Action.Builder(
                 pauseIcon, actionLabel, pausePendingIntent
             ).build())

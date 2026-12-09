@@ -324,7 +324,9 @@ public class FloatingController {
                     try {
                         Intent intent = new Intent(context, RequestCaptureActivity.class);
                         intent.setAction(RequestCaptureActivity.ACTION_REQUEST_CAMERA);
-                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                                | Intent.FLAG_ACTIVITY_NO_USER_ACTION
+                                | Intent.FLAG_ACTIVITY_NO_ANIMATION);
                         context.startActivity(intent);
                         collapse();
                     } catch (Exception ignored) {}
@@ -352,7 +354,9 @@ public class FloatingController {
                     try {
                         Intent intent = new Intent(context, RequestCaptureActivity.class);
                         intent.setAction(RequestCaptureActivity.ACTION_REQUEST_CAMERA);
-                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                                | Intent.FLAG_ACTIVITY_NO_USER_ACTION
+                                | Intent.FLAG_ACTIVITY_NO_ANIMATION);
                         context.startActivity(intent);
                         collapse();
                     } catch (Exception ignored) {}
@@ -723,8 +727,7 @@ public class FloatingController {
         if (menuView == null) return;
 
         // Setting means along the phone's long edge so it flips with device rotation
-        boolean deviceLandscape = context.getResources().getConfiguration().orientation
-                == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+        boolean deviceLandscape = SettingsManager.isDeviceLandscape(context);
         boolean vertical = settings.isBubbleMenuVertical() ^ deviceLandscape;
         menuView.setOrientation(vertical ? LinearLayout.VERTICAL : LinearLayout.HORIZONTAL);
         menuView.setGravity(Gravity.CENTER);
@@ -904,9 +907,7 @@ public class FloatingController {
     }
     
     private Point getScreenSize() {
-        Point size = new Point();
-        windowManager.getDefaultDisplay().getRealSize(size);
-        return size;
+        return SettingsManager.getDisplaySize(context);
     }
     
     private int clampX(int x, int viewWidth) {

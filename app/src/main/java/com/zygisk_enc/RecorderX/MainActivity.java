@@ -570,8 +570,8 @@ public class MainActivity extends AppCompatActivity {
                     layout.addView(tvMsg, msgParams);
 
                     android.widget.Button btnOk = new android.widget.Button(this);
-                    btnOk.setText(getString(R.string.dialog_auto_orientation_button_timer, 3));
-                    btnOk.setEnabled(false);
+                    btnOk.setText(R.string.dialog_auto_orientation_button);
+                    btnOk.setEnabled(true);
                     android.graphics.drawable.GradientDrawable btnBg = new android.graphics.drawable.GradientDrawable();
                     btnBg.setColor(getActiveAccentColor());
                     btnBg.setCornerRadius(4 * getResources().getDisplayMetrics().density);
@@ -624,17 +624,6 @@ public class MainActivity extends AppCompatActivity {
                         warningDialog.getWindow().setAttributes(lp);
                     }
                     warningDialog.show();
-
-                    // Timer only updates text and re-enables — never touches click listener
-                    new android.os.CountDownTimer(3000, 1000) {
-                        @Override public void onTick(long ms) {
-                            btnOk.setText(getString(R.string.dialog_auto_orientation_button_timer, (int)(ms / 1000 + 1)));
-                        }
-                        @Override public void onFinish() {
-                            btnOk.setText(R.string.dialog_auto_orientation_button);
-                            btnOk.setEnabled(true);
-                        }
-                    }.start();
 
                     // Revert slider visually until user explicitly confirms
                     sl.setValue(settingsManager.getOrientation());

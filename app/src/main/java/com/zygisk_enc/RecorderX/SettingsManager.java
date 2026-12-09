@@ -88,8 +88,51 @@ public class SettingsManager {
         int orientPref = getOrientation();
         if (orientPref == 1) return false;
         if (orientPref == 2) return true;
-        return context.getResources().getConfiguration().orientation
+        return isDeviceLandscape(context);
+    }
+
+    // Use app context so LocaleManager cannot freeze display rotation
+    static boolean isDeviceLandscape(Context ctx) {
+        Context appCtx = ctx.getApplicationContext() != null ? ctx.getApplicationContext() : ctx;
+        android.hardware.display.DisplayManager dm =
+                (android.hardware.display.DisplayManager) appCtx.getSystemService(Context.DISPLAY_SERVICE);
+        if (dm != null) {
+            android.view.Display display = dm.getDisplay(android.view.Display.DEFAULT_DISPLAY);
+            if (display != null) {
+                android.view.Display.Mode mode = display.getMode();
+                boolean naturalLandscape = mode.getPhysicalWidth() > mode.getPhysicalHeight();
+                int rot = display.getRotation();
+                boolean rotated90 = (rot == android.view.Surface.ROTATION_90
+                        || rot == android.view.Surface.ROTATION_270);
+                return naturalLandscape ^ rotated90;
+            }
+        }
+        return appCtx.getResources().getConfiguration().orientation
                 == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+    }
+
+    static android.graphics.Point getDisplaySize(Context ctx) {
+        android.graphics.Point size = new android.graphics.Point();
+        Context appCtx = ctx.getApplicationContext() != null ? ctx.getApplicationContext() : ctx;
+        android.hardware.display.DisplayManager dm =
+                (android.hardware.display.DisplayManager) appCtx.getSystemService(Context.DISPLAY_SERVICE);
+        if (dm != null) {
+            android.view.Display display = dm.getDisplay(android.view.Display.DEFAULT_DISPLAY);
+            if (display != null) {
+                android.view.Display.Mode mode = display.getMode();
+                int shortSide = Math.min(mode.getPhysicalWidth(), mode.getPhysicalHeight());
+                int longSide = Math.max(mode.getPhysicalWidth(), mode.getPhysicalHeight());
+                boolean landscape = isDeviceLandscape(appCtx);
+                size.x = landscape ? longSide : shortSide;
+                size.y = landscape ? shortSide : longSide;
+                return size;
+            }
+        }
+        WindowManager wm = (WindowManager) appCtx.getSystemService(Context.WINDOW_SERVICE);
+        if (wm != null) {
+            wm.getDefaultDisplay().getRealSize(size);
+        }
+        return size;
     }
 
     // Preset names the short edge; long edge follows the screen to avoid black bars
@@ -120,7 +163,8 @@ public class SettingsManager {
 
     private DisplayMetrics getMetrics() {
         DisplayMetrics metrics = new DisplayMetrics();
-        WindowManager wm = (WindowManager) context.getSystemService(Context.WINDOW_SERVICE);
+        Context appCtx = context.getApplicationContext() != null ? context.getApplicationContext() : context;
+        WindowManager wm = (WindowManager) appCtx.getSystemService(Context.WINDOW_SERVICE);
         if (wm != null) {
             wm.getDefaultDisplay().getRealMetrics(metrics);
         }

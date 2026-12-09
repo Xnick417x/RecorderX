@@ -61,7 +61,9 @@ public class RequestCaptureActivity extends Activity {
         // Immediately request permission
         MediaProjectionManager projectionManager = (MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
         if (projectionManager != null) {
-            startActivityForResult(projectionManager.createScreenCaptureIntent(), REQUEST_CODE);
+            Intent captureIntent = projectionManager.createScreenCaptureIntent();
+            captureIntent.addFlags(Intent.FLAG_ACTIVITY_NO_USER_ACTION | Intent.FLAG_ACTIVITY_NO_ANIMATION);
+            startActivityForResult(captureIntent, REQUEST_CODE);
         } else {
             isRequesting = false;
             finish();
@@ -81,9 +83,11 @@ public class RequestCaptureActivity extends Activity {
             serviceIntent.putExtra(RecorderService.EXTRA_DATA, data);
             ContextCompat.startForegroundService(this, serviceIntent);
             finish();
+            overridePendingTransition(0, 0);
         } else {
             // Cancelled or denied
             finish();
+            overridePendingTransition(0, 0);
         }
     }
 

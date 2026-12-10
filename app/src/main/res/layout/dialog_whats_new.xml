@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
+<com.google.android.material.card.MaterialCardView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/dialogGlassCard"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:background="@drawable/glass_card_bg"
-    android:padding="24dp">
+    app:cardCornerRadius="12dp"
+    app:strokeWidth="0dp"
+    app:cardBackgroundColor="@color/bg_main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
 
         <!-- Header: Title + Version Badge -->
         <LinearLayout
@@ -43,7 +48,7 @@
                 android:paddingBottom="3dp"/>
         </LinearLayout>
 
-        <!-- Feature 1: Liquid-Glass UI & Custom Save Folder -->
+        <!-- Feature 1: Face Cam -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -55,7 +60,7 @@
                 android:id="@+id/ivFeatureCam"
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:src="@drawable/ic_widget_app"
+                android:src="@drawable/ic_widget_cam"
                 app:tint="@color/accent_lavender"
                 android:tag="dynamic_accent"
                 android:layout_marginTop="1dp"
@@ -89,7 +94,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Feature 2: Dynamic FPS, Bitrate & Recording Fixes -->
+        <!-- Feature 2: 2 Widgets -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -101,7 +106,7 @@
                 android:id="@+id/ivFeatureWidgets"
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:src="@drawable/ic_whats_new_check"
+                android:src="@drawable/ic_widget_app"
                 app:tint="@color/accent_lavender"
                 android:tag="dynamic_accent"
                 android:layout_marginTop="1dp"
@@ -135,7 +140,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Feature 3: Smarter Bubble, Brush & Notifications -->
+        <!-- Feature 3: Bug Fixes -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -147,7 +152,7 @@
                 android:id="@+id/ivFeatureFixes"
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:src="@drawable/ic_widget_bubble"
+                android:src="@drawable/ic_whats_new_check"
                 app:tint="@color/accent_lavender"
                 android:tag="dynamic_accent"
                 android:layout_marginTop="1dp"
@@ -192,9 +197,8 @@
             android:fontFamily="sans-serif-black"
             android:letterSpacing="0.05"
             app:backgroundTint="@color/accent_lavender"
-            app:cornerRadius="16dp"
-            android:insetTop="0dp"
-            android:insetBottom="0dp"
+            app:cornerRadius="4dp"
             android:elevation="0dp" />
 
-</LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

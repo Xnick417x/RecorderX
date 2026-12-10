@@ -128,12 +128,12 @@ public class FloatingController {
             
             rootLayout = new FrameLayout(context);
             
-            // 1. Bubble View (App Logo inside subtle glass ring)
+            // 1. Bubble View (App Logo Only — no outer glass ring)
             int accentColor = getAccentColor();
             bubbleView = new FrameLayout(context);
             FrameLayout.LayoutParams bubbleParams = new FrameLayout.LayoutParams(bubbleSize, bubbleSize);
             bubbleView.setLayoutParams(bubbleParams);
-            bubbleView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 20f, accentColor, true));
+            bubbleView.setBackground(null);
             
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
                 bubbleView.setOutlineProvider(new android.view.ViewOutlineProvider() {
@@ -552,9 +552,6 @@ public class FloatingController {
 
         // Apply visibility first so sizing divides the strip across visible buttons
         int accent = getAccentColor();
-        if (bubbleView != null) {
-            bubbleView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 20f, accent, true));
-        }
         if (menuView != null) {
             menuView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 28f, accent, false));
         }

@@ -82,7 +82,7 @@ jobs:
           chmod 600 "${RUNNER_TEMP}/recorderx-release.jks"
           test -s "${RUNNER_TEMP}/recorderx-release.jks"
 
-      - name: Build signed release APK
+      - name: Build signed release APKs
         env:
           KEYSTORE_FILE: ${{ runner.temp }}/recorderx-release.jks
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
@@ -93,13 +93,17 @@ jobs:
           rm -f gradle/gradle-daemon-jvm.properties
           chmod +x gradlew
           ./gradlew assembleRelease --stacktrace
-          APK_SRC="app/build/outputs/apk/release/app-release.apk"
-          test -f "${APK_SRC}"
+          FROST_SRC="app/build/outputs/apk/frost/release/app-frost-release.apk"
+          AMOLED_SRC="app/build/outputs/apk/amoled/release/app-amoled-release.apk"
+          test -f "${FROST_SRC}"
+          test -f "${AMOLED_SRC}"
           APKSIGNER=$(find "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/build-tools" -name apksigner | sort -V | tail -n 1)
-          "${APKSIGNER}" verify --print-certs "${APK_SRC}"
+          "${APKSIGNER}" verify --print-certs "${FROST_SRC}"
+          "${APKSIGNER}" verify --print-certs "${AMOLED_SRC}"
           mkdir -p release-out
-          cp "${APK_SRC}" "release-out/RecorderX-${INPUT_TAG}.apk"
-          (cd release-out && sha256sum "RecorderX-${INPUT_TAG}.apk" > SHA256SUMS.txt)
+          cp "${FROST_SRC}" "release-out/RecorderX-${INPUT_TAG}-Frost.apk"
+          cp "${AMOLED_SRC}" "release-out/RecorderX-${INPUT_TAG}-Amoled.apk"
+          (cd release-out && sha256sum "RecorderX-${INPUT_TAG}-Frost.apk" "RecorderX-${INPUT_TAG}-Amoled.apk" > SHA256SUMS.txt)
           cat release-out/SHA256SUMS.txt
 
       - name: Clean up temp keystore
@@ -111,7 +115,8 @@ jobs:
         with:
           name: release-${{ inputs.tag }}
           path: |
-            release-out/RecorderX-${{ inputs.tag }}.apk
+            release-out/RecorderX-${{ inputs.tag }}-Frost.apk
+            release-out/RecorderX-${{ inputs.tag }}-Amoled.apk
             release-out/SHA256SUMS.txt
           retention-days: 14
 
@@ -138,8 +143,9 @@ jobs:
             FLAGS="--prerelease"
           fi
           gh release create "${INPUT_TAG}" \
-            "release-out/RecorderX-${INPUT_TAG}.apk" \
+            "release-out/RecorderX-${INPUT_TAG}-Frost.apk" \
+            "release-out/RecorderX-${INPUT_TAG}-Amoled.apk" \
             "release-out/SHA256SUMS.txt" \
             --title "RecorderX ${INPUT_TAG} (Xnick417x Fork)" \
-            --notes "Signed release build for RecorderX ${INPUT_TAG}." \
+            --notes "Signed Frost & AMOLED release builds for RecorderX ${INPUT_TAG}." \
             ${FLAGS}

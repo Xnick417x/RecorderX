@@ -27,15 +27,16 @@ jobs:
           path: ~/.android/debug.keystore
           key: recorderx-debug-keystore-v1
 
-      - name: Build debug APK
+      - name: Build debug APKs
         run: |
           rm -f gradle/gradle-daemon-jvm.properties
           chmod +x gradlew
           ./gradlew assembleDebug --stacktrace
           SHORT_SHA="${GITHUB_SHA::7}"
-          cp app/build/outputs/apk/debug/app-debug.apk "RecorderX-debug-${SHORT_SHA}.apk"
+          cp app/build/outputs/apk/frost/debug/app-frost-debug.apk "RecorderX-debug-${SHORT_SHA}-Frost.apk"
+          cp app/build/outputs/apk/amoled/debug/app-amoled-debug.apk "RecorderX-debug-${SHORT_SHA}-Amoled.apk"
 
-      - name: Upload debug APK
+      - name: Upload debug APKs
         uses: actions/upload-artifact@v4
         with:
           name: RecorderX-debug-${{ github.sha }}

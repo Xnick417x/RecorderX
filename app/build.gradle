@@ -28,6 +28,16 @@ android {
         }
     }
 
+    flavorDimensions += "ui"
+    productFlavors {
+        frost {
+            dimension "ui"
+        }
+        amoled {
+            dimension "ui"
+        }
+    }
+
     buildTypes {
         debug {
             applicationIdSuffix ".debug"

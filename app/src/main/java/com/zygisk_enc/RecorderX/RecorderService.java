@@ -181,7 +181,9 @@ public class RecorderService extends Service {
             int type = ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION;
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
                 SettingsManager settings = new SettingsManager(this);
-                if ((settings.getAudioSource() == 1 || settings.getAudioSource() == 3)
+                int audioSource = settings.getAudioSource();
+                // Include source 2 (System) so live mic-unmute works on Android 14+
+                if ((audioSource == 1 || audioSource == 2 || audioSource == 3)
                         && checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
                     type |= ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE;
                 }
@@ -362,6 +364,8 @@ public class RecorderService extends Service {
         int currentResultCode = intent != null ? intent.getIntExtra(EXTRA_RESULT_CODE, resultCode) : resultCode;
         Intent currentData = intent != null ? intent.getParcelableExtra(EXTRA_DATA) : null;
         if (currentData == null) currentData = projectionData;
+        resultCode = 0;
+        projectionData = null;
 
         Log.d(TAG, "Acquiring MediaProjection with ResultCode=" + currentResultCode);
         android.media.projection.MediaProjectionManager projectionManager = (android.media.projection.MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
@@ -423,10 +427,11 @@ public class RecorderService extends Service {
         }
 
         if (recordingSession != null) {
-            String lastPath = recordingSession.getOutputFilePath();
-            Uri lastUri = recordingSession.getOutputUri();
             String saveDisplayPath = recordingSession.getEffectiveSaveDisplayPath();
             recordingSession.stop();
+            // Read output pointers after stop() so deleted empty files skip notification
+            String lastPath = recordingSession.getOutputFilePath();
+            Uri lastUri = recordingSession.getOutputUri();
             recordingSession = null;
 
             if (lastPath != null || lastUri != null) {
@@ -592,9 +597,9 @@ public class RecorderService extends Service {
         }
         PendingIntent deletePendingIntent = PendingIntent.getService(
             this,
-            1,
+            6,
             deleteIntent,
-            PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE
+            PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
         );
 
         String resolvedDir = (saveDisplayPath != null && !saveDisplayPath.isEmpty())
@@ -617,7 +622,9 @@ public class RecorderService extends Service {
                 .bigLargeIcon(null));
         }
 
-        manager.notify(SAVED_NOTIFICATION_ID, builder.build());
+        if (manager != null) {
+            manager.notify(SAVED_NOTIFICATION_ID, builder.build());
+        }
     }
 
     private void deleteRecordingFile(String uriStr, String path) {

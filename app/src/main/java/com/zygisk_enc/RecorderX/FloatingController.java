@@ -85,7 +85,7 @@ public class FloatingController {
         this.service = service;
         this.context = service;
         this.windowManager = (WindowManager) context.getSystemService(Context.WINDOW_SERVICE);
-        this.bubbleSize = dpToPx(42);
+        this.bubbleSize = dpToPx(40);
         this.settings = new SettingsManager(service);
         this.dismissSize = dpToPx(64);
     }
@@ -128,11 +128,12 @@ public class FloatingController {
             
             rootLayout = new FrameLayout(context);
             
-            // 1. Bubble View (App Logo Only)
+            // 1. Bubble View (App Logo inside subtle glass ring)
+            int accentColor = getAccentColor();
             bubbleView = new FrameLayout(context);
             FrameLayout.LayoutParams bubbleParams = new FrameLayout.LayoutParams(bubbleSize, bubbleSize);
             bubbleView.setLayoutParams(bubbleParams);
-            bubbleView.setBackground(null);
+            bubbleView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 20f, accentColor, true));
             
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
                 bubbleView.setOutlineProvider(new android.view.ViewOutlineProvider() {
@@ -159,18 +160,14 @@ public class FloatingController {
             icon.setAlpha(0.8f);
             bubbleView.addView(icon);
             
-            // 2. Menu View (Controls)
+            // 2. Menu View (Frosted Liquid-Glass Controls)
             menuView = new DraggableMenu(context);
             menuView.setOrientation(LinearLayout.HORIZONTAL);
             menuView.setVisibility(View.GONE);
-            
-            GradientDrawable menuBg = new GradientDrawable();
-            menuBg.setCornerRadius(dpToPx(28));
-            menuBg.setColor(Color.parseColor("#991F1F1F"));
-            menuView.setBackground(menuBg);
+            menuView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 28f, accentColor, false));
             menuView.setPadding(dpToPx(4), dpToPx(4), dpToPx(4), dpToPx(4));
             
-            // Create Timer TextView
+            // Create Timer TextView inside a glass pill
             tvTimer = new android.widget.TextView(context);
             LinearLayout.LayoutParams timerParams = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT,
@@ -179,7 +176,9 @@ public class FloatingController {
             timerParams.gravity = Gravity.CENTER_VERTICAL;
             timerParams.setMargins(dpToPx(8), 0, dpToPx(8), 0);
             tvTimer.setLayoutParams(timerParams);
-            tvTimer.setTextColor(Color.parseColor("#C2FFFFFF"));
+            tvTimer.setBackground(GlassStyleHelper.createOverlayPillDrawable(context, 14f, accentColor, false));
+            tvTimer.setPadding(dpToPx(8), dpToPx(2), dpToPx(8), dpToPx(2));
+            tvTimer.setTextColor(Color.parseColor("#E6FFFFFF"));
             tvTimer.setTextSize(14f);
             tvTimer.setGravity(Gravity.CENTER);
             tvTimer.setTypeface(android.graphics.Typeface.MONOSPACE);
@@ -504,8 +503,9 @@ public class FloatingController {
     private ImageView createMenuButton(Drawable iconDrawable, View.OnClickListener listener) {
         ImageView button = new ImageView(context);
         button.setLayoutParams(new LinearLayout.LayoutParams(dpToPx(BUTTON_DP), dpToPx(BUTTON_DP)));
+        button.setBackground(GlassStyleHelper.createOverlayPillDrawable(context, 19f, getAccentColor(), false));
         button.setImageDrawable(iconDrawable);
-        button.setAlpha(0.72f);
+        button.setAlpha(0.88f);
         button.setOnClickListener(listener);
         menuButtons.add(button);
         return button;
@@ -551,6 +551,19 @@ public class FloatingController {
         if (isExpanded) return;
 
         // Apply visibility first so sizing divides the strip across visible buttons
+        int accent = getAccentColor();
+        if (bubbleView != null) {
+            bubbleView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 20f, accent, true));
+        }
+        if (menuView != null) {
+            menuView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 28f, accent, false));
+        }
+        if (tvTimer != null) {
+            tvTimer.setBackground(GlassStyleHelper.createOverlayPillDrawable(context, 14f, accent, false));
+        }
+        for (ImageView button : menuButtons) {
+            button.setBackground(GlassStyleHelper.createOverlayPillDrawable(context, 19f, accent, false));
+        }
         applyRecordingVisibility();
         applyMenuOrientation();
 
@@ -742,6 +755,10 @@ public class FloatingController {
         tvTimer.setLayoutParams(timerParams);
         tvTimer.setTextSize(11f);
         applyButtonSizing(vertical);
+    }
+
+    public void setRecordingState(boolean recording) {
+        onRecordingStateChanged(recording);
     }
 
     public void onRecordingStateChanged(boolean recording) {
@@ -1147,16 +1164,7 @@ public class FloatingController {
     }
 
     private int getAccentColor() {
-        SharedPreferences themePrefs = context.getSharedPreferences("theme_prefs", Context.MODE_PRIVATE);
-        int index = themePrefs.getInt("accent_color_index", 6);
-        int[] colors = {
-            Color.parseColor("#9575CD"), Color.parseColor("#FBBF24"), Color.parseColor("#10B981"),
-            Color.parseColor("#EF4444"), Color.parseColor("#3B82F6"), Color.parseColor("#EC4899"),
-            Color.parseColor("#06B6D4"), Color.parseColor("#7C3AED"), Color.parseColor("#84CC16"),
-            Color.parseColor("#F97316"), Color.parseColor("#14B8A6"), Color.parseColor("#6366F1")
-        };
-        if (index < 0 || index >= colors.length) index = 6;
-        return colors[index];
+        return GlassStyleHelper.getActiveAccentColor(context);
     }
 
     private void showFacecamPopup() {
@@ -1170,11 +1178,7 @@ public class FloatingController {
         layout.setOrientation(LinearLayout.HORIZONTAL);
         layout.setGravity(Gravity.CENTER);
 
-        GradientDrawable bg = new GradientDrawable();
-        bg.setColor(Color.parseColor("#E6181818"));
-        bg.setCornerRadius(dpToPx(24));
-        bg.setStroke(dpToPx(1.5f), Color.parseColor("#66FFFFFF"));
-        layout.setBackground(bg);
+        layout.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 24f, getAccentColor(), false));
         layout.setPadding(dpToPx(8), dpToPx(4), dpToPx(8), dpToPx(4));
 
         String frontStr = context.getString(R.string.camera_front);

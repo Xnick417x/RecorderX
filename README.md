@@ -1,10 +1,10 @@
 <div align="center">
   <h1>RecorderX (Xnick417x Fork)</h1>
-  <p>A resilient, open-source Android screen recorder built on upstream <a href="https://github.com/snap24/RecorderX">snap24/RecorderX</a>, featuring screen-shaped capture, persistent floating controls, hardware-first encoding, and zero telemetry.</p>
+  <p>A resilient, open-source Android screen recorder built on upstream <a href="https://github.com/snap24/RecorderX">snap24/RecorderX</a>, featuring a Liquid-Glass UI, dynamic FPS &amp; bitrate, persistent floating controls, and zero telemetry.</p>
   <img src=".github/assets/iconz.png" width="256" height="256" />
   <br>
 
-  [![Latest Version](https://img.shields.io/badge/Version-v3.1.1-06B6D4?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
+  [![Latest Version](https://img.shields.io/badge/Version-v3.2.0-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
   ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
   ![Android](https://img.shields.io/badge/API-29%2B-3DDC84?style=flat&logo=android&logoColor=white)
   [![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat&logo=apache&logoColor=white)](LICENSE)
@@ -13,43 +13,29 @@
 </div>
 
 ---
-<h3>RecorderX is an application designed for high-fidelity, zero-telemetry Android screen capture.</h3>
+<h3>RecorderX is an Android application built for high-fidelity, privacy-first screen capture.</h3>
 
 This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside official [`snap24/RecorderX`](https://github.com/snap24/RecorderX) releases.
 
-## Fork Highlights (Built on Upstream v3.1.1)
+## Core Features (Upstream v3.2.0 + Xnick417x Fork Enhancements)
 
-- **Screen-Shaped Presets & Fallbacks:** 4K, 2K, 1080p, 720p, and 480p derive the long edge from your display's real aspect ratio (no baked-in black side bars in portrait or landscape), and fallback rungs keep the same screen shape.
-- **Pixel-Exact Encoder Alignment & Reactive Fit:** Queries the hardware encoder's real width/height alignment (e.g. `2×2` instead of forcing multiples of 16, eliminating Native rescaling scanlines), retries the requested size without High Profile / `>60fps` before downsizing, and proportionally fits reactively only if `configure()` rejects the requested size.
-- **Hardware-First Selection & Dedicated `AV1 (SOFTWARE)` Option:** Walks `MediaCodecList` to prefer hardware encoders (`AV1` stays hardware-only with clean H.264 fallback), and exposes `AV1 (SOFTWARE)` as a separate 4th option capped at 1080p short edge & 60 FPS with an explainer dialog.
-- **40 Mbps Bitrate Ceiling:** Restores the `2M / 4M / 8M / 12M / 20M / 40M` bitrate slider and 40 Mbps encoder cap.
-- **Persistent Floating Bubble & Menu:** Keeps floating controls alive between recordings via a `specialUse` foreground service with a silent, lock-screen-hidden notification channel (`IMPORTANCE_MIN`, `VISIBILITY_SECRET`); includes a combined Record/Stop toggle, draggable expanded menu, dynamic gap-closing strip, long-edge auto-rotate toggle, bottom-center drag-to-dismiss target, optional Settings gear toggle, always-available idle Screenshot button (Android 14+), and Facecam integration.
-- **Brush & UI Polish:** Brush toolbar re-seats automatically on screen rotation (docked & undocked), thinner `20dp` slider tracks show all 6 ticks cleanly, shorter `LENGTH_SHORT` toasts, clean red-dot launcher icon, and Cyan default accent color.
-
-## Versions
-
-- **v3.1.1 (Latest — Xnick417x Fork)**: Rebuilt cleanly on upstream `v3.1.1` (Facecam floating camera overlay, Quick Record & Control Center home screen widgets, 80 languages, compact grid brush + move tool, WakeLock) with all fork enhancements above and without the experimental EGL pass.
-- **v3.1.0 (Upstream)**: 80 Global Languages System with searchable selector, display keep-awake engine, and native MediaCodec stability fixes.
-- **v3.0.1 (Upstream)**: Android 14/15/16 & OnePlus recording fixes ([#8](https://github.com/snap24/RecorderX/pull/8)), movable brush tools, and notification actions.
-- **v3.0.0 (Upstream)**: Title Bar Swipe Gesture Theme Customizer, Floating overlay controls, real-time screen brush tools, compact MediaStyle notification buttons, and Java 21 transition.
-
-## Core Features
-
-- High Resolution Capture: Native, 4K, 2K, 1080p, 720p, and 480p matched to your screen's aspect ratio.
-- Enhanced Framerates: Support for 24, 30, 60, 90, and 120 FPS recording modes.
-- Advanced Codecs: H.264 (AVC), H.265 (HEVC), hardware AV1, and dedicated `AV1 (SOFTWARE)` (capped 1080p/60fps).
-- Audio Management: Capture Microphone, System internal audio, or both (Sys + Mic) simultaneously.
-- Facecam & Widgets: Resizable circle/rounded-rect Facecam overlay (front/back, lockable) plus 1×1 Quick Record and 1×2 Control Center home screen widgets.
-- Complete Privacy: Operates entirely offline with no internet permissions or telemetry.
-- Persistent Floating Controls: Start, pause, resume, stop, screenshot, Facecam, and brush tools accessible over any app, between recordings.
-- Screen Brush & Drawing Tool: Compact grid drawing toolbar with move tool and rotation-aware positioning.
-- 80 Languages & Theme Customizer: Searchable 80-language picker and swipe-to-recolor title bar cycling 12 AMOLED neon accents.
+- **Flexible Resolution & Live Auto Orientation:** Supports Native screen capture alongside `4K (UHD)`, `2K (QHD)`, `1080p`, `720p`, and `480p` with cross-device aspect-ratio preservation, live `DisplayManager` rotation detection (immune to custom-locale staleness), and `Auto` / `Portrait` / `Landscape` locking.
+- **High Refresh Rate & Dynamic FPS:** Captures at `24`, `30`, `60`, `90`, or `120 FPS`, plus `DYN` mode targeting your display's maximum supported refresh rate (up to `240 Hz`).
+- **4 Codecs & Dynamic Bitrate:** Encodes in `H.264 (AVC)`, `H.265 (HEVC)`, `AV1` (hardware-first with automatic Software AV1 fallback), or dedicated `AV1 (SOFTWARE)` (capped at `1080p @ 60fps`), with `4–32 Mbps` manual steps plus `DYN` bitrate (auto-scaled up to `48 Mbps`) and `VBR`/`CBR` rate control.
+- **Audio Capture & Tight A/V Sync:** Records Silence (`OFF`), Microphone (`MIC`), System internal loopback (`SYS`), or mixed (`SYS+MIC`) with audio-video sync drift correction and self-healing audio recovery.
+- **PiP-Safe Capture Start:** Launches the capture/camera consent trampoline with `FLAG_ACTIVITY_NO_USER_ACTION` and `screenOrientation="behind"`, keeping YouTube and other Picture-in-Picture apps fullscreen when starting recordings.
+- **Liquid-Glass UI & Gesture Customizer:** Frosted translucent glass surfaces across cards, dialogs, floating controls, and brush toolbar with **Android 12+ cross-window blur**, Day & AMOLED Dark modes, Emerald Green default accent, and **12 accent colors** switched by swiping the title bar.
+- **Enhanced Standby Floating Bubble:** Compact `40dp` Liquid-Glass bubble backed by a silent, lock-screen-hidden idle channel (`IMPORTANCE_MIN`, `VISIBILITY_SECRET`), combined Record/Stop toggle, draggable expanded menu, dynamic gap-closing layout, long-edge auto-rotate toggle, optional **Settings (gear)** button, bottom-center drag-to-dismiss **X** (keeps recording active & syncs notification controls), always-available Screenshot button (Android 14+), and Facecam overlay.
+- **Interactive Screen Brush Tool:** Annotate live on screen during capture with undo/clear, auto-docking **Move** and **Cursor** modes (keeping underlying apps scrollable), and automatic rotation re-seating.
+- **Native Notification Controls & Swipe-to-Stop:** Standard Android notification action buttons (`Pause`/`Resume`, `Stop`, `Hide`/`Show`) plus Android 14+ swipe-away-to-stop (`deleteIntent`) so dismissing the recording notification cleanly finalizes the recording and releases `MediaProjection`.
+- **Custom Save Location & Naming Templates:** Defaults to `/Movies/RecorderX` with an in-app Storage Access Framework (SAF) folder picker displayed live in the header, plus customizable filename templates (`RecorderX_{timestamp}` default).
+- **80-Language Localization & Complete Privacy:** Full in-app searchable 80-language picker with zero `INTERNET` permission, zero telemetry, and zero ads.
 
 ## Advanced Capabilities
 
-- Live-Reboot Watchdog: Self-healing encoder recovery loop that catches hardware overload and steps down safely.
-- Custom ROM & GSI Compatibility: Works reliably on custom ROMs and modified Android environments.
-- Graceful Degradation: Hardware-first codec selection with automatic profile/FPS retry, reactive proportional fitting, and aspect-matched fallback rungs.
+- **Live-Reboot Watchdog:** Self-healing encoder loop catches unexpected MediaCodec/surface failures and restarts encoding seamlessly.
+- **Cross-Device Compatibility & SoC Fallback:** Automatically probes device encoder capabilities and alignment constraints, gracefully downgrading codec mode/tier without crashing.
+- **Display Keep-Awake & RAM Cleanup:** Prevents unexpected screen dimming during capture while cleanly releasing resources after recording.
 
 <details>
 <summary><h3><b>Interface Gallery</b></h3></summary>
@@ -66,18 +52,19 @@ This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside off
 
 ## Technical Configuration
 
-- Video Bitrate: Configurable up to 40 Mbps (`2M, 4M, 8M, 12M, 20M, 40M`, CBR/VBR support, with resolution-scaled bitrate floor).
-- Audio Fidelity: Adjustable quality tiers from 64kbps to 320kbps.
-- Storage Path: All recordings are stored locally in `/Movies/RecorderX`.
-- Package ID: `com.zygisk_enc.RecorderX.xnick` (installs side-by-side with upstream `com.zygisk_enc.RecorderX`).
-- Naming Conventions: Custom filename templates using `{timestamp}` placeholders.
+- **Video Bitrate:** Manual steps `4, 8, 12, 18, 24, 32 Mbps` plus `DYN` (up to `48 Mbps` auto-scaled), with `VBR` and `CBR` support.
+- **Frame Rate:** `24, 30, 60, 90, 120 FPS` plus `DYN` (up to display max Hz, capped at `240 Hz`).
+- **Audio Fidelity:** Three AAC encoding tiers (`LOW`: `32 kHz / 64 kbps`, `MID`: `44.1 kHz / 128 kbps`, `MAX`: `48 kHz / 320 kbps`).
+- **Storage Path:** Video recordings default to `/Movies/RecorderX` and support any custom folder via Android SAF; screenshots save to `Pictures/RecorderX`.
+- **Package ID:** `com.zygisk_enc.RecorderX.xnick` (release) / `com.zygisk_enc.RecorderX.xnick.debug` (debug) — installs side-by-side with upstream `com.zygisk_enc.RecorderX`.
+- **Naming Conventions:** Customizable filename templates using date/timestamp variables (defaults to `RecorderX_{timestamp}`).
 
 ## Build Requirements
 
 1. Clone: `git clone https://github.com/Xnick417x/RecorderX.git`
 2. Environment: Android Studio Koala+, JDK 21.
-3. Target: Minimum SDK 29 (Android 10), Target SDK 34 (Android 14).
-4. Execution: Run `./gradlew assembleDebug` (or `./gradlew assembleRelease` with signing env vars).
+3. SDK: `minSdk 29` (Android 10), `compileSdk` & `targetSdk 34` (Android 14).
+4. Execution: Run `./gradlew assembleDebug` (or `./gradlew assembleRelease` with signing env vars; `dependenciesInfo` disabled for clean, reproducible APKs).
 
 ## Upstream & Credits
 

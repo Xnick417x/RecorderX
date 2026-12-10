@@ -56,7 +56,7 @@
         <service
             android:name=".RecorderService"
             android:exported="false"
-            android:foregroundServiceType="mediaProjection|microphone|camera|specialUse">
+            android:foregroundServiceType="specialUse|mediaProjection|microphone|camera">
             <property
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
                 android:value="Keeps the floating recorder controls on screen between recordings" />

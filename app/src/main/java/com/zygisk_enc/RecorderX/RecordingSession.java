@@ -626,7 +626,9 @@ public class RecordingSession {
                 int alignedWidth = alignDimensionDown(width, videoCaps.getWidthAlignment());
                 int alignedHeight = alignDimensionDown(height, videoCaps.getHeightAlignment());
                 // Only gate SW encoders upfront; let HW configure() decide so portrait 4K works
-                if (isSwEncoder && !videoCaps.isSizeSupported(alignedWidth, alignedHeight)) {
+                boolean swSizeSupported = videoCaps.isSizeSupported(alignedWidth, alignedHeight)
+                        || videoCaps.isSizeSupported(alignedHeight, alignedWidth);
+                if (isSwEncoder && !swSizeSupported) {
                     Log.w(TAG, "Encoder " + info.getName() + " does not support size "
                             + alignedWidth + "x" + alignedHeight);
                     continue;

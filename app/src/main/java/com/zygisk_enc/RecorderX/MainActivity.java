@@ -460,6 +460,7 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
             settingsManager.setCodec(selected);
+            updateLiveSpecSummary();
         });
         // Orientation slider — with first-time AUTO mode warning
         Slider orientationSlider = findViewById(R.id.orientationSlider);
@@ -530,6 +531,8 @@ public class MainActivity extends AppCompatActivity {
                         warnPrefs.edit().putBoolean("auto_orient_warned", true).apply();
                         settingsManager.setOrientation(0);
                         orientationSlider.setValue(0);
+                        updateLiveSpecSummary();
+                        ControlCenterWidgetProvider.updateAllWidgets(MainActivity.this);
                         warningDialog.dismiss();
                     });
                     layout.addView(btnOk, new android.widget.LinearLayout.LayoutParams(
@@ -577,15 +580,25 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
             settingsManager.setOrientation(selected);
+            updateLiveSpecSummary();
             ControlCenterWidgetProvider.updateAllWidgets(MainActivity.this);
         });
         setupSlider(R.id.bitrateModeSlider, R.array.bitrate_mode_options, settingsManager.getBitrateMode(), 
-            index -> settingsManager.setBitrateMode(index));
+            index -> {
+                settingsManager.setBitrateMode(index);
+                updateLiveSpecSummary();
+            });
 
         setupSlider(R.id.resolutionSlider, R.array.resolution_options, settingsManager.getResolution(), 
-            index -> settingsManager.setResolution(index));
+            index -> {
+                settingsManager.setResolution(index);
+                updateLiveSpecSummary();
+            });
         setupSlider(R.id.fpsSlider, R.array.fps_options, settingsManager.getFps(), 
-            index -> settingsManager.setFps(index));
+            index -> {
+                settingsManager.setFps(index);
+                updateLiveSpecSummary();
+            });
         Slider fpsSlider = findViewById(R.id.fpsSlider);
         String[] fpsOptions = getResources().getStringArray(R.array.fps_options);
         if (fpsSlider != null) {
@@ -601,7 +614,10 @@ public class MainActivity extends AppCompatActivity {
             });
         }
         setupSlider(R.id.bitrateSlider, R.array.bitrate_options, settingsManager.getBitrate(), 
-            index -> settingsManager.setBitrate(index));
+            index -> {
+                settingsManager.setBitrate(index);
+                updateLiveSpecSummary();
+            });
 
         // Audio Settings
         setupSlider(R.id.audioSlider, R.array.audio_options, settingsManager.getAudioSource(), 
@@ -611,6 +627,7 @@ public class MainActivity extends AppCompatActivity {
             });
         setupSlider(R.id.audioQualitySlider, R.array.audio_quality_options, settingsManager.getAudioQuality(), 
             index -> settingsManager.setAudioQuality(index));
+        updateLiveSpecSummary();
 
         // Floating Controls Toggle
         com.google.android.material.switchmaterial.SwitchMaterial switchFloating = findViewById(R.id.switchFloatingControl);
@@ -921,7 +938,32 @@ public class MainActivity extends AppCompatActivity {
 
         QuickRecordWidgetProvider.updateAllWidgets(this);
         ControlCenterWidgetProvider.updateAllWidgets(this);
+        updateLiveSpecSummary();
         updateSaveLocationUi();
+    }
+
+    private void updateLiveSpecSummary() {
+        android.widget.TextView tvSpec = findViewById(R.id.tvLiveSpecPill);
+        if (tvSpec == null || settingsManager == null) return;
+
+        String[] codecOpts = getResources().getStringArray(R.array.codec_options);
+        int codecIdx = settingsManager.getCodec();
+        String codecLabel = (codecIdx >= 0 && codecIdx < codecOpts.length) ? codecOpts[codecIdx] : "H.264";
+
+        int[] dims = settingsManager.getResolutionDimensions(settingsManager.getResolution(), 2, 2);
+        String resLabel = dims[0] + "×" + dims[1];
+
+        String fpsLabel = settingsManager.isDynamicFps()
+                ? ("DYN (" + settingsManager.getDynamicMaxFps() + " FPS)")
+                : (settingsManager.getFpsValue() + " FPS");
+
+        String bitrateLabel = settingsManager.isDynamicBitrate()
+                ? "DYN"
+                : ((settingsManager.getBitrateValue() / 1_000_000) + "M");
+
+        String modeLabel = settingsManager.getBitrateMode() == 1 ? "CBR" : "VBR";
+
+        tvSpec.setText(codecLabel + "  •  " + resLabel + "  •  " + fpsLabel + "  •  " + bitrateLabel + " " + modeLabel);
     }
 
     private void applyAccentColor(int color) {
@@ -929,6 +971,17 @@ public class MainActivity extends AppCompatActivity {
         android.view.View colorTouchArea = findViewById(R.id.colorTouchArea);
         if (colorTouchArea != null) {
             colorTouchArea.setBackground(null);
+        }
+
+        // Flat AMOLED border for live spec summary bar
+        android.view.View tvLiveSpecPill = findViewById(R.id.tvLiveSpecPill);
+        if (tvLiveSpecPill != null) {
+            float d = getResources().getDisplayMetrics().density;
+            android.graphics.drawable.GradientDrawable specBg = new android.graphics.drawable.GradientDrawable();
+            specBg.setColor(getResources().getColor(R.color.slider_track_inactive, getTheme()));
+            specBg.setCornerRadius(8f * d);
+            specBg.setStroke(Math.max(1, (int) d), color);
+            tvLiveSpecPill.setBackground(specBg);
         }
         
         android.widget.ImageView swipeHintIcon = findViewById(R.id.swipeHintIcon);
@@ -1197,6 +1250,7 @@ public class MainActivity extends AppCompatActivity {
             warnPrefs.edit().putBoolean("av1_sw_warned", true).apply();
             settingsManager.setCodec(targetCodecIndex);
             codecSlider.setValue(targetCodecIndex);
+            updateLiveSpecSummary();
             warningDialog.dismiss();
         });
         layout.addView(btnOk, new android.widget.LinearLayout.LayoutParams(

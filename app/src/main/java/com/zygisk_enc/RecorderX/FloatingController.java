@@ -95,7 +95,13 @@ public class FloatingController {
         if (rootLayout != null) {
             rootLayout.setVisibility(View.VISIBLE);
         }
-        if (isShowing) return;
+        if (isShowing) {
+            if (isExpanded) {
+                timerHandler.removeCallbacks(timerRunnable);
+                timerHandler.post(timerRunnable);
+            }
+            return;
+        }
         
         if (rootLayout == null) {
             int layoutType;
@@ -584,15 +590,16 @@ public class FloatingController {
         isExpanded = true;
         
         // Animate bubbleView shrinking and fading out
+        bubbleView.animate().cancel();
+        menuView.animate().cancel();
         bubbleView.animate()
             .scaleX(0.5f)
             .scaleY(0.5f)
             .alpha(0f)
             .setDuration(120)
             .withEndAction(() -> {
+                if (!isShowing || !isExpanded || bubbleView == null || menuView == null) return;
                 bubbleView.setVisibility(View.GONE);
-                
-                // Animate menuView expanding and fading in
                 menuView.setVisibility(View.VISIBLE);
                 menuView.setScaleX(0.5f);
                 menuView.setScaleY(0.5f);
@@ -605,31 +612,33 @@ public class FloatingController {
                     .start();
             })
             .start();
-            
-        windowManager.updateViewLayout(rootLayout, params);
-        
+
+        try { windowManager.updateViewLayout(rootLayout, params); } catch (Exception ignored) {}
+
         // Start duration timer updates
+        timerHandler.removeCallbacks(timerRunnable);
         timerHandler.post(timerRunnable);
     }
-    
+
     public void collapse() {
         if (!isExpanded) return;
-        
+
         dismissFacecamPopup();
         // Stop duration timer updates
         timerHandler.removeCallbacks(timerRunnable);
         isExpanded = false;
-        
+
         // Animate menuView shrinking and fading out
+        bubbleView.animate().cancel();
+        menuView.animate().cancel();
         menuView.animate()
             .scaleX(0.5f)
             .scaleY(0.5f)
             .alpha(0f)
             .setDuration(120)
             .withEndAction(() -> {
+                if (!isShowing || isExpanded || bubbleView == null || menuView == null) return;
                 menuView.setVisibility(View.GONE);
-                
-                // Animate bubbleView expanding and fading in
                 bubbleView.setVisibility(View.VISIBLE);
                 bubbleView.setScaleX(0.5f);
                 bubbleView.setScaleY(0.5f);
@@ -642,8 +651,8 @@ public class FloatingController {
                     .start();
             })
             .start();
-            
-        windowManager.updateViewLayout(rootLayout, params);
+
+        try { windowManager.updateViewLayout(rootLayout, params); } catch (Exception ignored) {}
     }
     
     private void persistBubblePosition() {
@@ -697,7 +706,7 @@ public class FloatingController {
                     }
                     params.x = clampX(startX + (int) (ev.getRawX() - downRawX), menuWidth());
                     params.y = clampY(startY + (int) (ev.getRawY() - downRawY), menuHeight());
-                    windowManager.updateViewLayout(rootLayout, params);
+                    try { windowManager.updateViewLayout(rootLayout, params); } catch (Exception ignored) {}
                     return true;
 
                 case MotionEvent.ACTION_UP:
@@ -867,6 +876,8 @@ public class FloatingController {
         dismissFacecamPopup();
         hideDismissTarget();
         timerHandler.removeCallbacks(timerRunnable);
+        if (bubbleView != null) bubbleView.animate().cancel();
+        if (menuView != null) menuView.animate().cancel();
         if (brushController != null) {
             brushController.dismiss();
             brushController = null;
@@ -888,6 +899,8 @@ public class FloatingController {
     }
 
     public void hide() {
+        dismissFacecamPopup();
+        timerHandler.removeCallbacks(timerRunnable);
         if (rootLayout != null) {
             rootLayout.setVisibility(View.GONE);
         }

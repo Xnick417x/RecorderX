@@ -85,6 +85,7 @@ public class CameraOverlayController {
     private CameraManager cameraManager;
     private CameraDevice cameraDevice;
     private CameraCaptureSession captureSession;
+    private Surface previewSurface;
     private CaptureRequest.Builder previewRequestBuilder;
     private HandlerThread backgroundThread;
     private Handler backgroundHandler;
@@ -124,6 +125,10 @@ public class CameraOverlayController {
             ControlCenterWidgetProvider.updateAllWidgets(context);
         } catch (Exception e) {
             Log.e(TAG, "Failed to add camera window overlay", e);
+            stopOrientationListener();
+            stopBackgroundThread();
+            rootLayout = null;
+            textureView = null;
         }
     }
 
@@ -469,6 +474,10 @@ public class CameraOverlayController {
             cameraManager.openCamera(targetCameraId, new CameraDevice.StateCallback() {
                 @Override
                 public void onOpened(CameraDevice camera) {
+                    if (!isShowing) {
+                        try { camera.close(); } catch (Exception ignored) {}
+                        return;
+                    }
                     cameraDevice = camera;
                     startPreview();
                 }
@@ -499,15 +508,21 @@ public class CameraOverlayController {
             SurfaceTexture texture = textureView.getSurfaceTexture();
             if (texture == null) return;
             texture.setDefaultBufferSize(previewSize.getWidth(), previewSize.getHeight());
-            Surface surface = new Surface(texture);
+            if (previewSurface != null) {
+                try { previewSurface.release(); } catch (Exception ignored) {}
+            }
+            previewSurface = new Surface(texture);
 
             previewRequestBuilder = cameraDevice.createCaptureRequest(CameraDevice.TEMPLATE_PREVIEW);
-            previewRequestBuilder.addTarget(surface);
+            previewRequestBuilder.addTarget(previewSurface);
 
-            cameraDevice.createCaptureSession(Collections.singletonList(surface), new CameraCaptureSession.StateCallback() {
+            cameraDevice.createCaptureSession(Collections.singletonList(previewSurface), new CameraCaptureSession.StateCallback() {
                 @Override
                 public void onConfigured(CameraCaptureSession session) {
-                    if (cameraDevice == null) return;
+                    if (cameraDevice == null || !isShowing) {
+                        try { session.close(); } catch (Exception ignored) {}
+                        return;
+                    }
                     captureSession = session;
                     try {
                         previewRequestBuilder.set(CaptureRequest.CONTROL_AF_MODE, CaptureRequest.CONTROL_AF_MODE_CONTINUOUS_PICTURE);
@@ -672,17 +687,17 @@ public class CameraOverlayController {
 
     private void closeCamera() {
         if (captureSession != null) {
-            try {
-                captureSession.stopRepeating();
-                captureSession.close();
-            } catch (Exception ignored) {}
+            try { captureSession.stopRepeating(); } catch (Exception ignored) {}
+            try { captureSession.close(); } catch (Exception ignored) {}
             captureSession = null;
         }
         if (cameraDevice != null) {
-            try {
-                cameraDevice.close();
-            } catch (Exception ignored) {}
+            try { cameraDevice.close(); } catch (Exception ignored) {}
             cameraDevice = null;
+        }
+        if (previewSurface != null) {
+            try { previewSurface.release(); } catch (Exception ignored) {}
+            previewSurface = null;
         }
     }
 

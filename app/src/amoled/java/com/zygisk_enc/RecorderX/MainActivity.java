@@ -348,8 +348,12 @@ public class MainActivity extends AppCompatActivity {
         });
             
         findViewById(R.id.btnViewSource).setOnClickListener(v -> {
-            Intent intent = new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/Xnick417x/RecorderX"));
-            startActivity(intent);
+            try {
+                Intent intent = new Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/Xnick417x/RecorderX"));
+                startActivity(intent);
+            } catch (Exception e) {
+                Toast.makeText(this, R.string.toast_no_browser, Toast.LENGTH_SHORT).show();
+            }
         });
 
         // Initialize invisible color slider over RECORDER X title area overlay
@@ -1420,11 +1424,22 @@ public class MainActivity extends AppCompatActivity {
         dialog.show();
     }
 
+    private String getAppVersionName() {
+        try {
+            String ver = getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
+            if (ver != null && !ver.trim().isEmpty()) {
+                return ver.trim();
+            }
+        } catch (Exception ignored) {}
+        return "3.2.0";
+    }
+
     private void checkAndShowWhatsNew() {
+        String currentVersion = getAppVersionName();
         android.content.SharedPreferences prefs = getSharedPreferences("app_version_prefs", MODE_PRIVATE);
         String lastSeen = prefs.getString("last_seen_whats_new", "");
-        if (!"3.1.1".equals(lastSeen)) {
-            prefs.edit().putString("last_seen_whats_new", "3.1.1").apply();
+        if (!currentVersion.equals(lastSeen)) {
+            prefs.edit().putString("last_seen_whats_new", currentVersion).apply();
             android.view.View root = findViewById(android.R.id.content);
             if (root != null) {
                 root.post(this::showWhatsNewDialog);
@@ -1443,9 +1458,7 @@ public class MainActivity extends AppCompatActivity {
         android.view.View contentView = getLayoutInflater().inflate(R.layout.dialog_whats_new, null);
         android.widget.TextView versionBadge = contentView.findViewById(R.id.dialogWhatsNewVersion);
         if (versionBadge != null) {
-            try {
-                versionBadge.setText("v" + getPackageManager().getPackageInfo(getPackageName(), 0).versionName);
-            } catch (Exception ignored) {}
+            versionBadge.setText("v" + getAppVersionName());
         }
         if (contentView instanceof com.google.android.material.card.MaterialCardView) {
             com.google.android.material.card.MaterialCardView card = (com.google.android.material.card.MaterialCardView) contentView;

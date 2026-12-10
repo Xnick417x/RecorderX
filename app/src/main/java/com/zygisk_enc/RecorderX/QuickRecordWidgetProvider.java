@@ -56,14 +56,9 @@ public class QuickRecordWidgetProvider extends AppWidgetProvider {
 
             Intent stopIntent = new Intent(localizedContext, RecorderService.class);
             stopIntent.setAction(RecorderService.ACTION_STOP);
-            PendingIntent pendingIntent;
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                pendingIntent = PendingIntent.getForegroundService(localizedContext, 101, stopIntent,
-                        PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-            } else {
-                pendingIntent = PendingIntent.getService(localizedContext, 101, stopIntent,
-                        PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-            }
+            // Use getService so late taps never crash with FGS start timeout
+            PendingIntent pendingIntent = PendingIntent.getService(localizedContext, 101, stopIntent,
+                    PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
             views.setOnClickPendingIntent(R.id.widgetQuickRecordRoot, pendingIntent);
         } else {
             views.setImageViewResource(R.id.widgetQuickRecordIcon, R.drawable.ic_widget_record);

@@ -1346,12 +1346,19 @@ public class RecordingSession {
 
     private void markAudioAbandonedAndTryStartMuxer() {
         boolean needSync;
+        MediaCodec abandonedEncoder;
         synchronized (muxerLock) {
+            abandonedEncoder = audioEncoder;
             audioEncoder = null;
             audioTrackAbandoned = true;
             pendingAudioSamples.clear();
             pendingAudioBytes = 0L;
             needSync = maybeStartMuxerLocked();
+        }
+        // Release abandoned audio encoder outside muxerLock to avoid codec leak
+        if (abandonedEncoder != null) {
+            try { abandonedEncoder.stop(); } catch (Exception ignored) {}
+            try { abandonedEncoder.release(); } catch (Exception ignored) {}
         }
         if (needSync) {
             requestVideoSyncFrame();
@@ -2224,12 +2231,29 @@ public class RecordingSession {
             muxerLock.notifyAll();
         }
 
-        try { if (videoEncoder != null) { videoEncoder.stop(); videoEncoder.release(); } } catch (Exception ignored) {}
-        try { if (inputSurface != null) { inputSurface.release(); inputSurface = null; } } catch (Exception ignored) {}
-        try { if (audioEncoder != null) { audioEncoder.stop(); audioEncoder.release(); } } catch (Exception ignored) {}
-        try { if (audioRecord != null) { audioRecord.release(); audioRecord = null; } } catch (Exception ignored) {}
+        if (videoEncoder != null) {
+            try { videoEncoder.stop(); } catch (Exception ignored) {}
+            try { videoEncoder.release(); } catch (Exception ignored) {}
+            videoEncoder = null;
+        }
+        if (inputSurface != null) {
+            try { inputSurface.release(); } catch (Exception ignored) {}
+            inputSurface = null;
+        }
+        if (audioEncoder != null) {
+            try { audioEncoder.stop(); } catch (Exception ignored) {}
+            try { audioEncoder.release(); } catch (Exception ignored) {}
+            audioEncoder = null;
+        }
+        if (audioRecord != null) {
+            try { audioRecord.release(); } catch (Exception ignored) {}
+            audioRecord = null;
+        }
         synchronized (audioRecordLock) {
-            try { if (audioRecordSecondary != null) { audioRecordSecondary.release(); audioRecordSecondary = null; } } catch (Exception ignored) {}
+            if (audioRecordSecondary != null) {
+                try { audioRecordSecondary.release(); } catch (Exception ignored) {}
+                audioRecordSecondary = null;
+            }
         }
 
         boolean hadStartedMuxer = shutdownMuxerWriterAndMuxer(false, MUXER_WRITER_JOIN_TIMEOUT_MS);
@@ -2245,9 +2269,13 @@ public class RecordingSession {
             outputUri = null;
         } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             if (outputUri != null && !usingSafOutput) {
-                ContentValues values = new ContentValues();
-                values.put(MediaStore.Video.Media.IS_PENDING, 0);
-                context.getContentResolver().update(outputUri, values, null, null);
+                try {
+                    ContentValues values = new ContentValues();
+                    values.put(MediaStore.Video.Media.IS_PENDING, 0);
+                    context.getContentResolver().update(outputUri, values, null, null);
+                } catch (Exception e) {
+                    Log.w(TAG, "Failed to finalize MediaStore entry", e);
+                }
             }
         } else if (outputFilePath != null) {
             MediaScannerConnection.scanFile(context, new String[]{outputFilePath}, null, null);
@@ -2349,19 +2377,43 @@ public class RecordingSession {
             synchronized (muxerLock) {
                 muxerLock.notifyAll();
             }
+            try { if (audioRecord != null) audioRecord.stop(); } catch (Exception ignored) {}
+            synchronized (audioRecordLock) {
+                try { if (audioRecordSecondary != null) audioRecordSecondary.stop(); } catch (Exception ignored) {}
+            }
             try {
                 if (videoThread != null) videoThread.join(500);
                 if (audioThread != null) audioThread.join(500);
             } catch (InterruptedException ignored) {}
             videoThread = null;
             audioThread = null;
-            try { if (virtualDisplay != null) { virtualDisplay.release(); virtualDisplay = null; } } catch (Exception ignored) {}
-            try { if (videoEncoder != null) { videoEncoder.stop(); videoEncoder.release(); videoEncoder = null; } } catch (Exception ignored) {}
-            try { if (inputSurface != null) { inputSurface.release(); inputSurface = null; } } catch (Exception ignored) {}
-            try { if (audioEncoder != null) { audioEncoder.stop(); audioEncoder.release(); audioEncoder = null; } } catch (Exception ignored) {}
-            try { if (audioRecord != null) { audioRecord.stop(); audioRecord.release(); audioRecord = null; } } catch (Exception ignored) {}
+            if (virtualDisplay != null) {
+                try { virtualDisplay.release(); } catch (Exception ignored) {}
+                virtualDisplay = null;
+            }
+            if (videoEncoder != null) {
+                try { videoEncoder.stop(); } catch (Exception ignored) {}
+                try { videoEncoder.release(); } catch (Exception ignored) {}
+                videoEncoder = null;
+            }
+            if (inputSurface != null) {
+                try { inputSurface.release(); } catch (Exception ignored) {}
+                inputSurface = null;
+            }
+            if (audioEncoder != null) {
+                try { audioEncoder.stop(); } catch (Exception ignored) {}
+                try { audioEncoder.release(); } catch (Exception ignored) {}
+                audioEncoder = null;
+            }
+            if (audioRecord != null) {
+                try { audioRecord.release(); } catch (Exception ignored) {}
+                audioRecord = null;
+            }
             synchronized (audioRecordLock) {
-                try { if (audioRecordSecondary != null) { audioRecordSecondary.stop(); audioRecordSecondary.release(); audioRecordSecondary = null; } } catch (Exception ignored) {}
+                if (audioRecordSecondary != null) {
+                    try { audioRecordSecondary.release(); } catch (Exception ignored) {}
+                    audioRecordSecondary = null;
+                }
             }
             shutdownMuxerWriterAndMuxer(true, 500L);
             try { if (pfd != null) { pfd.close(); pfd = null; } } catch (Exception ignored) {}
@@ -2423,6 +2475,10 @@ public class RecordingSession {
     }
 
     public void takeScreenshot(final Runnable onCompleted) {
+        if (activeWidth <= 0 || activeHeight <= 0 || released.get()) {
+            if (onCompleted != null) onCompleted.run();
+            return;
+        }
         DisplayMetrics metrics = new DisplayMetrics();
         WindowManager wm = (WindowManager) context.getSystemService(Context.WINDOW_SERVICE);
         if (wm != null) wm.getDefaultDisplay().getRealMetrics(metrics);
@@ -2433,76 +2489,94 @@ public class RecordingSession {
             activeWidth, activeHeight, android.graphics.PixelFormat.RGBA_8888, 2
         );
 
-        final VirtualDisplay screenDisplay = mediaProjection.createVirtualDisplay(
-            "Screenshot",
-            activeWidth, activeHeight, density,
-            DisplayManager.VIRTUAL_DISPLAY_FLAG_OWN_CONTENT_ONLY | 
-            DisplayManager.VIRTUAL_DISPLAY_FLAG_PUBLIC,
-            imageReader.getSurface(), null, null
-        );
-
-        if (screenDisplay == null) {
-            imageReader.close();
+        final VirtualDisplay screenDisplay;
+        try {
+            screenDisplay = mediaProjection.createVirtualDisplay(
+                "Screenshot",
+                activeWidth, activeHeight, density,
+                DisplayManager.VIRTUAL_DISPLAY_FLAG_OWN_CONTENT_ONLY |
+                DisplayManager.VIRTUAL_DISPLAY_FLAG_PUBLIC,
+                imageReader.getSurface(), null, null
+            );
+        } catch (Exception e) {
+            Log.e(TAG, "Failed to create screenshot VirtualDisplay", e);
+            try { imageReader.close(); } catch (Exception ignored) {}
             if (onCompleted != null) onCompleted.run();
             return;
         }
 
-        imageReader.setOnImageAvailableListener(new android.media.ImageReader.OnImageAvailableListener() {
-            private boolean captured = false;
-            @Override
-            public void onImageAvailable(android.media.ImageReader reader) {
-                if (captured) return;
-                android.media.Image image = null;
-                try {
-                    image = reader.acquireLatestImage();
-                    if (image != null) {
-                        captured = true;
-                        android.media.Image.Plane[] planes = image.getPlanes();
-                        java.nio.ByteBuffer buffer = planes[0].getBuffer();
-                        int pixelStride = planes[0].getPixelStride();
-                        int rowStride = planes[0].getRowStride();
-                        int rowPadding = rowStride - pixelStride * activeWidth;
-                        
-                        android.graphics.Bitmap bitmap = android.graphics.Bitmap.createBitmap(
-                            activeWidth + rowPadding / pixelStride, activeHeight, android.graphics.Bitmap.Config.ARGB_8888
-                        );
-                        bitmap.copyPixelsFromBuffer(buffer);
-                        
-                        android.graphics.Bitmap croppedBitmap = android.graphics.Bitmap.createBitmap(
-                            bitmap, 0, 0, activeWidth, activeHeight
-                        );
-                        bitmap.recycle();
-                        
-                        saveScreenshotToDisk(croppedBitmap);
-                        
-                        screenDisplay.release();
-                        imageReader.close();
-                        if (onCompleted != null) onCompleted.run();
-                    }
-                } catch (Exception e) {
-                    Log.e(TAG, "Failed to capture screenshot", e);
-                    screenDisplay.release();
-                    imageReader.close();
-                    if (onCompleted != null) onCompleted.run();
-                } finally {
-                    if (image != null) image.close();
+        if (screenDisplay == null) {
+            try { imageReader.close(); } catch (Exception ignored) {}
+            if (onCompleted != null) onCompleted.run();
+            return;
+        }
+
+        final AtomicBoolean finished = new AtomicBoolean(false);
+        final Runnable cleanupAndNotify = () -> {
+            if (!finished.compareAndSet(false, true)) return;
+            try { screenDisplay.release(); } catch (Exception ignored) {}
+            try { imageReader.close(); } catch (Exception ignored) {}
+            if (onCompleted != null) onCompleted.run();
+        };
+        // Guard against static screens that never deliver an ImageReader frame
+        mainHandler.postDelayed(cleanupAndNotify, 3000L);
+
+        imageReader.setOnImageAvailableListener(reader -> {
+            if (finished.get()) return;
+            android.media.Image image = null;
+            android.graphics.Bitmap bitmap = null;
+            android.graphics.Bitmap croppedBitmap = null;
+            try {
+                image = reader.acquireLatestImage();
+                if (image != null) {
+                    android.media.Image.Plane[] planes = image.getPlanes();
+                    java.nio.ByteBuffer buffer = planes[0].getBuffer();
+                    int pixelStride = planes[0].getPixelStride();
+                    int rowStride = planes[0].getRowStride();
+                    int rowPadding = rowStride - pixelStride * activeWidth;
+
+                    bitmap = android.graphics.Bitmap.createBitmap(
+                        activeWidth + rowPadding / pixelStride, activeHeight, android.graphics.Bitmap.Config.ARGB_8888
+                    );
+                    bitmap.copyPixelsFromBuffer(buffer);
+                    image.close();
+                    image = null;
+
+                    croppedBitmap = android.graphics.Bitmap.createBitmap(
+                        bitmap, 0, 0, activeWidth, activeHeight
+                    );
+                    bitmap.recycle();
+                    bitmap = null;
+
+                    saveScreenshotToDisk(croppedBitmap);
+                    mainHandler.removeCallbacks(cleanupAndNotify);
+                    cleanupAndNotify.run();
                 }
+            } catch (Exception e) {
+                Log.e(TAG, "Failed to capture screenshot", e);
+                mainHandler.removeCallbacks(cleanupAndNotify);
+                cleanupAndNotify.run();
+            } finally {
+                if (image != null) {
+                    try { image.close(); } catch (Exception ignored) {}
+                }
+                if (bitmap != null && !bitmap.isRecycled()) bitmap.recycle();
+                if (croppedBitmap != null && !croppedBitmap.isRecycled()) croppedBitmap.recycle();
             }
-        }, null);
+        }, mainHandler);
     }
 
     private void saveScreenshotToDisk(android.graphics.Bitmap bitmap) {
         String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss", Locale.getDefault()).format(new Date());
         String fileName = "Screenshot_" + timestamp + ".png";
-        
+        java.io.OutputStream fos = null;
         try {
-            java.io.OutputStream fos;
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 ContentValues values = new ContentValues();
                 values.put(MediaStore.Images.Media.DISPLAY_NAME, fileName);
                 values.put(MediaStore.Images.Media.MIME_TYPE, "image/png");
                 values.put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/RecorderX");
-                
+
                 Uri uri = context.getContentResolver().insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values);
                 if (uri == null) throw new IOException("Failed to create MediaStore entry");
                 fos = context.getContentResolver().openOutputStream(uri);
@@ -2512,17 +2586,19 @@ public class RecordingSession {
                 File file = new File(storageDir, fileName);
                 fos = new java.io.FileOutputStream(file);
             }
-            
+
             if (fos != null) {
                 bitmap.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, fos);
-                fos.close();
-                
-                new Handler(Looper.getMainLooper()).post(() -> {
+                mainHandler.post(() -> {
                     android.widget.Toast.makeText(context, R.string.toast_screenshot_saved, android.widget.Toast.LENGTH_SHORT).show();
                 });
             }
         } catch (Exception e) {
             Log.e(TAG, "Error saving screenshot", e);
+        } finally {
+            if (fos != null) {
+                try { fos.close(); } catch (Exception ignored) {}
+            }
         }
     }
 
@@ -2547,38 +2623,36 @@ public class RecordingSession {
         if (settings.getAudioSource() == 2 || settings.getAudioSource() == 3) {
             new Thread(() -> {
                 synchronized (audioRecordLock) {
-                    if (muted) {
+                    boolean shouldMute = isMicMuted.get() || !isRecording.get() || released.get();
+                    if (shouldMute) {
                         if (audioRecordSecondary != null) {
                             Log.i(TAG, "Muting mic: releasing secondary AudioRecord");
-                            try {
-                                audioRecordSecondary.stop();
-                            } catch (Exception ignored) {}
-                            try {
-                                audioRecordSecondary.release();
-                            } catch (Exception ignored) {}
+                            try { audioRecordSecondary.stop(); } catch (Exception ignored) {}
+                            try { audioRecordSecondary.release(); } catch (Exception ignored) {}
                             audioRecordSecondary = null;
                         }
-                    } else {
-                        if (audioRecordSecondary == null) {
-                            Log.i(TAG, "Unmuting mic: initializing secondary AudioRecord");
-                            try {
-                                int sampleRate = audioRecord != null ? audioRecord.getSampleRate() : 44100;
-                                int channelConfig = android.media.AudioFormat.CHANNEL_IN_STEREO;
-                                int audioFormat = android.media.AudioFormat.ENCODING_PCM_16BIT;
-                                int minBuf = AudioRecord.getMinBufferSize(sampleRate, channelConfig, audioFormat);
-                                int bufferSize = Math.max(minBuf > 0 ? minBuf * 4 : 8192, 8192);
-                                
-                                audioRecordSecondary = new AudioRecord(android.media.MediaRecorder.AudioSource.MIC, sampleRate, channelConfig, audioFormat, bufferSize);
-                                if (audioRecordSecondary.getState() == AudioRecord.STATE_INITIALIZED) {
-                                    audioRecordSecondary.startRecording();
-                                } else {
-                                    Log.e(TAG, "Failed to initialize secondary AudioRecord during unmute");
-                                    audioRecordSecondary.release();
-                                    audioRecordSecondary = null;
-                                }
-                            } catch (Exception e) {
-                                Log.e(TAG, "Error starting secondary AudioRecord", e);
-                                audioRecordSecondary = null;
+                    } else if (audioRecordSecondary == null) {
+                        Log.i(TAG, "Unmuting mic: initializing secondary AudioRecord");
+                        AudioRecord rec = null;
+                        try {
+                            int sampleRate = audioRecord != null ? audioRecord.getSampleRate() : 44100;
+                            int channelConfig = android.media.AudioFormat.CHANNEL_IN_STEREO;
+                            int audioFormat = android.media.AudioFormat.ENCODING_PCM_16BIT;
+                            int minBuf = AudioRecord.getMinBufferSize(sampleRate, channelConfig, audioFormat);
+                            int bufferSize = Math.max(minBuf > 0 ? minBuf * 4 : 8192, 8192);
+
+                            rec = new AudioRecord(android.media.MediaRecorder.AudioSource.MIC, sampleRate, channelConfig, audioFormat, bufferSize);
+                            if (rec.getState() == AudioRecord.STATE_INITIALIZED) {
+                                rec.startRecording();
+                                audioRecordSecondary = rec;
+                            } else {
+                                Log.e(TAG, "Failed to initialize secondary AudioRecord during unmute");
+                                rec.release();
+                            }
+                        } catch (Exception e) {
+                            Log.e(TAG, "Error starting secondary AudioRecord", e);
+                            if (rec != null) {
+                                try { rec.release(); } catch (Exception ignored) {}
                             }
                         }
                     }

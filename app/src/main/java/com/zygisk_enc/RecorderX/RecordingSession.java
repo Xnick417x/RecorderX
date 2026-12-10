@@ -836,38 +836,38 @@ public class RecordingSession {
         List<int[]> fallbackTiers = buildFallbackResolutionTiers(
                 mimesToTry, originalWidth, originalHeight, requestedPixels, dims1440, dims1080, dims720);
 
-        // Step 1: Try user's exact resolution and FPS across candidate codecs (HW)
-        if (tryConfigureDimensionAcrossMimes(mimesToTry, originalMime, originalWidth, originalHeight,
-                targetFps, userBitrate, originalBitrateMode, true, true)) {
-            return;
-        }
-
-        // Step 2: If configure()/start()/rate rejected requested FPS at requested resolution, step FPS down first
+        // Exhaust chosen codec across FPS and fitted tiers before falling back to H.264
         int[] fpsFallbacks = {165, 144, 120, 90, 60, 30, 24};
-        for (int fallbackFps : fpsFallbacks) {
-            if (fallbackFps < targetFps
-                    && tryConfigureDimensionAcrossMimes(mimesToTry, originalMime, originalWidth, originalHeight,
-                            fallbackFps, userBitrate, originalBitrateMode, false, true)) {
-                return;
-            }
-        }
-
-        // Step 3: Step down through aspect-fitted hardware max bounds and lower resolution tiers (HW)
-        for (int[] tier : fallbackTiers) {
-            if (tryConfigureDimensionAcrossMimes(mimesToTry, originalMime, tier[0], tier[1],
-                    targetFps, userBitrate, originalBitrateMode, false, true)) {
-                return;
-            }
-        }
-
-        // Step 4: Explicit lower-FPS hardware fallback on lower resolution tiers if high-FPS tiers failed
         int[] lowerTierFps = {60, 30};
-        for (int lowerFps : lowerTierFps) {
-            if (targetFps > lowerFps) {
-                for (int[] tier : fallbackTiers) {
-                    if (tryConfigureDimensionAcrossMimes(mimesToTry, originalMime, tier[0], tier[1],
-                            lowerFps, userBitrate, originalBitrateMode, false, true)) {
-                        return;
+        for (String mime : mimesToTry) {
+            boolean isOriginal = mime.equals(originalMime);
+
+            if (tryConfigureWithModeFallback(mime, originalWidth, originalHeight, targetFps,
+                    userBitrate, originalBitrateMode, isOriginal, true)) {
+                return;
+            }
+
+            for (int fallbackFps : fpsFallbacks) {
+                if (fallbackFps < targetFps && tryConfigureWithModeFallback(mime, originalWidth,
+                        originalHeight, fallbackFps, userBitrate, originalBitrateMode, false, true)) {
+                    return;
+                }
+            }
+
+            for (int[] tier : fallbackTiers) {
+                if (tryConfigureWithModeFallback(mime, tier[0], tier[1], targetFps,
+                        userBitrate, originalBitrateMode, false, true)) {
+                    return;
+                }
+            }
+
+            for (int lowerFps : lowerTierFps) {
+                if (targetFps > lowerFps) {
+                    for (int[] tier : fallbackTiers) {
+                        if (tryConfigureWithModeFallback(mime, tier[0], tier[1], lowerFps,
+                                userBitrate, originalBitrateMode, false, true)) {
+                            return;
+                        }
                     }
                 }
             }

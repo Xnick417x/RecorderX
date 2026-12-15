@@ -551,7 +551,82 @@
                     android:textStyle="bold"
                     app:thumbTint="@color/text_primary"
                     app:trackTint="@color/accent_lavender"
-                    android:layout_marginBottom="12dp" />
+                    android:layout_marginBottom="14dp" />
+
+                <!-- Capture Mode (Full / Specific App / Custom Area) -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/capture_mode_label"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_primary"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="6dp" />
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/captureModeSlider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="2"
+                    android:stepSize="1"
+                    app:trackHeight="32dp"
+                    app:thumbRadius="10dp"
+                    app:thumbColor="@color/text_primary"
+                    app:trackColorActive="@color/accent_lavender"
+                    app:trackColorInactive="@color/slider_track_inactive"
+                    android:layout_marginBottom="4dp" />
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="16dp"
+                    android:layout_marginBottom="12dp">
+                    <TextView android:id="@+id/cm1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FULL" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                    <TextView android:id="@+id/cm2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="APP" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                    <TextView android:id="@+id/cm3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AREA" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                    <androidx.constraintlayout.helper.widget.Flow android:layout_width="match_parent" android:layout_height="wrap_content" app:constraint_referenced_ids="cm1,cm2,cm3" app:flow_horizontalStyle="spread_inside" app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <LinearLayout
+                    android:id="@+id/cropAreaRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/glass_pill_bg"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="10dp">
+
+                    <TextView
+                        android:id="@+id/tvCropAreaSummary"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:text="720 × 1280"
+                        android:textColor="@color/text_primary"
+                        android:textSize="11sp"
+                        android:fontFamily="monospace"
+                        android:maxLines="1"
+                        android:ellipsize="end" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSelectCropArea"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:text="@string/crop_area_btn_select"
+                        android:textColor="@color/text_primary"
+                        android:textSize="9.5sp"
+                        android:fontFamily="sans-serif-black"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="0dp"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:minWidth="0dp"
+                        app:strokeColor="@color/accent_lavender"
+                        app:strokeWidth="1dp"
+                        app:cornerRadius="10dp" />
+                </LinearLayout>
 
             </LinearLayout>
 

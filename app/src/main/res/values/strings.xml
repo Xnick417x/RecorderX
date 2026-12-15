@@ -279,4 +279,17 @@
     </string-array>
     <string name="stats_overlay_label" tools:ignore="MissingTranslation">REALTIME FPS / CPU / GPU OVERLAY</string>
     <string name="toast_stats_overlay_permission" tools:ignore="MissingTranslation">Grant Display Over Other Apps permission to show stats overlay</string>
+    <string name="capture_mode_label" tools:ignore="MissingTranslation">CAPTURE MODE</string>
+    <string-array name="capture_mode_options" tools:ignore="MissingTranslation">
+        <item>FULL</item>
+        <item>APP</item>
+        <item>AREA</item>
+    </string-array>
+    <string name="crop_area_btn_select" tools:ignore="MissingTranslation">SELECT AREA</string>
+    <string name="crop_btn_save" tools:ignore="MissingTranslation">SAVE AREA</string>
+    <string name="crop_live_handle" tools:ignore="MissingTranslation">MOVE AREA</string>
+    <string name="crop_live_handle_locked" tools:ignore="MissingTranslation">AREA LOCKED</string>
+    <string name="toast_single_app_android14" tools:ignore="MissingTranslation">Single-app isolation requires Android 14+</string>
+    <string name="toast_crop_area_saved" tools:ignore="MissingTranslation">Custom capture area saved</string>
+    <string name="toast_crop_overlay_permission" tools:ignore="MissingTranslation">Grant Display Over Other Apps permission to select capture area</string>
 </resources>

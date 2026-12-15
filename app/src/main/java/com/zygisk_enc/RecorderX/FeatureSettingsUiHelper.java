@@ -46,6 +46,7 @@ public class FeatureSettingsUiHelper {
         setupShowTouchesSwitch();
         setupBubbleRecModeSlider();
         setupStatsOverlaySwitch();
+        setupCaptureModeUi();
         View btnFacecam = activity.findViewById(R.id.btnCustomizeFacecam);
         if (btnFacecam != null) {
             btnFacecam.setOnClickListener(v -> showFacecamCustomizeDialog());
@@ -61,6 +62,7 @@ public class FeatureSettingsUiHelper {
         syncShowTouchesSwitch();
         syncBubbleRecModeSlider();
         syncStatsOverlaySwitch();
+        syncCaptureModeUi();
         updateFacecamSummary();
         updateShizukuUi();
     }
@@ -131,6 +133,87 @@ public class FeatureSettingsUiHelper {
         if (switchStats != null) {
             switchStats.setTrackTintList(ColorStateList.valueOf(color));
         }
+
+        Slider captureModeSlider = activity.findViewById(R.id.captureModeSlider);
+        if (captureModeSlider != null) {
+            captureModeSlider.setTrackActiveTintList(ColorStateList.valueOf(color));
+            if (isFrost) {
+                GlassStyleHelper.applySliderGlassAccent(captureModeSlider, color, isDark);
+            }
+        }
+
+        View cropAreaRow = activity.findViewById(R.id.cropAreaRow);
+        if (isFrost && cropAreaRow != null) {
+            cropAreaRow.setBackground(GlassStyleHelper.createGlassPillDrawable(activity, 14f, color));
+        }
+
+        MaterialButton btnSelectCrop = activity.findViewById(R.id.btnSelectCropArea);
+        if (btnSelectCrop != null) {
+            btnSelectCrop.setStrokeColor(ColorStateList.valueOf(color));
+            if (isFrost) {
+                btnSelectCrop.setBackgroundTintList(ColorStateList.valueOf(
+                        GlassStyleHelper.withAlpha(color, isDark ? 28 : 18)));
+            }
+        }
+    }
+
+    private void setupCaptureModeUi() {
+        Slider slider = activity.findViewById(R.id.captureModeSlider);
+        if (slider != null) {
+            String[] opts = activity.getResources().getStringArray(R.array.capture_mode_options);
+            slider.setLabelFormatter(value -> {
+                int idx = (int) value;
+                return (idx >= 0 && idx < opts.length) ? opts[idx] : String.valueOf(idx);
+            });
+            slider.addOnChangeListener((s, value, fromUser) -> {
+                if (!fromUser) return;
+                int mode = (int) value;
+                if (mode == SettingsManager.CAPTURE_MODE_SINGLE_APP
+                        && Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                    Toast.makeText(activity, R.string.toast_single_app_android14, Toast.LENGTH_SHORT).show();
+                }
+                settings.setCaptureMode(mode);
+                syncCaptureModeUi();
+            });
+        }
+        View btnSelect = activity.findViewById(R.id.btnSelectCropArea);
+        if (btnSelect != null) {
+            btnSelect.setOnClickListener(v -> openCropAreaSelector());
+        }
+        syncCaptureModeUi();
+    }
+
+    private void syncCaptureModeUi() {
+        int mode = settings.getCaptureMode();
+        Slider slider = activity.findViewById(R.id.captureModeSlider);
+        if (slider != null) {
+            slider.setValue(mode);
+        }
+        View cropRow = activity.findViewById(R.id.cropAreaRow);
+        if (cropRow != null) {
+            cropRow.setVisibility(mode == SettingsManager.CAPTURE_MODE_CUSTOM_AREA ? View.VISIBLE : View.GONE);
+        }
+        TextView tvCrop = activity.findViewById(R.id.tvCropAreaSummary);
+        if (tvCrop != null) {
+            int[] dims = settings.getCropAreaDimensions(2, 2);
+            tvCrop.setText(dims[0] + " × " + dims[1] + " px");
+        }
+    }
+
+    private void openCropAreaSelector() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !Settings.canDrawOverlays(activity)) {
+            Toast.makeText(activity, R.string.toast_crop_overlay_permission, Toast.LENGTH_SHORT).show();
+            try {
+                Intent intent = new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                        Uri.parse("package:" + activity.getPackageName()));
+                activity.startActivity(intent);
+            } catch (Exception ignored) {}
+            return;
+        }
+        CropAreaOverlayController.getInstance(activity).showSelector(() -> {
+            syncCaptureModeUi();
+            Toast.makeText(activity, R.string.toast_crop_area_saved, Toast.LENGTH_SHORT).show();
+        });
     }
 
     private void setupStatsOverlaySwitch() {

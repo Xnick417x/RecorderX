@@ -686,7 +686,7 @@ public class MainActivity extends AppCompatActivity {
     private void startProjectionRequest() {
         MediaProjectionManager projectionManager = (MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
         if (projectionManager != null) {
-            startActivityForResult(projectionManager.createScreenCaptureIntent(), SCREEN_CAPTURE_REQUEST_CODE);
+            startActivityForResult(settingsManager.createCaptureIntent(projectionManager), SCREEN_CAPTURE_REQUEST_CODE);
         }
     }
 

@@ -1,9 +1,13 @@
 package com.zygisk_enc.RecorderX;
 
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
+import android.graphics.RectF;
 import android.hardware.display.DisplayManager;
 import android.media.MediaFormat;
+import android.media.projection.MediaProjectionConfig;
+import android.media.projection.MediaProjectionManager;
 import android.net.Uri;
 import android.os.Build;
 import android.util.DisplayMetrics;
@@ -30,6 +34,9 @@ public class SettingsManager {
     public static final int BUBBLE_REC_VISIBLE = 0;
     public static final int BUBBLE_REC_AUTO_HIDE = 1;
     public static final int BUBBLE_REC_INVISIBLE_TAP = 2;
+    public static final int CAPTURE_MODE_FULL = 0;
+    public static final int CAPTURE_MODE_SINGLE_APP = 1;
+    public static final int CAPTURE_MODE_CUSTOM_AREA = 2;
     private static final int[] FPS_OPTIONS = {24, 30, 60, 90, 120};
     private static final int[] BITRATE_OPTIONS = {4000000, 8000000, 12000000, 18000000, 24000000, 32000000};
 
@@ -109,6 +116,62 @@ public class SettingsManager {
 
     public void setStatsOverlayEnabled(boolean enabled) { prefs.edit().putBoolean("stats_overlay_enabled", enabled).apply(); }
     public boolean isStatsOverlayEnabled() { return prefs.getBoolean("stats_overlay_enabled", false); }
+
+    public void setCaptureMode(int mode) {
+        int clamped = Math.max(CAPTURE_MODE_FULL, Math.min(CAPTURE_MODE_CUSTOM_AREA, mode));
+        prefs.edit().putInt("capture_mode", clamped).apply();
+    }
+
+    public int getCaptureMode() {
+        int val = prefs.getInt("capture_mode", CAPTURE_MODE_FULL);
+        return (val >= CAPTURE_MODE_FULL && val <= CAPTURE_MODE_CUSTOM_AREA) ? val : CAPTURE_MODE_FULL;
+    }
+
+    public void setCropAreaNormalized(RectF rect) {
+        if (rect == null) return;
+        float left = Math.max(0f, Math.min(0.9f, rect.left));
+        float top = Math.max(0f, Math.min(0.9f, rect.top));
+        float right = Math.max(left + 0.1f, Math.min(1f, rect.right));
+        float bottom = Math.max(top + 0.1f, Math.min(1f, rect.bottom));
+        prefs.edit()
+                .putFloat("crop_left", left)
+                .putFloat("crop_top", top)
+                .putFloat("crop_right", right)
+                .putFloat("crop_bottom", bottom)
+                .apply();
+    }
+
+    public RectF getCropAreaNormalized() {
+        float left = prefs.getFloat("crop_left", 0.15f);
+        float top = prefs.getFloat("crop_top", 0.20f);
+        float right = prefs.getFloat("crop_right", 0.85f);
+        float bottom = prefs.getFloat("crop_bottom", 0.70f);
+        if (right - left < 0.1f || bottom - top < 0.1f) {
+            return new RectF(0.15f, 0.20f, 0.85f, 0.70f);
+        }
+        return new RectF(left, top, right, bottom);
+    }
+
+    public int[] getCropAreaDimensions(int widthAlignment, int heightAlignment) {
+        android.graphics.Point screen = getDisplaySize(context);
+        RectF norm = getCropAreaNormalized();
+        int rawW = Math.max(160, Math.round(screen.x * norm.width()));
+        int rawH = Math.max(160, Math.round(screen.y * norm.height()));
+        int alignedW = alignDimension(rawW, Math.max(2, widthAlignment));
+        int alignedH = alignDimension(rawH, Math.max(2, heightAlignment));
+        return new int[]{alignedW, alignedH};
+    }
+
+    public Intent createCaptureIntent(MediaProjectionManager projectionManager) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            int mode = getCaptureMode();
+            MediaProjectionConfig config = (mode == CAPTURE_MODE_SINGLE_APP)
+                    ? MediaProjectionConfig.createConfigForUserChoice()
+                    : MediaProjectionConfig.createConfigForDefaultDisplay();
+            return projectionManager.createScreenCaptureIntent(config);
+        }
+        return projectionManager.createScreenCaptureIntent();
+    }
 
     public void setNamingTemplate(String template) { prefs.edit().putString(KEY_NAMING_TEMPLATE, template).apply(); }
 

@@ -488,6 +488,10 @@ public class RecorderService extends Service {
             if (settings.isStatsOverlayEnabled() && hasOverlayPermission()) {
                 StatsOverlayController.getInstance(this).show();
             }
+
+            if (settings.getCaptureMode() == SettingsManager.CAPTURE_MODE_CUSTOM_AREA && hasOverlayPermission()) {
+                CropAreaOverlayController.getInstance(this).showLiveFrame();
+            }
         } catch (Exception e) {
             Log.e(TAG, "Error in startRecording", e);
             if (recordingSession != null) {
@@ -514,6 +518,9 @@ public class RecorderService extends Service {
         }
         if (StatsOverlayController.isOverlayShowing()) {
             StatsOverlayController.getInstance(this).dismiss();
+        }
+        if (CropAreaOverlayController.isAnyOverlayShowing()) {
+            CropAreaOverlayController.getInstance(this).dismiss();
         }
 
         if (recordingSession != null) {
@@ -877,6 +884,9 @@ public class RecorderService extends Service {
         }
         if (StatsOverlayController.isOverlayShowing()) {
             StatsOverlayController.getInstance(this).dismiss();
+        }
+        if (CropAreaOverlayController.isAnyOverlayShowing()) {
+            CropAreaOverlayController.getInstance(this).dismiss();
         }
         if (recordingSession != null) {
             recordingSession.stop();

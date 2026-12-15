@@ -646,7 +646,7 @@ public class FloatingController {
                 bubbleView.animate()
                     .scaleX(1f)
                     .scaleY(1f)
-                    .alpha(1f)
+                    .alpha(getCollapsedBubbleAlpha())
                     .setDuration(150)
                     .start();
             })
@@ -780,8 +780,18 @@ public class FloatingController {
         });
     }
 
+    private float getCollapsedBubbleAlpha() {
+        if (isRecordingActive && settings.getBubbleRecordingMode() == SettingsManager.BUBBLE_REC_INVISIBLE_TAP) {
+            return 0f;
+        }
+        return 1f;
+    }
+
     // Show transport controls only while recording and optional gear per setting
     private void applyRecordingVisibility() {
+        if (bubbleView != null && !isExpanded) {
+            bubbleView.setAlpha(getCollapsedBubbleAlpha());
+        }
         if (menuView == null) return;
         if (btnRecordStop != null) {
             btnRecordStop.setImageDrawable(isRecordingActive ? new StopIconDrawable() : new RecordIconDrawable());

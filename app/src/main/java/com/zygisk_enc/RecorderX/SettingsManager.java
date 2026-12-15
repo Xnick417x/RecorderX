@@ -27,6 +27,9 @@ public class SettingsManager {
     private static final String KEY_SAVE_DISPLAY_PATH = "save_display_path";
     public static final int FPS_DYNAMIC_INDEX = 5;
     public static final int BITRATE_DYNAMIC_INDEX = 6;
+    public static final int BUBBLE_REC_VISIBLE = 0;
+    public static final int BUBBLE_REC_AUTO_HIDE = 1;
+    public static final int BUBBLE_REC_INVISIBLE_TAP = 2;
     private static final int[] FPS_OPTIONS = {24, 30, 60, 90, 120};
     private static final int[] BITRATE_OPTIONS = {4000000, 8000000, 12000000, 18000000, 24000000, 32000000};
 
@@ -84,6 +87,16 @@ public class SettingsManager {
 
     public void setBubbleGearEnabled(boolean enabled) { prefs.edit().putBoolean("bubble_gear", enabled).apply(); }
     public boolean isBubbleGearEnabled() { return prefs.getBoolean("bubble_gear", true); }
+
+    public void setBubbleRecordingMode(int mode) {
+        int clamped = Math.max(BUBBLE_REC_VISIBLE, Math.min(BUBBLE_REC_INVISIBLE_TAP, mode));
+        prefs.edit().putInt("bubble_recording_mode", clamped).apply();
+    }
+
+    public int getBubbleRecordingMode() {
+        int val = prefs.getInt("bubble_recording_mode", BUBBLE_REC_VISIBLE);
+        return (val >= BUBBLE_REC_VISIBLE && val <= BUBBLE_REC_INVISIBLE_TAP) ? val : BUBBLE_REC_VISIBLE;
+    }
 
     public void setCameraOverlayEnabled(boolean enabled) { prefs.edit().putBoolean("camera_overlay_enabled", enabled).apply(); }
     public boolean isCameraOverlayEnabled() { return prefs.getBoolean("camera_overlay_enabled", false); }

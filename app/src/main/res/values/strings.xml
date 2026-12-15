@@ -270,4 +270,11 @@
     <string name="facecam_border_label" tools:ignore="MissingTranslation">Show Border</string>
     <string name="facecam_lock_label" tools:ignore="MissingTranslation">Lock Position</string>
     <string name="btn_done" tools:ignore="MissingTranslation">DONE</string>
+    <string name="bubble_rec_mode_label" tools:ignore="MissingTranslation">BUBBLE WHILE RECORDING</string>
+    <string name="bubble_rec_mode_hint" tools:ignore="MissingTranslation">HIDE removes bubble during capture; GHOST makes collapsed bubble invisible in video while staying tappable. Single-App capture hides overlays natively.</string>
+    <string-array name="bubble_rec_mode_options" tools:ignore="MissingTranslation">
+        <item>VISIBLE</item>
+        <item>HIDE</item>
+        <item>GHOST</item>
+    </string-array>
 </resources>

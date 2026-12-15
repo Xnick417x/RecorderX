@@ -401,8 +401,16 @@ public class RecorderService extends Service {
             return;
         }
 
+        SettingsManager preSettings = new SettingsManager(this);
         if (floatingController != null) {
             floatingController.collapse();
+            int recBubbleMode = preSettings.getBubbleRecordingMode();
+            if (recBubbleMode == SettingsManager.BUBBLE_REC_AUTO_HIDE) {
+                isBubbleHidden = true;
+                floatingController.hide();
+            } else if (recBubbleMode == SettingsManager.BUBBLE_REC_INVISIBLE_TAP) {
+                floatingController.setRecordingState(true);
+            }
         }
         int overrideResolution = intent != null ? intent.getIntExtra(EXTRA_OVERRIDE_RESOLUTION, -1) : -1;
         pendingProjection = mediaProjection;
@@ -456,11 +464,15 @@ public class RecorderService extends Service {
             }
             isRecording = true;
             isTaskRemovedFromRecents = false;
-            isBubbleHidden = false;
+            boolean autoHideBubble = settings.getBubbleRecordingMode() == SettingsManager.BUBBLE_REC_AUTO_HIDE;
+            isBubbleHidden = autoHideBubble;
             notifyStateChanged();
 
             if (settings.isFloatingControlEnabled() && hasOverlayPermission()) {
-                showOrEnsureFloatingController(true, true);
+                showOrEnsureFloatingController(true, !autoHideBubble);
+                if (autoHideBubble) {
+                    updateNotificationPaused(false);
+                }
             } else {
                 dismissFloatingController();
             }

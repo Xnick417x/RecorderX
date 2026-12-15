@@ -12,6 +12,7 @@ import android.widget.SeekBar;
 import android.widget.TextView;
 import android.widget.Toast;
 import com.google.android.material.button.MaterialButton;
+import com.google.android.material.slider.Slider;
 import com.google.android.material.switchmaterial.SwitchMaterial;
 
 public class FeatureSettingsUiHelper {
@@ -39,6 +40,7 @@ public class FeatureSettingsUiHelper {
             btnShizuku.setOnClickListener(v -> handleShizukuAction());
         }
         setupShowTouchesSwitch();
+        setupBubbleRecModeSlider();
         View btnFacecam = activity.findViewById(R.id.btnCustomizeFacecam);
         if (btnFacecam != null) {
             btnFacecam.setOnClickListener(v -> showFacecamCustomizeDialog());
@@ -52,6 +54,7 @@ public class FeatureSettingsUiHelper {
             ShizukuHelper.ensureBound(activity);
         }
         syncShowTouchesSwitch();
+        syncBubbleRecModeSlider();
         updateFacecamSummary();
         updateShizukuUi();
     }
@@ -109,6 +112,36 @@ public class FeatureSettingsUiHelper {
                         GlassStyleHelper.withAlpha(color, isDark ? 28 : 18)));
             }
         }
+
+        Slider bubbleRecSlider = activity.findViewById(R.id.bubbleRecModeSlider);
+        if (bubbleRecSlider != null) {
+            bubbleRecSlider.setTrackActiveTintList(ColorStateList.valueOf(color));
+            if (isFrost) {
+                GlassStyleHelper.applySliderGlassAccent(bubbleRecSlider, color, isDark);
+            }
+        }
+    }
+
+    private void setupBubbleRecModeSlider() {
+        Slider slider = activity.findViewById(R.id.bubbleRecModeSlider);
+        if (slider == null) return;
+        String[] opts = activity.getResources().getStringArray(R.array.bubble_rec_mode_options);
+        slider.setLabelFormatter(value -> {
+            int idx = (int) value;
+            return (idx >= 0 && idx < opts.length) ? opts[idx] : String.valueOf(idx);
+        });
+        syncBubbleRecModeSlider();
+        slider.addOnChangeListener((s, value, fromUser) -> {
+            if (fromUser) {
+                settings.setBubbleRecordingMode((int) value);
+            }
+        });
+    }
+
+    private void syncBubbleRecModeSlider() {
+        Slider slider = activity.findViewById(R.id.bubbleRecModeSlider);
+        if (slider == null) return;
+        slider.setValue(settings.getBubbleRecordingMode());
     }
 
     private void setupShowTouchesSwitch() {

@@ -640,6 +640,46 @@
                     app:cornerRadius="6dp" />
             </LinearLayout>
 
+            <!-- Bubble Visibility While Recording -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/bubble_rec_mode_label"
+                android:textSize="12sp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+            <com.google.android.material.slider.Slider
+                android:id="@+id/bubbleRecModeSlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:valueFrom="0"
+                android:valueTo="2"
+                android:stepSize="1"
+                app:trackHeight="20dp"
+                app:thumbRadius="10dp"
+                app:thumbColor="@color/text_primary"
+                app:trackColorActive="@color/accent_lavender"
+                app:trackColorInactive="@color/slider_track_inactive"
+                android:layout_marginBottom="4dp" />
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="6dp">
+                <TextView android:id="@+id/br1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VISIBLE" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <TextView android:id="@+id/br2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HIDE" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <TextView android:id="@+id/br3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GHOST" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <androidx.constraintlayout.helper.widget.Flow android:layout_width="match_parent" android:layout_height="wrap_content" app:constraint_referenced_ids="br1,br2,br3" app:flow_horizontalStyle="spread_inside" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/bubble_rec_mode_hint"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp"
+                android:layout_marginBottom="18dp" />
+
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 

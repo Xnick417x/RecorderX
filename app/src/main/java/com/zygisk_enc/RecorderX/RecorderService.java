@@ -49,11 +49,17 @@ public class RecorderService extends Service {
         return activeInstance;
     }
 
+    private static final long CAPTURE_START_SETTLE_DELAY_MS = 350L;
+
     private RecordingSession recordingSession;
     private FloatingController floatingController;
     private boolean isBubbleHidden = false;
     private android.os.PowerManager.WakeLock wakeLock;
     private boolean isTaskRemovedFromRecents = false;
+    private final android.os.Handler mainHandler = new android.os.Handler(android.os.Looper.getMainLooper());
+    private Runnable pendingStartRunnable;
+    private android.media.projection.MediaProjection pendingProjection;
+    private android.media.projection.MediaProjection.Callback pendingProjectionCallback;
 
     @SuppressWarnings("deprecation")
     private void acquireWakeLock() {
@@ -199,6 +205,7 @@ public class RecorderService extends Service {
     }
 
     private void syncStandbyOrActiveBubble() {
+        if (pendingStartRunnable != null) return;
         SettingsManager settings = new SettingsManager(this);
         boolean enabled = settings.isFloatingControlEnabled() && hasOverlayPermission();
         if (isRecording) {
@@ -261,7 +268,7 @@ public class RecorderService extends Service {
             floatingController.dismiss();
             floatingController = null;
         }
-        if (isRecording) {
+        if (isRecording || pendingStartRunnable != null) {
             isBubbleHidden = true;
             updateNotificationPaused(isPaused());
             return;
@@ -352,8 +359,23 @@ public class RecorderService extends Service {
         updateNotificationPaused(recordingSession != null && recordingSession.isPaused());
     }
 
+    private void cancelPendingStart() {
+        if (pendingStartRunnable != null) {
+            mainHandler.removeCallbacks(pendingStartRunnable);
+            pendingStartRunnable = null;
+        }
+        if (pendingProjection != null) {
+            if (pendingProjectionCallback != null) {
+                try { pendingProjection.unregisterCallback(pendingProjectionCallback); } catch (Exception ignored) {}
+                pendingProjectionCallback = null;
+            }
+            try { pendingProjection.stop(); } catch (Exception ignored) {}
+            pendingProjection = null;
+        }
+    }
+
     private void startRecording(Intent intent) {
-        if (isRecording) return;
+        if (isRecording || pendingStartRunnable != null) return;
 
         if (recordingSession != null) {
             Log.w(TAG, "Releasing a leftover session before starting a new one");
@@ -369,56 +391,102 @@ public class RecorderService extends Service {
 
         Log.d(TAG, "Acquiring MediaProjection with ResultCode=" + currentResultCode);
         android.media.projection.MediaProjectionManager projectionManager = (android.media.projection.MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
-        android.media.projection.MediaProjection mediaProjection = projectionManager.getMediaProjection(currentResultCode, currentData);
+        android.media.projection.MediaProjection mediaProjection = projectionManager != null
+                ? projectionManager.getMediaProjection(currentResultCode, currentData)
+                : null;
 
-        if (mediaProjection != null) {
-            Log.i(TAG, "Starting recording session...");
-            SettingsManager settings = new SettingsManager(this);
-            int overrideResolution = intent != null ? intent.getIntExtra(EXTRA_OVERRIDE_RESOLUTION, -1) : -1;
-            recordingSession = new RecordingSession(this, mediaProjection, settings);
-            if (overrideResolution != -1) {
-                recordingSession.setResolutionOverride(overrideResolution);
-            }
-            recordingSession.setListener(() -> {
-                Log.i(TAG, "Listener: System stopped projection. Terminating service...");
-                stopRecording();
-            });
-            try {
-                recordingSession.start();
-                acquireWakeLock();
-                isRecording = true;
-                isTaskRemovedFromRecents = false;
-                isBubbleHidden = false;
-                notifyStateChanged();
+        if (mediaProjection == null) {
+            Log.e(TAG, "MediaProjection unavailable, aborting");
+            finishSessionToStandbyOrStop();
+            return;
+        }
 
-                if (settings.isFloatingControlEnabled() && hasOverlayPermission()) {
-                    showOrEnsureFloatingController(true, true);
-                } else {
-                    dismissFloatingController();
+        if (floatingController != null) {
+            floatingController.collapse();
+        }
+        int overrideResolution = intent != null ? intent.getIntExtra(EXTRA_OVERRIDE_RESOLUTION, -1) : -1;
+        pendingProjection = mediaProjection;
+        pendingProjectionCallback = new android.media.projection.MediaProjection.Callback() {
+            @Override
+            public void onStop() {
+                if (pendingProjection == mediaProjection) {
+                    Log.i(TAG, "MediaProjection stopped during start settle delay");
+                    cancelPendingStart();
+                    finishSessionToStandbyOrStop();
                 }
+            }
+        };
+        mediaProjection.registerCallback(pendingProjectionCallback, mainHandler);
 
-                if (settings.isCameraOverlayEnabled()) {
-                    if (hasOverlayPermission()) {
-                        if (androidx.core.content.ContextCompat.checkSelfPermission(this, android.Manifest.permission.CAMERA) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
-                            CameraOverlayController.getInstance(this).show();
-                        }
+        // Wait for consent dialog and shade collapse to finish before frame 0
+        pendingStartRunnable = () -> {
+            android.media.projection.MediaProjection readyProjection = pendingProjection;
+            android.media.projection.MediaProjection.Callback readyCb = pendingProjectionCallback;
+            pendingStartRunnable = null;
+            pendingProjection = null;
+            pendingProjectionCallback = null;
+            if (readyProjection == null) {
+                finishSessionToStandbyOrStop();
+                return;
+            }
+            if (readyCb != null) {
+                try { readyProjection.unregisterCallback(readyCb); } catch (Exception ignored) {}
+            }
+            beginRecordingSession(readyProjection, overrideResolution);
+        };
+        mainHandler.postDelayed(pendingStartRunnable, CAPTURE_START_SETTLE_DELAY_MS);
+    }
+
+    private void beginRecordingSession(android.media.projection.MediaProjection mediaProjection, int overrideResolution) {
+        Log.i(TAG, "Starting recording session...");
+        SettingsManager settings = new SettingsManager(this);
+        recordingSession = new RecordingSession(this, mediaProjection, settings);
+        if (overrideResolution != -1) {
+            recordingSession.setResolutionOverride(overrideResolution);
+        }
+        recordingSession.setListener(() -> {
+            Log.i(TAG, "Listener: System stopped projection. Terminating service...");
+            stopRecording();
+        });
+        try {
+            recordingSession.start();
+            acquireWakeLock();
+            isRecording = true;
+            isTaskRemovedFromRecents = false;
+            isBubbleHidden = false;
+            notifyStateChanged();
+
+            if (settings.isFloatingControlEnabled() && hasOverlayPermission()) {
+                showOrEnsureFloatingController(true, true);
+            } else {
+                dismissFloatingController();
+            }
+
+            if (settings.isCameraOverlayEnabled()) {
+                if (hasOverlayPermission()) {
+                    if (androidx.core.content.ContextCompat.checkSelfPermission(this, android.Manifest.permission.CAMERA) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
+                        CameraOverlayController.getInstance(this).show();
                     }
                 }
-            } catch (Exception e) {
-                Log.e(TAG, "Error in startRecording", e);
-                if (recordingSession != null) {
-                    recordingSession.stop();
-                    recordingSession = null;
-                }
-                finishSessionToStandbyOrStop();
             }
-        } else {
-            Log.e(TAG, "MediaProjection unavailable, aborting");
+        } catch (Exception e) {
+            Log.e(TAG, "Error in startRecording", e);
+            if (recordingSession != null) {
+                recordingSession.stop();
+                recordingSession = null;
+            }
             finishSessionToStandbyOrStop();
         }
     }
 
     private void stopRecording() {
+        if (pendingStartRunnable != null || pendingProjection != null) {
+            cancelPendingStart();
+            if (!isRecording && recordingSession == null) {
+                finishSessionToStandbyOrStop();
+                return;
+            }
+        }
         if (!isRecording && recordingSession == null) return;
         Log.i(TAG, "Stopping recording service...");
 
@@ -771,6 +839,7 @@ public class RecorderService extends Service {
 
     @Override
     public void onDestroy() {
+        cancelPendingStart();
         activeInstance = null;
         if (floatingController != null) {
             floatingController.dismiss();
@@ -803,7 +872,7 @@ public class RecorderService extends Service {
     public void onTaskRemoved(Intent rootIntent) {
         super.onTaskRemoved(rootIntent);
         Log.d(TAG, "onTaskRemoved: Task removed from Recents.");
-        if (isRecording) {
+        if (isRecording || pendingStartRunnable != null) {
             isTaskRemovedFromRecents = true;
             Log.i(TAG, "onTaskRemoved: App swiped from Recents while recording.");
         } else if (new SettingsManager(this).isFloatingControlEnabled() && hasOverlayPermission() && floatingController != null) {

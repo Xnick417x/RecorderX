@@ -1199,14 +1199,10 @@ public class FloatingController {
             android.widget.Toast.makeText(context, cameraController.isFrontCamera() ? R.string.toast_front_camera : R.string.toast_back_camera, android.widget.Toast.LENGTH_SHORT).show();
         });
 
-        String circleStr = context.getString(R.string.camera_shape_circle);
-        String rectStr = context.getString(R.string.camera_shape_rect);
-        TextView btnShape = createPopupTextButton(cameraController.getCurrentShape() == CameraOverlayController.SHAPE_CIRCLE ? circleStr : rectStr, v -> {
-            int nextShape = (cameraController.getCurrentShape() == CameraOverlayController.SHAPE_CIRCLE)
-                    ? CameraOverlayController.SHAPE_ROUNDED_RECT
-                    : CameraOverlayController.SHAPE_CIRCLE;
+        TextView btnShape = createPopupTextButton(getCameraShapeLabel(cameraController.getCurrentShape()), v -> {
+            int nextShape = (cameraController.getCurrentShape() + 1) % 5;
             cameraController.setShape(nextShape);
-            ((TextView) v).setText(nextShape == CameraOverlayController.SHAPE_CIRCLE ? circleStr : rectStr);
+            ((TextView) v).setText(getCameraShapeLabel(nextShape));
         });
 
         String smallStr = context.getString(R.string.camera_size_small);
@@ -1311,6 +1307,21 @@ public class FloatingController {
                 }
             } catch (Exception ignored) {}
             cameraPopupView = null;
+        }
+    }
+
+    private String getCameraShapeLabel(int shape) {
+        switch (shape) {
+            case CameraOverlayController.SHAPE_ROUNDED_RECT:
+                return context.getString(R.string.camera_shape_rect);
+            case CameraOverlayController.SHAPE_SQUARE:
+                return context.getString(R.string.camera_shape_square);
+            case CameraOverlayController.SHAPE_PORTRAIT:
+                return context.getString(R.string.camera_shape_portrait);
+            case CameraOverlayController.SHAPE_LANDSCAPE:
+                return context.getString(R.string.camera_shape_landscape);
+            default:
+                return context.getString(R.string.camera_shape_circle);
         }
     }
 

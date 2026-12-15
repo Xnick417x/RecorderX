@@ -257,4 +257,17 @@
     <string name="toast_shizuku_granted" tools:ignore="MissingTranslation">Shizuku connected &amp; permissions granted</string>
     <string name="show_touches_label" tools:ignore="MissingTranslation">SHOW TOUCHES WHILE RECORDING</string>
     <string name="toast_show_touches_needs_permission" tools:ignore="MissingTranslation">Connect Shizuku or grant WRITE_SECURE_SETTINGS via ADB to show touches</string>
+    <string name="camera_shape_square" tools:ignore="MissingTranslation">Square</string>
+    <string name="camera_shape_portrait" tools:ignore="MissingTranslation">3:4</string>
+    <string name="camera_shape_landscape" tools:ignore="MissingTranslation">4:3</string>
+    <string name="facecam_customize_label" tools:ignore="MissingTranslation">FACECAM STYLE</string>
+    <string name="facecam_customize_btn" tools:ignore="MissingTranslation">CUSTOMIZE</string>
+    <string name="facecam_dialog_title" tools:ignore="MissingTranslation">Customize Facecam</string>
+    <string name="facecam_shape_label" tools:ignore="MissingTranslation">Shape</string>
+    <string name="facecam_lens_label" tools:ignore="MissingTranslation">Camera Lens</string>
+    <string name="facecam_size_label" tools:ignore="MissingTranslation">Size: %1$d dp</string>
+    <string name="facecam_opacity_label" tools:ignore="MissingTranslation">Opacity: %1$d%%</string>
+    <string name="facecam_border_label" tools:ignore="MissingTranslation">Show Border</string>
+    <string name="facecam_lock_label" tools:ignore="MissingTranslation">Lock Position</string>
+    <string name="btn_done" tools:ignore="MissingTranslation">DONE</string>
 </resources>

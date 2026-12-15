@@ -243,4 +243,16 @@
 
     <!-- Browser fallback toast -->
     <string name="toast_no_browser" tools:ignore="MissingTranslation">No browser app found</string>
+
+    <!-- Extras & Tools -->
+    <string name="header_extras_subsystem" tools:ignore="MissingTranslation">TOOLS &amp; OVERLAYS</string>
+    <string name="shizuku_label" tools:ignore="MissingTranslation">SHIZUKU INTEGRATION</string>
+    <string name="shizuku_btn_connect" tools:ignore="MissingTranslation">CONNECT</string>
+    <string name="shizuku_btn_connected" tools:ignore="MissingTranslation">REGRANT</string>
+    <string name="shizuku_status_not_running" tools:ignore="MissingTranslation">Not running (start Shizuku app)</string>
+    <string name="shizuku_status_permission_needed" tools:ignore="MissingTranslation">Running — tap CONNECT to authorize</string>
+    <string name="shizuku_status_ready" tools:ignore="MissingTranslation">Authorized — connecting…</string>
+    <string name="shizuku_status_connected" tools:ignore="MissingTranslation">Connected (elevated shell active)</string>
+    <string name="toast_shizuku_not_running" tools:ignore="MissingTranslation">Shizuku is not running. Start Shizuku first.</string>
+    <string name="toast_shizuku_granted" tools:ignore="MissingTranslation">Shizuku connected &amp; permissions granted</string>
 </resources>

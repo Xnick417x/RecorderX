@@ -88,6 +88,9 @@ public class SettingsManager {
     public void setCameraOverlayEnabled(boolean enabled) { prefs.edit().putBoolean("camera_overlay_enabled", enabled).apply(); }
     public boolean isCameraOverlayEnabled() { return prefs.getBoolean("camera_overlay_enabled", false); }
 
+    public void setShizukuEnabled(boolean enabled) { prefs.edit().putBoolean("shizuku_enabled", enabled).apply(); }
+    public boolean isShizukuEnabled() { return prefs.getBoolean("shizuku_enabled", false); }
+
     public void setNamingTemplate(String template) { prefs.edit().putString(KEY_NAMING_TEMPLATE, template).apply(); }
 
     public void setCustomSaveLocation(@NonNull Uri treeUri, @NonNull String displayPath) {

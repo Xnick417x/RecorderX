@@ -40,3 +40,7 @@
 -keepclassmembers class * implements android.os.Parcelable {
     public static final ** CREATOR;
 }
+
+# Preserve Shizuku API and Binder provider classes
+-keep class rikka.shizuku.** { *; }
+-dontwarn rikka.shizuku.**

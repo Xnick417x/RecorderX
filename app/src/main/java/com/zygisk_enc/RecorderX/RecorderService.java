@@ -484,6 +484,10 @@ public class RecorderService extends Service {
                     }
                 }
             }
+
+            if (settings.isStatsOverlayEnabled() && hasOverlayPermission()) {
+                StatsOverlayController.getInstance(this).show();
+            }
         } catch (Exception e) {
             Log.e(TAG, "Error in startRecording", e);
             if (recordingSession != null) {
@@ -507,6 +511,9 @@ public class RecorderService extends Service {
 
         if (CameraOverlayController.isOverlayShowing()) {
             CameraOverlayController.getInstance(this).dismiss();
+        }
+        if (StatsOverlayController.isOverlayShowing()) {
+            StatsOverlayController.getInstance(this).dismiss();
         }
 
         if (recordingSession != null) {
@@ -535,6 +542,10 @@ public class RecorderService extends Service {
 
     public long getActiveRecordingDurationMs() {
         return recordingSession != null ? recordingSession.getActiveDurationMs() : 0;
+    }
+
+    public long getWrittenVideoFrames() {
+        return recordingSession != null ? recordingSession.getWrittenVideoFrames() : -1L;
     }
 
     public void takeScreenshot(Runnable onCompleted) {
@@ -864,6 +875,9 @@ public class RecorderService extends Service {
         if (CameraOverlayController.isOverlayShowing()) {
             CameraOverlayController.getInstance(this).dismiss();
         }
+        if (StatsOverlayController.isOverlayShowing()) {
+            StatsOverlayController.getInstance(this).dismiss();
+        }
         if (recordingSession != null) {
             recordingSession.stop();
             recordingSession = null;
@@ -882,6 +896,9 @@ public class RecorderService extends Service {
         super.onConfigurationChanged(newConfig);
         if (floatingController != null) {
             floatingController.onConfigurationChanged();
+        }
+        if (StatsOverlayController.isOverlayShowing()) {
+            StatsOverlayController.getInstance(this).onConfigurationChanged();
         }
     }
 

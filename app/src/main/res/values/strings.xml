@@ -277,4 +277,6 @@
         <item>HIDE</item>
         <item>GHOST</item>
     </string-array>
+    <string name="stats_overlay_label" tools:ignore="MissingTranslation">REALTIME FPS / CPU / GPU OVERLAY</string>
+    <string name="toast_stats_overlay_permission" tools:ignore="MissingTranslation">Grant Display Over Other Apps permission to show stats overlay</string>
 </resources>

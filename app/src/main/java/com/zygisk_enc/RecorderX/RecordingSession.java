@@ -205,6 +205,7 @@ public class RecordingSession {
     public Uri getOutputUri() { return outputUri; }
     public String getEffectiveSaveDisplayPath() { return effectiveSaveDisplayPath; }
     public int getActiveFps() { return activeFps; }
+    public long getWrittenVideoFrames() { return writtenVideoFrames; }
 
     public boolean isPaused() { return isPaused.get(); }
 

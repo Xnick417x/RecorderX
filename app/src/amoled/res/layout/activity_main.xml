@@ -678,7 +678,19 @@
                 android:text="@string/bubble_rec_mode_hint"
                 android:textColor="@color/text_secondary"
                 android:textSize="11sp"
-                android:layout_marginBottom="18dp" />
+                android:layout_marginBottom="16dp" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchStatsOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/stats_overlay_label"
+                android:textColor="@color/text_primary"
+                android:textSize="10.5sp"
+                android:textStyle="bold"
+                app:thumbTint="@color/text_primary"
+                app:trackTint="@color/accent_lavender"
+                android:layout_marginBottom="14dp" />
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

@@ -2,9 +2,13 @@ package com.zygisk_enc.RecorderX;
 
 import android.app.Activity;
 import android.app.AlertDialog;
+import android.content.Intent;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.graphics.drawable.GradientDrawable;
+import android.net.Uri;
+import android.os.Build;
+import android.provider.Settings;
 import android.view.Gravity;
 import android.view.View;
 import android.widget.LinearLayout;
@@ -41,6 +45,7 @@ public class FeatureSettingsUiHelper {
         }
         setupShowTouchesSwitch();
         setupBubbleRecModeSlider();
+        setupStatsOverlaySwitch();
         View btnFacecam = activity.findViewById(R.id.btnCustomizeFacecam);
         if (btnFacecam != null) {
             btnFacecam.setOnClickListener(v -> showFacecamCustomizeDialog());
@@ -55,6 +60,7 @@ public class FeatureSettingsUiHelper {
         }
         syncShowTouchesSwitch();
         syncBubbleRecModeSlider();
+        syncStatsOverlaySwitch();
         updateFacecamSummary();
         updateShizukuUi();
     }
@@ -120,6 +126,50 @@ public class FeatureSettingsUiHelper {
                 GlassStyleHelper.applySliderGlassAccent(bubbleRecSlider, color, isDark);
             }
         }
+
+        SwitchMaterial switchStats = activity.findViewById(R.id.switchStatsOverlay);
+        if (switchStats != null) {
+            switchStats.setTrackTintList(ColorStateList.valueOf(color));
+        }
+    }
+
+    private void setupStatsOverlaySwitch() {
+        SwitchMaterial sw = activity.findViewById(R.id.switchStatsOverlay);
+        if (sw == null) return;
+        syncStatsOverlaySwitch();
+        sw.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            if (suppressCallbacks) return;
+            if (isChecked && Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !Settings.canDrawOverlays(activity)) {
+                Toast.makeText(activity, R.string.toast_stats_overlay_permission, Toast.LENGTH_SHORT).show();
+                suppressCallbacks = true;
+                sw.setChecked(false);
+                suppressCallbacks = false;
+                settings.setStatsOverlayEnabled(false);
+                try {
+                    Intent intent = new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                            Uri.parse("package:" + activity.getPackageName()));
+                    activity.startActivity(intent);
+                } catch (Exception ignored) {}
+                return;
+            }
+            settings.setStatsOverlayEnabled(isChecked);
+            if (isChecked && RecorderService.isRecording()) {
+                StatsOverlayController.getInstance(activity).show();
+            } else if (!isChecked && StatsOverlayController.isOverlayShowing()) {
+                StatsOverlayController.getInstance(activity).dismiss();
+            }
+        });
+    }
+
+    private void syncStatsOverlaySwitch() {
+        SwitchMaterial sw = activity.findViewById(R.id.switchStatsOverlay);
+        if (sw == null) return;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !Settings.canDrawOverlays(activity)) {
+            settings.setStatsOverlayEnabled(false);
+        }
+        suppressCallbacks = true;
+        sw.setChecked(settings.isStatsOverlayEnabled());
+        suppressCallbacks = false;
     }
 
     private void setupBubbleRecModeSlider() {

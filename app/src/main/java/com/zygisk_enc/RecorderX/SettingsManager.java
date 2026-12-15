@@ -107,6 +107,9 @@ public class SettingsManager {
     public void setShowTouchesEnabled(boolean enabled) { prefs.edit().putBoolean("show_touches_enabled", enabled).apply(); }
     public boolean isShowTouchesEnabled() { return prefs.getBoolean("show_touches_enabled", false); }
 
+    public void setStatsOverlayEnabled(boolean enabled) { prefs.edit().putBoolean("stats_overlay_enabled", enabled).apply(); }
+    public boolean isStatsOverlayEnabled() { return prefs.getBoolean("stats_overlay_enabled", false); }
+
     public void setNamingTemplate(String template) { prefs.edit().putString(KEY_NAMING_TEMPLATE, template).apply(); }
 
     public void setCustomSaveLocation(@NonNull Uri treeUri, @NonNull String displayPath) {

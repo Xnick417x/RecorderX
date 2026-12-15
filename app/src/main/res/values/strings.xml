@@ -255,4 +255,6 @@
     <string name="shizuku_status_connected" tools:ignore="MissingTranslation">Connected (elevated shell active)</string>
     <string name="toast_shizuku_not_running" tools:ignore="MissingTranslation">Shizuku is not running. Start Shizuku first.</string>
     <string name="toast_shizuku_granted" tools:ignore="MissingTranslation">Shizuku connected &amp; permissions granted</string>
+    <string name="show_touches_label" tools:ignore="MissingTranslation">SHOW TOUCHES WHILE RECORDING</string>
+    <string name="toast_show_touches_needs_permission" tools:ignore="MissingTranslation">Connect Shizuku or grant WRITE_SECURE_SETTINGS via ADB to show touches</string>
 </resources>

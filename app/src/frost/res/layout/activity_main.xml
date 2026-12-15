@@ -436,6 +436,18 @@
                         app:cornerRadius="10dp" />
                 </LinearLayout>
 
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switchShowTouches"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/show_touches_label"
+                    android:textColor="@color/text_primary"
+                    android:textSize="10.5sp"
+                    android:textStyle="bold"
+                    app:thumbTint="@color/text_primary"
+                    app:trackTint="@color/accent_lavender"
+                    android:layout_marginBottom="8dp" />
+
             </LinearLayout>
 
         </LinearLayout>

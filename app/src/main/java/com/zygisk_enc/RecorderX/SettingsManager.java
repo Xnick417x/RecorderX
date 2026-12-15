@@ -91,6 +91,9 @@ public class SettingsManager {
     public void setShizukuEnabled(boolean enabled) { prefs.edit().putBoolean("shizuku_enabled", enabled).apply(); }
     public boolean isShizukuEnabled() { return prefs.getBoolean("shizuku_enabled", false); }
 
+    public void setShowTouchesEnabled(boolean enabled) { prefs.edit().putBoolean("show_touches_enabled", enabled).apply(); }
+    public boolean isShowTouchesEnabled() { return prefs.getBoolean("show_touches_enabled", false); }
+
     public void setNamingTemplate(String template) { prefs.edit().putString(KEY_NAMING_TEMPLATE, template).apply(); }
 
     public void setCustomSaveLocation(@NonNull Uri treeUri, @NonNull String displayPath) {

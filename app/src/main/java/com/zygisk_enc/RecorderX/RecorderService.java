@@ -451,6 +451,9 @@ public class RecorderService extends Service {
         try {
             recordingSession.start();
             acquireWakeLock();
+            if (settings.isShowTouchesEnabled()) {
+                ShowTouchesHelper.enableForRecording(this);
+            }
             isRecording = true;
             isTaskRemovedFromRecents = false;
             isBubbleHidden = false;
@@ -508,6 +511,7 @@ public class RecorderService extends Service {
         }
 
         isRecording = false;
+        ShowTouchesHelper.restoreAfterRecording(this);
         notifyStateChanged();
         releaseWakeLock();
         finishSessionToStandbyOrStop();
@@ -856,6 +860,7 @@ public class RecorderService extends Service {
             isRecording = false;
             notifyStateChanged();
         }
+        ShowTouchesHelper.restoreAfterRecording(this);
         releaseWakeLock();
         super.onDestroy();
     }

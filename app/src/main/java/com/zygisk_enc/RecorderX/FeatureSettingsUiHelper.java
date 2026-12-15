@@ -6,11 +6,13 @@ import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
 import com.google.android.material.button.MaterialButton;
+import com.google.android.material.switchmaterial.SwitchMaterial;
 
 public class FeatureSettingsUiHelper {
     private final Activity activity;
     private final SettingsManager settings;
     private ShizukuHelper.StatusListener shizukuListener;
+    private boolean suppressCallbacks = false;
 
     public FeatureSettingsUiHelper(Activity activity, SettingsManager settings) {
         this.activity = activity;
@@ -30,6 +32,7 @@ public class FeatureSettingsUiHelper {
         if (btnShizuku != null) {
             btnShizuku.setOnClickListener(v -> handleShizukuAction());
         }
+        setupShowTouchesSwitch();
         updateShizukuUi();
     }
 
@@ -37,6 +40,7 @@ public class FeatureSettingsUiHelper {
         if (settings.isShizukuEnabled() && ShizukuHelper.hasPermission()) {
             ShizukuHelper.ensureBound(activity);
         }
+        syncShowTouchesSwitch();
         updateShizukuUi();
     }
 
@@ -74,6 +78,43 @@ public class FeatureSettingsUiHelper {
                         GlassStyleHelper.withAlpha(color, isDark ? 28 : 18)));
             }
         }
+
+        SwitchMaterial switchShowTouches = activity.findViewById(R.id.switchShowTouches);
+        if (switchShowTouches != null) {
+            switchShowTouches.setTrackTintList(ColorStateList.valueOf(color));
+        }
+    }
+
+    private void setupShowTouchesSwitch() {
+        SwitchMaterial sw = activity.findViewById(R.id.switchShowTouches);
+        if (sw == null) return;
+        syncShowTouchesSwitch();
+        sw.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            if (suppressCallbacks) return;
+            if (isChecked && !ShowTouchesHelper.canControl(activity)) {
+                if (ShizukuHelper.isAvailable() && !ShizukuHelper.hasPermission()) {
+                    ShizukuHelper.requestPermission(activity);
+                }
+                Toast.makeText(activity, R.string.toast_show_touches_needs_permission, Toast.LENGTH_SHORT).show();
+                suppressCallbacks = true;
+                sw.setChecked(false);
+                suppressCallbacks = false;
+                settings.setShowTouchesEnabled(false);
+                return;
+            }
+            settings.setShowTouchesEnabled(isChecked);
+            if (!isChecked) {
+                ShowTouchesHelper.restoreAfterRecording(activity);
+            }
+        });
+    }
+
+    private void syncShowTouchesSwitch() {
+        SwitchMaterial sw = activity.findViewById(R.id.switchShowTouches);
+        if (sw == null) return;
+        suppressCallbacks = true;
+        sw.setChecked(settings.isShowTouchesEnabled());
+        suppressCallbacks = false;
     }
 
     private void handleShizukuAction() {

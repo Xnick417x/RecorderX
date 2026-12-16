@@ -63,6 +63,9 @@ public class CameraOverlayController {
 
     public static final int SHAPE_CIRCLE = 0;
     public static final int SHAPE_ROUNDED_RECT = 1;
+    public static final int SHAPE_SQUARE = 2;
+    public static final int SHAPE_PORTRAIT = 3;
+    public static final int SHAPE_LANDSCAPE = 4;
 
     public static final int SIZE_SMALL = 120;
     public static final int SIZE_MEDIUM = 160;
@@ -80,6 +83,8 @@ public class CameraOverlayController {
     private boolean isFrontCamera;
     private int currentShape;
     private int currentSizeDp;
+    private int opacityPercent;
+    private boolean showBorder;
     private boolean isPositionLocked;
 
     private CameraManager cameraManager;
@@ -100,6 +105,8 @@ public class CameraOverlayController {
         this.isFrontCamera = prefs.getBoolean("is_front_camera", true);
         this.currentShape = prefs.getInt("shape", SHAPE_CIRCLE);
         this.currentSizeDp = prefs.getInt("size_dp", SIZE_SMALL);
+        this.opacityPercent = Math.max(30, Math.min(100, prefs.getInt("opacity_percent", 100)));
+        this.showBorder = prefs.getBoolean("show_border", true);
         this.isPositionLocked = prefs.getBoolean("is_locked", false);
 
         this.cameraManager = (CameraManager) context.getSystemService(Context.CAMERA_SERVICE);
@@ -154,16 +161,33 @@ public class CameraOverlayController {
         ControlCenterWidgetProvider.updateAllWidgets(context);
     }
 
+    private int getOverlayWidthPx() {
+        int base = dpToPx(currentSizeDp);
+        return currentShape == SHAPE_LANDSCAPE ? Math.round(base * 4f / 3f) : base;
+    }
+
+    private int getOverlayHeightPx() {
+        int base = dpToPx(currentSizeDp);
+        return currentShape == SHAPE_PORTRAIT ? Math.round(base * 4f / 3f) : base;
+    }
+
+    private float getCornerRadiusPx() {
+        if (currentShape == SHAPE_SQUARE) return dpToPx(4);
+        if (currentShape == SHAPE_PORTRAIT || currentShape == SHAPE_LANDSCAPE) return dpToPx(14);
+        return dpToPx(16);
+    }
+
     private void initWindowViews() {
-        int sizePx = dpToPx(currentSizeDp);
+        int widthPx = getOverlayWidthPx();
+        int heightPx = getOverlayHeightPx();
 
         int layoutType = Build.VERSION.SDK_INT >= Build.VERSION_CODES.O
                 ? WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
                 : WindowManager.LayoutParams.TYPE_PHONE;
 
         params = new WindowManager.LayoutParams(
-                sizePx,
-                sizePx,
+                widthPx,
+                heightPx,
                 layoutType,
                 WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN |
                 WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE |
@@ -175,11 +199,12 @@ public class CameraOverlayController {
         }
 
         params.gravity = Gravity.TOP | Gravity.START;
-        params.x = prefs.getInt("cam_x", dpToPx(24));
-        params.y = prefs.getInt("cam_y", dpToPx(120));
+        params.x = clampX(prefs.getInt("cam_x", dpToPx(24)), widthPx);
+        params.y = clampY(prefs.getInt("cam_y", dpToPx(120)), heightPx);
 
         rootLayout = new FrameLayout(context);
-        rootLayout.setLayoutParams(new ViewGroup.LayoutParams(sizePx, sizePx));
+        rootLayout.setLayoutParams(new ViewGroup.LayoutParams(widthPx, heightPx));
+        rootLayout.setAlpha(opacityPercent / 100f);
 
         updateOverlayBorder();
 
@@ -218,13 +243,17 @@ public class CameraOverlayController {
 
     private void updateOverlayBorder() {
         if (rootLayout == null) return;
+        if (!showBorder) {
+            rootLayout.setForeground(null);
+            return;
+        }
         GradientDrawable border = new GradientDrawable();
         border.setColor(Color.TRANSPARENT);
         border.setStroke(dpToPx(1.5f), Color.argb(180, 255, 255, 255));
         if (currentShape == SHAPE_CIRCLE) {
             border.setShape(GradientDrawable.OVAL);
         } else {
-            border.setCornerRadius(dpToPx(16));
+            border.setCornerRadius(getCornerRadiusPx());
         }
         rootLayout.setForeground(border);
     }
@@ -238,7 +267,7 @@ public class CameraOverlayController {
                 if (currentShape == SHAPE_CIRCLE) {
                     outline.setOval(0, 0, view.getWidth(), view.getHeight());
                 } else {
-                    outline.setRoundRect(0, 0, view.getWidth(), view.getHeight(), dpToPx(16));
+                    outline.setRoundRect(0, 0, view.getWidth(), view.getHeight(), getCornerRadiusPx());
                 }
             }
         });
@@ -333,7 +362,7 @@ public class CameraOverlayController {
         if (currentShape == SHAPE_CIRCLE) {
             path.addOval(left, top, right, bottom, Path.Direction.CW);
         } else {
-            float r = dpToPx(16) + pad;
+            float r = getCornerRadiusPx() + pad;
             path.addRoundRect(left, top, right, bottom, r, r, Path.Direction.CW);
         }
         return path;
@@ -387,28 +416,60 @@ public class CameraOverlayController {
     }
 
     public void setShape(int shape) {
-        this.currentShape = shape;
+        this.currentShape = Math.max(SHAPE_CIRCLE, Math.min(SHAPE_LANDSCAPE, shape));
         prefs.edit().putInt("shape", currentShape).apply();
-        updateOverlayBorder();
-        applyShapeClipping();
-        if (rootLayout != null) {
-            rootLayout.invalidateOutline();
-        }
+        applyDimensionsAndStyle();
     }
 
     public void setSize(int sizeDp) {
-        this.currentSizeDp = sizeDp;
+        this.currentSizeDp = Math.max(80, Math.min(240, sizeDp));
         prefs.edit().putInt("size_dp", currentSizeDp).apply();
-        int sizePx = dpToPx(currentSizeDp);
+        applyDimensionsAndStyle();
+    }
+
+    public void setOpacityPercent(int percent) {
+        this.opacityPercent = Math.max(30, Math.min(100, percent));
+        prefs.edit().putInt("opacity_percent", opacityPercent).apply();
+        if (rootLayout != null) {
+            rootLayout.setAlpha(opacityPercent / 100f);
+        }
+    }
+
+    public int getOpacityPercent() {
+        return opacityPercent;
+    }
+
+    public void setBorderEnabled(boolean enabled) {
+        this.showBorder = enabled;
+        prefs.edit().putBoolean("show_border", showBorder).apply();
+        updateOverlayBorder();
+    }
+
+    public boolean isBorderEnabled() {
+        return showBorder;
+    }
+
+    public void setFrontCamera(boolean front) {
+        if (this.isFrontCamera != front) {
+            switchCamera();
+        }
+    }
+
+    private void applyDimensionsAndStyle() {
+        updateOverlayBorder();
+        applyShapeClipping();
         if (rootLayout != null && params != null) {
-            params.width = sizePx;
-            params.height = sizePx;
-            params.x = clampX(params.x, sizePx);
-            params.y = clampY(params.y, sizePx);
+            int widthPx = getOverlayWidthPx();
+            int heightPx = getOverlayHeightPx();
+            params.width = widthPx;
+            params.height = heightPx;
+            params.x = clampX(params.x, widthPx);
+            params.y = clampY(params.y, heightPx);
             try {
                 windowManager.updateViewLayout(rootLayout, params);
             } catch (Exception ignored) {}
-            configureTransform(sizePx, sizePx);
+            rootLayout.invalidateOutline();
+            configureTransform(widthPx, heightPx);
         }
     }
 
@@ -558,31 +619,17 @@ public class CameraOverlayController {
         float scaleX = 1.0f;
         float scaleY = 1.0f;
 
-        if (pw == ph) {
-            // Native 1:1 stream (e.g. 720x720, 1080x1080)
-            // Pixel aspect ratio is natively 1:1, centered from sensor center point
+        boolean isPortrait = (rotation == Surface.ROTATION_0 || rotation == Surface.ROTATION_180);
+        float effW = (pw == ph) ? pw : (isPortrait ? ph : pw);
+        float effH = (pw == ph) ? ph : (isPortrait ? pw : ph);
+        float aspectEff = effW / effH;
+        float aspectView = (float) viewWidth / (float) viewHeight;
+        if (aspectEff < aspectView) {
             scaleX = 1.0f;
-            scaleY = 1.0f;
+            scaleY = aspectView / aspectEff;
         } else {
-            // For rectangular preview stream (e.g. 640x480):
-            // In portrait (ROTATION_0, ROTATION_180), the camera sensor is landscape,
-            // so the buffer's height maps to view width, and buffer's width maps to view height.
-            // In landscape (ROTATION_90, ROTATION_270), buffer's width maps to view width.
-            boolean isPortrait = (rotation == Surface.ROTATION_0 || rotation == Surface.ROTATION_180);
-            float effW = isPortrait ? ph : pw;
-            float effH = isPortrait ? pw : ph;
-
-            float aspectEff = effW / effH;
-            float aspectView = (float) viewWidth / (float) viewHeight;
-
-            // True Center-Crop: expand shorter dimension to fill square without squishing
-            if (aspectEff < aspectView) {
-                scaleX = 1.0f;
-                scaleY = 1.0f / aspectEff;
-            } else {
-                scaleX = aspectEff / aspectView;
-                scaleY = 1.0f;
-            }
+            scaleX = aspectEff / aspectView;
+            scaleY = 1.0f;
         }
 
         matrix.setScale(scaleX, scaleY, centerX, centerY);

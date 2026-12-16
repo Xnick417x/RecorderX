@@ -510,6 +510,264 @@
                     app:cornerRadius="6dp" />
             </LinearLayout>
 
+            <TextView
+                android:id="@+id/headerExtrasSubsystem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/header_extras_subsystem"
+                android:fontFamily="sans-serif-black"
+                android:textSize="11sp"
+                android:textColor="@color/accent_lavender"
+                android:letterSpacing="0.2"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Shizuku Integration -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="@string/shizuku_label"
+                android:textSize="12sp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/shizukuRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@color/slider_track_inactive"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="10dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/tvShizukuStatus"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="@string/shizuku_status_not_running"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    android:fontFamily="monospace"
+                    android:maxLines="2"
+                    android:ellipsize="end" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnShizukuAction"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:text="@string/shizuku_btn_connect"
+                    android:textColor="@color/text_primary"
+                    android:textSize="9.5sp"
+                    android:fontFamily="sans-serif-black"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="0dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:minWidth="0dp"
+                    app:strokeColor="@color/accent_lavender"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="6dp" />
+            </LinearLayout>
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchShowTouches"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/show_touches_label"
+                android:textColor="@color/text_primary"
+                android:textSize="10.5sp"
+                android:textStyle="bold"
+                app:thumbTint="@color/text_primary"
+                app:trackTint="@color/accent_lavender"
+                android:layout_marginBottom="14dp" />
+
+            <!-- Facecam Customization -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="@string/facecam_customize_label"
+                android:textSize="12sp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/facecamCustomizeRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@color/slider_track_inactive"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="10dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/tvFacecamSummary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="Circle • 120dp • 100%"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    android:fontFamily="monospace"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCustomizeFacecam"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:text="@string/facecam_customize_btn"
+                    android:textColor="@color/text_primary"
+                    android:textSize="9.5sp"
+                    android:fontFamily="sans-serif-black"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="0dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:minWidth="0dp"
+                    app:strokeColor="@color/accent_lavender"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="6dp" />
+            </LinearLayout>
+
+            <!-- Bubble Visibility While Recording -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/bubble_rec_mode_label"
+                android:textSize="12sp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+            <com.google.android.material.slider.Slider
+                android:id="@+id/bubbleRecModeSlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:valueFrom="0"
+                android:valueTo="2"
+                android:stepSize="1"
+                app:trackHeight="20dp"
+                app:thumbRadius="10dp"
+                app:thumbColor="@color/text_primary"
+                app:trackColorActive="@color/accent_lavender"
+                app:trackColorInactive="@color/slider_track_inactive"
+                android:layout_marginBottom="4dp" />
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="6dp">
+                <TextView android:id="@+id/br1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VISIBLE" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <TextView android:id="@+id/br2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HIDE" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <TextView android:id="@+id/br3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GHOST" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <androidx.constraintlayout.helper.widget.Flow android:layout_width="match_parent" android:layout_height="wrap_content" app:constraint_referenced_ids="br1,br2,br3" app:flow_horizontalStyle="spread_inside" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/bubble_rec_mode_hint"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp"
+                android:layout_marginBottom="16dp" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchStatsOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/stats_overlay_label"
+                android:textColor="@color/text_primary"
+                android:textSize="10.5sp"
+                android:textStyle="bold"
+                app:thumbTint="@color/text_primary"
+                app:trackTint="@color/accent_lavender"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Capture Mode (Full / Specific App / Custom Area) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/capture_mode_label"
+                android:textSize="12sp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+            <com.google.android.material.slider.Slider
+                android:id="@+id/captureModeSlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:valueFrom="0"
+                android:valueTo="2"
+                android:stepSize="1"
+                app:trackHeight="20dp"
+                app:thumbRadius="10dp"
+                app:thumbColor="@color/text_primary"
+                app:trackColorActive="@color/accent_lavender"
+                app:trackColorInactive="@color/slider_track_inactive"
+                android:layout_marginBottom="4dp" />
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="12dp">
+                <TextView android:id="@+id/cm1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FULL" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <TextView android:id="@+id/cm2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="APP" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <TextView android:id="@+id/cm3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AREA" android:textColor="@color/text_primary" android:textSize="9sp" android:fontFamily="sans-serif-black" />
+                <androidx.constraintlayout.helper.widget.Flow android:layout_width="match_parent" android:layout_height="wrap_content" app:constraint_referenced_ids="cm1,cm2,cm3" app:flow_horizontalStyle="spread_inside" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <LinearLayout
+                android:id="@+id/cropAreaRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@color/slider_track_inactive"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="10dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:id="@+id/tvCropAreaSummary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="720 × 1280"
+                    android:textColor="@color/text_primary"
+                    android:textSize="11sp"
+                    android:fontFamily="monospace"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSelectCropArea"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:text="@string/crop_area_btn_select"
+                    android:textColor="@color/text_primary"
+                    android:textSize="9.5sp"
+                    android:fontFamily="sans-serif-black"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="0dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:minWidth="0dp"
+                    app:strokeColor="@color/accent_lavender"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="6dp" />
+            </LinearLayout>
+
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 

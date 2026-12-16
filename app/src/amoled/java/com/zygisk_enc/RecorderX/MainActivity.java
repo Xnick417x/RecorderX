@@ -28,6 +28,7 @@ public class MainActivity extends AppCompatActivity {
     private static final int SAVE_LOCATION_REQUEST_CODE = 1003;
     
     private SettingsManager settingsManager;
+    private FeatureSettingsUiHelper featureUiHelper;
     private Button btnRecord;
     private boolean isWarningDialogShowing = false;
     private boolean suppressFloatingSwitchCallback = false;
@@ -91,6 +92,9 @@ public class MainActivity extends AppCompatActivity {
         isActivityVisible = false;
         if (activeInstance == this) {
             activeInstance = null;
+        }
+        if (featureUiHelper != null) {
+            featureUiHelper.onDestroy();
         }
         RecorderService.unregisterStateListener(recordingStateListener);
         super.onDestroy();
@@ -718,6 +722,9 @@ public class MainActivity extends AppCompatActivity {
             });
         }
         updateSaveLocationUi();
+        featureUiHelper = new FeatureSettingsUiHelper(this, settingsManager);
+        featureUiHelper.init();
+        featureUiHelper.applyAccentColor(getActiveAccentColor());
     }
 
     private void setupSlider(int viewId, int arrayId, int initialSelection, OnSelectionChanged listener) {
@@ -803,7 +810,7 @@ public class MainActivity extends AppCompatActivity {
     private void startProjectionRequest() {
         MediaProjectionManager projectionManager = (MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
         if (projectionManager != null) {
-            startActivityForResult(projectionManager.createScreenCaptureIntent(), SCREEN_CAPTURE_REQUEST_CODE);
+            startActivityForResult(settingsManager.createCaptureIntent(projectionManager), SCREEN_CAPTURE_REQUEST_CODE);
         }
     }
 
@@ -944,6 +951,9 @@ public class MainActivity extends AppCompatActivity {
         ControlCenterWidgetProvider.updateAllWidgets(this);
         updateLiveSpecSummary();
         updateSaveLocationUi();
+        if (featureUiHelper != null) {
+            featureUiHelper.onResume();
+        }
     }
 
     private void updateLiveSpecSummary() {
@@ -1041,6 +1051,9 @@ public class MainActivity extends AppCompatActivity {
         com.google.android.material.button.MaterialButton btnChangeSaveLocation = findViewById(R.id.btnChangeSaveLocation);
         if (btnChangeSaveLocation != null) {
             btnChangeSaveLocation.setStrokeColor(android.content.res.ColorStateList.valueOf(color));
+        }
+        if (featureUiHelper != null) {
+            featureUiHelper.applyAccentColor(color);
         }
         
         // 6. TextInputLayout

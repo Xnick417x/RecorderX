@@ -67,7 +67,7 @@ public class RequestCaptureActivity extends Activity {
         // Immediately request permission
         MediaProjectionManager projectionManager = (MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
         if (projectionManager != null) {
-            Intent captureIntent = projectionManager.createScreenCaptureIntent();
+            Intent captureIntent = new SettingsManager(this).createCaptureIntent(projectionManager);
             captureIntent.addFlags(Intent.FLAG_ACTIVITY_NO_USER_ACTION | Intent.FLAG_ACTIVITY_NO_ANIMATION);
             startActivityForResult(captureIntent, REQUEST_CODE);
         } else {

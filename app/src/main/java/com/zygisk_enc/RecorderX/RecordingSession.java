@@ -111,6 +111,7 @@ public class RecordingSession {
     private final Object audioRecordLock = new Object();
     private VirtualDisplay virtualDisplay;
     private Surface inputSurface;
+    private RegionCropPipeline cropPipeline;
     private ParcelFileDescriptor pfd;
 
     private final Object muxerLock = new Object();
@@ -205,6 +206,7 @@ public class RecordingSession {
     public Uri getOutputUri() { return outputUri; }
     public String getEffectiveSaveDisplayPath() { return effectiveSaveDisplayPath; }
     public int getActiveFps() { return activeFps; }
+    public long getWrittenVideoFrames() { return writtenVideoFrames; }
 
     public boolean isPaused() { return isPaused.get(); }
 
@@ -343,14 +345,35 @@ public class RecordingSession {
                         stop();
                     }
                 }
+
+                @Override
+                public void onCapturedContentResize(int width, int height) {
+                    Log.d(TAG, "Captured content resized: " + width + "x" + height);
+                }
             };
             mediaProjection.registerCallback(projectionCallback, new Handler(Looper.getMainLooper()));
 
-            Log.d(TAG, "Creating VirtualDisplay (" + activeWidth + "x" + activeHeight + "@" + activeFps + "fps)...");
+            Surface vdSurface = inputSurface;
+            int vdWidth = activeWidth;
+            int vdHeight = activeHeight;
+            if (settings.getCaptureMode() == SettingsManager.CAPTURE_MODE_CUSTOM_AREA) {
+                android.graphics.Point screen = SettingsManager.getDisplaySize(context);
+                int srcW = Math.max(2, screen.x);
+                int srcH = Math.max(2, screen.y);
+                CropAreaOverlayController cropCtrl = CropAreaOverlayController.getInstance(context);
+                cropCtrl.reloadFromSettings();
+                cropPipeline = new RegionCropPipeline(
+                        srcW, srcH, activeWidth, activeHeight, inputSurface, cropCtrl::getLiveCropRect);
+                vdSurface = cropPipeline.start();
+                vdWidth = srcW;
+                vdHeight = srcH;
+            }
+
+            Log.d(TAG, "Creating VirtualDisplay (" + vdWidth + "x" + vdHeight + " -> " + activeWidth + "x" + activeHeight + "@" + activeFps + "fps)...");
             virtualDisplay = mediaProjection.createVirtualDisplay("RecorderX",
-                    activeWidth, activeHeight, density,
+                    vdWidth, vdHeight, density,
                     DisplayManager.VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR,
-                    inputSurface, null, null);
+                    vdSurface, null, null);
             
             if (virtualDisplay == null) {
                 throw new IOException("Failed to create virtual display");
@@ -794,7 +817,9 @@ public class RecordingSession {
         String originalMime = settings.getVideoMimeType();
         int effectiveResIndex = sessionResolutionOverride != -1 ? sessionResolutionOverride : settings.getResolution();
         int[] alignments = getPrimaryEncoderAlignments(originalMime);
-        int[] originalDims = settings.getResolutionDimensions(effectiveResIndex, alignments[0], alignments[1]);
+        int[] originalDims = (settings.getCaptureMode() == SettingsManager.CAPTURE_MODE_CUSTOM_AREA)
+                ? settings.getCropAreaDimensions(alignments[0], alignments[1])
+                : settings.getResolutionDimensions(effectiveResIndex, alignments[0], alignments[1]);
         int originalWidth = originalDims[0];
         int originalHeight = originalDims[1];
 
@@ -2203,6 +2228,10 @@ public class RecordingSession {
             try { virtualDisplay.release(); } catch (Exception ignored) {}
             virtualDisplay = null;
         }
+        if (cropPipeline != null) {
+            try { cropPipeline.stop(); } catch (Exception ignored) {}
+            cropPipeline = null;
+        }
 
         boolean videoEosSignaled = false;
         if (videoEncoder != null && videoThread != null) {
@@ -2390,6 +2419,10 @@ public class RecordingSession {
             if (virtualDisplay != null) {
                 try { virtualDisplay.release(); } catch (Exception ignored) {}
                 virtualDisplay = null;
+            }
+            if (cropPipeline != null) {
+                try { cropPipeline.stop(); } catch (Exception ignored) {}
+                cropPipeline = null;
             }
             if (videoEncoder != null) {
                 try { videoEncoder.stop(); } catch (Exception ignored) {}

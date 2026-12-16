@@ -29,6 +29,7 @@ public class MainActivity extends AppCompatActivity {
     private static final String GITHUB_SOURCE_URL = "https://github.com/Xnick417x/RecorderX";
     
     private SettingsManager settingsManager;
+    private FeatureSettingsUiHelper featureUiHelper;
     private Button btnRecord;
     private boolean isWarningDialogShowing = false;
     private boolean suppressFloatingSwitchCallback = false;
@@ -93,6 +94,9 @@ public class MainActivity extends AppCompatActivity {
         isActivityVisible = false;
         if (activeInstance == this) {
             activeInstance = null;
+        }
+        if (featureUiHelper != null) {
+            featureUiHelper.onDestroy();
         }
         RecorderService.unregisterStateListener(recordingStateListener);
         super.onDestroy();
@@ -585,6 +589,9 @@ public class MainActivity extends AppCompatActivity {
             });
         }
         updateSaveLocationUi();
+        featureUiHelper = new FeatureSettingsUiHelper(this, settingsManager);
+        featureUiHelper.init();
+        featureUiHelper.applyAccentColor(getActiveAccentColor(), true);
     }
 
     private void openExternalUrl(String url) {
@@ -679,7 +686,7 @@ public class MainActivity extends AppCompatActivity {
     private void startProjectionRequest() {
         MediaProjectionManager projectionManager = (MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
         if (projectionManager != null) {
-            startActivityForResult(projectionManager.createScreenCaptureIntent(), SCREEN_CAPTURE_REQUEST_CODE);
+            startActivityForResult(settingsManager.createCaptureIntent(projectionManager), SCREEN_CAPTURE_REQUEST_CODE);
         }
     }
 
@@ -822,6 +829,9 @@ public class MainActivity extends AppCompatActivity {
         ControlCenterWidgetProvider.updateAllWidgets(this);
         updateLiveSpecSummary();
         updateSaveLocationUi();
+        if (featureUiHelper != null) {
+            featureUiHelper.onResume();
+        }
     }
 
     private void updateLiveSpecSummary() {
@@ -874,7 +884,8 @@ public class MainActivity extends AppCompatActivity {
         }
         int[] glassCardIds = {
             R.id.cardControls, R.id.cardVideoSubsystem,
-            R.id.cardAudioSubsystem, R.id.cardOutputSettings
+            R.id.cardAudioSubsystem, R.id.cardOutputSettings,
+            R.id.cardExtrasSubsystem
         };
         for (int cardId : glassCardIds) {
             android.view.View card = findViewById(cardId);
@@ -960,6 +971,9 @@ public class MainActivity extends AppCompatActivity {
         android.view.View btnResetLocation = findViewById(R.id.btnResetSaveLocation);
         if (btnResetLocation instanceof com.google.android.material.button.MaterialButton) {
             ((com.google.android.material.button.MaterialButton) btnResetLocation).setRippleColor(headerRipple);
+        }
+        if (featureUiHelper != null) {
+            featureUiHelper.applyAccentColor(color, true);
         }
         
         // 6. TextInputLayout

@@ -76,7 +76,7 @@
                     android:id="@+id/tvFeatureCamTitle"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/whats_new_glass_title"
+                    android:text="@string/whats_new_amoled_title"
                     android:fontFamily="sans-serif-black"
                     android:textColor="@color/accent_lavender"
                     android:textSize="13sp"
@@ -85,7 +85,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/whats_new_glass_desc"
+                    android:text="@string/whats_new_amoled_desc"
                     android:textColor="@color/text_primary"
                     android:textSize="12sp"
                     android:fontFamily="sans-serif"

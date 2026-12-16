@@ -591,7 +591,7 @@ public class MainActivity extends AppCompatActivity {
         updateSaveLocationUi();
         featureUiHelper = new FeatureSettingsUiHelper(this, settingsManager);
         featureUiHelper.init();
-        featureUiHelper.applyAccentColor(getActiveAccentColor());
+        featureUiHelper.applyAccentColor(getActiveAccentColor(), true);
     }
 
     private void openExternalUrl(String url) {
@@ -884,7 +884,8 @@ public class MainActivity extends AppCompatActivity {
         }
         int[] glassCardIds = {
             R.id.cardControls, R.id.cardVideoSubsystem,
-            R.id.cardAudioSubsystem, R.id.cardOutputSettings
+            R.id.cardAudioSubsystem, R.id.cardOutputSettings,
+            R.id.cardExtrasSubsystem
         };
         for (int cardId : glassCardIds) {
             android.view.View card = findViewById(cardId);
@@ -972,7 +973,7 @@ public class MainActivity extends AppCompatActivity {
             ((com.google.android.material.button.MaterialButton) btnResetLocation).setRippleColor(headerRipple);
         }
         if (featureUiHelper != null) {
-            featureUiHelper.applyAccentColor(color);
+            featureUiHelper.applyAccentColor(color, true);
         }
         
         // 6. TextInputLayout

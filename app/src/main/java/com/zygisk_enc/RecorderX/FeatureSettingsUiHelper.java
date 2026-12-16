@@ -75,13 +75,11 @@ public class FeatureSettingsUiHelper {
     }
 
     public void applyAccentColor(int color) {
-        View cardExtras = activity.findViewById(R.id.cardExtrasSubsystem);
-        boolean isFrost = cardExtras != null;
-        boolean isDark = GlassStyleHelper.isDarkMode(activity);
+        applyAccentColor(color, false);
+    }
 
-        if (isFrost) {
-            cardExtras.setBackground(GlassStyleHelper.createGlassCardDrawable(activity, 24f, color));
-        }
+    public void applyAccentColor(int color, boolean isFrost) {
+        boolean isDark = GlassStyleHelper.isDarkTheme(activity);
 
         TextView headerExtras = activity.findViewById(R.id.headerExtrasSubsystem);
         if (headerExtras != null) {

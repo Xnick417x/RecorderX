@@ -10,8 +10,8 @@ android {
         applicationId "com.zygisk_enc.RecorderX.xnick"
         minSdk 29
         targetSdk 34
-        versionCode 10
-        versionName "3.2.0"
+        versionCode 11
+        versionName "3.2.2"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -64,6 +64,19 @@ android {
         includeInBundle = false
         includeInApk = false
     }
+
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
+
+    // Avoid non-reproducible zlib-ng vs zlib baseline.prof/profm diffs across Flatpak Studio and F-Droid builders
+    tasks.configureEach { task ->
+        if (task.name.contains("ArtProfile") || task.name.contains("StartupProfile")) {
+            task.enabled = false
+        }
+    }
 }
 
 dependencies {
@@ -72,4 +85,16 @@ dependencies {
     implementation "androidx.constraintlayout:constraintlayout:2.1.4"
     implementation "dev.rikka.shizuku:api:13.1.5"
     implementation "dev.rikka.shizuku:provider:13.1.5"
+
+    testImplementation "junit:junit:4.13.2"
+    testImplementation "androidx.test:core:1.6.1"
+    testImplementation "org.robolectric:robolectric:4.13"
+    testImplementation "org.mockito:mockito-core:5.14.2"
+
+    androidTestImplementation "androidx.test.ext:junit:1.2.1"
+    androidTestImplementation "androidx.test:runner:1.6.2"
+    androidTestImplementation "androidx.test:rules:1.6.1"
+    androidTestImplementation "androidx.test.espresso:espresso-core:3.6.1"
+    androidTestImplementation "androidx.test.uiautomator:uiautomator:2.3.0"
+    debugImplementation 'com.android.tools.studio.leakcanary:leakcanary:1.1.0'
 }

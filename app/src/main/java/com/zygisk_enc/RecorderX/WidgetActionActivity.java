@@ -36,10 +36,10 @@ public class WidgetActionActivity extends Activity {
 
     private void openLastRecording() {
         try {
-            // Query shared storage helper so custom SAF folders work from widgets too
-            Uri videoUri = RecordingStorageHelper.findLatestVideoUri(this, new SettingsManager(this));
+            android.content.Context appContext = getApplicationContext();
+            Uri videoUri = RecordingStorageHelper.findLatestVideoUri(this, new SettingsManager(appContext));
             if (videoUri == null) {
-                Toast.makeText(this, R.string.toast_no_recordings, Toast.LENGTH_SHORT).show();
+                Toast.makeText(appContext, R.string.toast_no_recordings, Toast.LENGTH_SHORT).show();
                 return;
             }
 
@@ -48,9 +48,9 @@ public class WidgetActionActivity extends Activity {
             viewIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
             startActivity(viewIntent);
         } catch (ActivityNotFoundException e) {
-            Toast.makeText(this, R.string.toast_no_video_player, Toast.LENGTH_SHORT).show();
+            Toast.makeText(getApplicationContext(), R.string.toast_no_video_player, Toast.LENGTH_SHORT).show();
         } catch (Exception e) {
-            Toast.makeText(this, R.string.toast_no_recordings, Toast.LENGTH_SHORT).show();
+            Toast.makeText(getApplicationContext(), R.string.toast_no_recordings, Toast.LENGTH_SHORT).show();
         }
     }
 }

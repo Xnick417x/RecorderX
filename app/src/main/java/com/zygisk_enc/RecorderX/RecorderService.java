@@ -51,11 +51,19 @@ public class RecorderService extends Service {
 
     private static final long CAPTURE_START_SETTLE_DELAY_MS = 350L;
 
+    public static void refreshFloatingTheme() {
+        RecorderService instance = activeInstance;
+        if (instance != null && instance.floatingController != null) {
+            instance.floatingController.refreshTheme();
+        }
+    }
+
     private RecordingSession recordingSession;
     private FloatingController floatingController;
     private boolean isBubbleHidden = false;
     private android.os.PowerManager.WakeLock wakeLock;
     private boolean isTaskRemovedFromRecents = false;
+    private volatile int activeSessionAudioSource = -1;
     private final android.os.Handler mainHandler = new android.os.Handler(android.os.Looper.getMainLooper());
     private Runnable pendingStartRunnable;
     private android.media.projection.MediaProjection pendingProjection;
@@ -110,16 +118,30 @@ public class RecorderService extends Service {
         }
     }
 
-    private void notifyStateChanged() {
+    @androidx.annotation.VisibleForTesting
+    static void setRecordingForTesting(boolean recording) {
+        isRecording = recording;
+    }
+
+    @androidx.annotation.VisibleForTesting
+    static void resetForTesting() {
+        isRecording = false;
+        resultCode = 0;
+        projectionData = null;
+        activeInstance = null;
         synchronized (stateListeners) {
-            new android.os.Handler(android.os.Looper.getMainLooper()).post(() -> {
-                synchronized (stateListeners) {
-                    for (RecordingStateListener listener : stateListeners) {
-                        listener.onStateChanged(isRecording);
-                    }
-                }
-            });
+            stateListeners.clear();
         }
+    }
+
+    private void notifyStateChanged() {
+        mainHandler.post(() -> {
+            synchronized (stateListeners) {
+                for (RecordingStateListener listener : stateListeners) {
+                    listener.onStateChanged(isRecording);
+                }
+            }
+        });
         QuickRecordWidgetProvider.updateAllWidgets(this);
         ControlCenterWidgetProvider.updateAllWidgets(this);
     }
@@ -182,22 +204,32 @@ public class RecorderService extends Service {
         }
     }
 
+    @androidx.annotation.VisibleForTesting
+    static int resolveRecordingForegroundServiceTypes(Context context, int audioSource) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {
+            return 0;
+        }
+        int type = ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            // Include SYS (2) so live mid-recording mic unmute has microphone FGS capability on A14+
+            if ((audioSource == 1 || audioSource == 2 || audioSource == 3)
+                    && androidx.core.content.ContextCompat.checkSelfPermission(context, android.Manifest.permission.RECORD_AUDIO)
+                    == android.content.pm.PackageManager.PERMISSION_GRANTED) {
+                type |= ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE;
+            }
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE
+                && androidx.core.content.ContextCompat.checkSelfPermission(context, android.Manifest.permission.CAMERA)
+                == android.content.pm.PackageManager.PERMISSION_GRANTED) {
+            type |= ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA;
+        }
+        return type;
+    }
+
     private void startRecordingForeground(Notification notification) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            int type = ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION;
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
-                SettingsManager settings = new SettingsManager(this);
-                int audioSource = settings.getAudioSource();
-                // Include source 2 (System) so live mic-unmute works on Android 14+
-                if ((audioSource == 1 || audioSource == 2 || audioSource == 3)
-                        && checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
-                    type |= ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE;
-                }
-            }
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE
-                    && checkSelfPermission(android.Manifest.permission.CAMERA) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
-                type |= ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA;
-            }
+            SettingsManager settings = new SettingsManager(this);
+            int type = resolveRecordingForegroundServiceTypes(this, settings.getAudioSource());
             startForeground(NOTIFICATION_ID, notification, type);
         } else {
             startForeground(NOTIFICATION_ID, notification);
@@ -233,8 +265,11 @@ public class RecorderService extends Service {
 
     private void finishSessionToStandbyOrStop() {
         SettingsManager settings = new SettingsManager(this);
-        if (floatingController != null && settings.isFloatingControlEnabled() && hasOverlayPermission()) {
-            floatingController.collapse();
+        if (settings.isFloatingControlEnabled() && hasOverlayPermission()) {
+            if (floatingController != null) {
+                floatingController.dismissBrushQuietly();
+                floatingController.collapse();
+            }
             showOrEnsureFloatingController(false, true);
             createNotificationChannels();
             startStandbyForeground(createStandbyNotification());
@@ -335,12 +370,34 @@ public class RecorderService extends Service {
                 stopForeground(true);
                 stopSelf();
             }
+        } else {
+            stopIdleServiceIfNoStandby();
         }
 
         return START_NOT_STICKY;
     }
 
+    private void stopIdleServiceIfNoStandby() {
+        if (isRecording || recordingSession != null) return;
+        SettingsManager settings = new SettingsManager(this);
+        if (settings.isFloatingControlEnabled() && hasOverlayPermission() && floatingController != null) {
+            createNotificationChannels();
+            startStandbyForeground(createStandbyNotification());
+        } else {
+            dismissFloatingController();
+            stopForeground(true);
+            stopSelf();
+        }
+    }
+
     private void toggleBubbleVisibility() {
+        if (!isRecording && recordingSession == null) {
+            SettingsManager settings = new SettingsManager(this);
+            if (!settings.isFloatingControlEnabled() || !hasOverlayPermission()) {
+                stopIdleServiceIfNoStandby();
+                return;
+            }
+        }
         if (floatingController == null) {
             if (!hasOverlayPermission()) {
                 Log.w(TAG, "Cannot show floating control: overlay permission not granted");
@@ -356,7 +413,12 @@ public class RecorderService extends Service {
                 floatingController.show();
             }
         }
-        updateNotificationPaused(recordingSession != null && recordingSession.isPaused());
+        if (isRecording) {
+            updateNotificationPaused(recordingSession != null && recordingSession.isPaused());
+        } else {
+            createNotificationChannels();
+            startStandbyForeground(createStandbyNotification());
+        }
     }
 
     private void cancelPendingStart() {
@@ -451,6 +513,7 @@ public class RecorderService extends Service {
     private void beginRecordingSession(android.media.projection.MediaProjection mediaProjection, int overrideResolution) {
         Log.i(TAG, "Starting recording session...");
         SettingsManager settings = new SettingsManager(this);
+        activeSessionAudioSource = settings.getAudioSource();
         recordingSession = new RecordingSession(this, mediaProjection, settings);
         if (overrideResolution != -1) {
             recordingSession.setResolutionOverride(overrideResolution);
@@ -501,6 +564,13 @@ public class RecorderService extends Service {
                 recordingSession.stop();
                 recordingSession = null;
             }
+            if (isRecording) {
+                isRecording = false;
+                notifyStateChanged();
+            }
+            activeSessionAudioSource = -1;
+            ShowTouchesHelper.restoreAfterRecording(this);
+            releaseWakeLock();
             finishSessionToStandbyOrStop();
         }
     }
@@ -513,7 +583,10 @@ public class RecorderService extends Service {
                 return;
             }
         }
-        if (!isRecording && recordingSession == null) return;
+        if (!isRecording && recordingSession == null) {
+            stopIdleServiceIfNoStandby();
+            return;
+        }
         Log.i(TAG, "Stopping recording service...");
 
         if (CameraOverlayController.isOverlayShowing()) {
@@ -541,6 +614,7 @@ public class RecorderService extends Service {
 
         isRecording = false;
         ShowTouchesHelper.restoreAfterRecording(this);
+        activeSessionAudioSource = -1;
         notifyStateChanged();
         releaseWakeLock();
         finishSessionToStandbyOrStop();
@@ -570,8 +644,8 @@ public class RecorderService extends Service {
                 }
                 if (onCompleted != null) onCompleted.run();
             } else {
-                new android.os.Handler(android.os.Looper.getMainLooper()).post(() -> {
-                    android.widget.Toast.makeText(this, R.string.toast_accessibility_permission_screenshot, android.widget.Toast.LENGTH_SHORT).show();
+                mainHandler.post(() -> {
+                    android.widget.Toast.makeText(getApplicationContext(), R.string.toast_accessibility_permission_screenshot, android.widget.Toast.LENGTH_LONG).show();
                     try {
                         Intent intent = new Intent(android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS);
                         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
@@ -616,8 +690,13 @@ public class RecorderService extends Service {
         return floatingController;
     }
 
+    public static int getActiveSessionAudioSource() {
+        RecorderService instance = activeInstance;
+        return instance != null ? instance.activeSessionAudioSource : -1;
+    }
+
     public boolean isAudioSourceSystem() {
-        int source = new SettingsManager(this).getAudioSource();
+        int source = activeSessionAudioSource != -1 ? activeSessionAudioSource : new SettingsManager(this).getAudioSource();
         return source == 2 || source == 3;
     }
 
@@ -628,6 +707,8 @@ public class RecorderService extends Service {
             if (floatingController != null) {
                 floatingController.updatePauseState(true);
             }
+        } else {
+            stopIdleServiceIfNoStandby();
         }
     }
 
@@ -638,6 +719,8 @@ public class RecorderService extends Service {
             if (floatingController != null) {
                 floatingController.updatePauseState(false);
             }
+        } else {
+            stopIdleServiceIfNoStandby();
         }
     }
 
@@ -667,11 +750,23 @@ public class RecorderService extends Service {
                     try {
                         thumbnail = getContentResolver().loadThumbnail(uri, new android.util.Size(512, 384), null);
                     } catch (Exception e) {
-                        // MediaStore might not have indexed it yet. Fallback to Retriever.
+                        // MediaStore might not have indexed it yet. Fallback to Retriever with bounded size.
                         android.media.MediaMetadataRetriever retriever = new android.media.MediaMetadataRetriever();
                         try {
                             retriever.setDataSource(this, uri);
-                            thumbnail = retriever.getFrameAtTime();
+                            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O_MR1) {
+                                thumbnail = retriever.getScaledFrameAtTime(
+                                        -1L,
+                                        android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC,
+                                        512,
+                                        384);
+                            } else {
+                                Bitmap rawFrame = retriever.getFrameAtTime();
+                                if (rawFrame != null) {
+                                    thumbnail = ThumbnailUtils.extractThumbnail(
+                                            rawFrame, 512, 384, ThumbnailUtils.OPTIONS_RECYCLE_INPUT);
+                                }
+                            }
                         } catch (Exception ignored) {
                             Log.w(TAG, "Thumbnail generation skipped (video likely too short or empty).");
                         } finally {
@@ -692,15 +787,15 @@ public class RecorderService extends Service {
 
         PendingIntent pendingIntent = PendingIntent.getActivity(this, 0, openIntent, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         
-        Intent deleteIntent = new Intent(this, RecorderService.class);
-        deleteIntent.setAction(ACTION_DELETE);
+        Intent deleteIntent = new Intent(this, NotificationActionReceiver.class);
+        deleteIntent.setAction(NotificationActionReceiver.ACTION_DELETE_RECORDING);
         if (uri != null) {
-            deleteIntent.putExtra("delete_uri", uri.toString());
+            deleteIntent.putExtra(NotificationActionReceiver.EXTRA_DELETE_URI, uri.toString());
         }
         if (path != null) {
-            deleteIntent.putExtra("delete_path", path);
+            deleteIntent.putExtra(NotificationActionReceiver.EXTRA_DELETE_PATH, path);
         }
-        PendingIntent deletePendingIntent = PendingIntent.getService(
+        PendingIntent deletePendingIntent = PendingIntent.getBroadcast(
             this,
             6,
             deleteIntent,
@@ -727,8 +822,14 @@ public class RecorderService extends Service {
                 .bigLargeIcon(null));
         }
 
-        if (manager != null) {
-            manager.notify(SAVED_NOTIFICATION_ID, builder.build());
+        try {
+            if (manager != null) {
+                manager.notify(SAVED_NOTIFICATION_ID, builder.build());
+            }
+        } finally {
+            if (thumbnail != null && !thumbnail.isRecycled()) {
+                thumbnail.recycle();
+            }
         }
     }
 
@@ -738,7 +839,7 @@ public class RecorderService extends Service {
             boolean deleted = RecordingStorageHelper.deleteOutput(this, uri, path);
             Log.i(TAG, "Delete recording result=" + deleted + ", uri=" + uriStr + ", path=" + path);
             if (deleted) {
-                new android.os.Handler(android.os.Looper.getMainLooper()).post(() -> {
+                mainHandler.post(() -> {
                     android.widget.Toast.makeText(getApplicationContext(), R.string.toast_recording_deleted, android.widget.Toast.LENGTH_SHORT).show();
                 });
             }
@@ -878,6 +979,9 @@ public class RecorderService extends Service {
     public void onDestroy() {
         cancelPendingStart();
         activeInstance = null;
+        mainHandler.removeCallbacksAndMessages(null);
+        projectionData = null;
+        resultCode = 0;
         if (floatingController != null) {
             floatingController.dismiss();
             floatingController = null;
@@ -900,6 +1004,7 @@ public class RecorderService extends Service {
             notifyStateChanged();
         }
         ShowTouchesHelper.restoreAfterRecording(this);
+        activeSessionAudioSource = -1;
         releaseWakeLock();
         super.onDestroy();
     }

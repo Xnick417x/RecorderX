@@ -48,6 +48,8 @@ public class FloatingController {
     private boolean isExpanded = false;
     private boolean isShowing = false;
     private boolean isRecordingActive = false;
+    private volatile boolean isHidden = false;
+    private volatile boolean isDismissed = false;
 
     private final SettingsManager settings;
     private View dismissTargetView;
@@ -92,6 +94,8 @@ public class FloatingController {
     
     @SuppressLint("ClickableViewAccessibility")
     public void show() {
+        isDismissed = false;
+        isHidden = false;
         if (rootLayout != null) {
             rootLayout.setVisibility(View.VISIBLE);
         }
@@ -266,17 +270,20 @@ public class FloatingController {
                     isExpanded = false;
                     menuView.setVisibility(View.GONE);
                 }
-                hide();
+                hideTemporarilyForOverlay();
                 if (brushController == null) {
                     brushController = new BrushController(context, () -> {
-                        new android.os.Handler(android.os.Looper.getMainLooper()).post(() -> {
+                        timerHandler.post(() -> {
+                            if (isDismissed) return;
                             if (bubbleView != null) {
                                 bubbleView.setVisibility(View.VISIBLE);
                                 bubbleView.setScaleX(1f);
                                 bubbleView.setScaleY(1f);
-                                bubbleView.setAlpha(1f);
+                                bubbleView.setAlpha(getCollapsedBubbleAlpha());
                             }
-                            show();
+                            if (!isHidden) {
+                                show();
+                            }
                         });
                     });
                     brushController.setCameraTouchDelegate(new DrawingOverlayView.CameraTouchDelegate() {
@@ -882,16 +889,27 @@ public class FloatingController {
         return Math.hypot(rawX - cx, rawY - cy) < dismissSize;
     }
 
+    public void dismissBrushQuietly() {
+        if (brushController != null) {
+            brushController.dismissQuietly();
+            brushController = null;
+        }
+        if (!isDismissed && bubbleView != null && !isExpanded) {
+            bubbleView.setVisibility(View.VISIBLE);
+            bubbleView.setScaleX(1f);
+            bubbleView.setScaleY(1f);
+            bubbleView.setAlpha(getCollapsedBubbleAlpha());
+        }
+    }
+
     public void dismiss() {
+        isDismissed = true;
         dismissFacecamPopup();
         hideDismissTarget();
         timerHandler.removeCallbacks(timerRunnable);
         if (bubbleView != null) bubbleView.animate().cancel();
         if (menuView != null) menuView.animate().cancel();
-        if (brushController != null) {
-            brushController.dismiss();
-            brushController = null;
-        }
+        dismissBrushQuietly();
         if (cameraController != null) {
             cameraController.dismiss();
             cameraController = null;
@@ -909,11 +927,35 @@ public class FloatingController {
     }
 
     public void hide() {
+        isHidden = true;
+        hideTemporarilyForOverlay();
+    }
+
+    private void hideTemporarilyForOverlay() {
         dismissFacecamPopup();
         timerHandler.removeCallbacks(timerRunnable);
         if (rootLayout != null) {
             rootLayout.setVisibility(View.GONE);
         }
+    }
+
+    public void refreshTheme() {
+        timerHandler.post(() -> {
+            if (isDismissed) return;
+            int accent = getAccentColor();
+            if (menuView != null) {
+                menuView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 28f, accent, false));
+            }
+            if (tvTimer != null) {
+                tvTimer.setBackground(GlassStyleHelper.createOverlayPillDrawable(context, 14f, accent, false));
+            }
+            for (ImageView button : menuButtons) {
+                button.setBackground(GlassStyleHelper.createOverlayPillDrawable(context, 19f, accent, false));
+            }
+            if (brushController != null) {
+                brushController.refreshTheme();
+            }
+        });
     }
 
     public void updatePauseState(boolean isPaused) {

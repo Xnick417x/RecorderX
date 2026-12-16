@@ -56,8 +56,8 @@ public class QuickRecordWidgetProvider extends AppWidgetProvider {
 
             Intent stopIntent = new Intent(localizedContext, RecorderService.class);
             stopIntent.setAction(RecorderService.ACTION_STOP);
-            // Use getService so late taps never crash with FGS start timeout
-            PendingIntent pendingIntent = PendingIntent.getService(localizedContext, 101, stopIntent,
+            PendingIntent pendingIntent = PendingIntent.getService(
+                    localizedContext, 101, stopIntent,
                     PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
             views.setOnClickPendingIntent(R.id.widgetQuickRecordRoot, pendingIntent);
         } else {

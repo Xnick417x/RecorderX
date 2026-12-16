@@ -60,7 +60,6 @@
             android:screenOrientation="behind"
             android:excludeFromRecents="true"
             android:taskAffinity=""
-            android:noHistory="true"
             android:exported="false" />
 
         <service
@@ -116,16 +115,16 @@
         </receiver>
 
         <receiver
+            android:name=".NotificationActionReceiver"
+            android:exported="false" />
+
+        <receiver
             android:name=".ControlCenterWidgetProvider"
             android:exported="true"
             android:label="@string/widget_control_center_title">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
                 <action android:name="com.zygisk_enc.RecorderX.ACTION_WIDGET_UPDATE" />
-                <action android:name="com.zygisk_enc.RecorderX.ACTION_TOGGLE_AUDIO" />
-                <action android:name="com.zygisk_enc.RecorderX.ACTION_TOGGLE_BUBBLE" />
-                <action android:name="com.zygisk_enc.RecorderX.ACTION_TOGGLE_CAM" />
-                <action android:name="com.zygisk_enc.RecorderX.ACTION_TOGGLE_ORIENT" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"

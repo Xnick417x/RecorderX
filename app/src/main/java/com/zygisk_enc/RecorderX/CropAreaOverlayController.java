@@ -101,6 +101,9 @@ public class CropAreaOverlayController {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
                 lp.layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
             }
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                lp.setFitInsetsTypes(0);
+            }
 
             Point screen = SettingsManager.getDisplaySize(context);
             int accent = GlassStyleHelper.getActiveAccentColor(context);
@@ -150,7 +153,7 @@ public class CropAreaOverlayController {
             FrameLayout.LayoutParams barLp = new FrameLayout.LayoutParams(
                     FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT);
             barLp.gravity = Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL;
-            barLp.bottomMargin = dpToPx(64);
+            barLp.bottomMargin = dpToPx(72);
             selectorRoot.addView(bar, barLp);
 
             try {
@@ -192,6 +195,9 @@ public class CropAreaOverlayController {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
                 frameLp.layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
             }
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                frameLp.setFitInsetsTypes(0);
+            }
             LiveFrameView frame = new LiveFrameView(context, accent);
             liveFrameView = frame;
 
@@ -201,9 +207,13 @@ public class CropAreaOverlayController {
                     WindowManager.LayoutParams.WRAP_CONTENT,
                     layoutType,
                     WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE
-                            | WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,
+                            | WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN
+                            | WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
                     PixelFormat.TRANSLUCENT
             );
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                liveHandleParams.setFitInsetsTypes(0);
+            }
             liveHandleParams.gravity = Gravity.TOP | Gravity.START;
 
             liveHandleView = new TextView(context);

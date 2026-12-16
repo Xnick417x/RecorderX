@@ -22,18 +22,24 @@ public class RegionCropPipeline {
         Rect getCropRect(int sourceWidth, int sourceHeight);
     }
 
+    private static final int SURFACE_MODE_UNSET = 0;
+    private static final int SURFACE_MODE_HARDWARE = 1;
+    private static final int SURFACE_MODE_SOFTWARE = 2;
+
     private final int sourceWidth;
     private final int sourceHeight;
     private final Surface outputSurface;
     private final Rect dstRect;
     private final CropRectProvider rectProvider;
     private final Paint drawPaint;
+    private final Object pipelineLock = new Object();
     private final AtomicBoolean active = new AtomicBoolean(false);
 
     private HandlerThread cropThread;
     private Handler cropHandler;
     private ImageReader imageReader;
     private Bitmap fallbackBitmap;
+    private int surfaceMode = SURFACE_MODE_UNSET;
 
     public RegionCropPipeline(
             int sourceWidth,
@@ -56,34 +62,47 @@ public class RegionCropPipeline {
         cropHandler = new Handler(cropThread.getLooper());
 
         long usage = HardwareBuffer.USAGE_GPU_SAMPLED_IMAGE
-                | HardwareBuffer.USAGE_GPU_COLOR_OUTPUT
-                | HardwareBuffer.USAGE_CPU_READ_OFTEN;
-        imageReader = ImageReader.newInstance(
-                sourceWidth, sourceHeight, PixelFormat.RGBA_8888, 3, usage);
+                | HardwareBuffer.USAGE_GPU_COLOR_OUTPUT;
+        try {
+            imageReader = ImageReader.newInstance(
+                    sourceWidth, sourceHeight, PixelFormat.RGBA_8888, 3, usage);
+        } catch (Throwable t) {
+            Log.w(TAG, "HardwareBuffer ImageReader unavailable, using default: " + t.getMessage());
+            imageReader = ImageReader.newInstance(
+                    sourceWidth, sourceHeight, PixelFormat.RGBA_8888, 3);
+        }
+        surfaceMode = SURFACE_MODE_UNSET;
         active.set(true);
         imageReader.setOnImageAvailableListener(this::onImageAvailable, cropHandler);
         return imageReader.getSurface();
     }
 
     private void onImageAvailable(ImageReader reader) {
-        if (!active.get() || outputSurface == null || !outputSurface.isValid()) {
-            drainQuietly(reader);
-            return;
-        }
-        Image image = null;
-        try {
-            image = reader.acquireLatestImage();
-            if (image == null) return;
-            Rect srcRect = sanitizeRect(rectProvider.getCropRect(image.getWidth(), image.getHeight()),
-                    image.getWidth(), image.getHeight());
-            if (!blitHardware(image, srcRect)) {
-                blitSoftware(image, srcRect);
+        synchronized (pipelineLock) {
+            if (!active.get() || reader != imageReader || outputSurface == null || !outputSurface.isValid()) {
+                drainQuietly(reader);
+                return;
             }
-        } catch (Exception e) {
-            Log.w(TAG, "Crop frame failed: " + e.getMessage());
-        } finally {
-            if (image != null) {
-                try { image.close(); } catch (Exception ignored) {}
+            Image image = null;
+            try {
+                image = reader.acquireLatestImage();
+                if (image == null) return;
+                Rect srcRect = sanitizeRect(rectProvider.getCropRect(image.getWidth(), image.getHeight()),
+                        image.getWidth(), image.getHeight());
+                if (surfaceMode != SURFACE_MODE_SOFTWARE && blitHardware(image, srcRect)) {
+                    surfaceMode = SURFACE_MODE_HARDWARE;
+                } else if (surfaceMode != SURFACE_MODE_HARDWARE) {
+                    blitSoftware(image, srcRect);
+                    surfaceMode = SURFACE_MODE_SOFTWARE;
+                }
+            } catch (Exception e) {
+                if (active.get()) {
+                    Log.w(TAG, "Crop frame failed: " + e.getMessage());
+                }
+            } finally {
+                if (image != null) {
+                    try { image.close(); } catch (Exception ignored) {}
+                }
             }
         }
     }
@@ -168,10 +187,17 @@ public class RegionCropPipeline {
 
     public void stop() {
         active.set(false);
-        if (imageReader != null) {
-            try { imageReader.setOnImageAvailableListener(null, null); } catch (Exception ignored) {}
-            try { imageReader.close(); } catch (Exception ignored) {}
-            imageReader = null;
+        synchronized (pipelineLock) {
+            if (imageReader != null) {
+                try { imageReader.setOnImageAvailableListener(null, null); } catch (Exception ignored) {}
+                try { imageReader.close(); } catch (Exception ignored) {}
+                imageReader = null;
+            }
+            if (fallbackBitmap != null) {
+                try { fallbackBitmap.recycle(); } catch (Exception ignored) {}
+                fallbackBitmap = null;
+            }
+            surfaceMode = SURFACE_MODE_UNSET;
         }
         if (cropThread != null) {
             cropThread.quitSafely();
@@ -180,10 +206,6 @@ public class RegionCropPipeline {
             }
             cropThread = null;
             cropHandler = null;
-        }
-        if (fallbackBitmap != null) {
-            try { fallbackBitmap.recycle(); } catch (Exception ignored) {}
-            fallbackBitmap = null;
         }
     }
 }

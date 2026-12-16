@@ -401,6 +401,9 @@ public class RecorderService extends Service {
             return;
         }
 
+        if (CropAreaOverlayController.isAnyOverlayShowing()) {
+            CropAreaOverlayController.getInstance(this).dismiss();
+        }
         SettingsManager preSettings = new SettingsManager(this);
         if (floatingController != null) {
             floatingController.collapse();

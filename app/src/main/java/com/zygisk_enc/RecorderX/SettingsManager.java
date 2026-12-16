@@ -155,10 +155,10 @@ public class SettingsManager {
     public int[] getCropAreaDimensions(int widthAlignment, int heightAlignment) {
         android.graphics.Point screen = getDisplaySize(context);
         RectF norm = getCropAreaNormalized();
-        int rawW = Math.max(160, Math.round(screen.x * norm.width()));
-        int rawH = Math.max(160, Math.round(screen.y * norm.height()));
-        int alignedW = alignDimension(rawW, Math.max(2, widthAlignment));
-        int alignedH = alignDimension(rawH, Math.max(2, heightAlignment));
+        int rawW = Math.max(176, Math.round(screen.x * norm.width()));
+        int rawH = Math.max(176, Math.round(screen.y * norm.height()));
+        int alignedW = Math.max(176, alignDimension(rawW, Math.max(2, widthAlignment)));
+        int alignedH = Math.max(176, alignDimension(rawH, Math.max(2, heightAlignment)));
         return new int[]{alignedW, alignedH};
     }
 

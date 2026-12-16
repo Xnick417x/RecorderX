@@ -76,6 +76,29 @@ public final class GlassStyleHelper {
         return nightMask == Configuration.UI_MODE_NIGHT_YES;
     }
 
+    public static boolean isFrostFlavor(@NonNull Context context) {
+        try {
+            return context.getResources().getBoolean(R.bool.is_frost_flavor);
+        } catch (Exception ignored) {
+            return false;
+        }
+    }
+
+    @NonNull
+    public static Drawable createThemedOverlayDrawable(
+            @NonNull Context context,
+            float cornerRadiusDp,
+            int accentColor) {
+        if (isFrostFlavor(context)) {
+            return createOverlayGlassDrawable(context, cornerRadiusDp, accentColor, false);
+        }
+        android.graphics.drawable.GradientDrawable bg = new android.graphics.drawable.GradientDrawable();
+        bg.setColor(Color.argb(242, 0, 0, 0));
+        bg.setCornerRadius(dpToPx(context, cornerRadiusDp));
+        bg.setStroke(Math.max(1, dpToPx(context, 1.5f)), accentColor);
+        return bg;
+    }
+
     public static int dpToPx(@NonNull Context context, float dp) {
         return Math.round(dp * context.getResources().getDisplayMetrics().density);
     }

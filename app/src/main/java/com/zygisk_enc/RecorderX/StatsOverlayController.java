@@ -127,8 +127,9 @@ public class StatsOverlayController {
             hudView.setTextSize(11f);
             hudView.setTextColor(Color.WHITE);
             hudView.setPadding(dpToPx(10), dpToPx(5), dpToPx(10), dpToPx(5));
-            hudView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(
-                    context, 14f, GlassStyleHelper.getActiveAccentColor(context), false));
+            int accent = GlassStyleHelper.getActiveAccentColor(context);
+            float radiusDp = GlassStyleHelper.isFrostFlavor(context) ? 14f : 8f;
+            hudView.setBackground(GlassStyleHelper.createThemedOverlayDrawable(context, radiusDp, accent));
             hudView.setText("FPS --  CPU --  GPU --");
 
             hudView.setOnTouchListener((v, event) -> {

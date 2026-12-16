@@ -110,16 +110,28 @@ public class CropAreaOverlayController {
             selectorRoot.addView(canvasView, new FrameLayout.LayoutParams(
                     FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
 
+            boolean isFrost = GlassStyleHelper.isFrostFlavor(context);
             LinearLayout bar = new LinearLayout(context);
             bar.setOrientation(LinearLayout.HORIZONTAL);
             bar.setGravity(Gravity.CENTER);
-            bar.setPadding(dpToPx(12), dpToPx(8), dpToPx(12), dpToPx(8));
-            bar.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 22f, accent, false));
+            bar.setPadding(dpToPx(12), dpToPx(10), dpToPx(12), dpToPx(10));
+            bar.setBackground(GlassStyleHelper.createThemedOverlayDrawable(
+                    context, isFrost ? 22f : 10f, accent));
 
-            TextView btnCancel = makeBarButton(context.getString(R.string.btn_cancel), Color.WHITE, Color.TRANSPARENT);
+            TextView btnCancel = makeBarButton(
+                    context.getString(R.string.btn_cancel),
+                    Color.WHITE,
+                    Color.TRANSPARENT,
+                    isFrost ? 0 : accent,
+                    isFrost ? 14f : 4f);
             btnCancel.setOnClickListener(v -> dismissAllInternal());
 
-            TextView btnSave = makeBarButton(context.getString(R.string.crop_btn_save), Color.BLACK, accent);
+            TextView btnSave = makeBarButton(
+                    context.getString(R.string.crop_btn_save),
+                    Color.BLACK,
+                    accent,
+                    0,
+                    isFrost ? 14f : 4f);
             btnSave.setOnClickListener(v -> {
                 RectF chosen = canvasView.getNormalizedRect();
                 synchronized (rectLock) {
@@ -138,7 +150,7 @@ public class CropAreaOverlayController {
             FrameLayout.LayoutParams barLp = new FrameLayout.LayoutParams(
                     FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT);
             barLp.gravity = Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL;
-            barLp.bottomMargin = dpToPx(44);
+            barLp.bottomMargin = dpToPx(64);
             selectorRoot.addView(bar, barLp);
 
             try {
@@ -200,7 +212,8 @@ public class CropAreaOverlayController {
             liveHandleView.setTextSize(10f);
             liveHandleView.setTypeface(Typeface.DEFAULT_BOLD);
             liveHandleView.setPadding(dpToPx(10), dpToPx(4), dpToPx(10), dpToPx(4));
-            liveHandleView.setBackground(GlassStyleHelper.createOverlayGlassDrawable(context, 12f, accent, false));
+            float handleRadius = GlassStyleHelper.isFrostFlavor(context) ? 12f : 6f;
+            liveHandleView.setBackground(GlassStyleHelper.createThemedOverlayDrawable(context, handleRadius, accent));
 
             positionHandleOutsideCrop();
 
@@ -321,20 +334,23 @@ public class CropAreaOverlayController {
         }
     }
 
-    private TextView makeBarButton(String text, int textColor, int bgColor) {
+    private TextView makeBarButton(String text, int textColor, int bgColor, int strokeColor, float radiusDp) {
         TextView tv = new TextView(context);
         tv.setText(text);
         tv.setTextColor(textColor);
         tv.setTextSize(12f);
         tv.setTypeface(Typeface.DEFAULT_BOLD);
-        tv.setPadding(dpToPx(16), dpToPx(8), dpToPx(16), dpToPx(8));
+        tv.setPadding(dpToPx(16), dpToPx(9), dpToPx(16), dpToPx(9));
         GradientDrawable bg = new GradientDrawable();
-        bg.setCornerRadius(dpToPx(14));
+        bg.setCornerRadius(dpToPx(radiusDp));
         bg.setColor(bgColor);
+        if (strokeColor != 0) {
+            bg.setStroke(Math.max(1, dpToPx(1f)), strokeColor);
+        }
         tv.setBackground(bg);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
-        lp.setMargins(dpToPx(4), 0, dpToPx(4), 0);
+        lp.setMargins(dpToPx(5), 0, dpToPx(5), 0);
         tv.setLayoutParams(lp);
         return tv;
     }
@@ -360,11 +376,11 @@ public class CropAreaOverlayController {
             synchronized (rectLock) { norm = new RectF(liveNormalizedRect); }
             int w = getWidth();
             int h = getHeight();
-            float inset = dpToPx(2);
-            float l = Math.max(0, norm.left * w - inset);
-            float t = Math.max(0, norm.top * h - inset);
-            float r = Math.min(w, norm.right * w + inset);
-            float b = Math.min(h, norm.bottom * h + inset);
+            float outset = dpToPx(3);
+            float l = norm.left * w - outset;
+            float t = norm.top * h - outset;
+            float r = norm.right * w + outset;
+            float b = norm.bottom * h + outset;
             canvas.drawRect(l, t, r, b, strokePaint);
         }
     }

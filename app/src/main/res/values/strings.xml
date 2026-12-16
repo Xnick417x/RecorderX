@@ -235,6 +235,8 @@
     <string name="whats_new_version">v3.2.0</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Custom Save Folder</string>
     <string name="whats_new_glass_desc">Redesigned app, dialogs, floating controls &amp; brush toolbar in frosted glass with Android 12+ blur, a compact 40dp bubble, and custom Recording Location shown in the header.</string>
+    <string name="whats_new_amoled_title" tools:ignore="MissingTranslation">True AMOLED UI &amp; Custom Save Folder</string>
+    <string name="whats_new_amoled_desc" tools:ignore="MissingTranslation">Pure pitch-black AMOLED interface with dynamic accent colors, a compact 40dp floating bubble, and custom Recording Location shown in the header.</string>
     <string name="whats_new_engine_title">Dynamic FPS, Bitrate &amp; Recording Fixes</string>
     <string name="whats_new_engine_desc">Added DYN FPS (up to max display Hz), DYN Bitrate (up to 48 Mbps), and 4M–32M manual steps; fixed audio-video sync drift, cross-device resolution scaling, and low-FPS drops.</string>
     <string name="whats_new_controls_title">Smarter Bubble, Brush &amp; Notifications</string>

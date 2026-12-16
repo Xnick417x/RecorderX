@@ -1,18 +1,25 @@
 package com.zygisk_enc.RecorderX;
 
 import android.app.Activity;
-import android.app.AlertDialog;
+import android.app.Dialog;
 import android.content.Intent;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
+import android.graphics.RenderEffect;
+import android.graphics.Shader;
+import android.graphics.Typeface;
+import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
 import android.os.Build;
 import android.provider.Settings;
+import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.View;
+import android.view.Window;
+import android.view.WindowManager;
+import android.widget.FrameLayout;
 import android.widget.LinearLayout;
-import android.widget.SeekBar;
 import android.widget.TextView;
 import android.widget.Toast;
 import com.google.android.material.button.MaterialButton;
@@ -366,18 +373,45 @@ public class FeatureSettingsUiHelper {
     }
 
     private void showFacecamCustomizeDialog() {
+        if (activity.isFinishing() || activity.isDestroyed()) return;
         CameraOverlayController cam = CameraOverlayController.getInstance(activity);
         int accent = GlassStyleHelper.getActiveAccentColor(activity);
+        boolean isFrost = GlassStyleHelper.isFrostFlavor(activity);
+        boolean isDark = GlassStyleHelper.isDarkTheme(activity);
         float d = activity.getResources().getDisplayMetrics().density;
-        int pad = Math.round(18 * d);
+        int pad = Math.round(22 * d);
+        int textPrimary = activity.getResources().getColor(R.color.text_primary, activity.getTheme());
+        int trackInactive = activity.getResources().getColor(R.color.slider_track_inactive, activity.getTheme());
 
-        LinearLayout root = new LinearLayout(activity);
-        root.setOrientation(LinearLayout.VERTICAL);
-        root.setPadding(pad, pad, pad, pad);
+        Dialog dialog = new Dialog(activity);
+        dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
+
+        LinearLayout card = new LinearLayout(activity);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setPadding(pad, pad, pad, pad);
+        if (isFrost) {
+            card.setBackground(GlassStyleHelper.createGlassDrawable(activity, 24f, accent, true));
+        } else {
+            GradientDrawable amoledBg = new GradientDrawable();
+            amoledBg.setColor(activity.getResources().getColor(R.color.bg_main, activity.getTheme()));
+            amoledBg.setCornerRadius(12 * d);
+            amoledBg.setStroke(Math.max(1, Math.round(2 * d)), accent);
+            card.setBackground(amoledBg);
+        }
+
+        TextView tvTitle = new TextView(activity);
+        tvTitle.setText(activity.getString(R.string.facecam_dialog_title).toUpperCase());
+        tvTitle.setTextColor(accent);
+        tvTitle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f);
+        tvTitle.setTypeface(Typeface.create("sans-serif-black", Typeface.NORMAL));
+        tvTitle.setLetterSpacing(0.08f);
+        LinearLayout.LayoutParams titleLp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        titleLp.bottomMargin = Math.round(10 * d);
+        card.addView(tvTitle, titleLp);
 
         // Lens selector row
-        TextView tvLensTitle = makeDialogLabel(activity.getString(R.string.facecam_lens_label), accent);
-        root.addView(tvLensTitle);
+        card.addView(makeDialogLabel(activity.getString(R.string.facecam_lens_label), accent));
         LinearLayout lensRow = new LinearLayout(activity);
         lensRow.setOrientation(LinearLayout.HORIZONTAL);
         TextView[] lensBtns = new TextView[2];
@@ -387,100 +421,173 @@ public class FeatureSettingsUiHelper {
         };
         for (int i = 0; i < 2; i++) {
             final boolean front = (i == 0);
-            lensBtns[i] = makeChipButton(lensNames[i], cam.isFrontCamera() == front, accent);
+            lensBtns[i] = makeChipButton(lensNames[i], cam.isFrontCamera() == front, accent, isFrost);
             lensBtns[i].setOnClickListener(v -> {
                 cam.setFrontCamera(front);
-                styleChipButton(lensBtns[0], front, accent);
-                styleChipButton(lensBtns[1], !front, accent);
+                styleChipButton(lensBtns[0], front, accent, isFrost);
+                styleChipButton(lensBtns[1], !front, accent, isFrost);
                 updateFacecamSummary();
             });
             lensRow.addView(lensBtns[i]);
         }
-        root.addView(lensRow);
+        card.addView(lensRow);
 
         // Shape selector row
-        TextView tvShapeTitle = makeDialogLabel(activity.getString(R.string.facecam_shape_label), accent);
-        root.addView(tvShapeTitle);
+        card.addView(makeDialogLabel(activity.getString(R.string.facecam_shape_label), accent));
         LinearLayout shapeRow = new LinearLayout(activity);
         shapeRow.setOrientation(LinearLayout.HORIZONTAL);
         TextView[] shapeBtns = new TextView[5];
         for (int i = 0; i < 5; i++) {
             final int shape = i;
-            shapeBtns[i] = makeChipButton(shapeLabel(shape), cam.getCurrentShape() == shape, accent);
+            shapeBtns[i] = makeChipButton(shapeLabel(shape), cam.getCurrentShape() == shape, accent, isFrost);
             shapeBtns[i].setOnClickListener(v -> {
                 cam.setShape(shape);
                 for (int j = 0; j < 5; j++) {
-                    styleChipButton(shapeBtns[j], j == shape, accent);
+                    styleChipButton(shapeBtns[j], j == shape, accent, isFrost);
                 }
                 updateFacecamSummary();
             });
             shapeRow.addView(shapeBtns[i]);
         }
-        root.addView(shapeRow);
+        card.addView(shapeRow);
 
-        // Size seekbar (80..240 dp)
+        // Size slider (80..240 dp)
         TextView tvSize = makeDialogLabel(
                 activity.getString(R.string.facecam_size_label, cam.getCurrentSizeDp()), accent);
-        root.addView(tvSize);
-        SeekBar sbSize = new SeekBar(activity);
-        sbSize.setMax(160);
-        sbSize.setProgress(Math.max(0, Math.min(160, cam.getCurrentSizeDp() - 80)));
-        sbSize.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
-            @Override
-            public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
-                int dpVal = 80 + progress;
-                tvSize.setText(activity.getString(R.string.facecam_size_label, dpVal));
-                if (fromUser) {
-                    cam.setSize(dpVal);
-                    updateFacecamSummary();
-                }
+        card.addView(tvSize);
+        Slider slSize = makeDialogSlider(80f, 240f, 5f, cam.getCurrentSizeDp(), accent, textPrimary, trackInactive, isFrost, isDark);
+        slSize.addOnChangeListener((slider, value, fromUser) -> {
+            int dpVal = Math.round(value);
+            tvSize.setText(activity.getString(R.string.facecam_size_label, dpVal));
+            if (fromUser) {
+                cam.setSize(dpVal);
+                updateFacecamSummary();
             }
-            @Override public void onStartTrackingTouch(SeekBar seekBar) {}
-            @Override public void onStopTrackingTouch(SeekBar seekBar) {}
         });
-        root.addView(sbSize);
+        card.addView(slSize);
 
-        // Opacity seekbar (30..100%)
+        // Opacity slider (30..100%)
         TextView tvOpacity = makeDialogLabel(
                 activity.getString(R.string.facecam_opacity_label, cam.getOpacityPercent()), accent);
-        root.addView(tvOpacity);
-        SeekBar sbOpacity = new SeekBar(activity);
-        sbOpacity.setMax(70);
-        sbOpacity.setProgress(Math.max(0, Math.min(70, cam.getOpacityPercent() - 30)));
-        sbOpacity.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
-            @Override
-            public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
-                int pct = 30 + progress;
-                tvOpacity.setText(activity.getString(R.string.facecam_opacity_label, pct));
-                if (fromUser) {
-                    cam.setOpacityPercent(pct);
-                    updateFacecamSummary();
-                }
+        card.addView(tvOpacity);
+        Slider slOpacity = makeDialogSlider(30f, 100f, 5f, cam.getOpacityPercent(), accent, textPrimary, trackInactive, isFrost, isDark);
+        slOpacity.addOnChangeListener((slider, value, fromUser) -> {
+            int pct = Math.round(value);
+            tvOpacity.setText(activity.getString(R.string.facecam_opacity_label, pct));
+            if (fromUser) {
+                cam.setOpacityPercent(pct);
+                updateFacecamSummary();
             }
-            @Override public void onStartTrackingTouch(SeekBar seekBar) {}
-            @Override public void onStopTrackingTouch(SeekBar seekBar) {}
         });
-        root.addView(sbOpacity);
+        card.addView(slOpacity);
 
-        SwitchMaterial swBorder = new SwitchMaterial(activity);
-        swBorder.setText(R.string.facecam_border_label);
-        swBorder.setChecked(cam.isBorderEnabled());
-        swBorder.setTrackTintList(ColorStateList.valueOf(accent));
+        SwitchMaterial swBorder = makeDialogSwitch(
+                activity.getString(R.string.facecam_border_label), cam.isBorderEnabled(), accent, textPrimary);
         swBorder.setOnCheckedChangeListener((b, checked) -> cam.setBorderEnabled(checked));
-        root.addView(swBorder);
+        card.addView(swBorder);
 
-        SwitchMaterial swLock = new SwitchMaterial(activity);
-        swLock.setText(R.string.facecam_lock_label);
-        swLock.setChecked(cam.isPositionLocked());
-        swLock.setTrackTintList(ColorStateList.valueOf(accent));
+        SwitchMaterial swLock = makeDialogSwitch(
+                activity.getString(R.string.facecam_lock_label), cam.isPositionLocked(), accent, textPrimary);
         swLock.setOnCheckedChangeListener((b, checked) -> cam.setPositionLocked(checked));
-        root.addView(swLock);
+        card.addView(swLock);
 
-        new AlertDialog.Builder(activity)
-                .setTitle(R.string.facecam_dialog_title)
-                .setView(root)
-                .setPositiveButton(R.string.btn_done, null)
-                .show();
+        MaterialButton btnDone = new MaterialButton(activity);
+        btnDone.setText(R.string.btn_done);
+        btnDone.setTextColor(Color.BLACK);
+        btnDone.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f);
+        btnDone.setTypeface(Typeface.create("sans-serif-black", Typeface.NORMAL));
+        btnDone.setLetterSpacing(0.05f);
+        btnDone.setBackgroundTintList(ColorStateList.valueOf(accent));
+        btnDone.setCornerRadius(Math.round((isFrost ? 16 : 4) * d));
+        btnDone.setElevation(0f);
+        btnDone.setStateListAnimator(null);
+        btnDone.setOnClickListener(v -> dialog.dismiss());
+        LinearLayout.LayoutParams doneLp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, Math.round(48 * d));
+        doneLp.topMargin = Math.round(14 * d);
+        card.addView(btnDone, doneLp);
+
+        FrameLayout container = new FrameLayout(activity);
+        int outerMargin = Math.round(20 * d);
+        container.setPadding(outerMargin, outerMargin, outerMargin, outerMargin);
+        container.addView(card, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT));
+        dialog.setContentView(container);
+
+        if (dialog.getWindow() != null) {
+            dialog.getWindow().setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+            dialog.getWindow().addFlags(WindowManager.LayoutParams.FLAG_BLUR_BEHIND);
+            if (isFrost) {
+                dialog.getWindow().setDimAmount(0.45f);
+            }
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                WindowManager.LayoutParams attrs = dialog.getWindow().getAttributes();
+                attrs.setBlurBehindRadius(Math.round((isFrost ? 18 : 16) * d));
+                dialog.getWindow().setAttributes(attrs);
+            }
+            WindowManager.LayoutParams lp = new WindowManager.LayoutParams();
+            lp.copyFrom(dialog.getWindow().getAttributes());
+            lp.width = WindowManager.LayoutParams.MATCH_PARENT;
+            lp.height = WindowManager.LayoutParams.WRAP_CONTENT;
+            dialog.getWindow().setAttributes(lp);
+        }
+
+        View rootView = activity.findViewById(android.R.id.content);
+        if (rootView != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            rootView.setRenderEffect(RenderEffect.createBlurEffect(15f, 15f, Shader.TileMode.CLAMP));
+        }
+        dialog.setOnDismissListener(dlg -> {
+            if (rootView != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                rootView.setRenderEffect(null);
+            }
+        });
+        dialog.show();
+    }
+
+    private Slider makeDialogSlider(
+            float from,
+            float to,
+            float step,
+            float current,
+            int accent,
+            int textPrimary,
+            int trackInactive,
+            boolean isFrost,
+            boolean isDark) {
+        float d = activity.getResources().getDisplayMetrics().density;
+        Slider slider = new Slider(activity);
+        slider.setValueFrom(from);
+        slider.setValueTo(to);
+        slider.setStepSize(step);
+        float snapped = from + Math.round((current - from) / step) * step;
+        slider.setValue(Math.max(from, Math.min(to, snapped)));
+        slider.setTrackHeight(Math.round((isFrost ? 14 : 18) * d));
+        slider.setThumbRadius(Math.round(9 * d));
+        slider.setThumbTintList(ColorStateList.valueOf(textPrimary));
+        if (isFrost) {
+            GlassStyleHelper.applySliderGlassAccent(slider, accent, isDark);
+        } else {
+            slider.setTrackActiveTintList(ColorStateList.valueOf(accent));
+            slider.setTrackInactiveTintList(ColorStateList.valueOf(trackInactive));
+            slider.setHaloTintList(ColorStateList.valueOf(GlassStyleHelper.withAlpha(accent, 48)));
+            slider.setTickVisible(false);
+            slider.setLabelBehavior(com.google.android.material.slider.LabelFormatter.LABEL_GONE);
+        }
+        return slider;
+    }
+
+    private SwitchMaterial makeDialogSwitch(String label, boolean checked, int accent, int textPrimary) {
+        float d = activity.getResources().getDisplayMetrics().density;
+        SwitchMaterial sw = new SwitchMaterial(activity);
+        sw.setText(label);
+        sw.setTextColor(textPrimary);
+        sw.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f);
+        sw.setTypeface(Typeface.DEFAULT_BOLD);
+        sw.setChecked(checked);
+        sw.setThumbTintList(ColorStateList.valueOf(textPrimary));
+        sw.setTrackTintList(ColorStateList.valueOf(accent));
+        sw.setPadding(0, Math.round(4 * d), 0, Math.round(4 * d));
+        return sw;
     }
 
     private TextView makeDialogLabel(String text, int accent) {
@@ -488,38 +595,46 @@ public class FeatureSettingsUiHelper {
         TextView tv = new TextView(activity);
         tv.setText(text);
         tv.setTextColor(accent);
-        tv.setTextSize(12f);
-        tv.setPadding(0, Math.round(10 * d), 0, Math.round(6 * d));
+        tv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f);
+        tv.setTypeface(Typeface.DEFAULT_BOLD);
+        tv.setPadding(0, Math.round(12 * d), 0, Math.round(6 * d));
         return tv;
     }
 
-    private TextView makeChipButton(String text, boolean selected, int accent) {
+    private TextView makeChipButton(String text, boolean selected, int accent, boolean isFrost) {
         float d = activity.getResources().getDisplayMetrics().density;
         TextView tv = new TextView(activity);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
-                0, Math.round(34 * d), 1f);
+                0, Math.round(36 * d), 1f);
         lp.setMargins(Math.round(3 * d), 0, Math.round(3 * d), 0);
         tv.setLayoutParams(lp);
         tv.setText(text);
-        tv.setTextSize(11f);
+        tv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f);
+        tv.setTypeface(Typeface.DEFAULT_BOLD);
         tv.setGravity(Gravity.CENTER);
         tv.setSingleLine(true);
-        styleChipButton(tv, selected, accent);
+        styleChipButton(tv, selected, accent, isFrost);
         return tv;
     }
 
-    private void styleChipButton(TextView tv, boolean selected, int accent) {
+    private void styleChipButton(TextView tv, boolean selected, int accent, boolean isFrost) {
         float d = activity.getResources().getDisplayMetrics().density;
-        GradientDrawable bg = new GradientDrawable();
-        bg.setCornerRadius(8 * d);
         if (selected) {
+            GradientDrawable bg = new GradientDrawable();
+            bg.setCornerRadius((isFrost ? 12 : 4) * d);
             bg.setColor(accent);
+            tv.setBackground(bg);
             tv.setTextColor(Color.BLACK);
+        } else if (isFrost) {
+            tv.setBackground(GlassStyleHelper.createGlassPillDrawable(activity, 12f, accent));
+            tv.setTextColor(activity.getResources().getColor(R.color.text_primary, activity.getTheme()));
         } else {
+            GradientDrawable bg = new GradientDrawable();
+            bg.setCornerRadius(4 * d);
             bg.setColor(Color.TRANSPARENT);
             bg.setStroke(Math.max(1, Math.round(d)), accent);
+            tv.setBackground(bg);
             tv.setTextColor(activity.getResources().getColor(R.color.text_primary, activity.getTheme()));
         }
-        tv.setBackground(bg);
     }
 }

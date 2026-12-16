@@ -47,6 +47,10 @@ public final class ShowTouchesHelper {
     }
 
     private static boolean writeSetting(Context context, int value) {
+        if (ShizukuHelper.hasPermission()) {
+            ShizukuHelper.execAsync(context, "settings put system " + SETTING_KEY + " " + value);
+            return true;
+        }
         if (hasWriteSecureSettings(context)) {
             try {
                 Settings.System.putInt(context.getContentResolver(), SETTING_KEY, value);
@@ -54,10 +58,6 @@ public final class ShowTouchesHelper {
             } catch (Exception e) {
                 Log.w(TAG, "Settings.System.putInt failed: " + e.getMessage());
             }
-        }
-        if (ShizukuHelper.hasPermission()) {
-            ShizukuHelper.execAsync(context, "settings put system " + SETTING_KEY + " " + value);
-            return true;
         }
         return false;
     }

@@ -43,6 +43,8 @@ pub enum UiActionId {
     SetHdrEnabled = 29,
     SetCountdown = 30,
     SetStopOnScreenOff = 31,
+    TapAboutGithub = 32,
+    TapAboutKofi = 33,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -56,8 +58,14 @@ pub struct UiAction {
 pub enum ControlId {
     BtnRecordings,
     BtnLang,
+    BtnAbout,
     BtnGuide,
     BtnSource,
+    AboutBackdrop,
+    AboutCard,
+    BtnAboutGithub,
+    BtnAboutKofi,
+    BtnAboutClose,
     ThemeCard(i32),
     AccentSwatch(i32),
     CaptureModeSeg,
@@ -141,6 +149,7 @@ impl ControlId {
             Self::BtnLang => 2,
             Self::BtnGuide => 3,
             Self::BtnSource => 4,
+            Self::BtnAbout => 5,
             Self::ThemeCard(i) => 10 + i.clamp(0, 9),
             Self::AccentSwatch(i) => 20 + i.clamp(0, 19),
             Self::CaptureModeSeg => 40,
@@ -168,6 +177,11 @@ impl ControlId {
             Self::BtnRecordStop => 62,
             Self::CountdownSeg => 63,
             Self::SwitchStopScreenOff => 64,
+            Self::AboutBackdrop => 65,
+            Self::AboutCard => 66,
+            Self::BtnAboutGithub => 67,
+            Self::BtnAboutKofi => 68,
+            Self::BtnAboutClose => 69,
         }
     }
 }
@@ -303,6 +317,9 @@ pub struct UiEngine {
     pub pressed_control: Option<ControlId>,
 
     pub pulse_phase: f32,
+    pub about_open: bool,
+    pub about_body_h: f32,
+    pub about_thanks_h: f32,
     pub hit_boxes: Vec<HitBox>,
     pub draw_list: crate::ui::commands::DrawList,
 }
@@ -328,6 +345,9 @@ impl UiEngine {
             last_event_ms: 0,
             pressed_control: None,
             pulse_phase: 0.0,
+            about_open: false,
+            about_body_h: 0.0,
+            about_thanks_h: 0.0,
             hit_boxes: Vec::with_capacity(64),
             draw_list: crate::ui::commands::DrawList::with_capacity(16_384),
         }
@@ -383,7 +403,26 @@ impl UiEngine {
         animating
     }
 
+    pub fn dismiss_modal(&mut self) -> bool {
+        if self.about_open {
+            self.about_open = false;
+            self.gesture = GestureMode::Idle;
+            self.pressed_control = None;
+            true
+        } else {
+            false
+        }
+    }
+
     fn hit_test(&self, x: f32, y: f32) -> Option<HitBox> {
+        if self.about_open {
+            for hb in self.hit_boxes.iter().rev() {
+                if is_modal_control(hb.id) && hb.contains(x, y) {
+                    return Some(*hb);
+                }
+            }
+            return None;
+        }
         // Pinned header/dock controls always win over scrolled body controls behind them
         for hb in self.hit_boxes.iter().rev() {
             if hb.pinned && hb.contains(x, y) {
@@ -428,8 +467,14 @@ impl UiEngine {
                 let dt_ms = (event_time_ms - self.last_event_ms).max(1) as f32;
 
                 if self.gesture == GestureMode::Pressed {
-                    // Decide between horizontal slider drag vs vertical body scroll
-                    if dx.abs() > slop && dx.abs() > dy.abs() * 1.15 {
+                    if self.about_open {
+                        if dx.abs() > slop || dy.abs() > slop {
+                            if self.hit_test(x, y).map(|hb| hb.id) != self.pressed_control {
+                                self.pressed_control = None;
+                            }
+                        }
+                    } else if dx.abs() > slop && dx.abs() > dy.abs() * 1.15 {
+                        // Decide between horizontal slider drag vs vertical body scroll
                         if let Some(hb) = self.hit_test(self.down_x, self.down_y) {
                             if is_slider(hb.id) {
                                 self.gesture = GestureMode::DraggingSlider(hb.id, hb.stops);
@@ -571,8 +616,19 @@ impl UiEngine {
         match hb.id {
             ControlId::BtnRecordings => Some(UiAction { id: UiActionId::TapOpenRecordings, arg: 0 }),
             ControlId::BtnLang => Some(UiAction { id: UiActionId::TapLanguage, arg: 0 }),
+            ControlId::BtnAbout => {
+                self.about_open = true;
+                None
+            }
             ControlId::BtnGuide => Some(UiAction { id: UiActionId::TapGuide, arg: 0 }),
             ControlId::BtnSource => Some(UiAction { id: UiActionId::TapSource, arg: 0 }),
+            ControlId::AboutBackdrop | ControlId::BtnAboutClose => {
+                self.about_open = false;
+                None
+            }
+            ControlId::AboutCard => None,
+            ControlId::BtnAboutGithub => Some(UiAction { id: UiActionId::TapAboutGithub, arg: 0 }),
+            ControlId::BtnAboutKofi => Some(UiAction { id: UiActionId::TapAboutKofi, arg: 0 }),
             ControlId::ThemeCard(idx) => {
                 self.settings.theme = UiTheme::from_index(idx);
                 Some(UiAction { id: UiActionId::SetTheme, arg: idx })
@@ -646,6 +702,16 @@ impl UiEngine {
     pub fn visible_a11y_nodes(&self) -> Vec<i32> {
         let mut out = Vec::with_capacity(self.hit_boxes.len() * 5);
         for hb in &self.hit_boxes {
+            if self.about_open {
+                if !matches!(
+                    hb.id,
+                    ControlId::BtnAboutGithub | ControlId::BtnAboutKofi | ControlId::BtnAboutClose
+                ) {
+                    continue;
+                }
+            } else if is_modal_control(hb.id) {
+                continue;
+            }
             let (top, bottom) = if hb.pinned {
                 (hb.y.max(0.0), (hb.y + hb.h).min(self.height))
             } else {
@@ -699,6 +765,18 @@ impl Default for UiEngine {
     fn default() -> Self {
         Self::new()
     }
+}
+
+#[inline]
+fn is_modal_control(id: ControlId) -> bool {
+    matches!(
+        id,
+        ControlId::AboutBackdrop
+            | ControlId::AboutCard
+            | ControlId::BtnAboutGithub
+            | ControlId::BtnAboutKofi
+            | ControlId::BtnAboutClose
+    )
 }
 
 #[inline]

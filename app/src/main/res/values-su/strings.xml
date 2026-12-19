@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">NGAWULAHAN NGARAKAM</string>
     <string name="stop_recording">EUREUN NGARAKAM</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Abdi Ngartos (%d)</string>
     <string name="dialog_auto_orientation_button">Abdi ngartos</string>
     <string name="dialog_overlay_permission_title">Idin Overlay Diperlukeun</string>
-    <string name="dialog_overlay_permission_message">Pikeun mintonkeun gelembung controller ngambang, RecorderX perlu idin pikeun nembongkeun leuwih aktip séjén. Mangga nyanggakeun dina layar salajengna.</string>
+    <string name="dialog_overlay_permission_message">Pikeun mintonkeun gelembung controller ngambang, Screen RecorderX perlu idin pikeun nembongkeun leuwih aktip séjén. Mangga nyanggakeun dina layar salajengna.</string>
     <string name="btn_grant">Hibah</string>
     <string name="btn_cancel">Ngabolaykeun</string>
     <string name="dialog_av1_software_title">⚠ Encoding Parangkat Lunak AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Standar Sistem</string>
     <string name="naming_template_helper">Ketik awalan anu anjeun pikaresep dina kotak citakan pikeun ngaropea judul pidéo anu disimpen.\nTambahkeun pananda tempat {timestamp} pikeun mastikeun unggal file disusun sacara berurutan dumasar titimangsa.\nKarakter anu teu sah sacara otomatis dicabut, standar kana cap waktu anu bersih upami kosong.\nFormat: yyyyMMdd_HHmmss (eyyymmdd_HHmmss 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Gesek pikeun Ngawarnaan deui</string>
-    <string name="onboarding_swipe_description">Gesek ka kenca atanapi ka katuhu dimana waé dina daérah judul RecorderX pikeun ngurilingan antara 12 warna aksen téma anu saé!</string>
+    <string name="onboarding_swipe_description">Gesek ka kenca atanapi ka katuhu dimana waé dina daérah judul Screen RecorderX pikeun ngurilingan antara 12 warna aksen téma anu saé!</string>
     <string name="btn_got_it">Gaduh</string>
     <string name="camera_front">Hareupeun</string>
     <string name="camera_back">Balik deui</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Rékaman Disimpen</string>
     <string name="notification_saved_text">Ketok pikeun nempo rékaman anjeun dina /Movies/RecorderX</string>
     <string name="notification_action_delete">Hapus</string>
-    <string name="notification_active_title">RecorderX aktip</string>
-    <string name="notification_paused_title">RecorderX direureuhkeun</string>
+    <string name="notification_active_title">Screen RecorderX aktip</string>
+    <string name="notification_paused_title">Screen RecorderX direureuhkeun</string>
     <string name="notification_action_pause">Ngareureuhkeun Rékam</string>
     <string name="notification_action_resume">Neruskeun Rekaman</string>
     <string name="notification_action_show">Témbongkeun</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Idin motret layar ditolak</string>
     <string name="toast_start_recorder_failed">Gagal ngamimitian recorder</string>
     <string name="toast_copied_timestamp">Disalin {timestamp} kana papan klip</string>
-    <string name="toast_accessibility_permission_mic">Punten aktipkeun idin Aksesibilitas pikeun RecorderX pikeun ngadalikeun mikrofon</string>
-    <string name="toast_camera_permission_required">Punten pasihan idin kaméra dina RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Punten aktipkeun idin Aksesibilitas pikeun RecorderX nyandak potret layar</string>
+    <string name="toast_accessibility_permission_mic">Punten aktipkeun idin Aksesibilitas pikeun Screen RecorderX pikeun ngadalikeun mikrofon</string>
+    <string name="toast_camera_permission_required">Punten pasihan idin kaméra dina Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Punten aktipkeun idin Aksesibilitas pikeun Screen RecorderX nyandak potret layar</string>
     <string name="toast_recording_deleted">Rékaman dihapus</string>
     <string name="toast_hardware_av1_not_found">Hardware AV1 teu kapanggih. Ngarékam dina modeu Software AV1…</string>
     <string name="toast_codec_fallback">%1$s henteu gaduh encoder hardware di dieu, ngarékam dina %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Lapisan Kaméra: PAEUM</string>
     <string name="toast_camera_armed">Kaméra: HURUNG (Mimitian babarengan ngarékam)</string>
     <string name="whats_new_title">NU ANYAR</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">UI Liquid-Glass &amp; Folder Simpen Kustom</string>
     <string name="whats_new_glass_desc">Aplikasi, dialog, kontrol ngambang &amp; kuas diropéa ku gaya kaca buram Android 12+, gelembung leutik 40dp, sarta pilihan tempat ngarékam anu témbong di luhur.</string>
     <string name="whats_new_engine_title">FPS &amp; Bitrate Dinamis + Perbaikan Rékaman</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Gelembung, Kuas &amp; Notifikasi Langkung Pinter</string>
     <string name="whats_new_controls_desc">Gelembung sayaga salawasna aktip nalika dihurungkeun, tombol notifikasi Android asli (ngajaga status Sumputkeun) sarta Move/Cursor nutup otomatis bari layar bisa digulung.</string>
     <string name="whats_new_btn">NGARTI</string>
+    <string name="bubble_gear_label">TOMBOL SETÉLAN DINA GELEMBUNG</string>
+    <string name="saved_in_path_format">Disimpen di: %1$s</string>
+    <string name="btn_change_location">ROBAH</string>
+    <string name="btn_reset">RESET</string>
+    <string name="channel_floating_controls">Kontrol Ngambang</string>
+    <string name="notification_idle_title">Kontrol Screen RecorderX siap</string>
+    <string name="notification_saved_text_format">Ketok pikeun ningali rékaman anjeun di %1$s</string>
+    <string name="notification_standby_title">Gelembung ngambang aktip</string>
+    <string name="notification_standby_text">Ketok Mimitian Ngarékam atawa buka gelembung ngambang iraha waé.</string>
+    <string name="toast_save_location_updated">Lokasi rékaman diropéa: %1$s</string>
+    <string name="toast_save_location_reset">Lokasi rékaman direset ka /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Teu bisa ngaksés polder nu dipilih. Mangga pilih nu séjén.</string>
+    <string name="toast_save_location_fallback">Polder khusus teu sadia, nyimpen ka /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Diwatesan ka %1$dfps dina %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Tangkepan layar merlukeun rékaman aktip dina Android 13 ka handap</string>
+    <string name="toast_audio_failed_video_only">Ngarékam sora gagal. Ngarékam vidéo wungkul.</string>
+    <string name="toast_video_config_adjusted">Rékaman disaluyukeun ka %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">UI AMOLED Asli &amp; Polder Simpen Khusus</string>
+    <string name="whats_new_amoled_desc">Antarmuka AMOLED hideung pekat murni kalawan warna aksén dinamis, gelembung ngambang 40dp anu kompak, sarta Lokasi Rékaman khusus anu ditampilkeun dina lulugu.</string>
+    <string name="toast_no_browser">Teu kapanggih aplikasi panyungsi web</string>
+    <string name="header_extras_subsystem">PAKAKAS &amp; OVERLAY</string>
+    <string name="shizuku_label">INTEGRASI SHIZUKU</string>
+    <string name="shizuku_btn_connect">SAMBUNGKEUN</string>
+    <string name="shizuku_btn_connected">IDINAN DEUI</string>
+    <string name="shizuku_btn_disconnect">PEGATKEUN</string>
+    <string name="shizuku_status_not_running">Teu jalan (jalankeun aplikasi Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Jalan — ketok SAMBUNGKEUN pikeun ngidinan</string>
+    <string name="shizuku_status_disconnected">Kapegat — ketok SAMBUNGKEUN pikeun ngaktipkeun</string>
+    <string name="shizuku_status_ready">Diidinan — keur nyambungkeun…</string>
+    <string name="shizuku_status_connected">Kasambung (shell élévasi aktip)</string>
+    <string name="toast_shizuku_not_running">Shizuku teu jalan. Jalankeun Shizuku heula.</string>
+    <string name="toast_shizuku_granted">Shizuku kasambung &amp; idin dipasihan</string>
+    <string name="toast_shizuku_disconnected">Shizuku kapegat</string>
+    <string name="show_touches_label">TÉMBONGKEUN KETOKAN NALIKA NGARÉKAM</string>
+    <string name="toast_show_touches_needs_permission">Sambungkeun Shizuku atawa pasihan WRITE_SECURE_SETTINGS ngalangkungan ADB pikeun némbongkeun ketokan</string>
+    <string name="camera_shape_square">Pasagi</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">GAYA FACECAM</string>
+    <string name="facecam_customize_btn">SALUYUKEUN</string>
+    <string name="facecam_dialog_title">Saluyukeun Facecam</string>
+    <string name="facecam_shape_label">Bentuk</string>
+    <string name="facecam_lens_label">Lénsa Kaméra</string>
+    <string name="facecam_size_label">Ukuran: %1$d dp</string>
+    <string name="facecam_opacity_label">Kaopakan: %1$d%%</string>
+    <string name="facecam_border_label">Témbongkeun Wates</string>
+    <string name="facecam_lock_label">Konci Posisi</string>
+    <string name="btn_done">RÉNGSÉ</string>
+    <string name="bubble_rec_mode_label">GELEMBUNG NALIKA NGARÉKAM</string>
+    <string name="bubble_rec_mode_hint">SUMPUT miceun gelembung nalika ngarékam; GHOST ngajadikeun gelembung nu kaciut teu katingali dina vidéo tapi tetep bisa diketok. Rékaman Aplikasi Tunggal nyumputkeun overlay sacara asli.</string>
+    <string name="stats_overlay_label">OVERLAY FPS / CPU / GPU REALTIME</string>
+    <string name="toast_stats_overlay_permission">Pasihan idin Témbongkeun di Luhureun Aplikasi Séjén pikeun némbongkeun overlay statistik</string>
+    <string name="capture_mode_label">MODEU RÉKAMAN</string>
+    <string name="crop_area_btn_select">PILIH ARÉA</string>
+    <string name="crop_btn_save">SIMPEN ARÉA</string>
+    <string name="crop_live_handle">GESÉR ARÉA</string>
+    <string name="crop_live_handle_locked">ARÉA KAKONCI</string>
+    <string name="toast_single_app_android14">Isolasi aplikasi tunggal merlukeun Android 14+</string>
+    <string name="toast_crop_area_saved">Aréa rékaman khusus disimpen</string>
+    <string name="toast_crop_overlay_permission">Pasihan idin Témbongkeun di Luhureun Aplikasi Séjén pikeun milih aréa rékaman</string>
+    <string name="header_appearance">TAMPILAN</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">SLATE</string>
+    <string name="accent_color_label">WARNA AKSÉN</string>
+    <string name="header_capture_controls">RÉKAMAN &amp; KONTROL</string>
+    <string name="header_storage_naming">PANYIMPENAN &amp; NGARANAN</string>
+    <string name="btn_edit">ÉDIT</string>
+    <string name="rust_engine_badge">MESIN RUST NDK</string>
+    <string name="notif_recovered_title">Rékaman Dipulihkeun</string>
+    <string name="notif_recovered_text">Rékaman saacanna geus dipulihkeun otomatis di %1$s</string>
+    <string name="notif_low_memory_saved_title">Rékaman Disimpen Otomatis (Mémori Lemah)</string>
+    <string name="audio_mix_balance_label">KASÉIMBANGAN CAMPURAN SORA</string>
+    <string name="audio_mix_game">GIM</string>
+    <string name="audio_mix_balanced">SAIMBANG</string>
+    <string name="audio_mix_voice">SORA+</string>
+    <string name="hdr_video_label">HDR 10-BIT (HLG)</string>
+    <string name="recordings_browser_title">Rékaman Anyar</string>
+    <string name="btn_play">PUTER</string>
+    <string name="btn_share">BAGIKEUN</string>
+    <string name="countdown_label">ITUNGAN MUNDUR SAMÉMÉH NGARÉKAM</string>
+    <string name="stop_screen_off_label">EUREUNKEUN LAMUN LAYAR PAREUM</string>
+    <string name="toast_low_storage_start">Rohangan kosong teu cukup pikeun ngamimitian ngarékam</string>
+    <string name="notif_low_storage_saved_title">Rékaman Disimpen Otomatis (Panyimpenan Lemah)</string>
+    <string name="notif_screen_off_saved_title">Rékaman Disimpen (Layar Pareum)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">NGEUNAAN</string>
+    <string name="about_title">NGEUNAAN</string>
+    <string name="about_body">Tulis ulang Rust open-source anu tangguh tina parékam layar Android snap24/RecorderX, didayakeun ku mesin rékaman Rust NDK asli, muxer Fragmented MP4 (fMP4) Rust murni anu hampang tur tahan SIGKILL, rékaman 4K jeung rékaman aréa, kalawan antarmuka Rust ngahiji nu ngawengku téma AMOLED, Frost, jeung Slate langsung dina hiji APK — tanpa télémétri, tanpa iklan, tanpa palacakan.</string>
+    <string name="about_thanks">Hatur nuhun pisan tos nganggo Screen RecorderX! Upami aplikasi ieu ngabantosan anjeun, mangga pertimbangkeun donasi ngalangkungan Ko-fi. Éta hartosna ageung pisan pikeun kami sareng hatur nuhun kana dukunganana.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">TUTUP</string>
 </resources>

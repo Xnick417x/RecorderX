@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">KAYDI BAŞLAT</string>
     <string name="stop_recording">KAYDI DURDUR</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Anladım (%d)</string>
     <string name="dialog_auto_orientation_button">anlıyorum</string>
     <string name="dialog_overlay_permission_title">Kaplama İzni Gerekli</string>
-    <string name="dialog_overlay_permission_message">Kayan denetleyici balonunu görüntülemek için RecorderX\'in diğer uygulamalar üzerinde görüntüleme iznine ihtiyacı var. Lütfen bir sonraki ekranda izin verin.</string>
+    <string name="dialog_overlay_permission_message">Kayan denetleyici balonunu görüntülemek için Screen RecorderX\'in diğer uygulamalar üzerinde görüntüleme iznine ihtiyacı var. Lütfen bir sonraki ekranda izin verin.</string>
     <string name="btn_grant">Hibe</string>
     <string name="btn_cancel">İptal</string>
     <string name="dialog_av1_software_title">⚠ AV1 Yazılım Kodlaması</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Sistem Varsayılanı</string>
     <string name="naming_template_helper">Kaydedilen video başlıklarınızı kişiselleştirmek için şablon kutusuna tercih ettiğiniz öneki yazın.\nHer dosyanın tarihe göre sırayla organize edilmesini sağlamak için {timestamp} yer tutucusunu ekleyin.\nGeçersiz karakterler otomatik olarak çıkarılır ve boşsa varsayılan olarak temiz bir zaman damgası kullanılır.\nBiçim: yyyyMMdd_HHmmss (ör. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Yeniden Renklendirmek için Kaydırın</string>
-    <string name="onboarding_swipe_description">12 muhteşem tema vurgu rengi arasında geçiş yapmak için RecorderX başlık alanının herhangi bir yerinde sola veya sağa kaydırın!</string>
+    <string name="onboarding_swipe_description">12 muhteşem tema vurgu rengi arasında geçiş yapmak için Screen RecorderX başlık alanının herhangi bir yerinde sola veya sağa kaydırın!</string>
     <string name="btn_got_it">anladım</string>
     <string name="camera_front">Ön</string>
     <string name="camera_back">Geri</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Kayıt Kaydedildi</string>
     <string name="notification_saved_text">Kaydınızı /Movies/RecorderX\'te görüntülemek için dokunun</string>
     <string name="notification_action_delete">Sil</string>
-    <string name="notification_active_title">RecorderX etkin</string>
-    <string name="notification_paused_title">RecorderX duraklatıldı</string>
+    <string name="notification_active_title">Screen RecorderX etkin</string>
+    <string name="notification_paused_title">Screen RecorderX duraklatıldı</string>
     <string name="notification_action_pause">Kaydı Duraklat</string>
     <string name="notification_action_resume">Kaydı Devam Ettir</string>
     <string name="notification_action_show">Göster</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Ekran yakalama izni reddedildi</string>
     <string name="toast_start_recorder_failed">Kaydedici başlatılamadı</string>
     <string name="toast_copied_timestamp">{timestamp} panoya kopyalandı</string>
-    <string name="toast_accessibility_permission_mic">Lütfen RecorderX\'in mikrofonu kontrol etmesi için Erişilebilirlik iznini etkinleştirin</string>
-    <string name="toast_camera_permission_required">Lütfen RecorderX\'te Kamera izni verin</string>
-    <string name="toast_accessibility_permission_screenshot">Lütfen RecorderX\'in ekran görüntüsü alabilmesi için Erişilebilirlik iznini etkinleştirin</string>
+    <string name="toast_accessibility_permission_mic">Lütfen Screen RecorderX\'in mikrofonu kontrol etmesi için Erişilebilirlik iznini etkinleştirin</string>
+    <string name="toast_camera_permission_required">Lütfen Screen RecorderX\'te Kamera izni verin</string>
+    <string name="toast_accessibility_permission_screenshot">Lütfen Screen RecorderX\'in ekran görüntüsü alabilmesi için Erişilebilirlik iznini etkinleştirin</string>
     <string name="toast_recording_deleted">Kayıt silindi</string>
     <string name="toast_hardware_av1_not_found">Donanım AV1 bulunamadı. Yazılım AV1 modunda kayıt yapılıyor…</string>
     <string name="toast_codec_fallback">%1$s\'nin burada donanım kodlayıcısı yoktur, bunun yerine %2$s\'ye kayıt yapar.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Kamera Katmanı: KAPALI</string>
     <string name="toast_camera_armed">Kamera: AÇIK (Kayıtla birlikte başlar)</string>
     <string name="whats_new_title">YENİLİKLER</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass Arayüzü ve Özel Klasör</string>
     <string name="whats_new_glass_desc">Uygulama, pencereler, yüzen balon ve fırça çubuğu Android 12+ bulanıklıklı buzlu cam tasarımı, kompakt 40dp balon ve üst çubukta görünen özel kayıt konumuyla yenilendi.</string>
     <string name="whats_new_engine_title">Dinamik FPS, Bit Hızı ve Kayıt Düzeltmeleri</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Daha Akıllı Balon, Fırça ve Bildirimler</string>
     <string name="whats_new_controls_desc">Açıkken her zaman hazır bekleme balonu, gerçek Android bildirim düğmeleri (Gizle durumunu korur) ve kaydırılabilir ekranlı otomatik gizlenen Move/Cursor araçları.</string>
     <string name="whats_new_btn">ANLADIM</string>
+    <string name="bubble_gear_label">BALONCUKTAKİ AYARLAR DÜĞMESİ</string>
+    <string name="saved_in_path_format">Kaydedildi: %1$s</string>
+    <string name="btn_change_location">DEĞİŞTİR</string>
+    <string name="btn_reset">SIFIRLA</string>
+    <string name="channel_floating_controls">Yüzen Kontroller</string>
+    <string name="notification_idle_title">Screen RecorderX kontrolleri hazır</string>
+    <string name="notification_saved_text_format">%1$s içindeki kaydınızı görüntülemek için dokunun</string>
+    <string name="notification_standby_title">Yüzen baloncuk etkin</string>
+    <string name="notification_standby_text">İstediğiniz zaman Kaydı Başlat\'a dokunun veya yüzen baloncuğu açın.</string>
+    <string name="toast_save_location_updated">Kayıt konumu güncellendi: %1$s</string>
+    <string name="toast_save_location_reset">Kayıt konumu /Movies/RecorderX olarak sıfırlandı</string>
+    <string name="toast_save_location_invalid">Seçilen klasöre erişilemedi. Lütfen başka bir klasör seçin.</string>
+    <string name="toast_save_location_fallback">Özel klasör kullanılamıyor, /Movies/RecorderX konumuna kaydediliyor</string>
+    <string name="toast_fps_capped">%2$dx%3$d çözünürlüğünde %1$dfps ile sınırlandırıldı</string>
+    <string name="toast_screenshot_needs_recording">Android 13 ve altı sürümlerde ekran görüntüsü almak için etkin bir kayıt gerekir</string>
+    <string name="toast_audio_failed_video_only">Ses yakalama başarısız oldu. Yalnızca video kaydediliyor.</string>
+    <string name="toast_video_config_adjusted">Kayıt %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) olarak ayarlandı</string>
+    <string name="whats_new_amoled_title">Gerçek AMOLED Arayüz ve Özel Kayıt Klasörü</string>
+    <string name="whats_new_amoled_desc">Dinamik vurgu renklerine sahip saf simsiyah AMOLED arayüz, kompakt 40dp yüzen baloncuk ve başlıkta gösterilen özel Kayıt Konumu.</string>
+    <string name="toast_no_browser">Tarayıcı uygulaması bulunamadı</string>
+    <string name="header_extras_subsystem">ARAÇLAR VE KATMANLAR</string>
+    <string name="shizuku_label">SHIZUKU ENTEGRASYONU</string>
+    <string name="shizuku_btn_connect">BAĞLAN</string>
+    <string name="shizuku_btn_connected">YENİDEN İZİN VER</string>
+    <string name="shizuku_btn_disconnect">BAĞLANTIYI KES</string>
+    <string name="shizuku_status_not_running">Çalışmıyor (Shizuku uygulamasını başlatın)</string>
+    <string name="shizuku_status_permission_needed">Çalışıyor — yetkilendirmek için BAĞLAN\'a dokunun</string>
+    <string name="shizuku_status_disconnected">Bağlantı kesildi — etkinleştirmek için BAĞLAN\'a dokunun</string>
+    <string name="shizuku_status_ready">Yetkilendirildi — bağlanıyor…</string>
+    <string name="shizuku_status_connected">Bağlandı (yükseltilmiş kabuk etkin)</string>
+    <string name="toast_shizuku_not_running">Shizuku çalışmıyor. Önce Shizuku\'yu başlatın.</string>
+    <string name="toast_shizuku_granted">Shizuku bağlandı ve izinler verildi</string>
+    <string name="toast_shizuku_disconnected">Shizuku bağlantısı kesildi</string>
+    <string name="show_touches_label">KAYIT SIRASINDA DOKUNUŞLARI GÖSTER</string>
+    <string name="toast_show_touches_needs_permission">Dokunuşları göstermek için Shizuku\'yu bağlayın veya ADB üzerinden WRITE_SECURE_SETTINGS izni verin</string>
+    <string name="camera_shape_square">Kare</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">YÜZ KAMERASI STİLİ</string>
+    <string name="facecam_customize_btn">ÖZELLEŞTİR</string>
+    <string name="facecam_dialog_title">Yüz Kamerasını Özelleştir</string>
+    <string name="facecam_shape_label">Şekil</string>
+    <string name="facecam_lens_label">Kamera Lensi</string>
+    <string name="facecam_size_label">Boyut: %1$d dp</string>
+    <string name="facecam_opacity_label">Opaklık: %1$d%%</string>
+    <string name="facecam_border_label">Kenarlığı Göster</string>
+    <string name="facecam_lock_label">Konumu Kilitle</string>
+    <string name="btn_done">BİTTİ</string>
+    <string name="bubble_rec_mode_label">KAYIT SIRASINDA BALONCUK</string>
+    <string name="bubble_rec_mode_hint">GİZLE kayıt sırasında baloncuğu kaldırır; HAYALET daraltılmış baloncuğu videoda görünmez yaparken dokunulabilir bırakır. Tek Uygulama yakalama katmanları yerel olarak gizler.</string>
+    <string name="stats_overlay_label">GERÇEK ZAMANLI FPS / CPU / GPU KATMANI</string>
+    <string name="toast_stats_overlay_permission">İstatistik katmanını göstermek için Diğer Uygulamaların Üzerinde Göster izni verin</string>
+    <string name="capture_mode_label">YAKALAMA MODU</string>
+    <string name="crop_area_btn_select">ALAN SEÇ</string>
+    <string name="crop_btn_save">ALANI KAYDET</string>
+    <string name="crop_live_handle">ALANI TAŞI</string>
+    <string name="crop_live_handle_locked">ALAN KİLİTLENDİ</string>
+    <string name="toast_single_app_android14">Tek uygulama yalıtımı Android 14+ gerektirir</string>
+    <string name="toast_crop_area_saved">Özel yakalama alanı kaydedildi</string>
+    <string name="toast_crop_overlay_permission">Yakalama alanı seçmek için Diğer Uygulamaların Üzerinde Göster izni verin</string>
+    <string name="header_appearance">GÖRÜNÜM</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">BUZ</string>
+    <string name="theme_slate">ARDUVAZ</string>
+    <string name="accent_color_label">VURGU RENGİ</string>
+    <string name="header_capture_controls">YAKALAMA VE KONTROLLER</string>
+    <string name="header_storage_naming">DEPOLAMA VE ADLANDIRMA</string>
+    <string name="btn_edit">DÜZENLE</string>
+    <string name="rust_engine_badge">RUST NDK MOTORU</string>
+    <string name="notif_recovered_title">Kayıt Kurtarıldı</string>
+    <string name="notif_recovered_text">Önceki kayıt %1$s içinde otomatik olarak kurtarıldı</string>
+    <string name="notif_low_memory_saved_title">Kayıt Otomatik Kaydedildi (Düşük Bellek)</string>
+    <string name="audio_mix_balance_label">SES KARIŞIM DENGESİ</string>
+    <string name="audio_mix_game">OYUN</string>
+    <string name="audio_mix_balanced">DENGELİ</string>
+    <string name="audio_mix_voice">SES+</string>
+    <string name="hdr_video_label">10-BİT HDR (HLG)</string>
+    <string name="recordings_browser_title">Son Kayıtlar</string>
+    <string name="btn_play">OYNAT</string>
+    <string name="btn_share">PAYLAŞ</string>
+    <string name="countdown_label">KAYIT ÖNCESİ GERİ SAYIM</string>
+    <string name="stop_screen_off_label">EKRAN KAPANDIĞINDA DURDUR</string>
+    <string name="toast_low_storage_start">Kaydı başlatmak için yeterli boş depolama alanı yok</string>
+    <string name="notif_low_storage_saved_title">Kayıt Otomatik Kaydedildi (Düşük Depolama)</string>
+    <string name="notif_screen_off_saved_title">Kayıt Kaydedildi (Ekran Kapalı)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">HAKKINDA</string>
+    <string name="about_title">HAKKINDA</string>
+    <string name="about_body">Android ekran kaydedici snap24/RecorderX\'in dayanıklı, açık kaynaklı bir Rust yeniden yazımı; yerel Rust NDK kayıt motoru, hafif ve SIGKILL\'e dayanıklı saf Rust Fragmented MP4 (fMP4) birleştirici, 4K yakalama ve alan yakalama ile tek bir APK\'da canlı AMOLED, Buz ve Arduvaz temalarına sahip birleşik Rust arayüzüyle güçlendirilmiştir — sıfır telemetri, sıfır reklam, sıfır izleme.</string>
+    <string name="about_thanks">Screen RecorderX\'i kullandığınız için çok teşekkür ederiz! Size yardımcı olduysa lütfen Ko-fi üzerinden bağış yapmayı düşünün. Bu bizim için çok değerli, desteğiniz için teşekkürler.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">KAPAT</string>
 </resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ЖАЗУДЫ БАСТАУ</string>
     <string name="stop_recording">ЖАЗУДЫ ТОҚТАТУ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Мен түсінемін (%d)</string>
     <string name="dialog_auto_orientation_button">Мен түсінемін</string>
     <string name="dialog_overlay_permission_title">Қабаттасу рұқсаты қажет</string>
-    <string name="dialog_overlay_permission_message">Қалқымалы контроллердің көпіршігін көрсету үшін RecorderX басқа қолданбалардың үстінен көрсетуге рұқсат қажет. Оны келесі экранда беріңіз.</string>
+    <string name="dialog_overlay_permission_message">Қалқымалы контроллердің көпіршігін көрсету үшін Screen RecorderX басқа қолданбалардың үстінен көрсетуге рұқсат қажет. Оны келесі экранда беріңіз.</string>
     <string name="btn_grant">Грант</string>
     <string name="btn_cancel">Болдырмау</string>
     <string name="dialog_av1_software_title">⚠ AV1 бағдарламалық құралды кодтау</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Жүйе әдепкі</string>
     <string name="naming_template_helper">Сақталған бейне атауларын жекелендіру үшін үлгі жолағына қалаған префиксіңізді теріңіз.\nӘр файлдың күні бойынша ретімен реттелгеніне көз жеткізу үшін {timestamp} толтырғышын қосыңыз.\nЖарамсыз таңбалар автоматты түрде жойылады, әдепкі бойынша бос болса таза уақыт белгісі.\nФормат: жжжжжжжжж. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Түсті өзгерту үшін сырғытыңыз</string>
-    <string name="onboarding_swipe_description">12 тамаша тақырып екпіні түстері арасында айналу үшін RecorderX тақырып аймағының кез келген жерінде солға немесе оңға сырғытыңыз!</string>
+    <string name="onboarding_swipe_description">12 тамаша тақырып екпіні түстері арасында айналу үшін Screen RecorderX тақырып аймағының кез келген жерінде солға немесе оңға сырғытыңыз!</string>
     <string name="btn_got_it">Түсіндім</string>
     <string name="camera_front">Алдыңғы</string>
     <string name="camera_back">Артқа</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Жазба сақталды</string>
     <string name="notification_saved_text">Жазбаңызды /Movies/RecorderX қолданбасында көру үшін түртіңіз</string>
     <string name="notification_action_delete">Жою</string>
-    <string name="notification_active_title">RecorderX белсенді</string>
-    <string name="notification_paused_title">RecorderX кідіртілді</string>
+    <string name="notification_active_title">Screen RecorderX белсенді</string>
+    <string name="notification_paused_title">Screen RecorderX кідіртілді</string>
     <string name="notification_action_pause">Жазуды кідірту</string>
     <string name="notification_action_resume">Жазуды жалғастыру</string>
     <string name="notification_action_show">Көрсету</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Экранды түсіру рұқсаты қабылданбады</string>
     <string name="toast_start_recorder_failed">Жазғышты іске қосу сәтсіз аяқталды</string>
     <string name="toast_copied_timestamp">{timestamp} алмасу буферіне көшірілді</string>
-    <string name="toast_accessibility_permission_mic">Микрофонды басқару үшін RecorderX үшін арнайы мүмкіндіктер рұқсатын қосыңыз</string>
-    <string name="toast_camera_permission_required">RecorderX қолданбасында камераға рұқсат беріңіз</string>
-    <string name="toast_accessibility_permission_screenshot">Скриншоттарды түсіру үшін RecorderX үшін арнайы мүмкіндіктер рұқсатын қосыңыз</string>
+    <string name="toast_accessibility_permission_mic">Микрофонды басқару үшін Screen RecorderX үшін арнайы мүмкіндіктер рұқсатын қосыңыз</string>
+    <string name="toast_camera_permission_required">Screen RecorderX қолданбасында камераға рұқсат беріңіз</string>
+    <string name="toast_accessibility_permission_screenshot">Скриншоттарды түсіру үшін Screen RecorderX үшін арнайы мүмкіндіктер рұқсатын қосыңыз</string>
     <string name="toast_recording_deleted">Жазба жойылды</string>
     <string name="toast_hardware_av1_not_found">AV1 аппараттық құралы табылмады. Бағдарламалық құрал AV1 режимінде жазу…</string>
     <string name="toast_codec_fallback">Мұнда %1$s-де аппараттық кодтауыш жоқ, оның орнына %2$s тілінде жазылады.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Камера қабаты: ӨШІРУЛІ</string>
     <string name="toast_camera_armed">Камера: ҚОСУЛЫ (Жазумен бірге басталады)</string>
     <string name="whats_new_title">ЖАҢАЛЫҚТАР</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI және сақтау қалтасы</string>
     <string name="whats_new_glass_desc">Қолданба, диалогтар, қалқымалы батырмалар және қылқалам панелі Android 12+ бұлыңғырымен күңгірт әйнек стилінде жаңартылды, шағын 40dp көпіршік және жоғарғы жолақта жазу қалтасын таңдау қосылды.</string>
     <string name="whats_new_engine_title">Динамикалық FPS, битрейт және түзетулер</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Ақылды көпіршік, қылқалам және хабарламалар</string>
     <string name="whats_new_controls_desc">Қосылғанда тұрақты күту көпіршігі, Android хабарлама батырмалары (ашқанда Жасыру күйін сақтайды) және айналдырылатын экранмен авто-жабылатын Move/Cursor.</string>
     <string name="whats_new_btn">ТҮСІНІКТІ</string>
+    <string name="bubble_gear_label">КӨПІРШІКТЕГІ БАПТАУЛАР ТҮЙМЕСІ</string>
+    <string name="saved_in_path_format">Сақталған орны: %1$s</string>
+    <string name="btn_change_location">ӨЗГЕРТУ</string>
+    <string name="btn_reset">ҚАЛПЫНА КЕЛТІРУ</string>
+    <string name="channel_floating_controls">Қалқымалы басқару элементтері</string>
+    <string name="notification_idle_title">Screen RecorderX басқару элементтері дайын</string>
+    <string name="notification_saved_text_format">Жазбаңызды %1$s ішінде көру үшін түртіңіз</string>
+    <string name="notification_standby_title">Қалқымалы көпіршік белсенді</string>
+    <string name="notification_standby_text">Кез келген уақытта Жазуды бастау түймесін түртіңіз немесе қалқымалы көпіршікті ашыңыз.</string>
+    <string name="toast_save_location_updated">Жазу орны жаңартылды: %1$s</string>
+    <string name="toast_save_location_reset">Жазу орны /Movies/RecorderX қалпына келтірілді</string>
+    <string name="toast_save_location_invalid">Таңдалған қалтаға кіру мүмкін болмады. Басқасын таңдаңыз.</string>
+    <string name="toast_save_location_fallback">Арнаулы қалта қолжетімсіз, /Movies/RecorderX ішіне сақталуда</string>
+    <string name="toast_fps_capped">%2$dx%3$d ажыратымдылығында %1$dfps-ке дейін шектелді</string>
+    <string name="toast_screenshot_needs_recording">Android 13 және одан төмен нұсқаларда скриншот түсіру үшін белсенді жазу қажет</string>
+    <string name="toast_audio_failed_video_only">Дыбыс жазу сәтсіз аяқталды. Тек бейне жазылуда.</string>
+    <string name="toast_video_config_adjusted">Жазу %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) күйіне реттелді</string>
+    <string name="whats_new_amoled_title">Шынайы AMOLED UI және арнаулы сақтау қалтасы</string>
+    <string name="whats_new_amoled_desc">Динамикалық акцент түстері бар таза қара AMOLED интерфейсі, ықшам 40dp қалқымалы көпіршік және тақырыпта көрсетілетін реттелетін жазу орны.</string>
+    <string name="toast_no_browser">Браузер қолданбасы табылмады</string>
+    <string name="header_extras_subsystem">ҚҰРАЛДАР МЕН ҚАБАТТАСУЛАР</string>
+    <string name="shizuku_label">SHIZUKU ИНТЕГРАЦИЯСЫ</string>
+    <string name="shizuku_btn_connect">ҚОСУ</string>
+    <string name="shizuku_btn_connected">ҚАЙТА БЕРУ</string>
+    <string name="shizuku_btn_disconnect">АЖЫРАТУ</string>
+    <string name="shizuku_status_not_running">Іске қосылмаған (Shizuku қолданбасын іске қосыңыз)</string>
+    <string name="shizuku_status_permission_needed">Іске қосулы — рұқсат беру үшін ҚОСУ түймесін түртіңіз</string>
+    <string name="shizuku_status_disconnected">Ажыратылған — қосу үшін ҚОСУ түймесін түртіңіз</string>
+    <string name="shizuku_status_ready">Рұқсат берілді — қосылуда…</string>
+    <string name="shizuku_status_connected">Қосылған (жоғары деңгейлі қабықша белсенді)</string>
+    <string name="toast_shizuku_not_running">Shizuku іске қосылмаған. Алдымен Shizuku-ды іске қосыңыз.</string>
+    <string name="toast_shizuku_granted">Shizuku қосылды және рұқсаттар берілді</string>
+    <string name="toast_shizuku_disconnected">Shizuku ажыратылды</string>
+    <string name="show_touches_label">ЖАЗУ КЕЗІНДЕ ТҮРТУЛЕРДІ КӨРСЕТУ</string>
+    <string name="toast_show_touches_needs_permission">Түртулерді көрсету үшін Shizuku-ды қосыңыз немесе ADB арқылы WRITE_SECURE_SETTINGS рұқсатын беріңіз</string>
+    <string name="camera_shape_square">Шаршы</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ФЕЙСКАМ СТИЛІ</string>
+    <string name="facecam_customize_btn">БАПТАУ</string>
+    <string name="facecam_dialog_title">Фейскамды баптау</string>
+    <string name="facecam_shape_label">Пішіні</string>
+    <string name="facecam_lens_label">Камера объективі</string>
+    <string name="facecam_size_label">Өлшемі: %1$d dp</string>
+    <string name="facecam_opacity_label">Мөлдірсіздігі: %1$d%%</string>
+    <string name="facecam_border_label">Жиекті көрсету</string>
+    <string name="facecam_lock_label">Орнын құлыптау</string>
+    <string name="btn_done">ДАЙЫН</string>
+    <string name="bubble_rec_mode_label">ЖАЗУ КЕЗІНДЕГІ КӨПІРШІК</string>
+    <string name="bubble_rec_mode_hint">ЖАСЫРУ жазу кезінде көпіршікті алып тастайды; ЕЛЕС жиналған көпіршікті бейнеде көрінбейтін етеді, бірақ түртуге болады. Бір қолданбаны жазу қабаттасуларды жүйелік түрде жасырады.</string>
+    <string name="stats_overlay_label">НАҚТЫ УАҚЫТТАҒЫ FPS / CPU / GPU ҚАБАТТАСУЫ</string>
+    <string name="toast_stats_overlay_permission">Статистика қабаттасуын көрсету үшін Басқа қолданбалардың үстінен көрсету рұқсатын беріңіз</string>
+    <string name="capture_mode_label">ЖАЗУ РЕЖИМІ</string>
+    <string name="crop_area_btn_select">АЙМАҚТЫ ТАҢДАУ</string>
+    <string name="crop_btn_save">АЙМАҚТЫ САҚТАУ</string>
+    <string name="crop_live_handle">АЙМАҚТЫ ЖЫЛЖЫТУ</string>
+    <string name="crop_live_handle_locked">АЙМАҚ ҚҰЛЫПТАЛДЫ</string>
+    <string name="toast_single_app_android14">Бір қолданбаны оқшаулау үшін Android 14+ қажет</string>
+    <string name="toast_crop_area_saved">Арнаулы жазу аймағы сақталды</string>
+    <string name="toast_crop_overlay_permission">Жазу аймағын таңдау үшін Басқа қолданбалардың үстінен көрсету рұқсатын беріңіз</string>
+    <string name="header_appearance">СЫРТҚЫ ТҮРІ</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ҚЫРАУ</string>
+    <string name="theme_slate">ТАҚТАТАС</string>
+    <string name="accent_color_label">АКЦЕНТ ТҮСІ</string>
+    <string name="header_capture_controls">ЖАЗУ ЖӘНЕ БАСҚАРУ</string>
+    <string name="header_storage_naming">ЖАД ЖӘНЕ АТАУ БЕРУ</string>
+    <string name="btn_edit">ӨҢДЕУ</string>
+    <string name="rust_engine_badge">RUST NDK ҚОЗҒАЛТҚЫШЫ</string>
+    <string name="notif_recovered_title">Жазба қалпына келтірілді</string>
+    <string name="notif_recovered_text">Алдыңғы жазба %1$s ішінде автоматты түрде қалпына келтірілді</string>
+    <string name="notif_low_memory_saved_title">Жазба автоматты түрде сақталды (Жад аз)</string>
+    <string name="audio_mix_balance_label">АУДИО МИКС БАЛАНСЫ</string>
+    <string name="audio_mix_game">ОЙЫН</string>
+    <string name="audio_mix_balanced">ТЕҢГЕРІЛГЕН</string>
+    <string name="audio_mix_voice">ДАУЫС+</string>
+    <string name="hdr_video_label">10-БИТТІК HDR (HLG)</string>
+    <string name="recordings_browser_title">Соңғы жазбалар</string>
+    <string name="btn_play">ОЙНАТУ</string>
+    <string name="btn_share">БӨЛІСУ</string>
+    <string name="countdown_label">ЖАЗУ АЛДЫНДАҒЫ КЕРІ САНАҚ</string>
+    <string name="stop_screen_off_label">ЭКРАН ӨШКЕНДЕ ТОҚТАТУ</string>
+    <string name="toast_low_storage_start">Жазуды бастау үшін бос орын жеткіліксіз</string>
+    <string name="notif_low_storage_saved_title">Жазба автоматты түрде сақталды (Орын аз)</string>
+    <string name="notif_screen_off_saved_title">Жазба сақталды (Экран өшірулі)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">ТУРАЛЫ</string>
+    <string name="about_title">ТУРАЛЫ</string>
+    <string name="about_body">Android экран жазғышы snap24/RecorderX-тің сенімді, ашық бастапқы коды бар Rust тілінде қайта жазылған нұсқасы. Жергілікті Rust NDK жазу қозғалтқышымен, жеңіл әрі SIGKILL-ге төзімді таза Rust Fragmented MP4 (fMP4) муксерімен, 4K және аймақты жазумен, сондай-ақ бір APK ішіндегі жанды AMOLED, Қырау және Тақтатас тақырыптары бар бірыңғай Rust интерфейсімен жабдықталған — телеметриясыз, жарнамасыз, бақылаусыз.</string>
+    <string name="about_thanks">Screen RecorderX қолданғаныңыз үшін көп рақмет! Егер ол сізге көмектессе, Ko-fi арқылы қолдау көрсетуді қарастырыңыз. Бұл біз үшін өте маңызды, қолдауыңызға алғыс айтамыз.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ЖАБУ</string>
 </resources>

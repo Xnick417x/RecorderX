@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">SIMULAN ANG PAG-RECORD</string>
     <string name="stop_recording">ITIGIL ANG PAG-RECORD</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Naiintindihan Ko (%d)</string>
     <string name="dialog_auto_orientation_button">Naiintindihan ko</string>
     <string name="dialog_overlay_permission_title">Kinakailangan ang Pahintulot sa Overlay</string>
-    <string name="dialog_overlay_permission_message">Upang ipakita ang lumulutang na bubble ng controller, kailangan ng RecorderX ng pahintulot na magpakita sa iba pang mga app. Mangyaring ibigay ito sa susunod na screen.</string>
+    <string name="dialog_overlay_permission_message">Upang ipakita ang lumulutang na bubble ng controller, kailangan ng Screen RecorderX ng pahintulot na magpakita sa iba pang mga app. Mangyaring ibigay ito sa susunod na screen.</string>
     <string name="btn_grant">Pahintulutan</string>
     <string name="btn_cancel">Kanselahin</string>
     <string name="dialog_av1_software_title">⚠ AV1 Software Encoding</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Default ng System</string>
     <string name="naming_template_helper">I-type ang iyong ginustong prefix sa kahon ng template upang i-personalize ang iyong mga naka-save na pamagat ng video.\nIdagdag ang {timestamp} placeholder upang matiyak na ang bawat file ay magkakasunod-sunod ayon sa petsa.\nAng mga di-wastong character ay awtomatikong natatanggal, na nagde-default sa isang malinis na timestamp kung walang laman.\nFormat: yyyyMMdd_HHmmss (eyyyyMMdd_HHmmss (eyyyyMMdd_HHmmss. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Mag-swipe para Kulayan muli</string>
-    <string name="onboarding_swipe_description">Mag-swipe pakaliwa o pakanan saanman sa lugar ng pamagat ng RecorderX upang umikot sa pagitan ng 12 napakarilag na kulay ng accent ng tema!</string>
+    <string name="onboarding_swipe_description">Mag-swipe pakaliwa o pakanan saanman sa lugar ng pamagat ng Screen RecorderX upang umikot sa pagitan ng 12 napakarilag na kulay ng accent ng tema!</string>
     <string name="btn_got_it">Nakuha ko</string>
     <string name="camera_front">harap</string>
     <string name="camera_back">Bumalik</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Nai-save ang Pagre-record</string>
     <string name="notification_saved_text">I-tap para tingnan ang iyong recording sa /Movies/RecorderX</string>
     <string name="notification_action_delete">Tanggalin</string>
-    <string name="notification_active_title">Aktibo ang RecorderX</string>
-    <string name="notification_paused_title">Naka-pause ang RecorderX</string>
+    <string name="notification_active_title">Aktibo ang Screen RecorderX</string>
+    <string name="notification_paused_title">Naka-pause ang Screen RecorderX</string>
     <string name="notification_action_pause">I-pause ang Pagre-record</string>
     <string name="notification_action_resume">Ipagpatuloy ang Pagre-record</string>
     <string name="notification_action_show">Ipakita</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Tinanggihan ang pahintulot sa pagkuha ng screen</string>
     <string name="toast_start_recorder_failed">Nabigong simulan ang recorder</string>
     <string name="toast_copied_timestamp">Nakopya ang {timestamp} sa clipboard</string>
-    <string name="toast_accessibility_permission_mic">Paki-enable ang pahintulot sa Accessibility para sa RecorderX na kontrolin ang mikropono</string>
-    <string name="toast_camera_permission_required">Mangyaring bigyan ng pahintulot ang Camera sa RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Paki-enable ang pahintulot sa Accessibility para sa RecorderX na kumuha ng mga screenshot</string>
+    <string name="toast_accessibility_permission_mic">Paki-enable ang pahintulot sa Accessibility para sa Screen RecorderX na kontrolin ang mikropono</string>
+    <string name="toast_camera_permission_required">Mangyaring bigyan ng pahintulot ang Camera sa Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Paki-enable ang pahintulot sa Accessibility para sa Screen RecorderX na kumuha ng mga screenshot</string>
     <string name="toast_recording_deleted">Tinanggal ang recording</string>
     <string name="toast_hardware_av1_not_found">Hindi nakita ang hardware AV1. Nagre-record sa Software AV1 mode...</string>
     <string name="toast_codec_fallback">Walang hardware encoder ang %1$s dito, nagre-record sa %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Camera Overlay: SARADO</string>
     <string name="toast_camera_armed">Kamera: BUKAS (Magsisimula kasabay ng pag-record)</string>
     <string name="whats_new_title">MGA BAGONG TAMPOK</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Custom Save Folder</string>
     <string name="whats_new_glass_desc">Bagong frosted glass look na may Android 12+ blur sa app, dialogs, bubble at brush toolbar, mas maliit na 40dp bubble, at custom Recording Location sa itaas.</string>
     <string name="whats_new_engine_title">Dynamic FPS, Bitrate at Recording Fixes</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Mas Matalinong Bubble, Brush at Notifications</string>
     <string name="whats_new_controls_desc">Laging naka-standby ang bubble kapag naka-ON, totoong Android notification buttons (pinapanatili ang Hide state), at auto-docking Move/Cursor na pwedeng i-scroll ang screen.</string>
     <string name="whats_new_btn">NAKUHA KO</string>
+    <string name="bubble_gear_label">BUTTON NG SETTINGS SA BUBBLE</string>
+    <string name="saved_in_path_format">Naka-save sa: %1$s</string>
+    <string name="btn_change_location">PALITAN</string>
+    <string name="btn_reset">I-RESET</string>
+    <string name="channel_floating_controls">Mga Lumulutang na Kontrol</string>
+    <string name="notification_idle_title">Handa na ang mga kontrol ng Screen RecorderX</string>
+    <string name="notification_saved_text_format">I-tap upang tingnan ang iyong recording sa %1$s</string>
+    <string name="notification_standby_title">Aktibo ang lumulutang na bubble</string>
+    <string name="notification_standby_text">I-tap ang Simulan ang Pag-record o buksan ang lumulutang na bubble anumang oras.</string>
+    <string name="toast_save_location_updated">Na-update ang lokasyon ng recording: %1$s</string>
+    <string name="toast_save_location_reset">Na-reset ang lokasyon ng recording sa /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Hindi ma-access ang napiling folder. Mangyaring pumili ng iba.</string>
+    <string name="toast_save_location_fallback">Hindi magamit ang custom na folder, sine-save sa /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Nilimitahan sa %1$dfps sa %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Kailangan ng aktibong recording para sa mga screenshot sa Android 13 at mas mababa</string>
+    <string name="toast_audio_failed_video_only">Nabigo ang pagkuha ng audio. Video lang ang nire-record.</string>
+    <string name="toast_video_config_adjusted">Inayos ang recording sa %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Tunay na AMOLED UI at Custom na Save Folder</string>
+    <string name="whats_new_amoled_desc">Purong pitch-black na AMOLED interface na may mga dynamic na kulay ng accent, compact na 40dp na lumulutang na bubble, at custom na Lokasyon ng Recording na ipinapakita sa header.</string>
+    <string name="toast_no_browser">Walang nahanap na browser app</string>
+    <string name="header_extras_subsystem">MGA TOOL AT OVERLAY</string>
+    <string name="shizuku_label">INTEGRASYON NG SHIZUKU</string>
+    <string name="shizuku_btn_connect">IKONEKTA</string>
+    <string name="shizuku_btn_connected">IBIGAY MULI</string>
+    <string name="shizuku_btn_disconnect">IDISKONEKTA</string>
+    <string name="shizuku_status_not_running">Hindi tumatakbo (simulan ang Shizuku app)</string>
+    <string name="shizuku_status_permission_needed">Tumatakbo — i-tap ang IKONEKTA upang pahintulutan</string>
+    <string name="shizuku_status_disconnected">Nakadiskonekta — i-tap ang IKONEKTA upang paganahin</string>
+    <string name="shizuku_status_ready">Pinahintulutan — kumokonekta…</string>
+    <string name="shizuku_status_connected">Nakakonekta (aktibo ang elevated shell)</string>
+    <string name="toast_shizuku_not_running">Hindi tumatakbo ang Shizuku. Simulan muna ang Shizuku.</string>
+    <string name="toast_shizuku_granted">Nakakonekta ang Shizuku at naibigay ang mga pahintulot</string>
+    <string name="toast_shizuku_disconnected">Nadiskonekta ang Shizuku</string>
+    <string name="show_touches_label">IPAKITA ANG MGA PAGPINDOT HABANG NAGRE-RECORD</string>
+    <string name="toast_show_touches_needs_permission">Ikonekta ang Shizuku o magbigay ng WRITE_SECURE_SETTINGS gamit ang ADB upang ipakita ang mga pagpindot</string>
+    <string name="camera_shape_square">Parisukat</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ISTILO NG FACECAM</string>
+    <string name="facecam_customize_btn">I-CUSTOMIZE</string>
+    <string name="facecam_dialog_title">I-customize ang Facecam</string>
+    <string name="facecam_shape_label">Hugis</string>
+    <string name="facecam_lens_label">Lente ng Camera</string>
+    <string name="facecam_size_label">Laki: %1$d dp</string>
+    <string name="facecam_opacity_label">Opacity: %1$d%%</string>
+    <string name="facecam_border_label">Ipakita ang Border</string>
+    <string name="facecam_lock_label">I-lock ang Posisyon</string>
+    <string name="btn_done">TAPOS NA</string>
+    <string name="bubble_rec_mode_label">BUBBLE HABANG NAGRE-RECORD</string>
+    <string name="bubble_rec_mode_hint">Inaalis ng ITAGO ang bubble habang kumukuha; ginagawang hindi nakikita sa video ng GHOST ang nakatiklop na bubble habang napipindot pa rin. Katutubong itinatago ng pagkuha ng Single-App ang mga overlay.</string>
+    <string name="stats_overlay_label">REALTIME NA FPS / CPU / GPU OVERLAY</string>
+    <string name="toast_stats_overlay_permission">Magbigay ng pahintulot sa Display Over Other Apps upang maipakita ang stats overlay</string>
+    <string name="capture_mode_label">MODE NG PAGKUHA</string>
+    <string name="crop_area_btn_select">PUMILI NG LUGAR</string>
+    <string name="crop_btn_save">I-SAVE ANG LUGAR</string>
+    <string name="crop_live_handle">ILIPAT ANG LUGAR</string>
+    <string name="crop_live_handle_locked">NAKA-LOCK ANG LUGAR</string>
+    <string name="toast_single_app_android14">Nangangailangan ng Android 14+ ang pagbubukod ng isang app</string>
+    <string name="toast_crop_area_saved">Na-save ang custom na lugar ng pagkuha</string>
+    <string name="toast_crop_overlay_permission">Magbigay ng pahintulot sa Display Over Other Apps upang pumili ng lugar ng pagkuha</string>
+    <string name="header_appearance">ANYO</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">SLATE</string>
+    <string name="accent_color_label">KULAY NG ACCENT</string>
+    <string name="header_capture_controls">PAGKUHA AT MGA KONTROL</string>
+    <string name="header_storage_naming">STORAGE AT PAGPANGALAN</string>
+    <string name="btn_edit">I-EDIT</string>
+    <string name="rust_engine_badge">RUST NDK ENGINE</string>
+    <string name="notif_recovered_title">Nabawi ang Recording</string>
+    <string name="notif_recovered_text">Awtomatikong nabawi ang nakaraang recording sa %1$s</string>
+    <string name="notif_low_memory_saved_title">Awtomatikong Na-save ang Recording (Mababang Memory)</string>
+    <string name="audio_mix_balance_label">BALANSE NG AUDIO MIX</string>
+    <string name="audio_mix_game">LARO</string>
+    <string name="audio_mix_balanced">BALANSE</string>
+    <string name="audio_mix_voice">BOSES+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Mga Kamakailang Recording</string>
+    <string name="btn_play">I-PLAY</string>
+    <string name="btn_share">IBAHAGI</string>
+    <string name="countdown_label">COUNTDOWN BAGO MAG-RECORD</string>
+    <string name="stop_screen_off_label">IHINTO KAPAG NAMATAY ANG SCREEN</string>
+    <string name="toast_low_storage_start">Hindi sapat ang libreng storage upang simulan ang pag-record</string>
+    <string name="notif_low_storage_saved_title">Awtomatikong Na-save ang Recording (Mababang Storage)</string>
+    <string name="notif_screen_off_saved_title">Na-save ang Recording (Naka-off ang Screen)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">TUNGKOL</string>
+    <string name="about_title">TUNGKOL</string>
+    <string name="about_body">Isang matatag at open-source na Rust rewrite ng Android screen recorder na snap24/RecorderX, na pinapagana ng katutubong Rust NDK recording engine, isang magaan at SIGKILL-proof na purong-Rust Fragmented MP4 (fMP4) muxer, 4K capture at area capture, na may pinag-isang Rust UI na may mga live na temang AMOLED, Frost, at Slate sa iisang APK — walang telemetry, walang ad, walang tracking.</string>
+    <string name="about_thanks">Maraming salamat sa paggamit ng Screen RecorderX! Kung nakatulong ito sa iyo, mangyaring pag-isipang mag-donate sa Ko-fi. Napakalaking bagay nito para sa amin at salamat sa iyong suporta.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ISARA</string>
 </resources>

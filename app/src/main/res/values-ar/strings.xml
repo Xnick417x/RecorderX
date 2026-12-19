@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">بدء التسجيل</string>
     <string name="stop_recording">إيقاف التسجيل</string>
     <string name="settings_title">تكوين النظام</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">أنا أفهم (%d)</string>
     <string name="dialog_auto_orientation_button">أنا أفهم</string>
     <string name="dialog_overlay_permission_title">مطلوب إذن تراكب</string>
-    <string name="dialog_overlay_permission_message">لعرض فقاعة وحدة التحكم العائمة، يحتاج RecorderX إلى إذن للعرض فوق التطبيقات الأخرى. يرجى منحها على الشاشة التالية.</string>
+    <string name="dialog_overlay_permission_message">لعرض فقاعة وحدة التحكم العائمة، يحتاج Screen RecorderX إلى إذن للعرض فوق التطبيقات الأخرى. يرجى منحها على الشاشة التالية.</string>
     <string name="btn_grant">جرانت</string>
     <string name="btn_cancel">إلغاء</string>
     <string name="dialog_av1_software_title">⚠ ترميز البرامج AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">النظام الافتراضي</string>
     <string name="naming_template_helper">اكتب البادئة المفضلة لديك في مربع القالب لتخصيص عناوين الفيديو المحفوظة.\nأضف العنصر النائب {timestamp} للتأكد من تنظيم كل ملف بشكل تسلسلي حسب التاريخ.\nتتم إزالة الأحرف غير الصالحة تلقائيًا، مع تعيينها افتراضيًا على طابع زمني نظيف إذا كانت فارغة.\nالتنسيق: yyyyMMdd_HHmmss (على سبيل المثال، 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 اسحب لإعادة التلوين</string>
-    <string name="onboarding_swipe_description">اسحب لليسار أو لليمين في أي مكان فوق منطقة عنوان RecorderX للتنقل بين 12 لونًا رائعًا للموضوع!</string>
+    <string name="onboarding_swipe_description">اسحب لليسار أو لليمين في أي مكان فوق منطقة عنوان Screen RecorderX للتنقل بين 12 لونًا رائعًا للموضوع!</string>
     <string name="btn_got_it">حصلت عليه</string>
     <string name="camera_front">الجبهة</string>
     <string name="camera_back">العودة</string>
@@ -115,7 +115,7 @@
     <string name="notification_saved_text">انقر لعرض التسجيل الخاص بك في /Movies/RecorderX</string>
     <string name="notification_action_delete">حذف</string>
     <string name="notification_active_title">مسجلX نشط</string>
-    <string name="notification_paused_title">تم إيقاف RecorderX مؤقتًا</string>
+    <string name="notification_paused_title">تم إيقاف Screen RecorderX مؤقتًا</string>
     <string name="notification_action_pause">إيقاف التسجيل مؤقتًا</string>
     <string name="notification_action_resume">استئناف التسجيل</string>
     <string name="notification_action_show">عرض</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">تم رفض إذن التقاط الشاشة</string>
     <string name="toast_start_recorder_failed">فشل في بدء تشغيل المسجل</string>
     <string name="toast_copied_timestamp">تم نسخ {timestamp} إلى الحافظة</string>
-    <string name="toast_accessibility_permission_mic">يرجى تمكين إذن الوصول لـ RecorderX للتحكم في الميكروفون</string>
-    <string name="toast_camera_permission_required">يرجى منح إذن الكاميرا في RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">يرجى تمكين إذن الوصول لـ RecorderX لالتقاط لقطات الشاشة</string>
+    <string name="toast_accessibility_permission_mic">يرجى تمكين إذن الوصول لـ Screen RecorderX للتحكم في الميكروفون</string>
+    <string name="toast_camera_permission_required">يرجى منح إذن الكاميرا في Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">يرجى تمكين إذن الوصول لـ Screen RecorderX لالتقاط لقطات الشاشة</string>
     <string name="toast_recording_deleted">تم حذف التسجيل</string>
     <string name="toast_hardware_av1_not_found">لم يتم العثور على جهاز AV1. التسجيل في وضع برنامج AV1...</string>
     <string name="toast_codec_fallback">لا يحتوي %1$s على أداة تشفير للأجهزة هنا، ويتم التسجيل في %2$s بدلاً من ذلك.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">تراكب الكاميرا: إيقاف</string>
     <string name="toast_camera_armed">الكاميرا: تفعيل (تبدأ مع التسجيل)</string>
     <string name="whats_new_title">ما الجديد</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">واجهة زجاج سائل ومجلد حفظ مخصص</string>
     <string name="whats_new_glass_desc">إعادة تصميم التطبيق والنوافذ والأزرار العائمة وشريط الفرشاة بزجاج ضبابي مع تمويه Android 12+ وفقاعة دائرية مدمجة 40dp وموقع تسجيل مخصص يظهر في الشريط العلوي.</string>
     <string name="whats_new_engine_title">FPS وبيتريت ديناميكي وإصلاحات التسجيل</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">فقاعة أذكى وفرشاة وإشعارات محسّنة</string>
     <string name="whats_new_controls_desc">فقاعة استعداد دائمة عند التفعيل، وأزرار إشعارات أندرويد حقيقية تحفظ حالة الإخفاء عند فتح التطبيق، وتثبيت تلقائي لأدوات النقل والمؤشر مع إمكانية التمرير.</string>
     <string name="whats_new_btn">فهمت</string>
+    <string name="bubble_gear_label">زر الإعدادات في الفقاعة</string>
+    <string name="saved_in_path_format">محفوظ في: %1$s</string>
+    <string name="btn_change_location">تغيير</string>
+    <string name="btn_reset">إعادة ضبط</string>
+    <string name="channel_floating_controls">عناصر التحكم العائمة</string>
+    <string name="notification_idle_title">عناصر تحكم Screen RecorderX جاهزة</string>
+    <string name="notification_saved_text_format">انقر لعرض تسجيلك في %1$s</string>
+    <string name="notification_standby_title">الفقاعة العائمة نشطة</string>
+    <string name="notification_standby_text">انقر على «بدء التسجيل» أو افتح الفقاعة العائمة في أي وقت.</string>
+    <string name="toast_save_location_updated">تم تحديث موقع التسجيل: %1$s</string>
+    <string name="toast_save_location_reset">تمت إعادة ضبط موقع التسجيل إلى /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">تعذر الوصول إلى المجلد المحدد. يُرجى اختيار مجلد آخر.</string>
+    <string name="toast_save_location_fallback">المجلد المخصص غير متاح، جارٍ الحفظ في /Movies/RecorderX</string>
+    <string name="toast_fps_capped">تم التقييد إلى %1$dfps عند %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">تتطلب لقطات الشاشة تسجيلاً نشطاً على Android 13 والإصدارات الأقدم</string>
+    <string name="toast_audio_failed_video_only">فشل التقاط الصوت. جارٍ تسجيل الفيديو فقط.</string>
+    <string name="toast_video_config_adjusted">تم ضبط التسجيل إلى %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">واجهة AMOLED حقيقية ومجلد حفظ مخصص</string>
+    <string name="whats_new_amoled_desc">واجهة AMOLED سوداء حالكة بألوان تمييز ديناميكية وفقاعة عائمة مدمجة بحجم 40dp مع عرض موقع التسجيل المخصص في الترويسة.</string>
+    <string name="toast_no_browser">لم يتم العثور على تطبيق متصفح</string>
+    <string name="header_extras_subsystem">الأدوات والطبقات العلوية</string>
+    <string name="shizuku_label">تكامل SHIZUKU</string>
+    <string name="shizuku_btn_connect">اتصال</string>
+    <string name="shizuku_btn_connected">إعادة المنح</string>
+    <string name="shizuku_btn_disconnect">قطع الاتصال</string>
+    <string name="shizuku_status_not_running">لا يعمل (شغّل تطبيق Shizuku)</string>
+    <string name="shizuku_status_permission_needed">قيد التشغيل — انقر على «اتصال» للتفويض</string>
+    <string name="shizuku_status_disconnected">غير متصل — انقر على «اتصال» للتمكين</string>
+    <string name="shizuku_status_ready">مفوّض — جارٍ الاتصال…</string>
+    <string name="shizuku_status_connected">متصل (الصدفة المرتفعة نشطة)</string>
+    <string name="toast_shizuku_not_running">Shizuku لا يعمل. شغّل Shizuku أولاً.</string>
+    <string name="toast_shizuku_granted">تم توصيل Shizuku ومنح الأذونات</string>
+    <string name="toast_shizuku_disconnected">تم قطع اتصال Shizuku</string>
+    <string name="show_touches_label">إظهار اللمسات أثناء التسجيل</string>
+    <string name="toast_show_touches_needs_permission">صِل Shizuku أو امنح WRITE_SECURE_SETTINGS عبر ADB لإظهار اللمسات</string>
+    <string name="camera_shape_square">مربع</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">نمط كاميرا الوجه</string>
+    <string name="facecam_customize_btn">تخصيص</string>
+    <string name="facecam_dialog_title">تخصيص كاميرا الوجه</string>
+    <string name="facecam_shape_label">الشكل</string>
+    <string name="facecam_lens_label">عدسة الكاميرا</string>
+    <string name="facecam_size_label">الحجم: %1$d dp</string>
+    <string name="facecam_opacity_label">الشفافية: %1$d%%</string>
+    <string name="facecam_border_label">إظهار الإطار</string>
+    <string name="facecam_lock_label">قفل الموضع</string>
+    <string name="btn_done">تم</string>
+    <string name="bubble_rec_mode_label">الفقاعة أثناء التسجيل</string>
+    <string name="bubble_rec_mode_hint">«إخفاء» يزيل الفقاعة أثناء الالتقاط؛ و«شبح» يجعل الفقاعة المطوية غير مرئية في الفيديو مع بقائها قابلة للنقر. التقاط التطبيق الواحد يخفي الطبقات العلوية تلقائياً.</string>
+    <string name="stats_overlay_label">طبقة FPS / CPU / GPU الفورية</string>
+    <string name="toast_stats_overlay_permission">امنح إذن الظهور فوق التطبيقات الأخرى لإظهار طبقة الإحصائيات</string>
+    <string name="capture_mode_label">وضع الالتقاط</string>
+    <string name="crop_area_btn_select">تحديد المنطقة</string>
+    <string name="crop_btn_save">حفظ المنطقة</string>
+    <string name="crop_live_handle">تحريك المنطقة</string>
+    <string name="crop_live_handle_locked">المنطقة مقفلة</string>
+    <string name="toast_single_app_android14">يتطلب عزل التطبيق الواحد Android 14+</string>
+    <string name="toast_crop_area_saved">تم حفظ منطقة الالتقاط المخصصة</string>
+    <string name="toast_crop_overlay_permission">امنح إذن الظهور فوق التطبيقات الأخرى لتحديد منطقة الالتقاط</string>
+    <string name="header_appearance">المظهر</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">صقيع</string>
+    <string name="theme_slate">أردواز</string>
+    <string name="accent_color_label">لون التمييز</string>
+    <string name="header_capture_controls">الالتقاط والتحكم</string>
+    <string name="header_storage_naming">التخزين والتسمية</string>
+    <string name="btn_edit">تعديل</string>
+    <string name="rust_engine_badge">محرك RUST NDK</string>
+    <string name="notif_recovered_title">تم استرداد التسجيل</string>
+    <string name="notif_recovered_text">تم استرداد التسجيل السابق تلقائياً في %1$s</string>
+    <string name="notif_low_memory_saved_title">تم حفظ التسجيل تلقائياً (انخفاض الذاكرة)</string>
+    <string name="audio_mix_balance_label">توازن مزج الصوت</string>
+    <string name="audio_mix_game">اللعبة</string>
+    <string name="audio_mix_balanced">متوازن</string>
+    <string name="audio_mix_voice">الصوت+</string>
+    <string name="hdr_video_label">10 بت HDR (HLG)</string>
+    <string name="recordings_browser_title">التسجيلات الأخيرة</string>
+    <string name="btn_play">تشغيل</string>
+    <string name="btn_share">مشاركة</string>
+    <string name="countdown_label">العد التنازلي قبل التسجيل</string>
+    <string name="stop_screen_off_label">الإيقاف عند إطفاء الشاشة</string>
+    <string name="toast_low_storage_start">لا توجد مساحة تخزين حرة كافية لبدء التسجيل</string>
+    <string name="notif_low_storage_saved_title">تم حفظ التسجيل تلقائياً (انخفاض التخزين)</string>
+    <string name="notif_screen_off_saved_title">تم حفظ التسجيل (إيقاف الشاشة)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">حول</string>
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_body">إعادة كتابة مرنة ومفتوحة المصدر بلغة Rust لمسجل شاشة Android ‏snap24/RecorderX، مدعومة بمحرك تسجيل أصلي بـ Rust NDK، ومُضَمِّم Fragmented MP4 (fMP4) خفيف الوزن ومقاوم لـ SIGKILL بلغة Rust الخالصة، مع التقاط بدقة 4K والتقاط المنطقة، وواجهة Rust موحدة بسمات AMOLED والصقيع والأردواز الحية في حزمة APK واحدة — دون أي قياس عن بُعد، ودون إعلانات، ودون تتبع.</string>
+    <string name="about_thanks">شكراً جزيلاً لاستخدامك Screen RecorderX! إذا كان قد ساعدك، فيُرجى التفكير في التبرع عبر Ko-fi. هذا يعني لنا الكثير، وشكراً لدعمك.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">إغلاق</string>
 </resources>

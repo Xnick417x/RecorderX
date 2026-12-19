@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">INICIAR GRAVACIÓN</string>
     <string name="stop_recording">PARAR GRAVACIÓN</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Entendo (%d)</string>
     <string name="dialog_auto_orientation_button">Entendo</string>
     <string name="dialog_overlay_permission_title">Requírese permiso de superposición</string>
-    <string name="dialog_overlay_permission_message">Para mostrar a burbulla do controlador flotante, RecorderX necesita permiso para mostrar sobre outras aplicacións. Concédeo na seguinte pantalla.</string>
+    <string name="dialog_overlay_permission_message">Para mostrar a burbulla do controlador flotante, Screen RecorderX necesita permiso para mostrar sobre outras aplicacións. Concédeo na seguinte pantalla.</string>
     <string name="btn_grant">Conceder</string>
     <string name="btn_cancel">Cancelar</string>
     <string name="dialog_av1_software_title">⚠ Codificación de software AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Sistema predeterminado</string>
     <string name="naming_template_helper">Escribe o teu prefixo preferido na caixa do modelo para personalizar os títulos dos teus vídeos gardados.\nEngade o marcador de posición {timestamp} para asegurarte de que todos os ficheiros estean organizados secuencialmente por datas.\nOs caracteres non válidos quítanse automaticamente e, se está baleiro, os caracteres non válidos quítanse automaticamente.\nFormato: aaaaMMdd_Hmms. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Pasa o dedo para volver colorear</string>
-    <string name="onboarding_swipe_description">Pase o dedo cara á esquerda ou á dereita en calquera lugar sobre a área do título de RecorderX para alternar entre 12 fermosas cores de acento temático.</string>
+    <string name="onboarding_swipe_description">Pase o dedo cara á esquerda ou á dereita en calquera lugar sobre a área do título de Screen RecorderX para alternar entre 12 fermosas cores de acento temático.</string>
     <string name="btn_got_it">Entendido</string>
     <string name="camera_front">Fronte</string>
     <string name="camera_back">De volta</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Gravación gardada</string>
     <string name="notification_saved_text">Toca para ver a túa gravación en /Movies/RecorderX</string>
     <string name="notification_action_delete">Eliminar</string>
-    <string name="notification_active_title">RecorderX está activo</string>
-    <string name="notification_paused_title">RecorderX está en pausa</string>
+    <string name="notification_active_title">Screen RecorderX está activo</string>
+    <string name="notification_paused_title">Screen RecorderX está en pausa</string>
     <string name="notification_action_pause">Pausa a gravación</string>
     <string name="notification_action_resume">Retomar a gravación</string>
     <string name="notification_action_show">Mostrar</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Permiso de captura de pantalla denegado</string>
     <string name="toast_start_recorder_failed">Produciuse un erro ao iniciar a gravadora</string>
     <string name="toast_copied_timestamp">Copiouse {timestamp} no portapapeis</string>
-    <string name="toast_accessibility_permission_mic">Activa o permiso de accesibilidade para que RecorderX controle o micrófono</string>
-    <string name="toast_camera_permission_required">Concede o permiso de cámara en RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Activa o permiso de accesibilidade para que RecorderX faga capturas de pantalla</string>
+    <string name="toast_accessibility_permission_mic">Activa o permiso de accesibilidade para que Screen RecorderX controle o micrófono</string>
+    <string name="toast_camera_permission_required">Concede o permiso de cámara en Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Activa o permiso de accesibilidade para que Screen RecorderX faga capturas de pantalla</string>
     <string name="toast_recording_deleted">Borrouse a gravación</string>
     <string name="toast_hardware_av1_not_found">Non se atopou o hardware AV1. Gravando no modo Software AV1...</string>
     <string name="toast_codec_fallback">%1$s non ten ningún codificador de hardware aquí, gravando en %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Superposición de cámara: DESACTIVADA</string>
     <string name="toast_camera_armed">Cámara: ACTIVADA (Comeza coa gravación)</string>
     <string name="whats_new_title">NOVIDADES</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Interface Liquid-Glass e cartafol propio</string>
     <string name="whats_new_glass_desc">Aplicación, diálogos, controis flotantes e pincel redeseñados en vidro esmerilado con desenfoque Android 12+, burbulla compacta de 40dp e cartafol de gravación na cabeceira.</string>
     <string name="whats_new_engine_title">FPS e Bitrate dinámicos + Correccións</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Burbulla, pincel e notificacións melloradas</string>
     <string name="whats_new_controls_desc">Burbulla en espera sempre activa ao activala, botóns nativos de notificación Android (manteñen Ocultar ao abrir) e modos Move/Cursor con ocultación automática e desprazamento.</string>
     <string name="whats_new_btn">ENTENDIDO</string>
+    <string name="bubble_gear_label">BOTÓN DE AXUSTES NA BURBULLA</string>
+    <string name="saved_in_path_format">Gardado en: %1$s</string>
+    <string name="btn_change_location">CAMBIAR</string>
+    <string name="btn_reset">RESTABLECER</string>
+    <string name="channel_floating_controls">Controis flotantes</string>
+    <string name="notification_idle_title">Controis de Screen RecorderX listos</string>
+    <string name="notification_saved_text_format">Toca para ver a túa gravación en %1$s</string>
+    <string name="notification_standby_title">Burbulla flotante activa</string>
+    <string name="notification_standby_text">Toca Iniciar gravación ou abre a burbulla flotante en calquera momento.</string>
+    <string name="toast_save_location_updated">Ubicación de gravación actualizada: %1$s</string>
+    <string name="toast_save_location_reset">Ubicación de gravación restablecida a /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Non se puido acceder ao cartafol seleccionado. Escolle outro.</string>
+    <string name="toast_save_location_fallback">Cartafol personalizado non dispoñible, gardando en /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Limitado a %1$dfps en %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">As capturas de pantalla requiren unha gravación activa en Android 13 e anteriores</string>
+    <string name="toast_audio_failed_video_only">Fallou a captura de son. Gravando só vídeo.</string>
+    <string name="toast_video_config_adjusted">Gravación axustada a %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Interface AMOLED real e cartafol personalizado</string>
+    <string name="whats_new_amoled_desc">Interface AMOLED negra pura con cores de énfase dinámicas, unha burbulla flotante compacta de 40dp e a ubicación de gravación personalizada na cabeceira.</string>
+    <string name="toast_no_browser">Non se atopou ningún navegador</string>
+    <string name="header_extras_subsystem">FERRAMENTAS E SUPERPOSICIÓNS</string>
+    <string name="shizuku_label">INTEGRACIÓN CON SHIZUKU</string>
+    <string name="shizuku_btn_connect">CONECTAR</string>
+    <string name="shizuku_btn_connected">REAUTORIZAR</string>
+    <string name="shizuku_btn_disconnect">DESCONECTAR</string>
+    <string name="shizuku_status_not_running">Non está en execución (inicia a aplicación Shizuku)</string>
+    <string name="shizuku_status_permission_needed">En execución — toca CONECTAR para autorizar</string>
+    <string name="shizuku_status_disconnected">Desconectado — toca CONECTAR para activar</string>
+    <string name="shizuku_status_ready">Autorizado — conectando…</string>
+    <string name="shizuku_status_connected">Conectado (shell elevado activo)</string>
+    <string name="toast_shizuku_not_running">Shizuku non está en execución. Inicia Shizuku primeiro.</string>
+    <string name="toast_shizuku_granted">Shizuku conectado e permisos concedidos</string>
+    <string name="toast_shizuku_disconnected">Shizuku desconectado</string>
+    <string name="show_touches_label">AMOSAR TOQUES AO GRAVAR</string>
+    <string name="toast_show_touches_needs_permission">Conecta Shizuku ou concede WRITE_SECURE_SETTINGS mediante ADB para amosar os toques</string>
+    <string name="camera_shape_square">Cadrado</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ESTILO DA CÁMARA FRONTAL</string>
+    <string name="facecam_customize_btn">PERSONALIZAR</string>
+    <string name="facecam_dialog_title">Personalizar cámara frontal</string>
+    <string name="facecam_shape_label">Forma</string>
+    <string name="facecam_lens_label">Lente da cámara</string>
+    <string name="facecam_size_label">Tamaño: %1$d dp</string>
+    <string name="facecam_opacity_label">Opacidade: %1$d%%</string>
+    <string name="facecam_border_label">Amosar bordo</string>
+    <string name="facecam_lock_label">Bloquear posición</string>
+    <string name="btn_done">FEITO</string>
+    <string name="bubble_rec_mode_label">BURBULLA AO GRAVAR</string>
+    <string name="bubble_rec_mode_hint">HIDE oculta a burbulla durante a captura; GHOST fai invisible no vídeo a burbulla recollida mantendo o toque. A captura dunha soa aplicación oculta as superposicións nativamente.</string>
+    <string name="stats_overlay_label">SUPERPOSICIÓN FPS / CPU / GPU EN TEMPO REAL</string>
+    <string name="toast_stats_overlay_permission">Concede o permiso Amosar sobre outras aplicacións para ver as estatísticas</string>
+    <string name="capture_mode_label">MODO DE CAPTURA</string>
+    <string name="crop_area_btn_select">SELECCIONAR ÁREA</string>
+    <string name="crop_btn_save">GARDAR ÁREA</string>
+    <string name="crop_live_handle">MOVER ÁREA</string>
+    <string name="crop_live_handle_locked">ÁREA BLOQUEADA</string>
+    <string name="toast_single_app_android14">O illamento dunha soa aplicación require Android 14+</string>
+    <string name="toast_crop_area_saved">Área de captura personalizada gardada</string>
+    <string name="toast_crop_overlay_permission">Concede o permiso Amosar sobre outras aplicacións para seleccionar a área de captura</string>
+    <string name="header_appearance">APARENCIA</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">XEADA</string>
+    <string name="theme_slate">LOUSA</string>
+    <string name="accent_color_label">COR DE ÉNFASE</string>
+    <string name="header_capture_controls">CAPTURA E CONTROIS</string>
+    <string name="header_storage_naming">ALMACENAMENTO E NOMEAMENTO</string>
+    <string name="btn_edit">EDITAR</string>
+    <string name="rust_engine_badge">MOTOR RUST NDK</string>
+    <string name="notif_recovered_title">Gravación recuperada</string>
+    <string name="notif_recovered_text">A gravación anterior recuperouse automaticamente en %1$s</string>
+    <string name="notif_low_memory_saved_title">Gravación gardada automaticamente (pouca memoria)</string>
+    <string name="audio_mix_balance_label">BALANCE DA MESTURA DE SON</string>
+    <string name="audio_mix_game">XOGO</string>
+    <string name="audio_mix_balanced">EQUILIBRADO</string>
+    <string name="audio_mix_voice">VOZ+</string>
+    <string name="hdr_video_label">HDR DE 10 BITS (HLG)</string>
+    <string name="recordings_browser_title">Gravacións recentes</string>
+    <string name="btn_play">REPRODUCIR</string>
+    <string name="btn_share">COMPARTIR</string>
+    <string name="countdown_label">CONTA ATRÁS PREVIA Á GRAVACIÓN</string>
+    <string name="stop_screen_off_label">DETER AO APAGAR A PANTALLA</string>
+    <string name="toast_low_storage_start">Non hai espazo libre abondo para iniciar a gravación</string>
+    <string name="notif_low_storage_saved_title">Gravación gardada automaticamente (pouco espazo)</string>
+    <string name="notif_screen_off_saved_title">Gravación gardada (pantalla apagada)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">ACERCA DE</string>
+    <string name="about_title">ACERCA DE</string>
+    <string name="about_body">Unha reescritura en Rust resistente e de código aberto do gravador de pantalla para Android snap24/RecorderX, impulsada por un motor de gravación nativo en Rust NDK, un multiplexador Fragmented MP4 (fMP4) lixeiro en Rust puro e resistente a SIGKILL, captura 4K e por área, cunha interface unificada en Rust con temas en directo AMOLED, Xeada e Lousa nun só APK — sen telemetría, sen anuncios e sen rastrexo.</string>
+    <string name="about_thanks">Moitas grazas por usar Screen RecorderX! Se che resultou útil, considera facer unha doazón en Ko-fi. Significa moito para nós e agradecemos o teu apoio.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">PECHAR</string>
 </resources>

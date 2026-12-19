@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">BILAAB DUUBISTA</string>
     <string name="stop_recording">JOOJI DUUBISTA</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Waan fahmay (%d)</string>
     <string name="dialog_auto_orientation_button">Waan fahmay</string>
     <string name="dialog_overlay_permission_title">Ogolaanshaha dulsaarka ayaa loo baahan yahay</string>
-    <string name="dialog_overlay_permission_message">Si loo muujiyo xumbo-kormeeraha sabbaynaya, RecorderX wuxuu u baahan yahay ogolaansho si uu ugu muujiyo abka kale. Fadlan ku ogow shaashadda xigta.</string>
+    <string name="dialog_overlay_permission_message">Si loo muujiyo xumbo-kormeeraha sabbaynaya, Screen RecorderX wuxuu u baahan yahay ogolaansho si uu ugu muujiyo abka kale. Fadlan ku ogow shaashadda xigta.</string>
     <string name="btn_grant">Oggolow</string>
     <string name="btn_cancel">Jooji</string>
     <string name="dialog_av1_software_title">⚠ AV1 Software Encoding</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Nidaamka Default</string>
     <string name="naming_template_helper">Ku qor horgalaha aad doorbidayso sanduuqa template-ka si aad u shakhsiyayso ciwaanada fiidyaha ee kaydsan ({timestamp})</string>
     <string name="onboarding_swipe_title">🎨 Ku dhufo si aad u midabayso</string>
-    <string name="onboarding_swipe_description">U leexo bidix ama midig meel kasta oo ka sarreeya aagga ciwaanka ee RecorderX si aad u wareegto inta u dhaxaysa 12 midab mawduuc oo qurux badan!</string>
+    <string name="onboarding_swipe_description">U leexo bidix ama midig meel kasta oo ka sarreeya aagga ciwaanka ee Screen RecorderX si aad u wareegto inta u dhaxaysa 12 midab mawduuc oo qurux badan!</string>
     <string name="btn_got_it">Helay</string>
     <string name="camera_front">Hore</string>
     <string name="camera_back">Dib u noqo</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Duubista waa la keydiyay</string>
     <string name="notification_saved_text">Taabo si aad u aragto duubistaada /Movies/RecorderX</string>
     <string name="notification_action_delete">Tirtir</string>
-    <string name="notification_active_title">RecorderX wuu shaqaynayaa</string>
-    <string name="notification_paused_title">RecorderX waa la hakiyay</string>
+    <string name="notification_active_title">Screen RecorderX wuu shaqaynayaa</string>
+    <string name="notification_paused_title">Screen RecorderX waa la hakiyay</string>
     <string name="notification_action_pause">Haki Duubista</string>
     <string name="notification_action_resume">Sii wad Duubista</string>
     <string name="notification_action_show">Show</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Ogolaanshaha shaashadda waa la diiday</string>
     <string name="toast_start_recorder_failed">Waa lagu guuldareystay in la bilaabo duubaha</string>
     <string name="toast_copied_timestamp">Waxaa la koobiyeeyay {timestamp} sabuuradda</string>
-    <string name="toast_accessibility_permission_mic">Fadlan u oggolow gelitaanka RecorderX si loo xakameeyo makarafoonka</string>
-    <string name="toast_camera_permission_required">Fadlan ka bixi ogolaanshaha Kaamerada RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Fadlan u oggolow gelitaanka RecorderX si uu u qaado shaashadda</string>
+    <string name="toast_accessibility_permission_mic">Fadlan u oggolow gelitaanka Screen RecorderX si loo xakameeyo makarafoonka</string>
+    <string name="toast_camera_permission_required">Fadlan ka bixi ogolaanshaha Kaamerada Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Fadlan u oggolow gelitaanka Screen RecorderX si uu u qaado shaashadda</string>
     <string name="toast_recording_deleted">Duubistii waa la tirtiray</string>
     <string name="toast_hardware_av1_not_found">Qalabka AV1 lama helin. Waxaa lagu duubayaa habka Software AV1…</string>
     <string name="toast_codec_fallback">%1$s halkan kuma laha qalab wax duuba, waxa lagu duubayaa %2$s beddelkeeda.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Dusha Kaamerada: DAMISAN</string>
     <string name="toast_camera_armed">Kamarada: DAARAN (Waxay ku bilaabmaysaa duubista)</string>
     <string name="whats_new_title">WAXA CUSUB</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Gal-Kaydin Gaar ah</string>
     <string name="whats_new_glass_desc">App-ka, wadahadalka, iyo badhamada sabbeynaya oo loo habeeyay muraayad dhaxan ah oo leh Android 12+ blur, goobo yar 40dp ah, iyo meel kaydin gaar ah oo kor ka muuqata.</string>
     <string name="whats_new_engine_title">DYN FPS, Bitrate &amp; Hagaajinta Duubista</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Xumbo Caqli leh, Burush &amp; Ogeysiisyo</string>
     <string name="whats_new_controls_desc">Xumbo diyaar ah mar walba marka la shido, badhamo ogeysiin Android dhab ah (ilaaliya xaaladda Qari marka app-ka la furo) iyo Move/Cursor isku xirma oo shaashadda rogmi karto.</string>
     <string name="whats_new_btn">WAAN FAHMAY</string>
+    <string name="bubble_gear_label">BADHANKA DEJINTA EE XUMBADA</string>
+    <string name="saved_in_path_format">Waxaa lagu keydiyay: %1$s</string>
+    <string name="btn_change_location">BEDDEL</string>
+    <string name="btn_reset">DIB U DEJI</string>
+    <string name="channel_floating_controls">Kontoroollada Sabeynaya</string>
+    <string name="notification_idle_title">Kontoroollada Screen RecorderX waa diyaar</string>
+    <string name="notification_saved_text_format">Taabo si aad ugu aragto duubistaada gudaha %1$s</string>
+    <string name="notification_standby_title">Xumbada sabeynaysa way shaqaynaysaa</string>
+    <string name="notification_standby_text">Taabo Bilow Duubista ama fur xumbada sabeynaysa wakhti kasta.</string>
+    <string name="toast_save_location_updated">Goobta duubista waa la cusboonaysiiyay: %1$s</string>
+    <string name="toast_save_location_reset">Goobta duubista waxaa lagu celiyay /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Lama geli karo galka la doortay. Fadlan dooro mid kale.</string>
+    <string name="toast_save_location_fallback">Galka gaarka ah lama heli karo, waxaa lagu keydinayaa /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Waxaa lagu xaddiday %1$dfps iyadoo %2$dx%3$d ah</string>
+    <string name="toast_screenshot_needs_recording">Sawirrada shaashadda waxay u baahan yihiin duubis shaqaynaysa ee Android 13 iyo wixii ka hooseeya</string>
+    <string name="toast_audio_failed_video_only">Qabashada codku way fashilantay. Waxaa la duubayaa muuqaal keliya.</string>
+    <string name="toast_video_config_adjusted">Duubista waxaa loo hagaajiyay %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">AMOLED UI dhab ah &amp; Gal Keydin Gaar ah</string>
+    <string name="whats_new_amoled_desc">Isdhexgal AMOLED madow oo saafi ah lehna midabo xooggan oo isbeddela, xumbo sabeynaysa oo 40dp ah, iyo Goobta Duubista ee gaarka ah oo ka muuqata madaxa.</string>
+    <string name="toast_no_browser">Lama helin barnaamij biraawsar ah</string>
+    <string name="header_extras_subsystem">QALABKA &amp; DULSAARKA</string>
+    <string name="shizuku_label">ISKU XIRKA SHIZUKU</string>
+    <string name="shizuku_btn_connect">KU XIR</string>
+    <string name="shizuku_btn_connected">DIB U OGGOLOW</string>
+    <string name="shizuku_btn_disconnect">KA JARO</string>
+    <string name="shizuku_status_not_running">Ma shaqaynayo (bilow barnaamijka Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Wuu shaqaynayaa — taabo KU XIR si aad u oggolaato</string>
+    <string name="shizuku_status_disconnected">Wuu go\'ay — taabo KU XIR si aad u daarato</string>
+    <string name="shizuku_status_ready">La oggolaaday — wuu xirmayaa…</string>
+    <string name="shizuku_status_connected">Wuu xiran yahay (shell sareeya wuu shaqaynayaa)</string>
+    <string name="toast_shizuku_not_running">Shizuku ma shaqaynayo. Marka hore bilow Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku wuu xirmay oggolaanshana waa la bixiyay</string>
+    <string name="toast_shizuku_disconnected">Shizuku wuu go\'ay</string>
+    <string name="show_touches_label">MUUJI TAABASHADA XILLIGA DUUBISTA</string>
+    <string name="toast_show_touches_needs_permission">Ku xir Shizuku ama ku sii WRITE_SECURE_SETTINGS adigoo adeegsanaya ADB si aad u muujiso taabashada</string>
+    <string name="camera_shape_square">Labajibbaar</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">QAABKA KAAMERADA WAJIGA</string>
+    <string name="facecam_customize_btn">HABEE</string>
+    <string name="facecam_dialog_title">Habee Kaamerada Wajiga</string>
+    <string name="facecam_shape_label">Qaabka</string>
+    <string name="facecam_lens_label">Muraayadda Kaamerada</string>
+    <string name="facecam_size_label">Cabbirka: %1$d dp</string>
+    <string name="facecam_opacity_label">Muuqashada: %1$d%%</string>
+    <string name="facecam_border_label">Muuji Xuduudda</string>
+    <string name="facecam_lock_label">Xir Booska</string>
+    <string name="btn_done">DHAMMAAD</string>
+    <string name="bubble_rec_mode_label">XUMBADA XILLIGA DUUBISTA</string>
+    <string name="bubble_rec_mode_hint">QARI wuxuu ka saaraa xumbada xilliga duubista; RUUX wuxuu ka dhigaa xumbada laabmay mid aan laga arki karin muuqaalka iyadoo la taaban karo. Duubista hal-app waxay si dabiici ah u qarisaa dulsaarka.</string>
+    <string name="stats_overlay_label">DULSAARKA FPS / CPU / GPU EE WAQTIGA DHABTA AH</string>
+    <string name="toast_stats_overlay_permission">Sii oggolaanshaha Ka Muuji Barnaamijyada Kale Dulsaarkooda si aad u muujiso tirakoobka</string>
+    <string name="capture_mode_label">HABKA DUUBISTA</string>
+    <string name="crop_area_btn_select">DOORO AAGA</string>
+    <string name="crop_btn_save">KEYDI AAGA</string>
+    <string name="crop_live_handle">DHAQAAJI AAGA</string>
+    <string name="crop_live_handle_locked">AAGA WAA LA XIRAY</string>
+    <string name="toast_single_app_android14">Go\'doominta hal-app waxay u baahan tahay Android 14+</string>
+    <string name="toast_crop_area_saved">Aagga duubista gaarka ah waa la keydiyay</string>
+    <string name="toast_crop_overlay_permission">Sii oggolaanshaha Ka Muuji Barnaamijyada Kale Dulsaarkooda si aad u doorato aagga duubista</string>
+    <string name="header_appearance">MUUQAALKA</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">BARAF</string>
+    <string name="theme_slate">BOOR</string>
+    <string name="accent_color_label">MIDABKA XOOGGA</string>
+    <string name="header_capture_controls">DUUBISTA &amp; KONTOROOLLADA</string>
+    <string name="header_storage_naming">KEYDINTA &amp; MAGACAABIDDA</string>
+    <string name="btn_edit">WAX KA BEDDEL</string>
+    <string name="rust_engine_badge">MATOORKA RUST NDK</string>
+    <string name="notif_recovered_title">Duubista Waa La Soo Celiyay</string>
+    <string name="notif_recovered_text">Duubistii hore si toos ah ayaa loogu soo celiyay %1$s</string>
+    <string name="notif_low_memory_saved_title">Duubista Si Toos Ah Ayaa Loo Keydiyay (Xusuus Yar)</string>
+    <string name="audio_mix_balance_label">ISKU DHEELLITIRKA CODKA</string>
+    <string name="audio_mix_game">CIYAAR</string>
+    <string name="audio_mix_balanced">DHEELLITIRAN</string>
+    <string name="audio_mix_voice">COD+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Duubisyadii Ugu Dambeeyay</string>
+    <string name="btn_play">DAAR</string>
+    <string name="btn_share">WADAAG</string>
+    <string name="countdown_label">TIRINTA KA HOR DUUBISTA</string>
+    <string name="stop_screen_off_label">JOOJI MARKA SHAASHADDU DANTO</string>
+    <string name="toast_low_storage_start">Meel banaan oo ku filan ma jirto si loo bilaabo duubista</string>
+    <string name="notif_low_storage_saved_title">Duubista Si Toos Ah Ayaa Loo Keydiyay (Meel Yar)</string>
+    <string name="notif_screen_off_saved_title">Duubista Waa La Keydiyay (Shaashaddu Way Dantay)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">KU SAABSAN</string>
+    <string name="about_title">KU SAABSAN</string>
+    <string name="about_body">Dib-u-qoris adkeysi leh oo il-furan oo Rust ah oo loogu talagalay duubaha shaashadda Android snap24/RecorderX, oo uu wado matoor duubis Rust NDK oo dhalad ah, isku-dare fudud oo Rust saafi ah Fragmented MP4 (fMP4) oo u adkeysta SIGKILL, duubista 4K iyo duubista aagga, lehna isdhexgal Rust oo midaysan oo leh mawduucyo AMOLED, Baraf, iyo Boor toos ah oo ku jira hal APK — eber xog-ururin, eber xayeysiis, eber raad-raac.</string>
+    <string name="about_thanks">Aad baad ugu mahadsan tahay isticmaalka Screen RecorderX! Haddii uu ku caawiyay, fadlan tixgeli deeqda Ko-fi. Macno weyn bay noo leedahay waana ku mahadsan tahay taageeradaada.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">XIR</string>
 </resources>

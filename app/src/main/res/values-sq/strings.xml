@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">Fillo Regjistrimin</string>
     <string name="stop_recording">Ndal Regjistrimin</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Unë e kuptoj (%d)</string>
     <string name="dialog_auto_orientation_button">Unë e kuptoj</string>
     <string name="dialog_overlay_permission_title">Kërkohet leje për mbivendosje</string>
-    <string name="dialog_overlay_permission_message">Për të shfaqur flluskën e kontrolluesit lundrues, RecorderX ka nevojë për leje për t\'u shfaqur mbi aplikacionet e tjera. Ju lutemi jepni atë në ekranin tjetër.</string>
+    <string name="dialog_overlay_permission_message">Për të shfaqur flluskën e kontrolluesit lundrues, Screen RecorderX ka nevojë për leje për t\'u shfaqur mbi aplikacionet e tjera. Ju lutemi jepni atë në ekranin tjetër.</string>
     <string name="btn_grant">Jep leje</string>
     <string name="btn_cancel">Anulo</string>
     <string name="dialog_av1_software_title">⚠ Kodimi i softuerit AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Parazgjedhja e sistemit</string>
     <string name="naming_template_helper">Shkruani prefiksin tuaj të preferuar në kutinë e shabllonit për të personalizuar titujt e videove tuaja të ruajtura.\nShtoni mbajtësin e vendndodhjes {timestamp} për t\'u siguruar që çdo skedar të jetë i organizuar në mënyrë sekuenciale sipas datës.\nKarakteret e pavlefshme hiqen automatikisht, duke caktuar një vulë kohore të pastër nëse është bosh.\nFormati: yyyymmddd_eH. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Rrëshqitni për të ringjyrosur</string>
-    <string name="onboarding_swipe_description">Rrëshqitni majtas ose djathtas kudo mbi zonën e titullit RecorderX për të kaluar midis 12 ngjyrave të mrekullueshme të theksit të temave!</string>
+    <string name="onboarding_swipe_description">Rrëshqitni majtas ose djathtas kudo mbi zonën e titullit Screen RecorderX për të kaluar midis 12 ngjyrave të mrekullueshme të theksit të temave!</string>
     <string name="btn_got_it">E kuptova</string>
     <string name="camera_front">Përpara</string>
     <string name="camera_back">Mbrapa</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Regjistrimi u ruajt</string>
     <string name="notification_saved_text">Prekni për të parë regjistrimin tuaj në /Movies/RecorderX</string>
     <string name="notification_action_delete">Fshije</string>
-    <string name="notification_active_title">RecorderX është aktiv</string>
-    <string name="notification_paused_title">RecorderX është vendosur në pauzë</string>
+    <string name="notification_active_title">Screen RecorderX është aktiv</string>
+    <string name="notification_paused_title">Screen RecorderX është vendosur në pauzë</string>
     <string name="notification_action_pause">Ndalo regjistrimin</string>
     <string name="notification_action_resume">Rifillo regjistrimin</string>
     <string name="notification_action_show">Shfaq</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Leja për regjistrimin e ekranit u refuzua</string>
     <string name="toast_start_recorder_failed">Nisja e regjistruesit dështoi</string>
     <string name="toast_copied_timestamp">{timestamp} u kopjua në kujtesën e fragmenteve</string>
-    <string name="toast_accessibility_permission_mic">Aktivizo lejen e aksesueshmërisë për RecorderX për të kontrolluar mikrofonin</string>
-    <string name="toast_camera_permission_required">Jepni lejen e kamerës në RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Ju lutemi aktivizoni lejen e aksesueshmërisë për RecorderX për të marrë pamje nga ekrani</string>
+    <string name="toast_accessibility_permission_mic">Aktivizo lejen e aksesueshmërisë për Screen RecorderX për të kontrolluar mikrofonin</string>
+    <string name="toast_camera_permission_required">Jepni lejen e kamerës në Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Ju lutemi aktivizoni lejen e aksesueshmërisë për Screen RecorderX për të marrë pamje nga ekrani</string>
     <string name="toast_recording_deleted">Regjistrimi u fshi</string>
     <string name="toast_hardware_av1_not_found">Hardware AV1 nuk u gjet. Po regjistron në modalitetin Softuer AV1…</string>
     <string name="toast_codec_fallback">%1$s nuk ka kodues harduerësh këtu, në vend të kësaj regjistron në %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Mbulimi i Kamerës: JOAKTIV</string>
     <string name="toast_camera_armed">Kamera: AKTIVE (Fillon me regjistrimin)</string>
     <string name="whats_new_title">ÇFARË KA TË RE</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Ndërfaqja Liquid-Glass &amp; Dosja e Ruajtjes</string>
     <string name="whats_new_glass_desc">Aplikacioni, dritaret, kontrollet pluskuese dhe shiriti i furçës në xham të ngrirë me turbullim Android 12+, flluskë kompakte 40dp dhe vendndodhje e personalizuar në krye.</string>
     <string name="whats_new_engine_title">FPS &amp; Bitrate Dinamike dhe Rregullime</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Flluskë, Furçë &amp; Njoftime më të Zgjuara</string>
     <string name="whats_new_controls_desc">Flluskë pritjeje gjithmonë aktive kur ndizet, butona realë njoftimi Android (ruan gjendjen Fshih kur hapet aplikacioni) dhe mjete Move/Cursor me mbyllje automatike dhe rrëshqitje.</string>
     <string name="whats_new_btn">E KUPTOVA</string>
+    <string name="bubble_gear_label">BUTONI I CILËSIMEVE NË FLLUSKË</string>
+    <string name="saved_in_path_format">Ruajtur në: %1$s</string>
+    <string name="btn_change_location">NDRYSHO</string>
+    <string name="btn_reset">RIKTHE</string>
+    <string name="channel_floating_controls">Kontrollet lundruese</string>
+    <string name="notification_idle_title">Kontrollet e Screen RecorderX janë gati</string>
+    <string name="notification_saved_text_format">Prekni për të parë regjistrimin në %1$s</string>
+    <string name="notification_standby_title">Flluska lundruese aktive</string>
+    <string name="notification_standby_text">Prekni Fillo regjistrimin ose hapni flluskën lundruese në çdo kohë.</string>
+    <string name="toast_save_location_updated">Vendndodhja e regjistrimit u përditësua: %1$s</string>
+    <string name="toast_save_location_reset">Vendndodhja e regjistrimit u rikthye në /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Dosja e zgjedhur nuk mund të aksesohej. Ju lutemi zgjidhni një tjetër.</string>
+    <string name="toast_save_location_fallback">Dosja e personalizuar nuk është e disponueshme, po ruhet në /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Kufizuar në %1$dfps në %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Pamjet e ekranit kërkojnë një regjistrim aktiv në Android 13 e poshtë</string>
+    <string name="toast_audio_failed_video_only">Regjistrimi i audios dështoi. Po regjistrohet vetëm video.</string>
+    <string name="toast_video_config_adjusted">Regjistrimi u rregullua në %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Ndërfaqe e vërtetë AMOLED dhe dosje e personalizuar</string>
+    <string name="whats_new_amoled_desc">Ndërfaqe AMOLED plotësisht e zezë me ngjyra dinamike theksi, flluskë lundruese kompakte 40dp dhe vendndodhje e personalizuar e regjistrimit e shfaqur në krye.</string>
+    <string name="toast_no_browser">Nuk u gjet asnjë aplikacion shfletuesi</string>
+    <string name="header_extras_subsystem">MJETET DHE MBIVENDOSJET</string>
+    <string name="shizuku_label">INTEGRIMI ME SHIZUKU</string>
+    <string name="shizuku_btn_connect">LIDHU</string>
+    <string name="shizuku_btn_connected">RIJEP</string>
+    <string name="shizuku_btn_disconnect">SHKËPUTU</string>
+    <string name="shizuku_status_not_running">Nuk po ekzekutohet (hapni aplikacionin Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Po ekzekutohet — prekni LIDHU për të autorizuar</string>
+    <string name="shizuku_status_disconnected">Shkëputur — prekni LIDHU për ta aktivizuar</string>
+    <string name="shizuku_status_ready">Autorizuar — po lidhet…</string>
+    <string name="shizuku_status_connected">Lidhur (shell i ngritur aktiv)</string>
+    <string name="toast_shizuku_not_running">Shizuku nuk po ekzekutohet. Hapni Shizuku fillimisht.</string>
+    <string name="toast_shizuku_granted">Shizuku u lidh dhe lejet u dhanë</string>
+    <string name="toast_shizuku_disconnected">Shizuku u shkëput</string>
+    <string name="show_touches_label">SHFAQ PREKJET GJATË REGJISTRIMIT</string>
+    <string name="toast_show_touches_needs_permission">Lidhni Shizuku ose jepni WRITE_SECURE_SETTINGS përmes ADB për të shfaqur prekjet</string>
+    <string name="camera_shape_square">Katror</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">STILI I KAMERËS SË FYTYRËS</string>
+    <string name="facecam_customize_btn">PERSONALIZO</string>
+    <string name="facecam_dialog_title">Personalizo kamerën e fytyrës</string>
+    <string name="facecam_shape_label">Forma</string>
+    <string name="facecam_lens_label">Lentja e kamerës</string>
+    <string name="facecam_size_label">Madhësia: %1$d dp</string>
+    <string name="facecam_opacity_label">Opaciteti: %1$d%%</string>
+    <string name="facecam_border_label">Shfaq kornizën</string>
+    <string name="facecam_lock_label">Kyç pozicionin</string>
+    <string name="btn_done">KRYER</string>
+    <string name="bubble_rec_mode_label">FLLUSKA GJATË REGJISTRIMIT</string>
+    <string name="bubble_rec_mode_hint">FSHIH e heq flluskën gjatë regjistrimit; FANTAZMË e bën flluskën e palosur të padukshme në video duke mbetur e prekshme. Regjistrimi i një aplikacioni i fsheh mbivendosjet vetvetiu.</string>
+    <string name="stats_overlay_label">MBIVENDOSJA NË KOHË REALE FPS / CPU / GPU</string>
+    <string name="toast_stats_overlay_permission">Jepni lejen Shfaq mbi aplikacionet e tjera për të shfaqur mbivendosjen e statistikave</string>
+    <string name="capture_mode_label">MËNYRA E REGJISTRIMIT</string>
+    <string name="crop_area_btn_select">ZGJIDH ZONËN</string>
+    <string name="crop_btn_save">RUAJ ZONËN</string>
+    <string name="crop_live_handle">LËVIZ ZONËN</string>
+    <string name="crop_live_handle_locked">ZONA E KYÇUR</string>
+    <string name="toast_single_app_android14">Izolimi i një aplikacioni kërkon Android 14+</string>
+    <string name="toast_crop_area_saved">Zona e personalizuar e regjistrimit u ruajt</string>
+    <string name="toast_crop_overlay_permission">Jepni lejen Shfaq mbi aplikacionet e tjera për të zgjedhur zonën e regjistrimit</string>
+    <string name="header_appearance">PAMJA</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">BRYMË</string>
+    <string name="theme_slate">RRASË</string>
+    <string name="accent_color_label">NGJYRA E THEKSIT</string>
+    <string name="header_capture_controls">REGJISTRIMI DHE KONTROLLET</string>
+    <string name="header_storage_naming">RUAJTJA DHE EMËRTIMI</string>
+    <string name="btn_edit">NDRYSHO</string>
+    <string name="rust_engine_badge">MOTOR RUST NDK</string>
+    <string name="notif_recovered_title">Regjistrimi u rikuperua</string>
+    <string name="notif_recovered_text">Regjistrimi i mëparshëm u rikuperua automatikisht në %1$s</string>
+    <string name="notif_low_memory_saved_title">Regjistrimi u ruajt automatikisht (memorie e ulët)</string>
+    <string name="audio_mix_balance_label">BALANCA E MIKSIT AUDIO</string>
+    <string name="audio_mix_game">LOJË</string>
+    <string name="audio_mix_balanced">BALANCUAR</string>
+    <string name="audio_mix_voice">ZË+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Regjistrimet e fundit</string>
+    <string name="btn_play">LUAJ</string>
+    <string name="btn_share">NDAJ</string>
+    <string name="countdown_label">NUMËRIMI PARA REGJISTRIMIT</string>
+    <string name="stop_screen_off_label">NDALO KUR FIKET EKRANI</string>
+    <string name="toast_low_storage_start">Nuk ka hapësirë të lirë të mjaftueshme për të nisur regjistrimin</string>
+    <string name="notif_low_storage_saved_title">Regjistrimi u ruajt automatikisht (hapësirë e ulët)</string>
+    <string name="notif_screen_off_saved_title">Regjistrimi u ruajt (ekrani u fik)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">RRETH</string>
+    <string name="about_title">RRETH</string>
+    <string name="about_body">Një rishkrim i qëndrueshëm me burim të hapur në Rust i regjistruesit të ekranit Android snap24/RecorderX, i mundësuar nga një motor nativ regjistrimi Rust NDK, një mukser i lehtë Fragmented MP4 (fMP4) në Rust të pastër rezistent ndaj SIGKILL, regjistrim 4K dhe regjistrim zone, me një ndërfaqe të unifikuar Rust me temat AMOLED, Brymë dhe Rrasë në një APK të vetme — zero telemetri, zero reklama, zero gjurmim.</string>
+    <string name="about_thanks">Ju faleminderit shumë që përdorni Screen RecorderX! Nëse ju ka ndihmuar, ju lutemi merrni parasysh një dhurim në Ko-fi. Do të thotë shumë për ne dhe faleminderit për mbështetjen tuaj.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">MBYLL</string>
 </resources>

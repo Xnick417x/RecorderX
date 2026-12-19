@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ចាប់ផ្តើមថត</string>
     <string name="stop_recording">បញ្ឈប់ការថត</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">ខ្ញុំយល់ (%d)</string>
     <string name="dialog_auto_orientation_button">ខ្ញុំយល់</string>
     <string name="dialog_overlay_permission_title">តម្រូវឱ្យមានការអនុញ្ញាតលើការលាប</string>
-    <string name="dialog_overlay_permission_message">ដើម្បីបង្ហាញពពុះឧបករណ៍បញ្ជាអណ្តែតនោះ RecorderX ត្រូវការការអនុញ្ញាតដើម្បីបង្ហាញលើកម្មវិធីផ្សេងទៀត។ សូមផ្តល់វានៅលើអេក្រង់បន្ទាប់។</string>
+    <string name="dialog_overlay_permission_message">ដើម្បីបង្ហាញពពុះឧបករណ៍បញ្ជាអណ្តែតនោះ Screen RecorderX ត្រូវការការអនុញ្ញាតដើម្បីបង្ហាញលើកម្មវិធីផ្សេងទៀត។ សូមផ្តល់វានៅលើអេក្រង់បន្ទាប់។</string>
     <string name="btn_grant">ជំនួយ</string>
     <string name="btn_cancel">បោះបង់</string>
     <string name="dialog_av1_software_title">⚠ ការអ៊ិនកូដកម្មវិធី AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">លំនាំដើមប្រព័ន្ធ</string>
     <string name="naming_template_helper">វាយបញ្ចូលបុព្វបទដែលអ្នកពេញចិត្តក្នុងប្រអប់គំរូ ដើម្បីកំណត់ចំណងជើងវីដេអូដែលអ្នកបានរក្សាទុកជាលក្ខណៈផ្ទាល់ខ្លួន។\nបន្ថែមកន្លែងដាក់ {timestamp} ដើម្បីធានាថារាល់ឯកសារត្រូវបានរៀបចំតាមលំដាប់លំដោយតាមកាលបរិច្ឆេទ។\nតួអក្សរមិនត្រឹមត្រូវត្រូវបានដកចេញដោយស្វ័យប្រវត្តិ ដោយកំណត់លំនាំដើមទៅជាត្រាពេលវេលាស្អាត ប្រសិនបើទទេ។\nទម្រង់៖ yyyyMMdd_Hmmss 20260712_143000)។</string>
     <string name="onboarding_swipe_title">🎨 អូសដើម្បីប្ដូរពណ៌</string>
-    <string name="onboarding_swipe_description">អូសទៅឆ្វេង ឬទៅស្តាំកន្លែងណាក៏បានលើផ្ទៃចំណងជើង RecorderX ដើម្បីរង្វង់រវាងពណ៌សង្កត់សំឡេងប្រធានបទដ៏ស្រស់ស្អាតចំនួន 12!</string>
+    <string name="onboarding_swipe_description">អូសទៅឆ្វេង ឬទៅស្តាំកន្លែងណាក៏បានលើផ្ទៃចំណងជើង Screen RecorderX ដើម្បីរង្វង់រវាងពណ៌សង្កត់សំឡេងប្រធានបទដ៏ស្រស់ស្អាតចំនួន 12!</string>
     <string name="btn_got_it">យល់ហើយ។</string>
     <string name="camera_front">ខាងមុខ</string>
     <string name="camera_back">ត្រឡប់មកវិញ</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">បានរក្សាទុកការថត</string>
     <string name="notification_saved_text">ប៉ះដើម្បីមើលការថតរបស់អ្នកនៅក្នុង /Movies/RecorderX</string>
     <string name="notification_action_delete">លុប</string>
-    <string name="notification_active_title">RecorderX សកម្ម</string>
-    <string name="notification_paused_title">RecorderX ត្រូវបានផ្អាក</string>
+    <string name="notification_active_title">Screen RecorderX សកម្ម</string>
+    <string name="notification_paused_title">Screen RecorderX ត្រូវបានផ្អាក</string>
     <string name="notification_action_pause">ផ្អាកការថត</string>
     <string name="notification_action_resume">បន្តការថត</string>
     <string name="notification_action_show">បង្ហាញ</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">ការអនុញ្ញាតឱ្យថតអេក្រង់ត្រូវបានបដិសេធ</string>
     <string name="toast_start_recorder_failed">បរាជ័យក្នុងការចាប់ផ្តើមឧបករណ៍ថតសំឡេង</string>
     <string name="toast_copied_timestamp">បានចម្លង {timestamp} ទៅក្ដារតម្បៀតខ្ទាស់</string>
-    <string name="toast_accessibility_permission_mic">សូមបើកការអនុញ្ញាតលទ្ធភាពប្រើប្រាស់សម្រាប់ RecorderX ដើម្បីគ្រប់គ្រងមីក្រូហ្វូន</string>
-    <string name="toast_camera_permission_required">សូមផ្តល់ការអនុញ្ញាតកាមេរ៉ានៅក្នុង RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">សូមបើកការអនុញ្ញាតលទ្ធភាពប្រើប្រាស់សម្រាប់ RecorderX ដើម្បីថតរូបអេក្រង់</string>
+    <string name="toast_accessibility_permission_mic">សូមបើកការអនុញ្ញាតលទ្ធភាពប្រើប្រាស់សម្រាប់ Screen RecorderX ដើម្បីគ្រប់គ្រងមីក្រូហ្វូន</string>
+    <string name="toast_camera_permission_required">សូមផ្តល់ការអនុញ្ញាតកាមេរ៉ានៅក្នុង Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">សូមបើកការអនុញ្ញាតលទ្ធភាពប្រើប្រាស់សម្រាប់ Screen RecorderX ដើម្បីថតរូបអេក្រង់</string>
     <string name="toast_recording_deleted">បានលុបការថត</string>
     <string name="toast_hardware_av1_not_found">រកមិនឃើញ Hardware AV1 ទេ។ កំពុងថតនៅក្នុងរបៀប Software AV1...</string>
     <string name="toast_codec_fallback">%1$s មិនមានឧបករណ៍បំប្លែងផ្នែករឹងនៅទីនេះទេ ដោយថតជា %2$s ជំនួសវិញ។</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">ផ្ទាំងកាមេរ៉ា: បិទ</string>
     <string name="toast_camera_armed">កាមេរ៉ា: បើក (ចាប់ផ្តើមជាមួយការថត)</string>
     <string name="whats_new_title">មានអ្វីថ្មី</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI និងថតរក្សាទុកផ្ទាល់ខ្លួន</string>
     <string name="whats_new_glass_desc">កែលម្អកម្មវិធី ផ្ទាំងសន្ទនា ប៊ូតុងអណ្តែត និងជក់ជាកញ្ចក់ស្រអាប់ជាមួយ Android 12+ blur ពពុះតូច 40dp និងការជ្រើសរើសទីតាំងរក្សាទុកក្នុងរបារខាងលើ។</string>
     <string name="whats_new_engine_title">FPS និង Bitrate ថាមវន្ត + ការកែសម្រួលថត</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">ពពុះឆ្លាតវៃ ជក់ និងការជូនដំណឹង</string>
     <string name="whats_new_controls_desc">ពពុះរង់ចាំបើកជានិច្ចពេលបើក ប៊ូតុងជូនដំណឹង Android ពិត (រក្សាស្ថានភាពលាក់ពេលបើកកម្មវិធី) និង Move/Cursor បិទដោយស្វ័យប្រវត្តិដោយអាចរំកិលអេក្រង់បាន។</string>
     <string name="whats_new_btn">យល់ហើយ</string>
+    <string name="bubble_gear_label">ប៊ូតុងការកំណត់ក្នុងពពុះអណ្តែត</string>
+    <string name="saved_in_path_format">បានរក្សាទុកនៅ៖ %1$s</string>
+    <string name="btn_change_location">ប្តូរ</string>
+    <string name="btn_reset">កំណត់ឡើងវិញ</string>
+    <string name="channel_floating_controls">ប៊ូតុងបញ្ជាអណ្តែត</string>
+    <string name="notification_idle_title">ប៊ូតុងបញ្ជា Screen RecorderX រួចរាល់ហើយ</string>
+    <string name="notification_saved_text_format">ប៉ះដើម្បីមើលការថតរបស់អ្នកនៅក្នុង %1$s</string>
+    <string name="notification_standby_title">ពពុះអណ្តែតកំពុងសកម្ម</string>
+    <string name="notification_standby_text">ប៉ះ ចាប់ផ្តើមថត ឬបើកពពុះអណ្តែតគ្រប់ពេលវេលា។</string>
+    <string name="toast_save_location_updated">ទីតាំងថតត្រូវបានធ្វើបច្ចុប្បន្នភាព៖ %1$s</string>
+    <string name="toast_save_location_reset">ទីតាំងថតត្រូវបានកំណត់ឡើងវិញទៅ /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">មិនអាចចូលប្រើថតដែលបានជ្រើសរើសបានទេ។ សូមជ្រើសរើសថតផ្សេងទៀត។</string>
+    <string name="toast_save_location_fallback">ថតផ្ទាល់ខ្លួនមិនអាចប្រើបានទេ កំពុងរក្សាទុកទៅ /Movies/RecorderX</string>
+    <string name="toast_fps_capped">បានកំណត់ត្រឹម %1$dfps នៅ %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">រូបថតអេក្រង់តម្រូវឱ្យមានការថតកំពុងដំណើរការនៅលើ Android 13 និងទាបជាងនេះ</string>
+    <string name="toast_audio_failed_video_only">ការថតសំឡេងបានបរាជ័យ។ កំពុងថតតែវីដេអូប៉ុណ្ណោះ។</string>
+    <string name="toast_video_config_adjusted">ការថតត្រូវបានកែសម្រួលទៅ %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">UI AMOLED ពិតប្រាកដ និងថតរក្សាទុកផ្ទាល់ខ្លួន</string>
+    <string name="whats_new_amoled_desc">ចំណុចប្រទាក់ AMOLED ខ្មៅសុទ្ធជាមួយពណ៌សង្កត់ថាមវន្ត ប៊ូតុងអណ្តែតតូចទំហំ 40dp និងទីតាំងថតផ្ទាល់ខ្លួនដែលបង្ហាញនៅផ្នែកក្បាល។</string>
+    <string name="toast_no_browser">រកមិនឃើញកម្មវិធីរុករកទេ</string>
+    <string name="header_extras_subsystem">ឧបករណ៍ និងការត្រួតលើគ្នា</string>
+    <string name="shizuku_label">ការរួមបញ្ចូល SHIZUKU</string>
+    <string name="shizuku_btn_connect">ភ្ជាប់</string>
+    <string name="shizuku_btn_connected">ផ្តល់សិទ្ធិម្តងទៀត</string>
+    <string name="shizuku_btn_disconnect">ផ្តាច់</string>
+    <string name="shizuku_status_not_running">មិនដំណើរការទេ (សូមបើកកម្មវិធី Shizuku)</string>
+    <string name="shizuku_status_permission_needed">កំពុងដំណើរការ — ប៉ះ ភ្ជាប់ ដើម្បីអនុញ្ញាត</string>
+    <string name="shizuku_status_disconnected">បានផ្តាច់ — ប៉ះ ភ្ជាប់ ដើម្បីបើក</string>
+    <string name="shizuku_status_ready">បានអនុញ្ញាត — កំពុងភ្ជាប់…</string>
+    <string name="shizuku_status_connected">បានភ្ជាប់ (shell កម្រិតខ្ពស់កំពុងសកម្ម)</string>
+    <string name="toast_shizuku_not_running">Shizuku មិនដំណើរការទេ។ សូមបើក Shizuku ជាមុនសិន។</string>
+    <string name="toast_shizuku_granted">បានភ្ជាប់ Shizuku និងផ្តល់សិទ្ធិរួចរាល់</string>
+    <string name="toast_shizuku_disconnected">បានផ្តាច់ Shizuku ហើយ</string>
+    <string name="show_touches_label">បង្ហាញការប៉ះពេលកំពុងថត</string>
+    <string name="toast_show_touches_needs_permission">ភ្ជាប់ Shizuku ឬផ្តល់ WRITE_SECURE_SETTINGS តាម ADB ដើម្បីបង្ហាញការប៉ះ</string>
+    <string name="camera_shape_square">ការ៉េ</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">រចនាប័ទ្ម FACECAM</string>
+    <string name="facecam_customize_btn">កែតម្រូវ</string>
+    <string name="facecam_dialog_title">កែតម្រូវ Facecam</string>
+    <string name="facecam_shape_label">រូបរាង</string>
+    <string name="facecam_lens_label">កែវកាមេរ៉ា</string>
+    <string name="facecam_size_label">ទំហំ៖ %1$d dp</string>
+    <string name="facecam_opacity_label">ភាពស្រអាប់៖ %1$d%%</string>
+    <string name="facecam_border_label">បង្ហាញស៊ុម</string>
+    <string name="facecam_lock_label">ចាក់សោទីតាំង</string>
+    <string name="btn_done">រួចរាល់</string>
+    <string name="bubble_rec_mode_label">ពពុះអណ្តែតពេលកំពុងថត</string>
+    <string name="bubble_rec_mode_hint">លាក់ នឹងដកពពុះអណ្តែតចេញពេលកំពុងថត; ខ្មោច ធ្វើឱ្យពពុះអណ្តែតដែលបានបង្រួមមើលមិនឃើញក្នុងវីដេអូ ប៉ុន្តែនៅតែអាចប៉ះបាន។ ការថតកម្មវិធីតែមួយលាក់ការត្រួតលើគ្នាដោយស្វ័យប្រវត្តិ។</string>
+    <string name="stats_overlay_label">ការត្រួត FPS / CPU / GPU ពេលវេលាជាក់ស្តែង</string>
+    <string name="toast_stats_overlay_permission">សូមផ្តល់សិទ្ធិ បង្ហាញលើកម្មវិធីផ្សេងទៀត ដើម្បីបង្ហាញផ្ទាំងស្ថិតិ</string>
+    <string name="capture_mode_label">របៀបថត</string>
+    <string name="crop_area_btn_select">ជ្រើសរើសតំបន់</string>
+    <string name="crop_btn_save">រក្សាទុកតំបន់</string>
+    <string name="crop_live_handle">ផ្លាស់ទីតំបន់</string>
+    <string name="crop_live_handle_locked">តំបន់ត្រូវបានចាក់សោ</string>
+    <string name="toast_single_app_android14">ការផ្តាច់កម្មវិធីតែមួយតម្រូវឱ្យមាន Android 14+</string>
+    <string name="toast_crop_area_saved">បានរក្សាទុកតំបន់ថតផ្ទាល់ខ្លួនហើយ</string>
+    <string name="toast_crop_overlay_permission">សូមផ្តល់សិទ្ធិ បង្ហាញលើកម្មវិធីផ្សេងទៀត ដើម្បីជ្រើសរើសតំបន់ថត</string>
+    <string name="header_appearance">រូបរាង</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ទឹកកក</string>
+    <string name="theme_slate">ថ្មខៀវ</string>
+    <string name="accent_color_label">ពណ៌សង្កត់</string>
+    <string name="header_capture_controls">ការថត និងការបញ្ជា</string>
+    <string name="header_storage_naming">ទំហំផ្ទុក និងការដាក់ឈ្មោះ</string>
+    <string name="btn_edit">កែសម្រួល</string>
+    <string name="rust_engine_badge">ម៉ាស៊ីន RUST NDK</string>
+    <string name="notif_recovered_title">បានស្តារការថតឡើងវិញ</string>
+    <string name="notif_recovered_text">ការថតមុនត្រូវបានស្តារឡើងវិញដោយស្វ័យប្រវត្តិនៅក្នុង %1$s</string>
+    <string name="notif_low_memory_saved_title">បានរក្សាទុកការថតដោយស្វ័យប្រវត្តិ (អង្គចងចាំទាប)</string>
+    <string name="audio_mix_balance_label">តុល្យភាពការលាយសំឡេង</string>
+    <string name="audio_mix_game">ហ្គេម</string>
+    <string name="audio_mix_balanced">តុល្យភាព</string>
+    <string name="audio_mix_voice">សំឡេង+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">ការថតថ្មីៗ</string>
+    <string name="btn_play">ចាក់</string>
+    <string name="btn_share">ចែករំលែក</string>
+    <string name="countdown_label">ការរាប់ថយក្រោយមុនពេលថត</string>
+    <string name="stop_screen_off_label">បញ្ឈប់ពេលបិទអេក្រង់</string>
+    <string name="toast_low_storage_start">ទំហំផ្ទុកទំនេរមិនគ្រប់គ្រាន់ដើម្បីចាប់ផ្តើមថតទេ</string>
+    <string name="notif_low_storage_saved_title">បានរក្សាទុកការថតដោយស្វ័យប្រវត្តិ (ទំហំផ្ទុកទាប)</string>
+    <string name="notif_screen_off_saved_title">បានរក្សាទុកការថត (បិទអេក្រង់)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">អំពី</string>
+    <string name="about_title">អំពីកម្មវិធី</string>
+    <string name="about_body">កម្មវិធីថតអេក្រង់ Android snap24/RecorderX ដែលត្រូវបានសរសេរឡើងវិញដោយប្រើ Rust កូដបើកចំហដ៏រឹងមាំ ដំណើរការដោយម៉ាស៊ីនថត Rust NDK ដើម, កម្មវិធីបញ្ចូល Fragmented MP4 (fMP4) ជា Rust សុទ្ធដែលស្រាល និងធន់នឹង SIGKILL, ការថតកម្រិត 4K និងការថតតំបន់ ជាមួយចំណុចប្រទាក់ Rust រួមបញ្ចូលគ្នាដែលមានរចនាប័ទ្មផ្ទាល់ AMOLED, ទឹកកក និង ថ្មខៀវ នៅក្នុង APK តែមួយ — គ្មានតេឡេម៉ែត្រី គ្មានការផ្សាយពាណិជ្ជកម្ម គ្មានការតាមដាន។</string>
+    <string name="about_thanks">សូមអរគុណច្រើនសម្រាប់ការប្រើប្រាស់ Screen RecorderX! ប្រសិនបើវាបានជួយអ្នក សូមពិចារណាបរិច្ចាគតាម Ko-fi។ វាមានន័យធំធេងសម្រាប់ពួកយើង ហើយសូមអរគុណសម្រាប់ការគាំទ្ររបស់អ្នក។</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">បិទ</string>
 </resources>

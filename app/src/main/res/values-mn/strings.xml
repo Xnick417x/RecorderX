@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">БИЧЛЭГ ЭХЛҮҮЛЭХ</string>
     <string name="stop_recording">БИЧЛЭГ ЗОГСООХ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Би ойлгож байна (%d)</string>
     <string name="dialog_auto_orientation_button">Би ойлгож байна</string>
     <string name="dialog_overlay_permission_title">Давхардсан зөвшөөрөл шаардлагатай</string>
-    <string name="dialog_overlay_permission_message">Хөвөгч хянагчийн бөмбөлгийг харуулахын тулд RecorderX-д бусад аппликешн дээр харуулах зөвшөөрөл шаардлагатай. Дараагийн дэлгэцэн дээр зөвшөөрнө үү.</string>
+    <string name="dialog_overlay_permission_message">Хөвөгч хянагчийн бөмбөлгийг харуулахын тулд Screen RecorderX-д бусад аппликешн дээр харуулах зөвшөөрөл шаардлагатай. Дараагийн дэлгэцэн дээр зөвшөөрнө үү.</string>
     <string name="btn_grant">Грант</string>
     <string name="btn_cancel">Цуцлах</string>
     <string name="dialog_av1_software_title">⚠ AV1 програм хангамжийн кодчилол</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Системийн өгөгдмөл</string>
     <string name="naming_template_helper">Хадгалсан видеоны гарчгийг өөрчлөхийн тулд загварын талбарт дуртай угтвараа бичнэ үү.\nФайл бүрийг огноогоор нь дараалан цэгцлэхийн тулд {timestamp} орлуулагчийг нэмнэ үү.\nХүчингүй тэмдэгтүүдийг автоматаар хасна, хэрэв хоосон бол өгөгдмөл нь цэвэр цагийн тэмдэглэгээ болно.\nФормат: yyyyMMdd_hg. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Дахин будахын тулд шударна уу</string>
-    <string name="onboarding_swipe_description">RecorderX гарчгийн талбарыг зүүн эсвэл баруун тийш шударна уу, 12 гоёмсог загварын өргөлтийн өнгө хооронд эргэлдэнэ!</string>
+    <string name="onboarding_swipe_description">Screen RecorderX гарчгийн талбарыг зүүн эсвэл баруун тийш шударна уу, 12 гоёмсог загварын өргөлтийн өнгө хооронд эргэлдэнэ!</string>
     <string name="btn_got_it">Ойлголоо</string>
     <string name="camera_front">Урд</string>
     <string name="camera_back">Буцах</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Бичлэг хадгалагдсан</string>
     <string name="notification_saved_text">Бичлэгээ /Movies/RecorderX дээр үзэхийн тулд товшино уу</string>
     <string name="notification_action_delete">Устгах</string>
-    <string name="notification_active_title">RecorderX идэвхтэй байна</string>
-    <string name="notification_paused_title">RecorderX түр зогссон</string>
+    <string name="notification_active_title">Screen RecorderX идэвхтэй байна</string>
+    <string name="notification_paused_title">Screen RecorderX түр зогссон</string>
     <string name="notification_action_pause">Бичлэгийг түр зогсоох</string>
     <string name="notification_action_resume">Бичлэгийг үргэлжлүүлэх</string>
     <string name="notification_action_show">Үзүүлэх</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Дэлгэцийн зураг авах зөвшөөрлийг үгүйсгэв</string>
     <string name="toast_start_recorder_failed">Бичигчийг эхлүүлж чадсангүй</string>
     <string name="toast_copied_timestamp">{timestamp}-г санах ой руу хуулсан</string>
-    <string name="toast_accessibility_permission_mic">Микрофоныг удирдахын тулд RecorderX-д хандах хандалтын зөвшөөрлийг идэвхжүүлнэ үү</string>
-    <string name="toast_camera_permission_required">RecorderX дээр Камер ашиглах зөвшөөрлийг өгнө үү</string>
-    <string name="toast_accessibility_permission_screenshot">RecorderX-д дэлгэцийн агшин авахын тулд Хандалтын зөвшөөрлийг идэвхжүүлнэ үү</string>
+    <string name="toast_accessibility_permission_mic">Микрофоныг удирдахын тулд Screen RecorderX-д хандах хандалтын зөвшөөрлийг идэвхжүүлнэ үү</string>
+    <string name="toast_camera_permission_required">Screen RecorderX дээр Камер ашиглах зөвшөөрлийг өгнө үү</string>
+    <string name="toast_accessibility_permission_screenshot">Screen RecorderX-д дэлгэцийн агшин авахын тулд Хандалтын зөвшөөрлийг идэвхжүүлнэ үү</string>
     <string name="toast_recording_deleted">Бичлэгийг устгасан</string>
     <string name="toast_hardware_av1_not_found">AV1 техник хангамж олдсонгүй. Програм хангамжийн AV1 горимд бичиж байна...</string>
     <string name="toast_codec_fallback">%1$s-д техник хангамжийн кодлогч байхгүй, оронд нь %2$s дээр бичиж байна.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Камер давхарга: УНТРААЛТТАЙ</string>
     <string name="toast_camera_armed">Камер: АСААЛТТАЙ (Бичлэг эхлэх үед эхэлнэ)</string>
     <string name="whats_new_title">ШИНЭ БОЛОМЖУУД</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI ба хадгалах хавтас</string>
     <string name="whats_new_glass_desc">Апп, цонх, хөвөгч удирдлага болон бийрийн самбарыг Android 12+ бүрсийлттэй царцсан шилэн загвараар шинэчилж, жижиг 40dp бөмбөлөг ба дээд хэсэгт бичлэгийн хавтас нэмлээ.</string>
     <string name="whats_new_engine_title">Динамик FPS, битрейт ба бичлэгийн засвар</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Ухаалаг бөмбөлөг, бийр ба мэдэгдэл</string>
     <string name="whats_new_controls_desc">Асаалттай үед байнгын бэлэн бөмбөлөг, жинхэнэ Android мэдэгдлийн товчууд (апп нээхэд Нуух төлөвийг хадгална) ба гүйлгэх боломжтой авто-нуугдах Move/Cursor.</string>
     <string name="whats_new_btn">ОЙЛГОЛОО</string>
+    <string name="bubble_gear_label">ХӨВӨГЧ ТОВЧНЫ ТОХИРГОО</string>
+    <string name="saved_in_path_format">Хадгалсан байршил: %1$s</string>
+    <string name="btn_change_location">ӨӨРЧЛӨХ</string>
+    <string name="btn_reset">СЭРГЭЭХ</string>
+    <string name="channel_floating_controls">Хөвөгч удирдлага</string>
+    <string name="notification_idle_title">Screen RecorderX удирдлага бэлэн</string>
+    <string name="notification_saved_text_format">%1$s доторх бичлэгээ үзэхийн тулд товшино уу</string>
+    <string name="notification_standby_title">Хөвөгч бөмбөлөг идэвхтэй</string>
+    <string name="notification_standby_text">Бичлэг эхлүүлэх дээр товших эсвэл хөвөгч бөмбөлгийг хүссэн үедээ нээнэ үү.</string>
+    <string name="toast_save_location_updated">Бичлэг хадгалах байршил шинэчлэгдлээ: %1$s</string>
+    <string name="toast_save_location_reset">Бичлэг хадгалах байршил /Movies/RecorderX руу сэргээгдлээ</string>
+    <string name="toast_save_location_invalid">Сонгосон хавтсанд хандах боломжгүй байна. Өөр хавтас сонгоно уу.</string>
+    <string name="toast_save_location_fallback">Тусгай хавтас боломжгүй тул /Movies/RecorderX хавтсанд хадгалж байна</string>
+    <string name="toast_fps_capped">%2$dx%3$d нягтаршилд %1$dfps хүртэл хязгаарлагдлаа</string>
+    <string name="toast_screenshot_needs_recording">Android 13 болон түүнээс өмнөх хувилбарт дэлгэцийн зураг авахын тулд идэвхтэй бичлэг шаардлагатай</string>
+    <string name="toast_audio_failed_video_only">Дуу бичихэд алдаа гарлаа. Зөвхөн дүрс бичиж байна.</string>
+    <string name="toast_video_config_adjusted">Бичлэгийг %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) болгон тохирууллаа</string>
+    <string name="whats_new_amoled_title">Жинхэнэ AMOLED интерфэйс ба тусгай хадгалах хавтас</string>
+    <string name="whats_new_amoled_desc">Динамик онцлох өнгө бүхий цэвэр хар AMOLED интерфэйс, авсаархан 40dp хөвөгч бөмбөлөг болон толгой хэсэгт харагдах тусгай бичлэг хадгалах байршил.</string>
+    <string name="toast_no_browser">Хөтчийн апп олдсонгүй</string>
+    <string name="header_extras_subsystem">ХЭРЭГСЭЛ БА ДАВХАРГА</string>
+    <string name="shizuku_label">SHIZUKU ХОЛБОЛТ</string>
+    <string name="shizuku_btn_connect">ХОЛБОХ</string>
+    <string name="shizuku_btn_connected">ДАХИН ОЛГОХ</string>
+    <string name="shizuku_btn_disconnect">САЛГАХ</string>
+    <string name="shizuku_status_not_running">Ажиллаагүй байна (Shizuku аппыг эхлүүлнэ үү)</string>
+    <string name="shizuku_status_permission_needed">Ажиллаж байна — зөвшөөрөхийн тулд ХОЛБОХ дээр товшино уу</string>
+    <string name="shizuku_status_disconnected">Салгагдсан — идэвхжүүлэхийн тулд ХОЛБОХ дээр товшино уу</string>
+    <string name="shizuku_status_ready">Зөвшөөрөгдсөн — холбогдож байна…</string>
+    <string name="shizuku_status_connected">Холбогдсон (өндөр эрхтэй бүрхүүл идэвхтэй)</string>
+    <string name="toast_shizuku_not_running">Shizuku ажиллахгүй байна. Эхлээд Shizuku-г ажиллуулна уу.</string>
+    <string name="toast_shizuku_granted">Shizuku холбогдож, зөвшөөрлүүд олгогдлоо</string>
+    <string name="toast_shizuku_disconnected">Shizuku салгагдлаа</string>
+    <string name="show_touches_label">БИЧЛЭГИЙН ҮЕД ХҮРЭЛТИЙГ ХАРУУЛАХ</string>
+    <string name="toast_show_touches_needs_permission">Хүрэлтийг харуулахын тулд Shizuku-г холбох эсвэл ADB-ээр WRITE_SECURE_SETTINGS зөвшөөрөл олгоно уу</string>
+    <string name="camera_shape_square">Дөрвөлжин</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">НҮҮР КАМЕРЫН ЗАГВАР</string>
+    <string name="facecam_customize_btn">ТОХИРУУЛАХ</string>
+    <string name="facecam_dialog_title">Нүүр камер тохируулах</string>
+    <string name="facecam_shape_label">Хэлбэр</string>
+    <string name="facecam_lens_label">Камерын линз</string>
+    <string name="facecam_size_label">Хэмжээ: %1$d dp</string>
+    <string name="facecam_opacity_label">Тунгалаг бус байдал: %1$d%%</string>
+    <string name="facecam_border_label">Хүрээ харуулах</string>
+    <string name="facecam_lock_label">Байрлал түгжих</string>
+    <string name="btn_done">БОЛСОН</string>
+    <string name="bubble_rec_mode_label">БИЧЛЭГИЙН ҮЕИЙН БӨМБӨЛӨГ</string>
+    <string name="bubble_rec_mode_hint">НУУХ горим нь бичлэг хийх үед бөмбөлгийг арилгана; СҮҮДЭР горим нь хураасан бөмбөлгийг видеонд үл үзэгдэх болгох ч товших боломжтой хэвээр үлдээнэ. Дан апп бичих горим нь давхаргуудыг автоматаар нууна.</string>
+    <string name="stats_overlay_label">БОДИТ ЦАГИЙН FPS / CPU / GPU ДАВХАРГА</string>
+    <string name="toast_stats_overlay_permission">Үзүүлэлтийн давхаргыг харуулахын тулд бусад апп дээр харуулах зөвшөөрөл олгоно уу</string>
+    <string name="capture_mode_label">БИЧИХ ГОРИМ</string>
+    <string name="crop_area_btn_select">БҮС СОНГОХ</string>
+    <string name="crop_btn_save">БҮСИЙГ ХАДГАЛАХ</string>
+    <string name="crop_live_handle">БҮСИЙГ ЗӨӨХ</string>
+    <string name="crop_live_handle_locked">БҮС ТҮГЖИГДСЭН</string>
+    <string name="toast_single_app_android14">Дан апп тусгаарлахад Android 14+ шаардлагатай</string>
+    <string name="toast_crop_area_saved">Тусгай бичих бүс хадгалагдлаа</string>
+    <string name="toast_crop_overlay_permission">Бичих бүсийг сонгохын тулд бусад апп дээр харуулах зөвшөөрөл олгоно уу</string>
+    <string name="header_appearance">ГАДНА ТӨРХ</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ЦАН</string>
+    <string name="theme_slate">ЗАНАР</string>
+    <string name="accent_color_label">ОНЦЛОХ ӨНГӨ</string>
+    <string name="header_capture_controls">БИЧЛЭГ БА УДИРДЛАГА</string>
+    <string name="header_storage_naming">САН БА НЭРШИЛ</string>
+    <string name="btn_edit">ЗАСАХ</string>
+    <string name="rust_engine_badge">RUST NDK ХӨДӨЛГҮҮР</string>
+    <string name="notif_recovered_title">Бичлэг сэргээгдлээ</string>
+    <string name="notif_recovered_text">Өмнөх бичлэг %1$s дотор автоматаар сэргээгдлээ</string>
+    <string name="notif_low_memory_saved_title">Бичлэг автоматаар хадгалагдлаа (Санах ой бага)</string>
+    <string name="audio_mix_balance_label">ДУУНЫ МИКСИЙН ТЭНЦВЭР</string>
+    <string name="audio_mix_game">ТОГЛООМ</string>
+    <string name="audio_mix_balanced">ТЭНЦВЭРТЭЙ</string>
+    <string name="audio_mix_voice">ДУУ ХООЛОЙ+</string>
+    <string name="hdr_video_label">10-БИТ HDR (HLG)</string>
+    <string name="recordings_browser_title">Сүүлийн бичлэгүүд</string>
+    <string name="btn_play">ТОГЛУУЛАХ</string>
+    <string name="btn_share">ХУВААЛЦАХ</string>
+    <string name="countdown_label">БИЧЛЭГИЙН ӨМНӨХ ТООЛОЛ</string>
+    <string name="stop_screen_off_label">ДЭЛГЭЦ УНТРАХАД ЗОГСООХ</string>
+    <string name="toast_low_storage_start">Бичлэг эхлүүлэхэд хангалттай сул зай байхгүй байна</string>
+    <string name="notif_low_storage_saved_title">Бичлэг автоматаар хадгалагдлаа (Зай бага)</string>
+    <string name="notif_screen_off_saved_title">Бичлэг хадгалагдлаа (Дэлгэц унтарсан)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">ТУХАЙ</string>
+    <string name="about_title">ТУХАЙ</string>
+    <string name="about_body">Уугуул Rust NDK бичлэгийн хөдөлгүүр, хөнгөн бөгөөд SIGKILL-д тэсвэртэй цэвэр Rust хэлний Fragmented MP4 (fMP4) муксер, 4K бичлэг болон бүсчлэн бичих чадвартай, мөн нэг APK дотор бодит цагийн AMOLED, Цан, Занар загварууд бүхий нэгдсэн Rust интерфэйстэй Android дэлгэц бичигч snap24/RecorderX-ийн найдвартай, нээлттэй эхийн Rust дахин бичилт — телеметр байхгүй, зар сурталчилгаа байхгүй, хяналт байхгүй.</string>
+    <string name="about_thanks">Screen RecorderX-ийг ашигласанд маш их баярлалаа! Хэрэв энэ нь танд тус болсон бол Ko-fi-оор хандив өргөхийг бодож үзээрэй. Энэ нь бидэнд маш их үнэ цэнтэй бөгөөд дэмжсэнд баярлалаа.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ХААХ</string>
 </resources>

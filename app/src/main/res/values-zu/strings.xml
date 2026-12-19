@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">QALA UKUREKHODA</string>
     <string name="stop_recording">DUMISA UKUREKHODA</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Ngiyaqonda (%d)</string>
     <string name="dialog_auto_orientation_button">Ngiyaqonda</string>
     <string name="dialog_overlay_permission_title">Kudingeka Imvume Yembondela</string>
-    <string name="dialog_overlay_permission_message">Ukuze ubonise ibhamuza lesilawuli esintantayo, i-RecorderX idinga imvume yokubonisa phezu kwezinye izinhlelo zokusebenza. Sicela unikeze esikrinini esilandelayo.</string>
+    <string name="dialog_overlay_permission_message">Ukuze ubonise ibhamuza lesilawuli esintantayo, i-Screen RecorderX idinga imvume yokubonisa phezu kwezinye izinhlelo zokusebenza. Sicela unikeze esikrinini esilandelayo.</string>
     <string name="btn_grant">Nika imvume</string>
     <string name="btn_cancel">Khansela</string>
     <string name="dialog_av1_software_title">⚠ I-AV1 Umbhalo Wekhodi Wesofthiwe</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Okuzenzakalelayo Kwesistimu</string>
     <string name="naming_template_helper">Thayipha isiqalo osithandayo ebhokisini lesifanekiso ukuze wenze ngezifiso izihloko zevidiyo zakho ezilondoloziwe.\nEngeza isimeli se-{timestamp} ukuze uqinisekise ukuthi ifayela ngalinye lihlelwa ngokulandelana ngedethi.\nIzinhlamvu ezingavumelekile zihlutshulwa ngokuzenzekelayo, okuzenzakalelayo kube isitembu sesikhathi esihlanzekile uma singenalutho.\nFometha: yyyyMMdd_Hmms. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Swayipha ukuze Ufake Umbala Kabusha</string>
-    <string name="onboarding_swipe_description">Swayiphela kwesokunxele noma kwesokudla noma yikuphi endaweni yesihloko se-RecorderX ukuze ujikeleze phakathi kwemibala ye-accent yetimu engu-12 emihle!</string>
+    <string name="onboarding_swipe_description">Swayiphela kwesokunxele noma kwesokudla noma yikuphi endaweni yesihloko se-Screen RecorderX ukuze ujikeleze phakathi kwemibala ye-accent yetimu engu-12 emihle!</string>
     <string name="btn_got_it">Ngiyitholile</string>
     <string name="camera_front">Ngaphambili</string>
     <string name="camera_back">Emuva</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Ukurekhoda Kulondoloziwe</string>
     <string name="notification_saved_text">Thinta ukuze ubuke okuqoshiwe kwakho ku-/Movies/RecorderX</string>
     <string name="notification_action_delete">Sula</string>
-    <string name="notification_active_title">I-RecorderX iyasebenza</string>
-    <string name="notification_paused_title">I-RecorderX imisiwe</string>
+    <string name="notification_active_title">I-Screen RecorderX iyasebenza</string>
+    <string name="notification_paused_title">I-Screen RecorderX imisiwe</string>
     <string name="notification_action_pause">Misa Ukurekhoda</string>
     <string name="notification_action_resume">Qhubeka Nokurekhoda</string>
     <string name="notification_action_show">Show</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Imvume yokuthwebula isikrini inqatshiwe</string>
     <string name="toast_start_recorder_failed">Kwehlulekile ukuqala irekhoda</string>
     <string name="toast_copied_timestamp">Kukopishelwe {timestamp} ebhodini lokunamathisela</string>
-    <string name="toast_accessibility_permission_mic">Sicela unike amandla imvume Yokufinyeleleka ye-RecorderX ukuze ulawule umakrofoni</string>
-    <string name="toast_camera_permission_required">Sicela unikeze imvume Yekhamera ku-RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Sicela unike amandla imvume Yokufinyeleleka ye-RecorderX ukuze uthwebule isikrini</string>
+    <string name="toast_accessibility_permission_mic">Sicela unike amandla imvume Yokufinyeleleka ye-Screen RecorderX ukuze ulawule umakrofoni</string>
+    <string name="toast_camera_permission_required">Sicela unikeze imvume Yekhamera ku-Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Sicela unike amandla imvume Yokufinyeleleka ye-Screen RecorderX ukuze uthwebule isikrini</string>
     <string name="toast_recording_deleted">Ukurekhoda kucishiwe</string>
     <string name="toast_hardware_av1_not_found">I-Hardware AV1 ayitholakali. Kurekhodwa kumodi ye-Software AV1…</string>
     <string name="toast_codec_fallback">I-%1$s ayinayo i-encoder yehadiwe lapha, kurekhodwa ku-%2$s esikhundleni salokho.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Ukumbondela Kwekhamera: VALIWE</string>
     <string name="toast_camera_armed">Ikhamera: VULIWE (Iqala ngokurekhoda)</string>
     <string name="whats_new_title">OKUSHA</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">I-Liquid-Glass UI Nefolda Yokulondoloza</string>
     <string name="whats_new_glass_desc">Uhlelo, amabhokisi, izilawuli ezintantayo nebha yebhulashi kuvuselelwe ngengilazi efiphele ye-Android 12+ blur, ibhamuza elincane le-40dp nendawo yokurekhoda phezulu.</string>
     <string name="whats_new_engine_title">I-FPS Eshintshayo, I-Bitrate Nokulungiswa</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Ibhamuza, Ibhulashi Nezaziso Ezihlakaniphile</string>
     <string name="whats_new_controls_desc">Ibhamuza elihlala lilindile uma livuliwe, izinkinobho zangempela zesaziso se-Android (zigcina isimo sokuFihla) ne-Move/Cursor ezivalayo ukuze upheqe isikrini.</string>
     <string name="whats_new_btn">NGIYAQONDA</string>
+    <string name="bubble_gear_label">INKINOBHO YEZILUNGISELELO KUBHAMUZA</string>
+    <string name="saved_in_path_format">Kulondolozwe ku: %1$s</string>
+    <string name="btn_change_location">SHINTSHA</string>
+    <string name="btn_reset">SETHA KABUSHA</string>
+    <string name="channel_floating_controls">Izilawuli Ezintantayo</string>
+    <string name="notification_idle_title">Izilawuli ze-Screen RecorderX sezilungile</string>
+    <string name="notification_saved_text_format">Thepha ukuze ubuke okurekhodiwe kwakho ku-%1$s</string>
+    <string name="notification_standby_title">Ibhamuza elintantayo liyasebenza</string>
+    <string name="notification_standby_text">Thepha u-Qala Ukurekhoda noma uvule ibhamuza elintantayo noma nini.</string>
+    <string name="toast_save_location_updated">Indawo yokurekhoda ibuyekeziwe: %1$s</string>
+    <string name="toast_save_location_reset">Indawo yokurekhoda isethwe kabusha yaba ngu-/Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Ayikwazanga ukufinyelela kufolda ekhethiwe. Sicela ukhethe enye.</string>
+    <string name="toast_save_location_fallback">Ifolda yangokwezifiso ayitholakali, ilondoloza ku-/Movies/RecorderX</string>
+    <string name="toast_fps_capped">Kukhawulelwe ku-%1$dfps nge-%2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Izithombe-skrini zidinga ukurekhoda okusebenzayo ku-Android 13 nangaphansi</string>
+    <string name="toast_audio_failed_video_only">Ukuthwebula umsindo kuhlulekile. Irekhoda ividiyo kuphela.</string>
+    <string name="toast_video_config_adjusted">Ukurekhoda kulungiswe kwaba ngu-%1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">I-UI ye-AMOLED Yangempela &amp; Nefolda Yokulondoloza Yangokwezifiso</string>
+    <string name="whats_new_amoled_desc">I-interface emnyama bhuqe ye-AMOLED enemibala yokugqamisa eguqukayo, ibhamuza elintantayo elincane elingu-40dp, nendawo yokurekhoda yangokwezifiso eboniswa kunhlokweni.</string>
+    <string name="toast_no_browser">Alukho uhlelo lokusebenza lwesiphequluli olutholakele</string>
+    <string name="header_extras_subsystem">AMATHULUZI NEZIMBOZO</string>
+    <string name="shizuku_label">UKUHLANGANISWA KWE-SHIZUKU</string>
+    <string name="shizuku_btn_connect">XHUMA</string>
+    <string name="shizuku_btn_connected">NIKEZA FUTHI</string>
+    <string name="shizuku_btn_disconnect">NQAMULA</string>
+    <string name="shizuku_status_not_running">Ayisebenzi (qala uhlelo lokusebenza lwe-Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Iyasebenza — thepha u-XHUMA ukuze ugunyaze</string>
+    <string name="shizuku_status_disconnected">Inqanyuliwe — thepha u-XHUMA ukuze unike amandla</string>
+    <string name="shizuku_status_ready">Igunyaziwe — iyaxhuma…</string>
+    <string name="shizuku_status_connected">Ixhunyiwe (i-shell ephakanyisiwe iyasebenza)</string>
+    <string name="toast_shizuku_not_running">I-Shizuku ayisebenzi. Qala i-Shizuku kuqala.</string>
+    <string name="toast_shizuku_granted">I-Shizuku ixhunyiwe futhi izimvume zinikeziwe</string>
+    <string name="toast_shizuku_disconnected">I-Shizuku inqanyuliwe</string>
+    <string name="show_touches_label">BONISA UKUTHINTA NGENKATHI UREKHODA</string>
+    <string name="toast_show_touches_needs_permission">Xhuma i-Shizuku noma unikeze u-WRITE_SECURE_SETTINGS nge-ADB ukuze ubonise ukuthinta</string>
+    <string name="camera_shape_square">Isikwele</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ISITAYELA SE-FACECAM</string>
+    <string name="facecam_customize_btn">YENZA NGOKWEZIFISO</string>
+    <string name="facecam_dialog_title">Yenza i-Facecam Ngokwezifiso</string>
+    <string name="facecam_shape_label">Umumo</string>
+    <string name="facecam_lens_label">Ilensi Yekhamera</string>
+    <string name="facecam_size_label">Usayizi: %1$d dp</string>
+    <string name="facecam_opacity_label">Ukungabonakali: %1$d%%</string>
+    <string name="facecam_border_label">Bonisa Umngcele</string>
+    <string name="facecam_lock_label">Khiya Indawo</string>
+    <string name="btn_done">KWENZIWE</string>
+    <string name="bubble_rec_mode_label">IBHAMUZA NGENKATHI UREKHODA</string>
+    <string name="bubble_rec_mode_hint">I-HIDE isusa ibhamuza ngenkathi kuthwetshulwa; i-GHOST yenza ibhamuza eligoqiwe lingabonakali kuvidiyo kodwa libe lisathepheka. Ukuthwebula Uhlelo Olulodwa kufihla izimbozo ngokwemvelo.</string>
+    <string name="stats_overlay_label">ISIMBOZO SE-FPS / CPU / GPU YESIKHATHI SANGEMPELA</string>
+    <string name="toast_stats_overlay_permission">Nikeza imvume yokuthi Bonisa Ngaphezu Kwezinye Izinhlelo ukuze ubonise isimbozo sezibalo</string>
+    <string name="capture_mode_label">INDLELA YOKUTHWEBULA</string>
+    <string name="crop_area_btn_select">KHETHA INDAWO</string>
+    <string name="crop_btn_save">LONDOLOZA INDAWO</string>
+    <string name="crop_live_handle">HAMBISA INDAWO</string>
+    <string name="crop_live_handle_locked">INDAWO IKHIYIWE</string>
+    <string name="toast_single_app_android14">Ukuhlukaniswa kohlelo lokusebenza olulodwa kudinga i-Android 14+</string>
+    <string name="toast_crop_area_saved">Indawo yokuthwebula yangokwezifiso ilondoloziwe</string>
+    <string name="toast_crop_overlay_permission">Nikeza imvume yokuthi Bonisa Ngaphezu Kwezinye Izinhlelo ukuze ukhethe indawo yokuthwebula</string>
+    <string name="header_appearance">UKUBUKEKA</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">IQHWA</string>
+    <string name="theme_slate">ISILETHI</string>
+    <string name="accent_color_label">UMBALA WOKUGQAMISA</string>
+    <string name="header_capture_controls">UKUTHWEBULA NEZILAWULI</string>
+    <string name="header_storage_naming">ISITORIJI NOKUQAMBA</string>
+    <string name="btn_edit">HLELA</string>
+    <string name="rust_engine_badge">INJINI YE-RUST NDK</string>
+    <string name="notif_recovered_title">Okurekhodiwe Kubuyiselwe</string>
+    <string name="notif_recovered_text">Okurekhodiwe kwangaphambilini kubuyiselwe ngokuzenzakalelayo ku-%1$s</string>
+    <string name="notif_low_memory_saved_title">Okurekhodiwe Kulondolozwe Ngokuzenzakalelayo (Imemori Iphansi)</string>
+    <string name="audio_mix_balance_label">UKULINGANISA KOMSINDO</string>
+    <string name="audio_mix_game">UMDLALO</string>
+    <string name="audio_mix_balanced">KULINGENE</string>
+    <string name="audio_mix_voice">IZWI+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Okurekhodiwe Kwakamuva</string>
+    <string name="btn_play">DLALA</string>
+    <string name="btn_share">YABELANA</string>
+    <string name="countdown_label">UKUBALA NGAPHAMBI KOKUREKHODA</string>
+    <string name="stop_screen_off_label">MISA UMA ISIKRINI SICIMA</string>
+    <string name="toast_low_storage_start">Isitori esikhululekile asanele ukuze kuqalwe ukurekhoda</string>
+    <string name="notif_low_storage_saved_title">Okurekhodiwe Kulondolozwe Ngokuzenzakalelayo (Isitori Siphansi)</string>
+    <string name="notif_screen_off_saved_title">Okurekhodiwe Kulondoloziwe (Isikrini Sicimile)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">MAYELANA</string>
+    <string name="about_title">MAYELANA</string>
+    <string name="about_body">Uguquko oluqinile noluvulekile ngokwe-Rust lwesirekhoda sesikrini se-Android i-snap24/RecorderX, esiqhutshwa yinjini yokurekhoda yendabuko ye-Rust NDK, i-muxer ye-Fragmented MP4 (fMP4) ye-Rust engasindi futhi engaphazanyiswa yi-SIGKILL, ukuthwebula kwe-4K nokuthwebula kwendawo, ene-UI ehlangene ye-Rust enezindikimba ezibukhoma ze-AMOLED, iQhwa, neSilethi ku-APK eyodwa — akukho telemetry, akukho zikhangiso, akukho kulandelela.</string>
+    <string name="about_thanks">Siyabonga kakhulu ngokusebenzisa i-Screen RecorderX! Uma ikusizile, sicela ucabangele umnikelo we-Ko-fi. Kusho lukhulu kithi futhi siyabonga ngokusekela kwakho.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">VALA</string>
 </resources>

@@ -14,6 +14,7 @@ public final class RustUiBridge {
     public static final int OP_CLIP_RECT = 7;
     public static final int OP_RESTORE_CLIP = 8;
     public static final int OP_RADIAL_GLOW = 9;
+    public static final int OP_TEXT_WRAP = 10;
 
     public static final int ALIGN_LEFT = 0;
     public static final int ALIGN_CENTER = 1;
@@ -57,8 +58,10 @@ public final class RustUiBridge {
     public static final int ACT_SET_HDR_ENABLED = 29;
     public static final int ACT_SET_COUNTDOWN = 30;
     public static final int ACT_SET_STOP_SCREEN_OFF = 31;
+    public static final int ACT_TAP_ABOUT_GITHUB = 32;
+    public static final int ACT_TAP_ABOUT_KOFI = 33;
 
-    public static final int STR_COUNT = 100;
+    public static final int STR_COUNT = 108;
 
     private long handle = 0L;
 
@@ -126,6 +129,16 @@ public final class RustUiBridge {
         return nativeUiActivateA11yNode(handle, a11yId);
     }
 
+    public boolean dismissModal() {
+        return handle != 0L && nativeUiDismissModal(handle);
+    }
+
+    public void setAboutMetrics(float bodyH, float thanksH) {
+        if (handle != 0L) {
+            nativeUiSetAboutMetrics(handle, bodyH, thanksH);
+        }
+    }
+
     private static native long nativeUiCreate();
 
     private static native void nativeUiDestroy(long handle);
@@ -150,4 +163,8 @@ public final class RustUiBridge {
 
     @Nullable
     private static native int[] nativeUiActivateA11yNode(long handle, int a11yId);
+
+    private static native boolean nativeUiDismissModal(long handle);
+
+    private static native void nativeUiSetAboutMetrics(long handle, float bodyH, float thanksH);
 }

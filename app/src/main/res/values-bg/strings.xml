@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ЗАПОЧНИ ЗАПИС</string>
     <string name="stop_recording">СПРИ ЗАПИСА</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Разбирам (%d)</string>
     <string name="dialog_auto_orientation_button">Разбирам</string>
     <string name="dialog_overlay_permission_title">Изисква се разрешение за наслагване</string>
-    <string name="dialog_overlay_permission_message">За да покаже балончето на плаващия контролер, RecorderX се нуждае от разрешение за показване над други приложения. Моля, дайте го на следващия екран.</string>
+    <string name="dialog_overlay_permission_message">За да покаже балончето на плаващия контролер, Screen RecorderX се нуждае от разрешение за показване над други приложения. Моля, дайте го на следващия екран.</string>
     <string name="btn_grant">Грант</string>
     <string name="btn_cancel">Отказ</string>
     <string name="dialog_av1_software_title">⚠ Софтуерно кодиране AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Системни настройки по подразбиране</string>
     <string name="naming_template_helper">Въведете предпочитания от вас префикс в полето за шаблон, за да персонализирате вашите запазени заглавия на видеоклипове.\nДобавете контейнер {timestamp}, за да сте сигурни, че всеки файл е организиран последователно по дата.\nНевалидните знаци се премахват автоматично, като по подразбиране се използва чисто времево клеймо, ако е празно.\nФормат: ггггММдд_ЧЧммсс (напр. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Плъзнете, за да преоцветите</string>
-    <string name="onboarding_swipe_description">Плъзнете наляво или надясно където и да е над областта за заглавие на RecorderX, за да превключвате между 12 прекрасни цвята за акценти на темата!</string>
+    <string name="onboarding_swipe_description">Плъзнете наляво или надясно където и да е над областта за заглавие на Screen RecorderX, за да превключвате между 12 прекрасни цвята за акценти на темата!</string>
     <string name="btn_got_it">Разбрах</string>
     <string name="camera_front">Преден</string>
     <string name="camera_back">Назад</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Записът е запазен</string>
     <string name="notification_saved_text">Докоснете, за да видите записа си в /Movies/RecorderX</string>
     <string name="notification_action_delete">Изтриване</string>
-    <string name="notification_active_title">RecorderX е активен</string>
-    <string name="notification_paused_title">RecorderX е на пауза</string>
+    <string name="notification_active_title">Screen RecorderX е активен</string>
+    <string name="notification_paused_title">Screen RecorderX е на пауза</string>
     <string name="notification_action_pause">Пауза на записа</string>
     <string name="notification_action_resume">Възобновяване на записа</string>
     <string name="notification_action_show">Покажи</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Разрешението за заснемане на екрана е отказано</string>
     <string name="toast_start_recorder_failed">Неуспешно стартиране на рекордера</string>
     <string name="toast_copied_timestamp">Копиран {timestamp} в клипборда</string>
-    <string name="toast_accessibility_permission_mic">Моля, активирайте разрешение за достъпност за RecorderX за управление на микрофона</string>
-    <string name="toast_camera_permission_required">Моля, дайте разрешение за камерата в RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Моля, активирайте разрешение за достъпност за RecorderX, за да прави екранни снимки</string>
+    <string name="toast_accessibility_permission_mic">Моля, активирайте разрешение за достъпност за Screen RecorderX за управление на микрофона</string>
+    <string name="toast_camera_permission_required">Моля, дайте разрешение за камерата в Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Моля, активирайте разрешение за достъпност за Screen RecorderX, за да прави екранни снимки</string>
     <string name="toast_recording_deleted">Записът е изтрит</string>
     <string name="toast_hardware_av1_not_found">Хардуер AV1 не е намерен. Запис в софтуерен режим AV1…</string>
     <string name="toast_codec_fallback">%1$s няма хардуерен енкодер тук, вместо това записва в %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Наслагване на камера: ИЗКЛ</string>
     <string name="toast_camera_armed">Камера: ВКЛ (Стартира със записа)</string>
     <string name="whats_new_title">КАКВО НОВО</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI и папка за запис</string>
     <string name="whats_new_glass_desc">Обновен интерфейс, диалози, плаващи бутони и лента за четка с матирано стъкло и замъгляване за Android 12+, компактен 40dp балон и избор на папка за запис в горната лента.</string>
     <string name="whats_new_engine_title">Динамични FPS, битрейт и поправки на записа</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">По-умен балон, четка и известия</string>
     <string name="whats_new_controls_desc">Постоянен балон в готовност при включване, истински бутони в известията на Android (запазващи състоянието Скрит) и автоматично прибиране за Move/Cursor със скролиране.</string>
     <string name="whats_new_btn">РАЗБРАХ</string>
+    <string name="bubble_gear_label">БУТОН ЗА НАСТРОЙКИ В БАЛОНЧЕТО</string>
+    <string name="saved_in_path_format">Запазено в: %1$s</string>
+    <string name="btn_change_location">ПРОМЕНИ</string>
+    <string name="btn_reset">НУЛИРАЙ</string>
+    <string name="channel_floating_controls">Плаващи контроли</string>
+    <string name="notification_idle_title">Контролите на Screen RecorderX са готови</string>
+    <string name="notification_saved_text_format">Докоснете, за да видите записа си в %1$s</string>
+    <string name="notification_standby_title">Плаващото балонче е активно</string>
+    <string name="notification_standby_text">Докоснете „Начало на записа“ или отворете плаващото балонче по всяко време.</string>
+    <string name="toast_save_location_updated">Мястото за запис е обновено: %1$s</string>
+    <string name="toast_save_location_reset">Мястото за запис е нулирано на /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Няма достъп до избраната папка. Изберете друга.</string>
+    <string name="toast_save_location_fallback">Персонализираната папка е недостъпна, запазва се в /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Ограничено до %1$dfps при %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Екранните снимки изискват активен запис на Android 13 и по-стари версии</string>
+    <string name="toast_audio_failed_video_only">Неуспешно заснемане на аудио. Записва се само видео.</string>
+    <string name="toast_video_config_adjusted">Записът е коригиран на %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Истински AMOLED интерфейс и персонализирана папка за запис</string>
+    <string name="whats_new_amoled_desc">Напълно черен AMOLED интерфейс с динамични акцентни цветове, компактно плаващо балонче 40dp и персонализирано място за запис, показано в заглавната лента.</string>
+    <string name="toast_no_browser">Не е намерен браузър</string>
+    <string name="header_extras_subsystem">ИНСТРУМЕНТИ И НАСЛАГВАНИЯ</string>
+    <string name="shizuku_label">ИНТЕГРАЦИЯ СЪС SHIZUKU</string>
+    <string name="shizuku_btn_connect">СВЪРЖИ</string>
+    <string name="shizuku_btn_connected">ДАЙ ОТНОВО</string>
+    <string name="shizuku_btn_disconnect">ПРЕКЪСНИ</string>
+    <string name="shizuku_status_not_running">Не работи (стартирайте приложението Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Работи — докоснете СВЪРЖИ за упълномощаване</string>
+    <string name="shizuku_status_disconnected">Прекъснато — докоснете СВЪРЖИ за активиране</string>
+    <string name="shizuku_status_ready">Упълномощено — свързване…</string>
+    <string name="shizuku_status_connected">Свързано (активна повишена обвивка)</string>
+    <string name="toast_shizuku_not_running">Shizuku не работи. Първо стартирайте Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku е свързан и разрешенията са дадени</string>
+    <string name="toast_shizuku_disconnected">Shizuku е прекъснат</string>
+    <string name="show_touches_label">ПОКАЗВАЙ ДОКОСВАНИЯТА ПРИ ЗАПИС</string>
+    <string name="toast_show_touches_needs_permission">Свържете Shizuku или дайте WRITE_SECURE_SETTINGS чрез ADB за показване на докосванията</string>
+    <string name="camera_shape_square">Квадрат</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">СТИЛ НА ПРЕДНАТА КАМЕРА</string>
+    <string name="facecam_customize_btn">ПЕРСОНАЛИЗИРАЙ</string>
+    <string name="facecam_dialog_title">Персонализиране на камерата</string>
+    <string name="facecam_shape_label">Форма</string>
+    <string name="facecam_lens_label">Обектив на камерата</string>
+    <string name="facecam_size_label">Размер: %1$d dp</string>
+    <string name="facecam_opacity_label">Непрозрачност: %1$d%%</string>
+    <string name="facecam_border_label">Покажи рамка</string>
+    <string name="facecam_lock_label">Заключи позицията</string>
+    <string name="btn_done">ГОТОВО</string>
+    <string name="bubble_rec_mode_label">БАЛОНЧЕ ПО ВРЕМЕ НА ЗАПИС</string>
+    <string name="bubble_rec_mode_hint">СКРИЙ премахва балончето по време на запис; ПРИЗРАК прави свитото балонче невидимо във видеото, като остава достъпно за докосване. Записът на едно приложение скрива наслагванията системно.</string>
+    <string name="stats_overlay_label">FPS / CPU / GPU СТАТИСТИКА В РЕАЛНО ВРЕМЕ</string>
+    <string name="toast_stats_overlay_permission">Дайте разрешение за показване над други приложения, за да се вижда статистиката</string>
+    <string name="capture_mode_label">РЕЖИМ НА ЗАПИС</string>
+    <string name="crop_area_btn_select">ИЗБЕРИ ОБЛАСТ</string>
+    <string name="crop_btn_save">ЗАПАЗИ ОБЛАСТТА</string>
+    <string name="crop_live_handle">ПРЕМЕСТИ ОБЛАСТТА</string>
+    <string name="crop_live_handle_locked">ОБЛАСТТА Е ЗАКЛЮЧЕНА</string>
+    <string name="toast_single_app_android14">Изолацията на едно приложение изисква Android 14+</string>
+    <string name="toast_crop_area_saved">Персонализираната област за запис е запазена</string>
+    <string name="toast_crop_overlay_permission">Дайте разрешение за показване над други приложения, за да изберете област за запис</string>
+    <string name="header_appearance">ВЪНШЕН ВИД</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">СКРЕЖ</string>
+    <string name="theme_slate">ШИСТИ</string>
+    <string name="accent_color_label">АКЦЕНТЕН ЦВЯТ</string>
+    <string name="header_capture_controls">ЗАПИС И КОНТРОЛИ</string>
+    <string name="header_storage_naming">СЪХРАНЕНИЕ И ИМЕНУВАНЕ</string>
+    <string name="btn_edit">РЕДАКТИРАЙ</string>
+    <string name="rust_engine_badge">RUST NDK ДВИГАТЕЛ</string>
+    <string name="notif_recovered_title">Записът е възстановен</string>
+    <string name="notif_recovered_text">Предишният запис беше възстановен автоматично в %1$s</string>
+    <string name="notif_low_memory_saved_title">Записът е запазен автоматично (малко памет)</string>
+    <string name="audio_mix_balance_label">БАЛАНС НА АУДИО МИКСА</string>
+    <string name="audio_mix_game">ИГРА</string>
+    <string name="audio_mix_balanced">БАЛАНСИРАН</string>
+    <string name="audio_mix_voice">ГЛАС+</string>
+    <string name="hdr_video_label">10-БИТОВ HDR (HLG)</string>
+    <string name="recordings_browser_title">Скорошни записи</string>
+    <string name="btn_play">ПУСНИ</string>
+    <string name="btn_share">СПОДЕЛИ</string>
+    <string name="countdown_label">ОТБРОЯВАНЕ ПРЕДИ ЗАПИС</string>
+    <string name="stop_screen_off_label">СПИРАЙ ПРИ ИЗКЛЮЧВАНЕ НА ЕКРАНА</string>
+    <string name="toast_low_storage_start">Няма достатъчно свободно място за започване на запис</string>
+    <string name="notif_low_storage_saved_title">Записът е запазен автоматично (малко място)</string>
+    <string name="notif_screen_off_saved_title">Записът е запазен (изключен екран)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">ЗА НАС</string>
+    <string name="about_title">ЗА ПРИЛОЖЕНИЕТО</string>
+    <string name="about_body">Устойчиво пренаписване с отворен код на Rust на приложението за запис на екрана за Android snap24/RecorderX, задвижвано от нативен Rust NDK двигател за запис, лек и устойчив на SIGKILL муксер на Fragmented MP4 (fMP4) изцяло на Rust, 4K запис и запис на област, с единен Rust интерфейс с живи теми AMOLED, Скреж и Шисти в един APK — без телеметрия, без реклами, без проследяване.</string>
+    <string name="about_thanks">Много ви благодарим, че използвате Screen RecorderX! Ако ви е помогнало, обмислете дарение в Ko-fi. Това означава много за нас и благодарим за подкрепата.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ЗАТВОРИ</string>
 </resources>

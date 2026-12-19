@@ -13,6 +13,8 @@ import android.graphics.Shader;
 import android.graphics.Typeface;
 import android.os.Bundle;
 import android.os.SystemClock;
+import android.text.Layout;
+import android.text.StaticLayout;
 import android.text.TextPaint;
 import android.text.TextUtils;
 import android.view.KeyEvent;
@@ -86,6 +88,9 @@ public class RustUiView extends View {
     public void setString(int strId, @Nullable String value) {
         if (strId >= 0 && strId < stringTable.length) {
             stringTable[strId] = value != null ? value : "";
+            if (strId == 103 || strId == 104) {
+                updateAboutMetrics();
+            }
         }
     }
 
@@ -111,6 +116,15 @@ public class RustUiView extends View {
         a11yHelper.onFocusChanged(gainFocus, direction, previouslyFocusedRect);
     }
 
+    public boolean dismissModalIfOpen() {
+        if (bridge.dismissModal()) {
+            a11yHelper.invalidateRoot();
+            invalidate();
+            return true;
+        }
+        return false;
+    }
+
     public void release() {
         bridge.destroy();
     }
@@ -127,7 +141,45 @@ public class RustUiView extends View {
         if (w > 0 && h > 0) {
             float density = getResources().getDisplayMetrics().density;
             bridge.setViewport(w, h, density, topInsetPx, bottomInsetPx);
+            updateAboutMetrics();
         }
+    }
+
+    private void updateAboutMetrics() {
+        int w = getWidth();
+        if (w <= 0 || !bridge.isReady()) {
+            return;
+        }
+        float density = getResources().getDisplayMetrics().density;
+        float contentW = Math.max(w - 32f * density, 240f * density);
+        float cardW = Math.min(contentW, 348f * density);
+        float innerW = Math.max(1f, cardW - 32f * density);
+        float sizePx = 11.5f * density;
+        float bodyH = measureWrappedTextHeight(stringTable[103], innerW, sizePx, RustUiBridge.WEIGHT_REGULAR);
+        float thanksH = measureWrappedTextHeight(stringTable[104], innerW, sizePx, RustUiBridge.WEIGHT_REGULAR);
+        bridge.setAboutMetrics(bodyH, thanksH);
+    }
+
+    private float measureWrappedTextHeight(String text, float maxW, float sizePx, int weight) {
+        if (text == null || text.isEmpty()) {
+            return 0f;
+        }
+        int widthPx = Math.max(1, Math.round(maxW));
+        textPaint.setTextSize(sizePx);
+        textPaint.setTextAlign(Paint.Align.LEFT);
+        if (weight == RustUiBridge.WEIGHT_MONO_BOLD) {
+            textPaint.setTypeface(tfMonoBold);
+        } else if (weight == RustUiBridge.WEIGHT_BOLD) {
+            textPaint.setTypeface(tfBold);
+        } else {
+            textPaint.setTypeface(tfRegular);
+        }
+        StaticLayout layout = StaticLayout.Builder.obtain(text, 0, text.length(), textPaint, widthPx)
+                .setAlignment(Layout.Alignment.ALIGN_NORMAL)
+                .setLineSpacing(0f, 1.18f)
+                .setIncludePad(false)
+                .build();
+        return layout.getHeight();
     }
 
     @SuppressLint("ClickableViewAccessibility")
@@ -159,6 +211,9 @@ public class RustUiView extends View {
             for (int i = 0; i + 1 < acts.length; i += 2) {
                 actionListener.onUiAction(acts[i], acts[i + 1]);
             }
+        }
+        if (mapped == 1) {
+            a11yHelper.invalidateRoot();
         }
         invalidate();
         return true;
@@ -341,6 +396,23 @@ public class RustUiView extends View {
                     fillPaint.setShader(null);
                     break;
                 }
+                case RustUiBridge.OP_TEXT_WRAP: {
+                    float x = cmdBuf.getFloat();
+                    float y = cmdBuf.getFloat();
+                    float maxW = cmdBuf.getFloat();
+                    float sizePx = cmdBuf.getFloat();
+                    int color = cmdBuf.getInt();
+                    int align = cmdBuf.get() & 0xFF;
+                    int weight = cmdBuf.get() & 0xFF;
+                    int strId = cmdBuf.getShort() & 0xFFFF;
+                    if (strId < stringTable.length) {
+                        String txt = stringTable[strId];
+                        if (txt != null && !txt.isEmpty()) {
+                            drawWrappedText(canvas, txt, x, y, maxW, sizePx, color, align, weight);
+                        }
+                    }
+                    break;
+                }
                 default:
                     cmdBuf.position(byteLen);
                     break;
@@ -386,6 +458,46 @@ public class RustUiView extends View {
         canvas.drawText(ellipsized, 0, ellipsized.length(), x, y, textPaint);
     }
 
+    private void drawWrappedText(
+            Canvas canvas,
+            String text,
+            float x,
+            float y,
+            float maxW,
+            float sizePx,
+            int color,
+            int align,
+            int weight) {
+        int widthPx = Math.max(1, Math.round(maxW));
+        textPaint.setTextSize(sizePx);
+        textPaint.setColor(color);
+        textPaint.setTextAlign(Paint.Align.LEFT);
+        if (weight == RustUiBridge.WEIGHT_MONO_BOLD) {
+            textPaint.setTypeface(tfMonoBold);
+        } else if (weight == RustUiBridge.WEIGHT_BOLD) {
+            textPaint.setTypeface(tfBold);
+        } else {
+            textPaint.setTypeface(tfRegular);
+        }
+
+        Layout.Alignment layoutAlign = Layout.Alignment.ALIGN_NORMAL;
+        if (align == RustUiBridge.ALIGN_CENTER) {
+            layoutAlign = Layout.Alignment.ALIGN_CENTER;
+        } else if (align == RustUiBridge.ALIGN_RIGHT) {
+            layoutAlign = Layout.Alignment.ALIGN_OPPOSITE;
+        }
+
+        StaticLayout layout = StaticLayout.Builder.obtain(text, 0, text.length(), textPaint, widthPx)
+                .setAlignment(layoutAlign)
+                .setLineSpacing(0f, 1.18f)
+                .setIncludePad(false)
+                .build();
+        canvas.save();
+        canvas.translate(x, y);
+        layout.draw(canvas);
+        canvas.restore();
+    }
+
     private Shader getCachedLinearShader(int topCol, int botCol) {
         long key = (((long) topCol) << 32) | (botCol & 0xFFFFFFFFL);
         Shader shader = linearShaderCache.get(key);
@@ -417,6 +529,7 @@ public class RustUiView extends View {
             case 1: return stringTable[2];
             case 2: return stringTable[3];
             case 3: return stringTable[4];
+            case 5: return stringTable[100];
             case 10: return stringTable[7];
             case 11: return stringTable[8];
             case 12: return stringTable[9];
@@ -445,6 +558,9 @@ public class RustUiView extends View {
             case 62: return stringTable[86];
             case 63: return stringTable[95];
             case 64: return stringTable[99];
+            case 67: return stringTable[105];
+            case 68: return stringTable[106];
+            case 69: return stringTable[107];
             default:
                 if (id >= 20 && id < 32) {
                     return stringTable[10] + " " + (id - 19);

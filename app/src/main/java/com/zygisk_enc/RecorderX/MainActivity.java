@@ -47,6 +47,8 @@ import java.util.Locale;
 // Unified thin Android OS shell hosting RecorderX's custom Rust UI
 public class MainActivity extends AppCompatActivity {
     private static final String TAG = "RecorderX_Main";
+    private static final String URL_GITHUB = "https://github.com/Xnick417x/RecorderX";
+    private static final String URL_KOFI = "https://ko-fi.com/xnick417x";
     private static final int SCREEN_CAPTURE_REQUEST_CODE = 1001;
     private static final int PERMISSION_REQUEST_CODE = 1002;
     private static final int SAF_TREE_REQUEST_CODE = 1003;
@@ -217,7 +219,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void populateStaticStrings() {
-        rustUiView.setString(0, getString(R.string.app_name));
+        rustUiView.setString(0, getString(R.string.header_brand_title));
         rustUiView.setString(2, getString(R.string.widget_btn_last));
         rustUiView.setString(3, "LANG");
         rustUiView.setString(4, getString(R.string.btn_guide));
@@ -316,6 +318,14 @@ public class MainActivity extends AppCompatActivity {
         rustUiView.setString(97, "3S");
         rustUiView.setString(98, "5S");
         rustUiView.setString(99, getString(R.string.stop_screen_off_label));
+        rustUiView.setString(100, getString(R.string.btn_about));
+        rustUiView.setString(101, getString(R.string.about_title));
+        rustUiView.setString(102, getString(R.string.whats_new_version));
+        rustUiView.setString(103, getString(R.string.about_body));
+        rustUiView.setString(104, getString(R.string.about_thanks));
+        rustUiView.setString(105, getString(R.string.about_btn_github));
+        rustUiView.setString(106, getString(R.string.about_btn_kofi));
+        rustUiView.setString(107, getString(R.string.about_btn_close));
     }
 
     private void syncRustUi() {
@@ -483,6 +493,12 @@ public class MainActivity extends AppCompatActivity {
                 return;
             case RustUiBridge.ACT_TAP_GUIDE:
                 showGuideDialog();
+                return;
+            case RustUiBridge.ACT_TAP_ABOUT_GITHUB:
+                openExternalUrl(URL_GITHUB);
+                return;
+            case RustUiBridge.ACT_TAP_ABOUT_KOFI:
+                openExternalUrl(URL_KOFI);
                 return;
             default:
                 break;
@@ -875,6 +891,24 @@ public class MainActivity extends AppCompatActivity {
         } catch (Exception e) {
             Toast.makeText(this, R.string.toast_no_video_player, Toast.LENGTH_SHORT).show();
         }
+    }
+
+    private void openExternalUrl(String url) {
+        try {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+            startActivity(intent);
+        } catch (Exception e) {
+            Toast.makeText(this, R.string.toast_no_browser, Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    @Override
+    @SuppressWarnings("deprecation")
+    public void onBackPressed() {
+        if (rustUiView != null && rustUiView.dismissModalIfOpen()) {
+            return;
+        }
+        super.onBackPressed();
     }
 
     private void openOverlaySettings() {

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">སྒྲ་ཕབ་འགོ་བརྩམས།</string>
     <string name="stop_recording">སྒྲ་ཕབ་མཚམས་འཇོག</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">ངས་ཧ་གོ་སོང་(%d)</string>
     <string name="dialog_auto_orientation_button">ངས་ཧ་གོ་སོང</string>
     <string name="dialog_overlay_permission_title">བཀབ་ཆོག་པའི་ཆོག་མཆན་དགོས།</string>
-    <string name="dialog_overlay_permission_message">འཕྱོ་བའི་ཚོད་འཛིན་ཆས་ཀྱི་ཕྱེ་མ་དེ་བཀྲམ་སྟོན་བྱེད་པར་RecorderXལ་མཉེན་ཆས་གཞན་པའི་སྟེང་བཀྲམ་སྟོན་བྱེད་པའི་ཆོག་མཆན་དགོས། གློག་བརྙན་རྗེས་མའི་སྟེང་དུ་ཆོག་མཆན་གནང་རོགས།</string>
+    <string name="dialog_overlay_permission_message">འཕྱོ་བའི་ཚོད་འཛིན་ཆས་ཀྱི་ཕྱེ་མ་དེ་བཀྲམ་སྟོན་བྱེད་པར་Screen RecorderXལ་མཉེན་ཆས་གཞན་པའི་སྟེང་བཀྲམ་སྟོན་བྱེད་པའི་ཆོག་མཆན་དགོས། གློག་བརྙན་རྗེས་མའི་སྟེང་དུ་ཆོག་མཆན་གནང་རོགས།</string>
     <string name="btn_grant">སྤྲོད་པ</string>
     <string name="btn_cancel">འདོར་བ</string>
     <string name="dialog_av1_software_title">⚠ AV1མཉེན་ཆས་ཨང་རྟགས་བཟོ་བ།</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">སྒྲ་ཕབ་ཉར་ཚགས་བྱས།</string>
     <string name="notification_saved_text">/Movies/RecorderX ནང་སྒྲ་ཕབ་བལྟ་བར་རྡེབ་དགོས།</string>
     <string name="notification_action_delete">བསུབ་པ།</string>
-    <string name="notification_active_title">RecorderX སྤྱོད་བཞིན་པ།</string>
-    <string name="notification_paused_title">RecorderX མཚམས་འཇོག་བྱས།</string>
+    <string name="notification_active_title">Screen RecorderX སྤྱོད་བཞིན་པ།</string>
+    <string name="notification_paused_title">Screen RecorderX མཚམས་འཇོག་བྱས།</string>
     <string name="notification_action_pause">སྒྲ་ཕབ་མཚམས་འཇོག</string>
     <string name="notification_action_resume">སྒྲ་ཕབ་མུ་མཐུད།</string>
     <string name="notification_action_show">མངོན་སྟོན</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">གསལ་ཤེལ་འཛིན་བཟུང་ཆོག་མཆན་མ་ཐོབ།</string>
     <string name="toast_start_recorder_failed">སྒྲ་ཕབ་འགོ་འཛུགས་མ་ཐུབ།</string>
     <string name="toast_copied_timestamp">{timestamp} པང་ལེབ་སྟེང་འདྲ་བཤུས་བྱས།</string>
-    <string name="toast_accessibility_permission_mic">RecorderX ཡིས་མིང་སྐད་ཚོད་འཛིན་བྱེད་པར་སྤྱོད་བདེའི་ཆོག་མཆན་སྤྲོད་རོགས།</string>
-    <string name="toast_camera_permission_required">RecorderX ལ་པར་ཆས་ཆོག་མཆན་སྤྲོད་རོགས།</string>
-    <string name="toast_accessibility_permission_screenshot">RecorderX ཡིས་གསལ་ཤེལ་པར་ལེན་པར་སྤྱོད་བདེའི་ཆོག་མཆན་སྤྲོད་རོགས།</string>
+    <string name="toast_accessibility_permission_mic">Screen RecorderX ཡིས་མིང་སྐད་ཚོད་འཛིན་བྱེད་པར་སྤྱོད་བདེའི་ཆོག་མཆན་སྤྲོད་རོགས།</string>
+    <string name="toast_camera_permission_required">Screen RecorderX ལ་པར་ཆས་ཆོག་མཆན་སྤྲོད་རོགས།</string>
+    <string name="toast_accessibility_permission_screenshot">Screen RecorderX ཡིས་གསལ་ཤེལ་པར་ལེན་པར་སྤྱོད་བདེའི་ཆོག་མཆན་སྤྲོད་རོགས།</string>
     <string name="toast_recording_deleted">སྒྲ་ཕབ་བསུབས་ཟིན།</string>
     <string name="toast_hardware_av1_not_found">མཁྲེགས་ཆས་ AV1 མ་རྙེད། མཉེན་ཆས་ AV1 ཐོག་སྒྲ་ཕབ་བཞིན་པ…</string>
     <string name="toast_codec_fallback">%1$s ལ་མཁྲེགས་ཆས་ཨང་སྒྲིག་ཆས་མེད་པས་ %2$s ཐོག་སྒྲ་ཕབ་བྱེད།</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">པར་ཆས་ཐོག་བརྩེགས: ཁ་བརྒྱབ།</string>
     <string name="toast_camera_armed">པར་ཆས: ཁ་ཕྱེས། (སྒྲ་ཕབ་དང་མཉམ་དུ་འགོ་ཚུགས)</string>
     <string name="whats_new_title">གསར་སྒྱུར་ནང་དོན།</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass མཛེས་བཟོ་དང་རང་འདེམས་སྒྲ་ཕབ་ཁུལ།</string>
     <string name="whats_new_glass_desc">བཀོལ་ཆས་དང་གླེང་སྒྲོམ། འཕྱོ་བའི་ཚོད་འཛིན། པིར་སྒྲོམ་བཅས་Android 12+ ཤེལ་རབ་ཏུ་བསྒྱུར་ཅིང་40dpཟླུམ་ཚོམ་དང་རང་འདེམས་གནས་སྒྲོམ་བསྣན།</string>
     <string name="whats_new_engine_title">འགུལ་རང་བཞིན་FPSདང་Bitrateདང་སྒྲ་ཕབ་བཅོས།</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">སྤྱང་གྲུང་འཕྱོ་ཚོམ་དང་པིར་དང་བརྡ་འཕྲིན།</string>
     <string name="whats_new_controls_desc">ཁ་ཕྱེ་སྐབས་རྒྱུན་སྡོད་འཕྱོ་ཚོམ་དང་Androidབརྡ་འཕྲིན་མཐེབ་གནོན། འོག་ཏུ་བཤེར་ཐུབ་པའི་Move/Cursorརང་འགུལ་སྦས་པ་བསྣན།</string>
     <string name="whats_new_btn">ཧ་གོ་སོང་།</string>
+    <string name="bubble_gear_label">ལྦུ་བའི་ནང་གི་སྒྲིག་འགོད་མཐེབ་གནོན།</string>
+    <string name="saved_in_path_format">ཉར་ས: %1$s</string>
+    <string name="btn_change_location">བརྗེ་བ།</string>
+    <string name="btn_reset">སླར་གསོ།</string>
+    <string name="channel_floating_controls">གཡེང་བའི་ཚོད་འཛིན།</string>
+    <string name="notification_idle_title">Screen RecorderX ཚོད་འཛིན་གྲ་སྒྲིག་ཟིན།</string>
+    <string name="notification_saved_text_format">%1$s ནང་གི་ཁྱེད་ཀྱི་སྒྲ་ཕབ་ལྟ་བར་མནན་རོགས།</string>
+    <string name="notification_standby_title">གཡེང་བའི་ལྦུ་བ་ཤུགས་ལྡན་ཡིན།</string>
+    <string name="notification_standby_text">དུས་ནམ་ཡང་སྒྲ་ཕབ་འགོ་འཛུགས་ལ་མནན་པའམ་གཡེང་བའི་ལྦུ་བ་ཁ་ཕྱེ་རོགས།</string>
+    <string name="toast_save_location_updated">སྒྲ་ཕབ་གནས་ཡུལ་གསར་བསྒྱུར་བྱས་ཟིན: %1$s</string>
+    <string name="toast_save_location_reset">སྒྲ་ཕབ་གནས་ཡུལ་ /Movies/RecorderX ལ་སླར་གསོ་བྱས་ཟིན།</string>
+    <string name="toast_save_location_invalid">བདམས་པའི་ཡིག་ཁུག་ཏུ་འཛུལ་མ་ཐུབ། གཞན་ཞིག་འདེམས་རོགས།</string>
+    <string name="toast_save_location_fallback">རང་མོས་ཡིག་ཁུག་སྤྱོད་མི་ཐུབ་པས། /Movies/RecorderX ནང་ཉར་བཞིན་ཡོད།</string>
+    <string name="toast_fps_capped">%2$dx%3$d ཐོག་ %1$dfps ལ་ཚད་བཀག་བྱས་ཡོད།</string>
+    <string name="toast_screenshot_needs_recording">Android 13 དང་དེའི་འོག་གི་པར་གཞི་རྣམས་སུ་བརྙན་ཡོལ་པར་ལེན་བྱེད་པར་སྒྲ་ཕབ་བཞིན་པ་དགོས།</string>
+    <string name="toast_audio_failed_video_only">སྒྲ་འཛིན་ལེན་མ་ཐུབ། བརྙན་ཁོ་ན་ཕབ་བཞིན་ཡོད།</string>
+    <string name="toast_video_config_adjusted">སྒྲ་ཕབ་ %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) ལ་སྙོམས་སྒྲིག་བྱས་ཟིན།</string>
+    <string name="whats_new_amoled_title">AMOLED UI ངོ་མ་དང་རང་མོས་ཉར་ཚགས་ཡིག་ཁུག</string>
+    <string name="whats_new_amoled_desc">འགུལ་ཤུགས་ཅན་གྱི་གཙོ་བོའི་ཚོས་གཞི་དང་། ཆུང་ལ་བསྡུས་པའི་ 40dp གཡེང་བའི་ལྦུ་བ། མགོ་བརྗོད་ནང་སྟོན་པའི་རང་མོས་སྒྲ་ཕབ་གནས་ཡུལ་བཅས་ལྡན་པའི་ནག་རྐྱང་ AMOLED ངོས་འབྲེལ།</string>
+    <string name="toast_no_browser">དྲ་རྒྱ་བཤེར་ཆས་མཉེན་ཆས་མ་རྙེད།</string>
+    <string name="header_extras_subsystem">ལག་ཆ་དང་སྟེང་བརྩེགས།</string>
+    <string name="shizuku_label">SHIZUKU མཉམ་སྦྲེལ།</string>
+    <string name="shizuku_btn_connect">སྦྲེལ་བ།</string>
+    <string name="shizuku_btn_connected">བསྐྱར་དུ་ཆོག་མཆན་སྤྲོད་པ།</string>
+    <string name="shizuku_btn_disconnect">འབྲེལ་བ་གཅོད་པ།</string>
+    <string name="shizuku_status_not_running">འཁོར་བཞིན་མེད (Shizuku མཉེན་ཆས་འགོ་འཛུགས་རོགས།)</string>
+    <string name="shizuku_status_permission_needed">འཁོར་བཞིན་ཡོད — དབང་ཚད་སྤྲོད་པར་སྦྲེལ་བ་མནན་རོགས།</string>
+    <string name="shizuku_status_disconnected">འབྲེལ་བ་བཅད་ཟིན — སྤྱོད་པར་སྦྲེལ་བ་མནན་རོགས།</string>
+    <string name="shizuku_status_ready">དབང་ཚད་སྤྲད་ཟིན — སྦྲེལ་བཞིན་པ…</string>
+    <string name="shizuku_status_connected">སྦྲེལ་ཟིན (མཐོ་རིམ་shell ཤུགས་ལྡན)</string>
+    <string name="toast_shizuku_not_running">Shizuku འཁོར་བཞིན་མེད། ཐོག་མར་ Shizuku འགོ་འཛུགས་རོགས།</string>
+    <string name="toast_shizuku_granted">Shizuku སྦྲེལ་ཟིན་ཞིང་ཆོག་མཆན་སྤྲད་ཟིན།</string>
+    <string name="toast_shizuku_disconnected">Shizuku འབྲེལ་བ་བཅད་ཟིན།</string>
+    <string name="show_touches_label">སྒྲ་ཕབ་སྐབས་རེག་གནས་སྟོན་པ།</string>
+    <string name="toast_show_touches_needs_permission">རེག་གནས་སྟོན་པར་ Shizuku སྦྲེལ་བའམ་ ADB བརྒྱུད་ WRITE_SECURE_SETTINGS ཆོག་མཆན་སྤྲོད་རོགས།</string>
+    <string name="camera_shape_square">གྲུ་བཞི།</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ངོ་པར་པར་ཆས་ཀྱི་བཟོ་དབྱིབས།</string>
+    <string name="facecam_customize_btn">རང་མོས་སྒྲིག་པ།</string>
+    <string name="facecam_dialog_title">ངོ་པར་པར་ཆས་རང་མོས་སྒྲིག་པ།</string>
+    <string name="facecam_shape_label">དབྱིབས།</string>
+    <string name="facecam_lens_label">པར་ཆས་དྭངས་ཤེལ།</string>
+    <string name="facecam_size_label">ཆེ་ཆུང: %1$d dp</string>
+    <string name="facecam_opacity_label">དྭངས་མིན་ཚད: %1$d%%</string>
+    <string name="facecam_border_label">མཐའ་ཐིག་སྟོན་པ།</string>
+    <string name="facecam_lock_label">གནས་ཡུལ་བཀག་པ།</string>
+    <string name="btn_done">ཚར།</string>
+    <string name="bubble_rec_mode_label">སྒྲ་ཕབ་སྐབས་ཀྱི་ལྦུ་བ།</string>
+    <string name="bubble_rec_mode_hint">སྦས་པ་ཡིས་འཛིན་ལེན་སྐབས་ལྦུ་བ་མེད་པ་བཟོ་ཞིང་། གྲིབ་གཟུགས་ཀྱིས་བསྡུས་པའི་ལྦུ་བ་བརྙན་ནང་མི་མཐོང་ཡང་མནན་ཐུབ་པར་བཞག མཉེན་ཆས་གཅིག་གི་འཛིན་ལེན་གྱིས་སྟེང་བརྩེགས་རང་བཞིན་གྱིས་སྦེད་ཀྱི་ཡོད།</string>
+    <string name="stats_overlay_label">དུས་ཐོག་ FPS / CPU / GPU སྟེང་བརྩེགས།</string>
+    <string name="toast_stats_overlay_permission">གཞི་གྲངས་སྟེང་བརྩེགས་སྟོན་པར་མཉེན་ཆས་གཞན་གྱི་སྟེང་དུ་སྟོན་པའི་ཆོག་མཆན་སྤྲོད་རོགས།</string>
+    <string name="capture_mode_label">འཛིན་ལེན་ཐབས་ལམ།</string>
+    <string name="crop_area_btn_select">ས་ཁོངས་འདེམས་པ།</string>
+    <string name="crop_btn_save">ས་ཁོངས་ཉར་བ།</string>
+    <string name="crop_live_handle">ས་ཁོངས་སྤོ་བ།</string>
+    <string name="crop_live_handle_locked">ས་ཁོངས་བཀག་ཟིན།</string>
+    <string name="toast_single_app_android14">མཉེན་ཆས་གཅིག་ལོགས་སུ་འབྱེད་པར་ Android 14+ དགོས།</string>
+    <string name="toast_crop_area_saved">རང་མོས་འཛིན་ལེན་ས་ཁོངས་ཉར་ཟིན།</string>
+    <string name="toast_crop_overlay_permission">འཛིན་ལེན་ས་ཁོངས་འདེམས་པར་མཉེན་ཆས་གཞན་གྱི་སྟེང་དུ་སྟོན་པའི་ཆོག་མཆན་སྤྲོད་རོགས།</string>
+    <string name="header_appearance">ཕྱི་ཚུལ།</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ཁ་བ།</string>
+    <string name="theme_slate">རྡོ་གཡམ།</string>
+    <string name="accent_color_label">གཙོ་བོའི་ཚོས་གཞི།</string>
+    <string name="header_capture_controls">འཛིན་ལེན་དང་ཚོད་འཛིན།</string>
+    <string name="header_storage_naming">ཉར་ཚགས་དང་མིང་འདོགས།</string>
+    <string name="btn_edit">རྩོམ་སྒྲིག</string>
+    <string name="rust_engine_badge">RUST NDK འཕྲུལ་འཁོར།</string>
+    <string name="notif_recovered_title">སྒྲ་ཕབ་སླར་གསོ་བྱས་ཟིན།</string>
+    <string name="notif_recovered_text">སྔོན་གྱི་སྒྲ་ཕབ་ %1$s ནང་རང་འགུལ་གྱིས་སླར་གསོ་བྱས་ཟིན།</string>
+    <string name="notif_low_memory_saved_title">སྒྲ་ཕབ་རང་འགུལ་གྱིས་ཉར་ཟིན (ནང་གསོག་དམའ་བ།)</string>
+    <string name="audio_mix_balance_label">སྒྲ་མཉམ་སྡེབ་དོ་མཉམ།</string>
+    <string name="audio_mix_game">རྩེད་མོ།</string>
+    <string name="audio_mix_balanced">དོ་མཉམ།</string>
+    <string name="audio_mix_voice">སྐད་སྒྲ+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">ཉེ་དུས་ཀྱི་སྒྲ་ཕབ་ཁག</string>
+    <string name="btn_play">གཏོང་བ།</string>
+    <string name="btn_share">བརྒྱུད་སྤེལ།</string>
+    <string name="countdown_label">སྒྲ་ཕབ་སྔོན་གྱི་ལྡོག་རྩིས།</string>
+    <string name="stop_screen_off_label">བརྙན་ཡོལ་བསད་སྐབས་མཚམས་འཇོག</string>
+    <string name="toast_low_storage_start">སྒྲ་ཕབ་འགོ་འཛུགས་པར་ཉར་ཚགས་སྟོང་པ་འདང་ངེས་མེད།</string>
+    <string name="notif_low_storage_saved_title">སྒྲ་ཕབ་རང་འགུལ་གྱིས་ཉར་ཟིན (ཉར་ཚགས་ཉུང་བ།)</string>
+    <string name="notif_screen_off_saved_title">སྒྲ་ཕབ་ཉར་ཟིན (བརྙན་ཡོལ་བསད་ཟིན།)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">སྐོར།</string>
+    <string name="about_title">སྐོར།</string>
+    <string name="about_body">Android བརྙན་ཡོལ་སྒྲ་ཕབ་མཁན་ snap24/RecorderX ཡི་སྒུལ་ཤུགས་ཅན་དང་ཁ་ཕྱེ་བའི་འབྱུང་ཁུངས་ Rust བསྐྱར་འབྲི་ཞིག་སྟེ། རང་སའི་ Rust NDK སྒྲ་ཕབ་འཕྲུལ་འཁོར་དང་། ཡང་ཞིང་ SIGKILL ལ་འགོག་ཐུབ་པའི་ Rust གཙང་མའི་ Fragmented MP4 (fMP4) མཉམ་སྡེབ་ཆས། 4K འཛིན་ལེན་དང་ས་ཁོངས་འཛིན་ལེན་བཅས་ཀྱིས་ནུས་པ་སྤྲད་ཡོད་པ་དང་། APK གཅིག་གི་ནང་དུ་ AMOLED, Frost དང་ Slate བརྗོད་གཞི་གསོན་པོ་ལྡན་པའི་གཅིག་གྱུར་ Rust UI མཁོ་འདོན་བྱེད་ཀྱི་ཡོད། — གཞི་གྲངས་འཚོལ་བསྡུ་མེད་པ་དང་། ཁྱབ་བསྒྲགས་མེད་པ། རྗེས་འདེད་མེད་པ་བཅས་ཡིན།</string>
+    <string name="about_thanks">Screen RecorderX བེད་སྤྱོད་གནང་བར་ཐུགས་རྗེ་ཆེ། གལ་ཏེ་འདིས་ཁྱེད་ལ་ཕན་ཐོགས་བྱུང་ཡོད་ན། Ko-fi བརྒྱུད་ཞལ་འདེབས་གནང་རྒྱུར་དགོངས་པ་བཞེས་རོགས། དེ་ནི་ང་ཚོར་མཚོན་ན་ཧ་ཅང་གལ་ཆེན་པོ་ཡིན་པས་ཁྱེད་ཀྱི་རྒྱབ་སྐྱོར་ལ་ཐུགས་རྗེ་ཆེ་ཞུ།</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ཁ་རྒྱག</string>
 </resources>

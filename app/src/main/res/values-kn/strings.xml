@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಿ</string>
     <string name="stop_recording">ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">ನಾನು ಅರ್ಥಮಾಡಿಕೊಂಡಿದ್ದೇನೆ (%d)</string>
     <string name="dialog_auto_orientation_button">ನಾನು ಅರ್ಥಮಾಡಿಕೊಂಡಿದ್ದೇನೆ</string>
     <string name="dialog_overlay_permission_title">ಓವರ್‌ಲೇ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
-    <string name="dialog_overlay_permission_message">ತೇಲುವ ನಿಯಂತ್ರಕ ಬಬಲ್ ಅನ್ನು ಪ್ರದರ್ಶಿಸಲು, ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಲ್ಲಿ ಪ್ರದರ್ಶಿಸಲು RecorderX ಗೆ ಅನುಮತಿಯ ಅಗತ್ಯವಿದೆ. ದಯವಿಟ್ಟು ಅದನ್ನು ಮುಂದಿನ ಪರದೆಯಲ್ಲಿ ನೀಡಿ.</string>
+    <string name="dialog_overlay_permission_message">ತೇಲುವ ನಿಯಂತ್ರಕ ಬಬಲ್ ಅನ್ನು ಪ್ರದರ್ಶಿಸಲು, ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಲ್ಲಿ ಪ್ರದರ್ಶಿಸಲು Screen RecorderX ಗೆ ಅನುಮತಿಯ ಅಗತ್ಯವಿದೆ. ದಯವಿಟ್ಟು ಅದನ್ನು ಮುಂದಿನ ಪರದೆಯಲ್ಲಿ ನೀಡಿ.</string>
     <string name="btn_grant">ಅನುದಾನ</string>
     <string name="btn_cancel">ರದ್ದುಮಾಡು</string>
     <string name="dialog_av1_software_title">⚠ AV1 ಸಾಫ್ಟ್‌ವೇರ್ ಎನ್‌ಕೋಡಿಂಗ್</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">ಸಿಸ್ಟಮ್ ಡೀಫಾಲ್ಟ್</string>
     <string name="naming_template_helper">ನಿಮ್ಮ ಉಳಿಸಿದ ವೀಡಿಯೊ ಶೀರ್ಷಿಕೆಗಳನ್ನು ವೈಯಕ್ತೀಕರಿಸಲು ಟೆಂಪ್ಲೇಟ್ ಬಾಕ್ಸ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಆದ್ಯತೆಯ ಪೂರ್ವಪ್ರತ್ಯಯವನ್ನು ಟೈಪ್ ಮಾಡಿ.\nಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ದಿನಾಂಕದ ಪ್ರಕಾರ ಅನುಕ್ರಮವಾಗಿ ಆಯೋಜಿಸಲಾಗಿದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು {timestamp} ಪ್ಲೇಸ್‌ಹೋಲ್ಡರ್ ಅನ್ನು ಸೇರಿಸಿ.\nಅಮಾನ್ಯ ಅಕ್ಷರಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ, ಡೀಫಾಲ್ಟ್ ಆಗಿ ಕ್ಲೀನ್ ಟೈಮ್‌ಸ್ಟ್ಯಾಂಪ್‌ಗೆ ಡೀಫಾಲ್ಟ್ ಆಗಿರುತ್ತದೆ. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 ರಿಕಲರ್‌ಗೆ ಸ್ವೈಪ್ ಮಾಡಿ</string>
-    <string name="onboarding_swipe_description">12 ಬಹುಕಾಂತೀಯ ಥೀಮ್ ಉಚ್ಚಾರಣಾ ಬಣ್ಣಗಳ ನಡುವೆ ಸೈಕಲ್ ಮಾಡಲು RecorderX ಶೀರ್ಷಿಕೆ ಪ್ರದೇಶದ ಮೇಲೆ ಎಲ್ಲಿಯಾದರೂ ಎಡಕ್ಕೆ ಅಥವಾ ಬಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ!</string>
+    <string name="onboarding_swipe_description">12 ಬಹುಕಾಂತೀಯ ಥೀಮ್ ಉಚ್ಚಾರಣಾ ಬಣ್ಣಗಳ ನಡುವೆ ಸೈಕಲ್ ಮಾಡಲು Screen RecorderX ಶೀರ್ಷಿಕೆ ಪ್ರದೇಶದ ಮೇಲೆ ಎಲ್ಲಿಯಾದರೂ ಎಡಕ್ಕೆ ಅಥವಾ ಬಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ!</string>
     <string name="btn_got_it">ಅರ್ಥವಾಯಿತು</string>
     <string name="camera_front">ಮುಂಭಾಗ</string>
     <string name="camera_back">ಹಿಂದೆ</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">ಸ್ಕ್ರೀನ್ ಕ್ಯಾಪ್ಚರ್ ಅನುಮತಿಯನ್ನು ನಿರಾಕರಿಸಲಾಗಿದೆ</string>
     <string name="toast_start_recorder_failed">ರೆಕಾರ್ಡರ್ ಪ್ರಾರಂಭಿಸಲು ವಿಫಲವಾಗಿದೆ</string>
     <string name="toast_copied_timestamp">{timestamp} ಅನ್ನು ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ನಕಲಿಸಲಾಗಿದೆ</string>
-    <string name="toast_accessibility_permission_mic">ಮೈಕ್ ಅನ್ನು ನಿಯಂತ್ರಿಸಲು ದಯವಿಟ್ಟು RecorderX ಗೆ ಪ್ರವೇಶಿಸುವಿಕೆ ಅನುಮತಿಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
-    <string name="toast_camera_permission_required">ದಯವಿಟ್ಟು RecorderX ನಲ್ಲಿ ಕ್ಯಾಮರಾ ಅನುಮತಿ ನೀಡಿ</string>
-    <string name="toast_accessibility_permission_screenshot">ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಲು ದಯವಿಟ್ಟು RecorderX ಗೆ ಪ್ರವೇಶಿಸುವಿಕೆ ಅನುಮತಿಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="toast_accessibility_permission_mic">ಮೈಕ್ ಅನ್ನು ನಿಯಂತ್ರಿಸಲು ದಯವಿಟ್ಟು Screen RecorderX ಗೆ ಪ್ರವೇಶಿಸುವಿಕೆ ಅನುಮತಿಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="toast_camera_permission_required">ದಯವಿಟ್ಟು Screen RecorderX ನಲ್ಲಿ ಕ್ಯಾಮರಾ ಅನುಮತಿ ನೀಡಿ</string>
+    <string name="toast_accessibility_permission_screenshot">ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಲು ದಯವಿಟ್ಟು Screen RecorderX ಗೆ ಪ್ರವೇಶಿಸುವಿಕೆ ಅನುಮತಿಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
     <string name="toast_recording_deleted">ರೆಕಾರ್ಡಿಂಗ್ ಅಳಿಸಲಾಗಿದೆ</string>
     <string name="toast_hardware_av1_not_found">ಹಾರ್ಡ್‌ವೇರ್ AV1 ಕಂಡುಬಂದಿಲ್ಲ. ಸಾಫ್ಟ್‌ವೇರ್ AV1 ಮೋಡ್‌ನಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
     <string name="toast_codec_fallback">%1$s ಇಲ್ಲಿ ಯಾವುದೇ ಹಾರ್ಡ್‌ವೇರ್ ಎನ್‌ಕೋಡರ್ ಅನ್ನು ಹೊಂದಿಲ್ಲ, ಬದಲಿಗೆ %2$s ನಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">ಕ್ಯಾಮೆರಾ ಓವರ್‌ಲೇ: ಆಫ್</string>
     <string name="toast_camera_armed">ಕ್ಯಾಮೆರಾ: ಆನ್ (ರೆಕಾರ್ಡಿಂಗ್‌ನೊಂದಿಗೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ)</string>
     <string name="whats_new_title">ಹೊಸತೇನಿದೆ</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">ಲಿಕ್ವಿಡ್-ಗ್ಲಾಸ್ UI ಮತ್ತು ಕಸ್ಟಮ್ ಫೋಲ್ಡರ್</string>
     <string name="whats_new_glass_desc">Android 12+ ಬ್ಲರ್‌ನೊಂದಿಗೆ ಆ್ಯಪ್, ಡೈಲಾಗ್, ಫ್ಲೋಟಿಂಗ್ ಬಬಲ್ ಮತ್ತು ಬ್ರಷ್ ಟೂಲ್‌ಬಾರ್ ಫ್ರಾಸ್ಟೆಡ್ ಗ್ಲಾಸ್ ವಿನ್ಯಾಸ, 40dp ಬಬಲ್ ಮತ್ತು ಹೆಡರ್‌ನಲ್ಲಿ ಕಸ್ಟಮ್ ರೆಕಾರ್ಡಿಂಗ್ ಸ್ಥಳ.</string>
     <string name="whats_new_engine_title">ಡೈನಾಮಿಕ್ FPS, ಬಿಟ್‌ರೇಟ್ ಮತ್ತು ರೆಕಾರ್ಡಿಂಗ್ ಫಿಕ್ಸ್</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">ಸ್ಮಾರ್ಟ್ ಬಬಲ್, ಬ್ರಷ್ ಮತ್ತು ನೋಟಿಫಿಕೇಶನ್</string>
     <string name="whats_new_controls_desc">ಆನ್ ಆಗಿದ್ದಾಗ ಸದಾ ಸ್ಟ್ಯಾಂಡ್‌ಬೈ ಬಬಲ್, ನಿಜವಾದ Android ನೋಟಿಫಿಕೇಶನ್ ಬಟನ್‌ಗಳು (ಆ್ಯಪ್ ತೆರೆದಾಗಲೂ Hide ಸ್ಥಿತಿ ಉಳಿಯುತ್ತದೆ) ಮತ್ತು ಸ್ಕ್ರೋಲ್ ಮಾಡಬಹುದಾದ ಆಟೋ-ಡಾಕ್ Move/Cursor.</string>
     <string name="whats_new_btn">ತಿಳಿಯಿತು</string>
+    <string name="bubble_gear_label">ಬಬಲ್‌ನಲ್ಲಿರುವ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಬಟನ್</string>
+    <string name="saved_in_path_format">ಇಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ: %1$s</string>
+    <string name="btn_change_location">ಬದಲಿಸಿ</string>
+    <string name="btn_reset">ಮರುಹೊಂದಿಸಿ</string>
+    <string name="channel_floating_controls">ಫ್ಲೋಟಿಂಗ್ ನಿಯಂತ್ರಣಗಳು</string>
+    <string name="notification_idle_title">Screen RecorderX ನಿಯಂತ್ರಣಗಳು ಸಿದ್ಧವಾಗಿವೆ</string>
+    <string name="notification_saved_text_format">%1$s ನಲ್ಲಿ ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್ ವೀಕ್ಷಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="notification_standby_title">ಫ್ಲೋಟಿಂಗ್ ಬಬಲ್ ಸಕ್ರಿಯವಾಗಿದೆ</string>
+    <string name="notification_standby_text">ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ ಅಥವಾ ಫ್ಲೋಟಿಂಗ್ ಬಬಲ್ ತೆರೆಯಿರಿ.</string>
+    <string name="toast_save_location_updated">ರೆಕಾರ್ಡಿಂಗ್ ಸ್ಥಳವನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ: %1$s</string>
+    <string name="toast_save_location_reset">ರೆಕಾರ್ಡಿಂಗ್ ಸ್ಥಳವನ್ನು /Movies/RecorderX ಗೆ ಮರುಹೊಂದಿಸಲಾಗಿದೆ</string>
+    <string name="toast_save_location_invalid">ಆಯ್ಕೆಮಾಡಿದ ಫೋಲ್ಡರ್ ಅನ್ನು ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಬೇರೊಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="toast_save_location_fallback">ಕಸ್ಟಮ್ ಫೋಲ್ಡರ್ ಲಭ್ಯವಿಲ್ಲ, /Movies/RecorderX ಗೆ ಉಳಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="toast_fps_capped">%2$dx%3$d ನಲ್ಲಿ %1$dfps ಗೆ ಮಿತಿಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="toast_screenshot_needs_recording">Android 13 ಮತ್ತು ಅದಕ್ಕಿಂತ ಕೆಳಗಿನ ಆವೃತ್ತಿಗಳಲ್ಲಿ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳಿಗೆ ಸಕ್ರಿಯ ರೆಕಾರ್ಡಿಂಗ್ ಅಗತ್ಯವಿದೆ</string>
+    <string name="toast_audio_failed_video_only">ಆಡಿಯೋ ಕ್ಯಾಪ್ಚರ್ ವಿಫಲವಾಗಿದೆ. ವೀಡಿಯೊ ಮಾತ್ರ ರೆಕಾರ್ಡ್ ಆಗುತ್ತಿದೆ.</string>
+    <string name="toast_video_config_adjusted">ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) ಗೆ ಸರಿಹೊಂದಿಸಲಾಗಿದೆ</string>
+    <string name="whats_new_amoled_title">ನಿಜವಾದ AMOLED UI ಮತ್ತು ಕಸ್ಟಮ್ ಉಳಿತಾಯ ಫೋಲ್ಡರ್</string>
+    <string name="whats_new_amoled_desc">ಡೈನಾಮಿಕ್ ಆಕ್ಸೆಂಟ್ ಬಣ್ಣಗಳೊಂದಿಗೆ ಶುದ್ಧ ಕಪ್ಪು AMOLED ಇಂಟರ್ಫೇಸ್, ಕಾಂಪ್ಯಾಕ್ಟ್ 40dp ಫ್ಲೋಟಿಂಗ್ ಬಬಲ್, ಮತ್ತು ಶೀರ್ಷಿಕೆಯಲ್ಲಿ ತೋರಿಸಲಾದ ಕಸ್ಟಮ್ ರೆಕಾರ್ಡಿಂಗ್ ಸ್ಥಳ.</string>
+    <string name="toast_no_browser">ಯಾವುದೇ ಬ್ರೌಸರ್ ಅಪ್ಲಿಕೇಶನ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="header_extras_subsystem">ಪರಿಕರಗಳು ಮತ್ತು ಓವರ್‌ಲೇಗಳು</string>
+    <string name="shizuku_label">SHIZUKU ಏಕೀಕರಣ</string>
+    <string name="shizuku_btn_connect">ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="shizuku_btn_connected">ಮರುಅನುಮತಿ ನೀಡಿ</string>
+    <string name="shizuku_btn_disconnect">ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ</string>
+    <string name="shizuku_status_not_running">ಚಾಲನೆಯಲ್ಲಿಲ್ಲ (Shizuku ಅಪ್ಲಿಕೇಶನ್ ಪ್ರಾರಂಭಿಸಿ)</string>
+    <string name="shizuku_status_permission_needed">ಚಾಲನೆಯಲ್ಲಿದೆ — ಅಧಿಕೃತಗೊಳಿಸಲು ಸಂಪರ್ಕಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="shizuku_status_disconnected">ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ — ಸಕ್ರಿಯಗೊಳಿಸಲು ಸಂಪರ್ಕಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="shizuku_status_ready">ಅಧಿಕೃತಗೊಂಡಿದೆ — ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="shizuku_status_connected">ಸಂಪರ್ಕಗೊಂಡಿದೆ (ಉನ್ನತ ಶೆಲ್ ಸಕ್ರಿಯವಾಗಿದೆ)</string>
+    <string name="toast_shizuku_not_running">Shizuku ಚಾಲನೆಯಲ್ಲಿಲ್ಲ. ಮೊದಲು Shizuku ಪ್ರಾರಂಭಿಸಿ.</string>
+    <string name="toast_shizuku_granted">Shizuku ಸಂಪರ್ಕಗೊಂಡಿದೆ ಮತ್ತು ಅನುಮತಿಗಳನ್ನು ನೀಡಲಾಗಿದೆ</string>
+    <string name="toast_shizuku_disconnected">Shizuku ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ</string>
+    <string name="show_touches_label">ರೆಕಾರ್ಡಿಂಗ್ ಸಮಯದಲ್ಲಿ ಸ್ಪರ್ಶಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="toast_show_touches_needs_permission">ಸ್ಪರ್ಶಗಳನ್ನು ತೋರಿಸಲು Shizuku ಅನ್ನು ಸಂಪರ್ಕಿಸಿ ಅಥವಾ ADB ಮೂಲಕ WRITE_SECURE_SETTINGS ನೀಡಿ</string>
+    <string name="camera_shape_square">ಚೌಕ</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ಫೇಸ್‌ಕ್ಯಾಮ್ ಶೈಲಿ</string>
+    <string name="facecam_customize_btn">ಕಸ್ಟಮೈಸ್ ಮಾಡಿ</string>
+    <string name="facecam_dialog_title">ಫೇಸ್‌ಕ್ಯಾಮ್ ಕಸ್ಟಮೈಸ್ ಮಾಡಿ</string>
+    <string name="facecam_shape_label">ಆಕಾರ</string>
+    <string name="facecam_lens_label">ಕ್ಯಾಮೆರಾ ಲೆನ್ಸ್</string>
+    <string name="facecam_size_label">ಗಾತ್ರ: %1$d dp</string>
+    <string name="facecam_opacity_label">ಅಪಾರದರ್ಶಕತೆ: %1$d%%</string>
+    <string name="facecam_border_label">ಅಂಚು ತೋರಿಸಿ</string>
+    <string name="facecam_lock_label">ಸ್ಥಾನವನ್ನು ಲಾಕ್ ಮಾಡಿ</string>
+    <string name="btn_done">ಮುಗಿದಿದೆ</string>
+    <string name="bubble_rec_mode_label">ರೆಕಾರ್ಡಿಂಗ್ ಸಮಯದಲ್ಲಿ ಬಬಲ್</string>
+    <string name="bubble_rec_mode_hint">ಮರೆಮಾಡು ಕ್ಯಾಪ್ಚರ್ ಸಮಯದಲ್ಲಿ ಬಬಲ್ ಅನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ; ಘೋಸ್ಟ್ ಕುಗ್ಗಿಸಿದ ಬಬಲ್ ಅನ್ನು ವೀಡಿಯೊದಲ್ಲಿ ಅದೃಶ್ಯವಾಗಿಸುತ್ತದೆ ಆದರೆ ಟ್ಯಾಪ್ ಮಾಡಲು ಸಾಧ್ಯವಿರುತ್ತದೆ. ಏಕ-ಅಪ್ಲಿಕೇಶನ್ ಕ್ಯಾಪ್ಚರ್ ಓವರ್‌ಲೇಗಳನ್ನು ಸಹಜವಾಗಿ ಮರೆಮಾಡುತ್ತದೆ.</string>
+    <string name="stats_overlay_label">ನೈಜ-ಸಮಯದ FPS / CPU / GPU ಓವರ್‌ಲೇ</string>
+    <string name="toast_stats_overlay_permission">ಅಂಕಿಅಂಶಗಳ ಓವರ್‌ಲೇ ತೋರಿಸಲು ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳ ಮೇಲೆ ಪ್ರದರ್ಶಿಸಿ ಅನುಮತಿಯನ್ನು ನೀಡಿ</string>
+    <string name="capture_mode_label">ಕ್ಯಾಪ್ಚರ್ ಮೋಡ್</string>
+    <string name="crop_area_btn_select">ಪ್ರದೇಶ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="crop_btn_save">ಪ್ರದೇಶ ಉಳಿಸಿ</string>
+    <string name="crop_live_handle">ಪ್ರದೇಶ ಸರಿಸಿ</string>
+    <string name="crop_live_handle_locked">ಪ್ರದೇಶ ಲಾಕ್ ಆಗಿದೆ</string>
+    <string name="toast_single_app_android14">ಏಕ-ಅಪ್ಲಿಕೇಶನ್ ಪ್ರತ್ಯೇಕತೆಗೆ Android 14+ ಅಗತ್ಯವಿದೆ</string>
+    <string name="toast_crop_area_saved">ಕಸ್ಟಮ್ ಕ್ಯಾಪ್ಚರ್ ಪ್ರದೇಶವನ್ನು ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="toast_crop_overlay_permission">ಕ್ಯಾಪ್ಚರ್ ಪ್ರದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಲು ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳ ಮೇಲೆ ಪ್ರದರ್ಶಿಸಿ ಅನುಮತಿಯನ್ನು ನೀಡಿ</string>
+    <string name="header_appearance">ಗೋಚರತೆ</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ಹಿಮ</string>
+    <string name="theme_slate">ಸ್ಲೇಟ್</string>
+    <string name="accent_color_label">ಆಕ್ಸೆಂಟ್ ಬಣ್ಣ</string>
+    <string name="header_capture_controls">ಕ್ಯಾಪ್ಚರ್ ಮತ್ತು ನಿಯಂತ್ರಣಗಳು</string>
+    <string name="header_storage_naming">ಸಂಗ್ರಹಣೆ ಮತ್ತು ಹೆಸರಿಸುವಿಕೆ</string>
+    <string name="btn_edit">ತಿದ್ದುಪಡಿ</string>
+    <string name="rust_engine_badge">RUST NDK ಎಂಜಿನ್</string>
+    <string name="notif_recovered_title">ರೆಕಾರ್ಡಿಂಗ್ ಮರುಪಡೆಯಲಾಗಿದೆ</string>
+    <string name="notif_recovered_text">ಹಿಂದಿನ ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು %1$s ನಲ್ಲಿ ಸ್ವಯಂ-ಮರುಪಡೆಯಲಾಗಿದೆ</string>
+    <string name="notif_low_memory_saved_title">ರೆಕಾರ್ಡಿಂಗ್ ಸ್ವಯಂ-ಉಳಿಸಲಾಗಿದೆ (ಕಡಿಮೆ ಮೆಮೊರಿ)</string>
+    <string name="audio_mix_balance_label">ಆಡಿಯೋ ಮಿಕ್ಸ್ ಸಮತೋಲನ</string>
+    <string name="audio_mix_game">ಗೇಮ್</string>
+    <string name="audio_mix_balanced">ಸಮತೋಲಿತ</string>
+    <string name="audio_mix_voice">ಧ್ವನಿ+</string>
+    <string name="hdr_video_label">10-ಬಿಟ್ HDR (HLG)</string>
+    <string name="recordings_browser_title">ಇತ್ತೀಚಿನ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು</string>
+    <string name="btn_play">ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="btn_share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="countdown_label">ರೆಕಾರ್ಡಿಂಗ್ ಪೂರ್ವ ಕೌಂಟ್‌ಡೌನ್</string>
+    <string name="stop_screen_off_label">ಸ್ಕ್ರೀನ್ ಆಫ್ ಆದಾಗ ನಿಲ್ಲಿಸಿ</string>
+    <string name="toast_low_storage_start">ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಲು ಸಾಕಷ್ಟು ಉಚಿತ ಸಂಗ್ರಹಣೆ ಇಲ್ಲ</string>
+    <string name="notif_low_storage_saved_title">ರೆಕಾರ್ಡಿಂಗ್ ಸ್ವಯಂ-ಉಳಿಸಲಾಗಿದೆ (ಕಡಿಮೆ ಸಂಗ್ರಹಣೆ)</string>
+    <string name="notif_screen_off_saved_title">ರೆಕಾರ್ಡಿಂಗ್ ಉಳಿಸಲಾಗಿದೆ (ಸ್ಕ್ರೀನ್ ಆಫ್)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">ಕುರಿತು</string>
+    <string name="about_title">ಕುರಿತು</string>
+    <string name="about_body">Android ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡರ್ snap24/RecorderX ನ ಸ್ಥಿತಿಸ್ಥಾಪಕ, ಮುಕ್ತ-ಮೂಲ Rust ಮರುಬರಹ, ಇದು ಸ್ಥಳೀಯ Rust NDK ರೆಕಾರ್ಡಿಂಗ್ ಎಂಜಿನ್, ಹಗುರವಾದ ಮತ್ತು SIGKILL-ನಿರೋಧಕ ಶುದ್ಧ-Rust Fragmented MP4 (fMP4) ಮಕ್ಸರ್, 4K ಕ್ಯಾಪ್ಚರ್ ಮತ್ತು ಪ್ರದೇಶ ಕ್ಯಾಪ್ಚರ್‌ನಿಂದ ಚಾಲಿತವಾಗಿದೆ, ಒಂದೇ APK ನಲ್ಲಿ ನೇರ AMOLED, ಹಿಮ ಮತ್ತು ಸ್ಲೇಟ್ ಥೀಮ್‌ಗಳೊಂದಿಗೆ ಏಕೀಕೃತ Rust UI ಹೊಂದಿದೆ — ಶೂನ್ಯ ಟೆಲಿಮೆಟ್ರಿ, ಶೂನ್ಯ ಜಾಹೀರಾತುಗಳು, ಶೂನ್ಯ ಟ್ರ್ಯಾಕಿಂಗ್.</string>
+    <string name="about_thanks">Screen RecorderX ಬಳಸಿದ್ದಕ್ಕಾಗಿ ತುಂಬಾ ಧನ್ಯವಾದಗಳು! ಇದು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಿದ್ದರೆ, ದಯವಿಟ್ಟು Ko-fi ದೇಣಿಗೆ ನೀಡುವುದನ್ನು ಪರಿಗಣಿಸಿ. ಇದು ನಮಗೆ ತುಂಬಾ ಅರ್ಥಪೂರ್ಣವಾಗಿದೆ ಮತ್ತು ನಿಮ್ಮ ಬೆಂಬಲಕ್ಕೆ ಧನ್ಯವಾದಗಳು.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ಮುಚ್ಚಿ</string>
 </resources>

@@ -235,3 +235,29 @@ pub unsafe extern "C" fn Java_com_zygisk_1enc_RecorderX_RustUiBridge_nativeUiAct
     };
     jni_new_int_array(env, &[act.id as JInt, act.arg])
 }
+
+#[no_mangle]
+pub unsafe extern "C" fn Java_com_zygisk_1enc_RecorderX_RustUiBridge_nativeUiDismissModal(
+    _env: JniEnvPtr,
+    _cls: JClass,
+    handle: JLong,
+) -> u8 {
+    let Some(ui) = ui_mut(handle) else {
+        return 0;
+    };
+    if ui.dismiss_modal() { 1 } else { 0 }
+}
+
+#[no_mangle]
+pub unsafe extern "C" fn Java_com_zygisk_1enc_RecorderX_RustUiBridge_nativeUiSetAboutMetrics(
+    _env: JniEnvPtr,
+    _cls: JClass,
+    handle: JLong,
+    body_h: JFloat,
+    thanks_h: JFloat,
+) {
+    if let Some(ui) = ui_mut(handle) {
+        ui.about_body_h = body_h.max(0.0);
+        ui.about_thanks_h = thanks_h.max(0.0);
+    }
+}

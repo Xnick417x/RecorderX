@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">FELVÉTEL INDÍTÁSA</string>
     <string name="stop_recording">FELVÉTEL LEÁLLÍTÁSA</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Értem (%d)</string>
     <string name="dialog_auto_orientation_button">Értem</string>
     <string name="dialog_overlay_permission_title">Fedvényengedély szükséges</string>
-    <string name="dialog_overlay_permission_message">A lebegő vezérlőbuborék megjelenítéséhez a RecorderX-nek engedélyre van szüksége a többi alkalmazás feletti megjelenítéshez. Kérjük, adja meg a következő képernyőn.</string>
+    <string name="dialog_overlay_permission_message">A lebegő vezérlőbuborék megjelenítéséhez a Screen RecorderX-nek engedélyre van szüksége a többi alkalmazás feletti megjelenítéshez. Kérjük, adja meg a következő képernyőn.</string>
     <string name="btn_grant">Engedélyezés</string>
     <string name="btn_cancel">Mégsem</string>
     <string name="dialog_av1_software_title">⚠ AV1 szoftveres kódolás</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Rendszer alapértelmezett</string>
     <string name="naming_template_helper">Írja be a kívánt előtagot a sablonmezőbe a mentett videócímek személyre szabásához.\nAdja hozzá az {timestamp} helyőrzőt, hogy minden fájl dátum szerint sorrendbe kerüljön.\nAz érvénytelen karakterek automatikusan törlődnek, üres időbélyegző esetén alapértelmezés szerint.\nFormátum: yyyyMMdd_HHmmss.0_2</string>
     <string name="onboarding_swipe_title">🎨 Csúsztassa ujját az újraszínezéshez</string>
-    <string name="onboarding_swipe_description">Csúsztassa az ujját balra vagy jobbra bárhol a RecorderX címterületén, hogy váltson a 12 gyönyörű téma kiemelő szín között!</string>
+    <string name="onboarding_swipe_description">Csúsztassa az ujját balra vagy jobbra bárhol a Screen RecorderX címterületén, hogy váltson a 12 gyönyörű téma kiemelő szín között!</string>
     <string name="btn_got_it">Megvan</string>
     <string name="camera_front">Elöl</string>
     <string name="camera_back">Vissza</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Felvétel mentve</string>
     <string name="notification_saved_text">Érintse meg a felvétel megtekintéséhez a /Movies/RecorderX mappában</string>
     <string name="notification_action_delete">Törölje</string>
-    <string name="notification_active_title">A RecorderX aktív</string>
-    <string name="notification_paused_title">A RecorderX szünetel</string>
+    <string name="notification_active_title">A Screen RecorderX aktív</string>
+    <string name="notification_paused_title">A Screen RecorderX szünetel</string>
     <string name="notification_action_pause">Felvétel szüneteltetése</string>
     <string name="notification_action_resume">Felvétel folytatása</string>
     <string name="notification_action_show">Megjelenítés</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Képernyőfelvételi engedély megtagadva</string>
     <string name="toast_start_recorder_failed">Nem sikerült elindítani a felvevőt</string>
     <string name="toast_copied_timestamp">{timestamp} a vágólapra másolva</string>
-    <string name="toast_accessibility_permission_mic">A mikrofon vezérléséhez engedélyezze a kisegítő lehetőségeket a RecorderX számára</string>
-    <string name="toast_camera_permission_required">Kérjük, adja meg a kamera engedélyét a RecorderX-ben</string>
-    <string name="toast_accessibility_permission_screenshot">Képernyőképek készítéséhez engedélyezze a kisegítő lehetőségeket a RecorderX számára</string>
+    <string name="toast_accessibility_permission_mic">A mikrofon vezérléséhez engedélyezze a kisegítő lehetőségeket a Screen RecorderX számára</string>
+    <string name="toast_camera_permission_required">Kérjük, adja meg a kamera engedélyét a Screen RecorderX-ben</string>
+    <string name="toast_accessibility_permission_screenshot">Képernyőképek készítéséhez engedélyezze a kisegítő lehetőségeket a Screen RecorderX számára</string>
     <string name="toast_recording_deleted">Felvétel törölve</string>
     <string name="toast_hardware_av1_not_found">Az AV1 hardver nem található. Felvétel Szoftver AV1 módban…</string>
     <string name="toast_codec_fallback">Az %1$s-nek nincs hardveres kódolója, hanem %2$s-ben rögzít.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Kamerafedvény: KI</string>
     <string name="toast_camera_armed">Kamera: BE (A felvétellel együtt indul)</string>
     <string name="whats_new_title">ÚJDONSÁGOK</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI és egyéni mentési mappa</string>
     <string name="whats_new_glass_desc">Mattüveg megjelenés az alkalmazáshoz, ablakokhoz, lebegő vezérlőkhöz és ecsetsávhoz Android 12+ elmosással, kompakt 40dp buborék és fejlécben látható mentési hely választó.</string>
     <string name="whats_new_engine_title">Dinamikus FPS, bitráta és felvételjavítások</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Okosabb buborék, ecset és értesítések</string>
     <string name="whats_new_controls_desc">Folyamatos készenléti buborék bekapcsolva, valódi Android értesítésgombok (megőrzi az Elrejtve állapotot megnyitáskor) és automatikusan elrejtődő Move/Cursor görgethető képernyővel.</string>
     <string name="whats_new_btn">ÉRTEM</string>
+    <string name="bubble_gear_label">BEÁLLÍTÁSOK GOMB A BUBORÉKBAN</string>
+    <string name="saved_in_path_format">Mentve ide: %1$s</string>
+    <string name="btn_change_location">MÓDOSÍTÁS</string>
+    <string name="btn_reset">VISSZAÁLLÍTÁS</string>
+    <string name="channel_floating_controls">Lebegő vezérlők</string>
+    <string name="notification_idle_title">A Screen RecorderX vezérlői készen állnak</string>
+    <string name="notification_saved_text_format">Koppintson a felvétel megtekintéséhez itt: %1$s</string>
+    <string name="notification_standby_title">A lebegő buborék aktív</string>
+    <string name="notification_standby_text">Koppintson a Felvétel indítására, vagy nyissa meg bármikor a lebegő buborékot.</string>
+    <string name="toast_save_location_updated">Felvétel mentési helye frissítve: %1$s</string>
+    <string name="toast_save_location_reset">Felvétel mentési helye visszaállítva: /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">A kiválasztott mappa nem érhető el. Válasszon másikat.</string>
+    <string name="toast_save_location_fallback">Az egyéni mappa nem érhető el, mentés ide: /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Korlátozva %1$dfps-re %2$dx%3$d felbontáson</string>
+    <string name="toast_screenshot_needs_recording">A képernyőképekhez aktív felvétel szükséges Android 13 és régebbi rendszereken</string>
+    <string name="toast_audio_failed_video_only">A hangrögzítés sikertelen. Csak videó rögzítése.</string>
+    <string name="toast_video_config_adjusted">A felvétel módosítva: %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Valódi AMOLED felület és egyéni mentési mappa</string>
+    <string name="whats_new_amoled_desc">Teljesen koromfekete AMOLED felület dinamikus kiemelőszínekkel, kompakt 40dp-s lebegő buborékkal és a fejlécben megjelenő egyéni mentési hellyel.</string>
+    <string name="toast_no_browser">Nem található böngészőalkalmazás</string>
+    <string name="header_extras_subsystem">ESZKÖZÖK ÉS ÁTFEDÉSEK</string>
+    <string name="shizuku_label">SHIZUKU INTEGRÁCIÓ</string>
+    <string name="shizuku_btn_connect">CSATLAKOZÁS</string>
+    <string name="shizuku_btn_connected">ÚJRAENGEDÉLYEZÉS</string>
+    <string name="shizuku_btn_disconnect">LEVÁLASZTÁS</string>
+    <string name="shizuku_status_not_running">Nem fut (indítsa el a Shizuku alkalmazást)</string>
+    <string name="shizuku_status_permission_needed">Fut — koppintson a CSATLAKOZÁS gombra a jóváhagyáshoz</string>
+    <string name="shizuku_status_disconnected">Leválasztva — koppintson a CSATLAKOZÁS gombra az engedélyezéshez</string>
+    <string name="shizuku_status_ready">Jóváhagyva — csatlakozás…</string>
+    <string name="shizuku_status_connected">Csatlakozva (emelt szintű parancsértelmező aktív)</string>
+    <string name="toast_shizuku_not_running">A Shizuku nem fut. Először indítsa el a Shizuku-t.</string>
+    <string name="toast_shizuku_granted">Shizuku csatlakoztatva és az engedélyek megadva</string>
+    <string name="toast_shizuku_disconnected">Shizuku leválasztva</string>
+    <string name="show_touches_label">ÉRINTÉSEK MEGJELENÍTÉSE FELVÉTEL KÖZBEN</string>
+    <string name="toast_show_touches_needs_permission">Csatlakoztassa a Shizuku-t vagy adja meg a WRITE_SECURE_SETTINGS engedélyt ADB-n keresztül az érintések megjelenítéséhez</string>
+    <string name="camera_shape_square">Négyzet</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ARCKAMERA STÍLUSA</string>
+    <string name="facecam_customize_btn">TESTRESZABÁS</string>
+    <string name="facecam_dialog_title">Arckamera testreszabása</string>
+    <string name="facecam_shape_label">Alakzat</string>
+    <string name="facecam_lens_label">Kameralencse</string>
+    <string name="facecam_size_label">Méret: %1$d dp</string>
+    <string name="facecam_opacity_label">Átlátszatlanság: %1$d%%</string>
+    <string name="facecam_border_label">Keret megjelenítése</string>
+    <string name="facecam_lock_label">Pozíció zárolása</string>
+    <string name="btn_done">KÉSZ</string>
+    <string name="bubble_rec_mode_label">BUBORÉK FELVÉTEL KÖZBEN</string>
+    <string name="bubble_rec_mode_hint">Az ELREJTÉS eltávolítja a buborékot felvétel közben; a SZELLEM láthatatlanná teszi az összecsukott buborékot a videóban, miközben érinthető marad. Az egyalkalmazásos felvétel natívan elrejti az átfedéseket.</string>
+    <string name="stats_overlay_label">VALÓS IDEJŰ FPS / CPU / GPU ÁTFEDÉS</string>
+    <string name="toast_stats_overlay_permission">Adja meg a Megjelenítés más alkalmazások felett engedélyt a statisztika megjelenítéséhez</string>
+    <string name="capture_mode_label">RÖGZÍTÉSI MÓD</string>
+    <string name="crop_area_btn_select">TERÜLET KIJELÖLÉSE</string>
+    <string name="crop_btn_save">TERÜLET MENTÉSE</string>
+    <string name="crop_live_handle">TERÜLET MOZGATÁSA</string>
+    <string name="crop_live_handle_locked">TERÜLET ZÁROLVA</string>
+    <string name="toast_single_app_android14">Az egyalkalmazásos elkülönítéshez Android 14+ szükséges</string>
+    <string name="toast_crop_area_saved">Egyéni rögzítési terület mentve</string>
+    <string name="toast_crop_overlay_permission">Adja meg a Megjelenítés más alkalmazások felett engedélyt a rögzítési terület kijelöléséhez</string>
+    <string name="header_appearance">MEGJELENÉS</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FAGY</string>
+    <string name="theme_slate">PALA</string>
+    <string name="accent_color_label">KIEMELŐSZÍN</string>
+    <string name="header_capture_controls">RÖGZÍTÉS ÉS VEZÉRLÉS</string>
+    <string name="header_storage_naming">TÁRHELY ÉS ELNEVEZÉS</string>
+    <string name="btn_edit">SZERKESZTÉS</string>
+    <string name="rust_engine_badge">RUST NDK MOTOR</string>
+    <string name="notif_recovered_title">Felvétel helyreállítva</string>
+    <string name="notif_recovered_text">Az előző felvétel automatikusan helyreállítva itt: %1$s</string>
+    <string name="notif_low_memory_saved_title">Felvétel automatikusan mentve (kevés memória)</string>
+    <string name="audio_mix_balance_label">HANGKEVERÉSI EGYENSÚLY</string>
+    <string name="audio_mix_game">JÁTÉK</string>
+    <string name="audio_mix_balanced">KIEGYENSÚLYOZOTT</string>
+    <string name="audio_mix_voice">HANG+</string>
+    <string name="hdr_video_label">10 BITES HDR (HLG)</string>
+    <string name="recordings_browser_title">Legutóbbi felvételek</string>
+    <string name="btn_play">LEJÁTSZÁS</string>
+    <string name="btn_share">MEGOSZTÁS</string>
+    <string name="countdown_label">VISSZASZÁMLÁLÁS FELVÉTEL ELŐTT</string>
+    <string name="stop_screen_off_label">LEÁLLÍTÁS KÉPERNYŐ KIKAPCSOLÁSAKOR</string>
+    <string name="toast_low_storage_start">Nincs elég szabad tárhely a felvétel elindításához</string>
+    <string name="notif_low_storage_saved_title">Felvétel automatikusan mentve (kevés tárhely)</string>
+    <string name="notif_screen_off_saved_title">Felvétel mentve (képernyő kikapcsolva)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">NÉVJEGY</string>
+    <string name="about_title">NÉVJEGY</string>
+    <string name="about_body">A snap24/RecorderX Android képernyőrögzítő strapabíró, nyílt forráskódú Rust újraírása, amelyet natív Rust NDK rögzítőmotor, pehelykönnyű, SIGKILL-álló tisztán Rust Fragmented MP4 (fMP4) muxer, 4K rögzítés és terület-rögzítés hajt, egységes Rust felhasználói felülettel és élő AMOLED, Fagy és Pala témákkal egyetlen APK-ban — nulla telemetria, nulla hirdetés, nulla nyomkövetés.</string>
+    <string name="about_thanks">Köszönjük szépen, hogy a Screen RecorderX-et használja! Ha segített Önnek, kérjük, fontolja meg egy Ko-fi adomány küldését. Ez a világot jelenti számunkra, és köszönjük a támogatását!</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">BEZÁRÁS</string>
 </resources>

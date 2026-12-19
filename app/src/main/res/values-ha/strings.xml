@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">FARA RIKODIN</string>
     <string name="stop_recording">TSAYA RIKODIN</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Na fahimta (%d)</string>
     <string name="dialog_auto_orientation_button">Na gane</string>
     <string name="dialog_overlay_permission_title">Ana Bukatar Izinin Rubutu</string>
-    <string name="dialog_overlay_permission_message">Don nuna kumfa mai sarrafa iyo, RecorderX yana buƙatar izini don nunawa akan wasu ƙa\'idodi. Da fatan za a ba shi akan allo na gaba.</string>
+    <string name="dialog_overlay_permission_message">Don nuna kumfa mai sarrafa iyo, Screen RecorderX yana buƙatar izini don nunawa akan wasu ƙa\'idodi. Da fatan za a ba shi akan allo na gaba.</string>
     <string name="btn_grant">Ba da izini</string>
     <string name="btn_cancel">Soke</string>
     <string name="dialog_av1_software_title">⚠ AV1 Software Encoding</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Tsoffin tsarin</string>
     <string name="naming_template_helper">Buga prefix ɗin da kuka fi so a cikin akwatin samfuri don keɓance taken bidiyo ɗinku.\nƘara madaidaicin {timestamp} don tabbatar da an tsara kowane fayil bi da bi ta kwanan wata.</string>
     <string name="onboarding_swipe_title">🎨 Dokewa zuwa Recolor</string>
-    <string name="onboarding_swipe_description">Doke hagu ko dama a ko\'ina akan yankin taken RecorderX don zagayowar tsakanin kyawawan lafuzzan jigo 12!</string>
+    <string name="onboarding_swipe_description">Doke hagu ko dama a ko\'ina akan yankin taken Screen RecorderX don zagayowar tsakanin kyawawan lafuzzan jigo 12!</string>
     <string name="btn_got_it">Na Samu</string>
     <string name="camera_front">Gaba</string>
     <string name="camera_back">Baya</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">An Ajiye Rikodi</string>
     <string name="notification_saved_text">Danna don duba rikodinku a /Movies/RecorderX</string>
     <string name="notification_action_delete">Goge</string>
-    <string name="notification_active_title">RecorderX na aiki</string>
-    <string name="notification_paused_title">An dakatar da RecorderX</string>
+    <string name="notification_active_title">Screen RecorderX na aiki</string>
+    <string name="notification_paused_title">An dakatar da Screen RecorderX</string>
     <string name="notification_action_pause">Dakatar da Rikodi</string>
     <string name="notification_action_resume">Ci gaba da Rikodi</string>
     <string name="notification_action_show">Show</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">An ƙi amincewa da ɗaukar allo</string>
     <string name="toast_start_recorder_failed">An gaza fara na\'urar rikodi</string>
     <string name="toast_copied_timestamp">An kwafi {timestamp} zuwa allo</string>
-    <string name="toast_accessibility_permission_mic">Da fatan za a kunna izinin Samun Dama don RecorderX ya sarrafa makirufo</string>
-    <string name="toast_camera_permission_required">Da fatan za a ba da izinin Kyamara a RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Da fatan za a kunna izinin Samun Dama don RecorderX ya ɗauki hoton allo</string>
+    <string name="toast_accessibility_permission_mic">Da fatan za a kunna izinin Samun Dama don Screen RecorderX ya sarrafa makirufo</string>
+    <string name="toast_camera_permission_required">Da fatan za a ba da izinin Kyamara a Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Da fatan za a kunna izinin Samun Dama don Screen RecorderX ya ɗauki hoton allo</string>
     <string name="toast_recording_deleted">An goge rikodi</string>
     <string name="toast_hardware_av1_not_found">Ba a sami hardware AV1 ba. Ana yin rikodi a yanayin manhaja AV1…</string>
     <string name="toast_codec_fallback">%1$s ba shi da encoder na hardware a nan, yana ɗauka a %2$s maimakon haka.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Rufin Kamara: KASHE</string>
     <string name="toast_camera_armed">Kamara: KUNNA (Yana farawa tare da rikodi)</string>
     <string name="whats_new_title">ABIN DA KE SABO</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Babban Jakan Ajiya</string>
     <string name="whats_new_glass_desc">Sabon tsarin gilashi mai haske tare da duhun Android 12+ ga app, alƙalami da madannai, ƙaramin kumfa 40dp da zaɓin wurin adana bidiyo a saman allo.</string>
     <string name="whats_new_engine_title">DYN FPS, Bitrate da Gyaran Rikodi</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Kumfa mai Wayo, Alƙalami da Sanarwa</string>
     <string name="whats_new_controls_desc">Kumfa mai jira a ko da yaushe idan an kunna, ainihin madannan sanarwar Android (sunan Ɓoye yana nan ko an buɗe app) da Move/Cursor masu ɓoyewa da kansu yayin gungura allo.</string>
     <string name="whats_new_btn">NA GANE</string>
+    <string name="bubble_gear_label">MAƁALLIN SAITUNA A KUMFA</string>
+    <string name="saved_in_path_format">An ajiye a: %1$s</string>
+    <string name="btn_change_location">SAUYA</string>
+    <string name="btn_reset">SAKE SAITI</string>
+    <string name="channel_floating_controls">Makunnai Masu Yawo</string>
+    <string name="notification_idle_title">Makunnan Screen RecorderX sun shirya</string>
+    <string name="notification_saved_text_format">Taɓa don duba naɗinka a %1$s</string>
+    <string name="notification_standby_title">Kumfa mai yawo tana kunne</string>
+    <string name="notification_standby_text">Taɓa Fara Naɗi ko buɗe kumfa mai yawo a kowane lokaci.</string>
+    <string name="toast_save_location_updated">An sabunta wurin ajiyar naɗi: %1$s</string>
+    <string name="toast_save_location_reset">An mayar da wurin ajiyar naɗi zuwa /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Ba a iya shiga babban fayil ɗin da aka zaɓa ba. Da fatan za a zaɓi wani.</string>
+    <string name="toast_save_location_fallback">Babban fayil na musamman ba ya samuwa, ana ajiyewa a /Movies/RecorderX</string>
+    <string name="toast_fps_capped">An taƙaita zuwa %1$dfps a %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Ɗaukar hoto yana buƙatar naɗin da ke gudana a Android 13 da ƙasa</string>
+    <string name="toast_audio_failed_video_only">Ɗaukar sauti ya gaza. Ana naɗar bidiyo kaɗai.</string>
+    <string name="toast_video_config_adjusted">An daidaita naɗi zuwa %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Tsarin AMOLED na Gaske da Wurin Ajiya na Musamman</string>
+    <string name="whats_new_amoled_desc">Tsarin AMOLED baƙi ƙirin mai launukan ado masu sauyawa, ƙaramar kumfa mai yawo ta 40dp, da Wurin Ajiyar Naɗi na musamman da ke nunawa a saman shafi.</string>
+    <string name="toast_no_browser">Ba a sami manhajar binciken yanar gizo ba</string>
+    <string name="header_extras_subsystem">KAYAN AIKI DA FUSKAR SAMA</string>
+    <string name="shizuku_label">HAƊIN SHIZUKU</string>
+    <string name="shizuku_btn_connect">HAƊA</string>
+    <string name="shizuku_btn_connected">SAKE IKO</string>
+    <string name="shizuku_btn_disconnect">CIRE HAƊI</string>
+    <string name="shizuku_status_not_running">Ba ya gudana (fara manhajar Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Yana gudana — taɓa HAƊA don ba da izini</string>
+    <string name="shizuku_status_disconnected">An cire haɗi — taɓa HAƊA don kunnawa</string>
+    <string name="shizuku_status_ready">An ba da izini — ana haɗawa…</string>
+    <string name="shizuku_status_connected">An haɗa (an kunna shell mai ƙarfi)</string>
+    <string name="toast_shizuku_not_running">Shizuku ba ya gudana. Fara Shizuku tukuna.</string>
+    <string name="toast_shizuku_granted">An haɗa Shizuku kuma an ba da izini</string>
+    <string name="toast_shizuku_disconnected">An cire haɗin Shizuku</string>
+    <string name="show_touches_label">NUNA TAƁAWA YAYIN NAƊI</string>
+    <string name="toast_show_touches_needs_permission">Haɗa Shizuku ko ba da WRITE_SECURE_SETTINGS ta ADB don nuna taɓawa</string>
+    <string name="camera_shape_square">Murabba\'i</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">SALON KYAMARAR FUSKA</string>
+    <string name="facecam_customize_btn">KEƁANCE</string>
+    <string name="facecam_dialog_title">Keɓance Kyamarar Fuska</string>
+    <string name="facecam_shape_label">Siffa</string>
+    <string name="facecam_lens_label">Ruwan Kyamara</string>
+    <string name="facecam_size_label">Girma: %1$d dp</string>
+    <string name="facecam_opacity_label">Bayyana: %1$d%%</string>
+    <string name="facecam_border_label">Nuna Iyaka</string>
+    <string name="facecam_lock_label">Kulle Wuri</string>
+    <string name="btn_done">AN GAMA</string>
+    <string name="bubble_rec_mode_label">KUMFA YAYIN NAƊI</string>
+    <string name="bubble_rec_mode_hint">ƁOYE yana cire kumfa yayin ɗauka; FATALWA yana sa kumfar da aka naɗe ba ta ganuwa a bidiyo yayin da za a iya taɓa ta. Ɗaukar Manhaja Ɗaya tana ɓoye fuskokin sama ta asali.</string>
+    <string name="stats_overlay_label">NUNIN FPS / CPU / GPU KAI TSAYE</string>
+    <string name="toast_stats_overlay_permission">Ba da izinin Nunawa a Saman Sauran Manhajoji don nuna ƙididdiga</string>
+    <string name="capture_mode_label">YANAYIN ƊAUKA</string>
+    <string name="crop_area_btn_select">ZAƁI WURI</string>
+    <string name="crop_btn_save">AJIYE WURI</string>
+    <string name="crop_live_handle">MATSAR DA WURI</string>
+    <string name="crop_live_handle_locked">AN KULLE WURI</string>
+    <string name="toast_single_app_android14">Keɓe manhaja ɗaya yana buƙatar Android 14+</string>
+    <string name="toast_crop_area_saved">An ajiye wurin ɗauka na musamman</string>
+    <string name="toast_crop_overlay_permission">Ba da izinin Nunawa a Saman Sauran Manhajoji don zaɓar wurin ɗauka</string>
+    <string name="header_appearance">BAYYANA</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">KANKARA</string>
+    <string name="theme_slate">TOKA</string>
+    <string name="accent_color_label">LAUNIN ADO</string>
+    <string name="header_capture_controls">ƊAUKA DA SARRAFAWA</string>
+    <string name="header_storage_naming">AJIYA DA SANYA SUNA</string>
+    <string name="btn_edit">GYARA</string>
+    <string name="rust_engine_badge">INJIN RUST NDK</string>
+    <string name="notif_recovered_title">An Dawo da Naɗi</string>
+    <string name="notif_recovered_text">An dawo da naɗin da ya gabata ta atomatik a %1$s</string>
+    <string name="notif_low_memory_saved_title">An Ajiye Naɗi Ta Atomatik (Ƙarancin Ƙwaƙwalwa)</string>
+    <string name="audio_mix_balance_label">DAIDAIKON HAƊIN SAUTI</string>
+    <string name="audio_mix_game">WASA</string>
+    <string name="audio_mix_balanced">DAIDAI</string>
+    <string name="audio_mix_voice">MURYA+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Naɗe-naɗe na Kwanan Nan</string>
+    <string name="btn_play">KUNNA</string>
+    <string name="btn_share">RABA</string>
+    <string name="countdown_label">ƘIDAYAR KAFIN NAƊI</string>
+    <string name="stop_screen_off_label">TSAYA IDAN ALLO YA KASHE</string>
+    <string name="toast_low_storage_start">Babu isasshen sararin ajiya don fara naɗi</string>
+    <string name="notif_low_storage_saved_title">An Ajiye Naɗi Ta Atomatik (Ƙarancin Wurin Ajiya)</string>
+    <string name="notif_screen_off_saved_title">An Ajiye Naɗi (An Kashe Allo)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">GAME DA</string>
+    <string name="about_title">GAME DA</string>
+    <string name="about_body">Sake gina manhajar naɗar allo ta Android snap24/RecorderX mai juriya da buɗaɗɗen tushe cikin Rust, wanda ke amfani da injin naɗi na Rust NDK na asali, mai haɗa bidiyo na Fragmented MP4 (fMP4) marar nauyi da ba ya karyewa da SIGKILL a cikin Rust zalla, ɗaukar bidiyo na 4K da ɗaukar wuri na musamman, tare da haɗaɗɗiyar fuskar amfani ta Rust mai jigogin AMOLED, Kankara, da Toka a cikin APK guda ɗaya — babu tattara bayanai, babu talla, babu bibiya.</string>
+    <string name="about_thanks">Mun gode sosai da amfani da Screen RecorderX! Idan ya taimaka maka, don Allah ka yi la\'akari da ba da gudummawa ta Ko-fi. Yana da matuƙar muhimmanci a gare mu kuma mun gode da goyon bayanka.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">RUFE</string>
 </resources>

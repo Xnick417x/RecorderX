@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">SPUSTIŤ NAHRÁVANIE</string>
     <string name="stop_recording">ZASTAVIŤ NAHRÁVANIE</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Rozumiem (%d)</string>
     <string name="dialog_auto_orientation_button">Rozumiem</string>
     <string name="dialog_overlay_permission_title">Vyžaduje sa povolenie na prekrytie</string>
-    <string name="dialog_overlay_permission_message">Na zobrazenie plávajúcej bubliny ovládača potrebuje RecorderX povolenie na zobrazenie cez iné aplikácie. Udeľte to na ďalšej obrazovke.</string>
+    <string name="dialog_overlay_permission_message">Na zobrazenie plávajúcej bubliny ovládača potrebuje Screen RecorderX povolenie na zobrazenie cez iné aplikácie. Udeľte to na ďalšej obrazovke.</string>
     <string name="btn_grant">Udeliť</string>
     <string name="btn_cancel">Zrušiť</string>
     <string name="dialog_av1_software_title">⚠ Softvérové kódovanie AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Predvolené nastavenie systému</string>
     <string name="naming_template_helper">Zadajte preferovanú predponu do poľa šablóny, aby ste si prispôsobili svoje uložené názvy videí.\nPridajte zástupný symbol {timestamp}, aby ste zabezpečili, že každý súbor bude usporiadaný postupne podľa dátumu.\nNeplatné znaky sa automaticky odstránia a predvolene sa použije čistá časová pečiatka, ak je prázdna.\nFormát: yyyyMMdd_Hg4071e (260MM)</string>
     <string name="onboarding_swipe_title">🎨 Potiahnutím prefarbíte</string>
-    <string name="onboarding_swipe_description">Potiahnite prstom doľava alebo doprava kdekoľvek cez oblasť názvu RecorderX a prepínajte medzi 12 nádhernými farbami motívu!</string>
+    <string name="onboarding_swipe_description">Potiahnite prstom doľava alebo doprava kdekoľvek cez oblasť názvu Screen RecorderX a prepínajte medzi 12 nádhernými farbami motívu!</string>
     <string name="btn_got_it">Dobre</string>
     <string name="camera_front">Predné</string>
     <string name="camera_back">Späť</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Záznam bol uložený</string>
     <string name="notification_saved_text">Klepnutím zobrazíte záznam v /Movies/RecorderX</string>
     <string name="notification_action_delete">Odstrániť</string>
-    <string name="notification_active_title">RecorderX je aktívny</string>
-    <string name="notification_paused_title">RecorderX je pozastavený</string>
+    <string name="notification_active_title">Screen RecorderX je aktívny</string>
+    <string name="notification_paused_title">Screen RecorderX je pozastavený</string>
     <string name="notification_action_pause">Pozastaviť nahrávanie</string>
     <string name="notification_action_resume">Obnoviť nahrávanie</string>
     <string name="notification_action_show">Zobraziť</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Povolenie na snímanie obrazovky bolo zamietnuté</string>
     <string name="toast_start_recorder_failed">Nepodarilo sa spustiť záznamník</string>
     <string name="toast_copied_timestamp">{timestamp} skopírované do schránky</string>
-    <string name="toast_accessibility_permission_mic">Ak chcete ovládať mikrofón, povoľte pre RecorderX povolenie na zjednodušenie ovládania</string>
-    <string name="toast_camera_permission_required">Udeľte povolenie fotoaparátu v aplikácii RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Ak chcete vytvoriť snímky obrazovky, povoľte pre RecorderX povolenie na zjednodušenie ovládania</string>
+    <string name="toast_accessibility_permission_mic">Ak chcete ovládať mikrofón, povoľte pre Screen RecorderX povolenie na zjednodušenie ovládania</string>
+    <string name="toast_camera_permission_required">Udeľte povolenie fotoaparátu v aplikácii Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Ak chcete vytvoriť snímky obrazovky, povoľte pre Screen RecorderX povolenie na zjednodušenie ovládania</string>
     <string name="toast_recording_deleted">Záznam bol odstránený</string>
     <string name="toast_hardware_av1_not_found">Hardvér AV1 sa nenašiel. Nahrávanie v softvérovom režime AV1…</string>
     <string name="toast_codec_fallback">%1$s tu nemá žiadny hardvérový kódovač, namiesto toho nahráva v %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Prekrytie kamerou: VYP</string>
     <string name="toast_camera_armed">Kamera: ZAP (Spustí sa s nahrávaním)</string>
     <string name="whats_new_title">ČO JE NOVÉ</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI a vlastný priečinok</string>
     <string name="whats_new_glass_desc">Aplikácia, dialógy, plávajúce ovládanie a lišta štetca v matnom skle s rozmazaním pre Android 12+, kompaktná 40dp bublina a vlastné umiestnenie záznamu v hlavičke.</string>
     <string name="whats_new_engine_title">Dynamické FPS, bitrate a opravy záznamu</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Chytrejšia bublina, štetec a upozornenia</string>
     <string name="whats_new_controls_desc">Stála pohotovostná bublina po zapnutí, natívne tlačidlá upozornení Androidu (zachová stav Skryť po otvorení aplikácie) a automatické dokovanie Move/Cursor s posúvaním obrazovky.</string>
     <string name="whats_new_btn">ROZUMIEM</string>
+    <string name="bubble_gear_label">TLAČIDLO NASTAVENÍ V BUBLINE</string>
+    <string name="saved_in_path_format">Uložené v: %1$s</string>
+    <string name="btn_change_location">ZMENIŤ</string>
+    <string name="btn_reset">OBNOVIŤ</string>
+    <string name="channel_floating_controls">Plávajúce ovládanie</string>
+    <string name="notification_idle_title">Ovládanie Screen RecorderX pripravené</string>
+    <string name="notification_saved_text_format">Klepnutím zobrazíte záznam v %1$s</string>
+    <string name="notification_standby_title">Plávajúca bublina aktívna</string>
+    <string name="notification_standby_text">Klepnutím spustíte nahrávanie alebo kedykoľvek otvoríte plávajúcu bublinu.</string>
+    <string name="toast_save_location_updated">Umiestnenie nahrávania aktualizované: %1$s</string>
+    <string name="toast_save_location_reset">Umiestnenie nahrávania obnovené na /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Nepodarilo sa získať prístup k vybratému priečinku. Vyberte iný.</string>
+    <string name="toast_save_location_fallback">Vlastný priečinok nie je dostupný, ukladá sa do /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Obmedzené na %1$dfps pri %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Snímky obrazovky vyžadujú aktívne nahrávanie v systéme Android 13 a staršom</string>
+    <string name="toast_audio_failed_video_only">Zachytávanie zvuku zlyhalo. Nahráva sa iba video.</string>
+    <string name="toast_video_config_adjusted">Nahrávanie upravené na %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Pravé AMOLED rozhranie a vlastný priečinok</string>
+    <string name="whats_new_amoled_desc">Čisté čierne AMOLED rozhranie s dynamickými akcentovými farbami, kompaktnou 40dp plávajúcou bublinou a vlastným umiestnením nahrávania v hlavičke.</string>
+    <string name="toast_no_browser">Nenašla sa žiadna aplikácia prehliadača</string>
+    <string name="header_extras_subsystem">NÁSTROJE A PREKRYTIA</string>
+    <string name="shizuku_label">INTEGRÁCIA SHIZUKU</string>
+    <string name="shizuku_btn_connect">PRIPOJIŤ</string>
+    <string name="shizuku_btn_connected">ZNOVA UDELIŤ</string>
+    <string name="shizuku_btn_disconnect">ODPOJIŤ</string>
+    <string name="shizuku_status_not_running">Nebeží (spustite aplikáciu Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Beží — klepnite na PRIPOJIŤ na autorizáciu</string>
+    <string name="shizuku_status_disconnected">Odpojené — klepnutím na PRIPOJIŤ povolíte</string>
+    <string name="shizuku_status_ready">Autorizované — pripája sa…</string>
+    <string name="shizuku_status_connected">Pripojené (zvýšený shell aktívny)</string>
+    <string name="toast_shizuku_not_running">Shizuku nebeží. Najprv spustite Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku pripojené a povolenia udelené</string>
+    <string name="toast_shizuku_disconnected">Shizuku odpojené</string>
+    <string name="show_touches_label">ZOBRAZIŤ DOTYKY POČAS NAHRÁVANIA</string>
+    <string name="toast_show_touches_needs_permission">Pripojte Shizuku alebo udeľte WRITE_SECURE_SETTINGS cez ADB na zobrazenie dotykov</string>
+    <string name="camera_shape_square">Štvorec</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ŠTÝL KAMERY TVÁRE</string>
+    <string name="facecam_customize_btn">PRISPÔSOBIŤ</string>
+    <string name="facecam_dialog_title">Prispôsobiť kameru tváre</string>
+    <string name="facecam_shape_label">Tvar</string>
+    <string name="facecam_lens_label">Objektív kamery</string>
+    <string name="facecam_size_label">Veľkosť: %1$d dp</string>
+    <string name="facecam_opacity_label">Nepriehľadnosť: %1$d%%</string>
+    <string name="facecam_border_label">Zobraziť okraj</string>
+    <string name="facecam_lock_label">Uzamknúť polohu</string>
+    <string name="btn_done">HOTOVO</string>
+    <string name="bubble_rec_mode_label">BUBLINA POČAS NAHRÁVANIA</string>
+    <string name="bubble_rec_mode_hint">SKRYŤ odstráni bublinu počas zachytávania; DUCH skryje zbalenú bublinu vo videu, no zostane klikateľná. Zachytávanie jednej aplikácie skryje prekrytia natívne.</string>
+    <string name="stats_overlay_label">PREKRYTIE FPS / CPU / GPU V REÁLNOM ČASE</string>
+    <string name="toast_stats_overlay_permission">Udeľte povolenie Zobraziť nad inými aplikáciami na zobrazenie štatistík</string>
+    <string name="capture_mode_label">REŽIM ZACHYTÁVANIA</string>
+    <string name="crop_area_btn_select">VYBRAŤ OBLASŤ</string>
+    <string name="crop_btn_save">ULOŽIŤ OBLASŤ</string>
+    <string name="crop_live_handle">PRESUNÚŤ OBLASŤ</string>
+    <string name="crop_live_handle_locked">OBLASŤ UZAMKNUTÁ</string>
+    <string name="toast_single_app_android14">Izolácia jednej aplikácie vyžaduje Android 14+</string>
+    <string name="toast_crop_area_saved">Vlastná oblasť zachytávania uložená</string>
+    <string name="toast_crop_overlay_permission">Udeľte povolenie Zobraziť nad inými aplikáciami na výber oblasti zachytávania</string>
+    <string name="header_appearance">VZHĽAD</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">MRÁZ</string>
+    <string name="theme_slate">BRIDLICA</string>
+    <string name="accent_color_label">FARBA AKCENTU</string>
+    <string name="header_capture_controls">ZACHYTÁVANIE A OVLÁDANIE</string>
+    <string name="header_storage_naming">ÚLOŽISKO A POMENOVANIE</string>
+    <string name="btn_edit">UPRAVIŤ</string>
+    <string name="rust_engine_badge">RUST NDK ENGINE</string>
+    <string name="notif_recovered_title">Nahrávka obnovená</string>
+    <string name="notif_recovered_text">Predchádzajúca nahrávka bola automaticky obnovená v %1$s</string>
+    <string name="notif_low_memory_saved_title">Nahrávka automaticky uložená (málo pamäte)</string>
+    <string name="audio_mix_balance_label">VYVÁŽENIE MIXU ZVUKU</string>
+    <string name="audio_mix_game">HRA</string>
+    <string name="audio_mix_balanced">VYVÁŽENÝ</string>
+    <string name="audio_mix_voice">HLAS+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Nedávne nahrávky</string>
+    <string name="btn_play">PREHRAŤ</string>
+    <string name="btn_share">ZDIEĽAŤ</string>
+    <string name="countdown_label">ODPOČET PRED NAHRÁVANÍM</string>
+    <string name="stop_screen_off_label">ZASTAVIŤ PRI VYPNUTÍ OBRAZOVKY</string>
+    <string name="toast_low_storage_start">Nedostatok voľného miesta na spustenie nahrávania</string>
+    <string name="notif_low_storage_saved_title">Nahrávka automaticky uložená (málo miesta)</string>
+    <string name="notif_screen_off_saved_title">Nahrávka uložená (obrazovka vypnutá)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">O APLIKÁCII</string>
+    <string name="about_title">O APLIKÁCII</string>
+    <string name="about_body">Odolný open-source prepis nahrávača obrazovky Android snap24/RecorderX v jazyku Rust, poháňaný natívnym nahrávacím enginom Rust NDK, ľahkým čistým Rust Fragmented MP4 (fMP4) muxerom odolným voči SIGKILL, zachytávaním v 4K a zachytávaním oblasti, s jednotným Rust rozhraním so živými témami AMOLED, Mráz a Bridlica v jedinom APK — nulová telemetria, žiadne reklamy, žiadne sledovanie.</string>
+    <string name="about_thanks">Ďakujeme, že používate Screen RecorderX! Ak vám aplikácia pomohla, zvážte prosím príspevok na Ko-fi. Znamená to pre nás veľmi veľa a ďakujeme za vašu podporu.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ZAVRIEŤ</string>
 </resources>

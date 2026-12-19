@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">BẸ̀RẸ̀ GBÍGBÀ</string>
     <string name="stop_recording">DADURO GBÍGBÀ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Mo Loye (%d)</string>
     <string name="dialog_auto_orientation_button">O ye mi</string>
     <string name="dialog_overlay_permission_title">Ti beere fun igbanilaaye agbekọja</string>
-    <string name="dialog_overlay_permission_message">Lati ṣafihan bubble oludari lilefoofo, RecorderX nilo igbanilaaye lati ṣafihan lori awọn ohun elo miiran. Jọwọ fun ni loju iboju atẹle.</string>
+    <string name="dialog_overlay_permission_message">Lati ṣafihan bubble oludari lilefoofo, Screen RecorderX nilo igbanilaaye lati ṣafihan lori awọn ohun elo miiran. Jọwọ fun ni loju iboju atẹle.</string>
     <string name="btn_grant">Fun ni aṣẹ</string>
     <string name="btn_cancel">Fagilee</string>
     <string name="dialog_av1_software_title">⚠ AV1 Software fifi koodu</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Gbigbasilẹ ti fipamọ</string>
     <string name="notification_saved_text">Tẹ ni kia kia lati wo gbigbasilẹ rẹ ni /Movies/RecorderX</string>
     <string name="notification_action_delete">Paarẹ</string>
-    <string name="notification_active_title">RecorderX n ṣiṣẹ</string>
-    <string name="notification_paused_title">A da RecorderX duro</string>
+    <string name="notification_active_title">Screen RecorderX n ṣiṣẹ</string>
+    <string name="notification_paused_title">A da Screen RecorderX duro</string>
     <string name="notification_action_pause">Da Gbigbasilẹ duro</string>
     <string name="notification_action_resume">Tẹsiwaju Gbigbasilẹ</string>
     <string name="notification_action_show">Fihan</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">A kọ aṣẹ gbigba iboju</string>
     <string name="toast_start_recorder_failed">Kuna lati bẹrẹ agbohunsilẹ</string>
     <string name="toast_copied_timestamp">Daakọ {timestamp} si agekuru</string>
-    <string name="toast_accessibility_permission_mic">Jọwọ mu aṣẹ Wiwọle ṣiṣẹ fun RecorderX lati ṣakoso maiki</string>
-    <string name="toast_camera_permission_required">Jọwọ fun aṣẹ Kamẹra ni RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Jọwọ mu aṣẹ Wiwọle ṣiṣẹ fun RecorderX lati ya awọn sikirinifoto</string>
+    <string name="toast_accessibility_permission_mic">Jọwọ mu aṣẹ Wiwọle ṣiṣẹ fun Screen RecorderX lati ṣakoso maiki</string>
+    <string name="toast_camera_permission_required">Jọwọ fun aṣẹ Kamẹra ni Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Jọwọ mu aṣẹ Wiwọle ṣiṣẹ fun Screen RecorderX lati ya awọn sikirinifoto</string>
     <string name="toast_recording_deleted">Gbigbasilẹ ti paarẹ</string>
     <string name="toast_hardware_av1_not_found">A ko ri hardware AV1. Gbigbasilẹ ni ipo Software AV1…</string>
     <string name="toast_codec_fallback">%1$s ko ni koodu hardware nibi, gbigbasilẹ ni %2$s dipo.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Ibora Kamẹra: PA</string>
     <string name="toast_camera_armed">Kamẹra: ON (Bẹrẹ pẹlu gbigbasilẹ)</string>
     <string name="whats_new_title">KINI TITUN</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Fóldà Ìpamọ́ Àdáni</string>
     <string name="whats_new_glass_desc">A ṣe àtúnṣe àwòrán gílásì tútù pẹ̀lú Android 12+ blur fún ohun èlò, àwọn fèrèsé àti bọ́tìnì léfòó 40dp kékeré, pẹ̀lú yíyàn ibi ìpamọ́ fídíò ní òkè.</string>
     <string name="whats_new_engine_title">FPS Àyípadà, Bitrate &amp; Àtúnṣe Gígba</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Bọ́ọ̀bù, Búrọ́ṣì &amp; Ìfitọ́nilétí Tó Gbọ́n Jù</string>
     <string name="whats_new_controls_desc">Bọ́ọ̀bù ìmúrasílẹ̀ nígbà gbogbo tó bá ti ṣí, àwọn bọ́tìnì ìfitọ́nilétí Android gidi (tó ń pa ìpamọ́ mọ́), àti Move/Cursor tó ń tì fúnra rẹ̀ pẹ̀lú yíyí ojú-ìbòjú.</string>
     <string name="whats_new_btn">MO TI GBỌ́</string>
+    <string name="bubble_gear_label">BỌ́TÌNÌ ÈTÒ NÍNÚ BỌ́BÙ</string>
+    <string name="saved_in_path_format">Fipamọ́ sí: %1$s</string>
+    <string name="btn_change_location">YÍ PADÀ</string>
+    <string name="btn_reset">TÚN TÒ</string>
+    <string name="channel_floating_controls">Àwọn ìdarí lójú òfuurufú</string>
+    <string name="notification_idle_title">Àwọn ìdarí Screen RecorderX ti ṣetán</string>
+    <string name="notification_saved_text_format">Tẹ̀ láti wo ìgbàsílẹ̀ rẹ nínú %1$s</string>
+    <string name="notification_standby_title">Bọ́bù lójú òfuurufú ń ṣiṣẹ́</string>
+    <string name="notification_standby_text">Tẹ Bẹ̀rẹ̀ Ìgbàsílẹ̀ tàbí ṣí bọ́bù lójú òfuurufú nígbàkúgbà.</string>
+    <string name="toast_save_location_updated">Ibi ìgbàsílẹ̀ ti ṣe àtúnṣe: %1$s</string>
+    <string name="toast_save_location_reset">Ibi ìgbàsílẹ̀ ti tún tò sí /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Kò lè wọlé sí fódà tí a yàn. Jọ̀wọ́ yan òmíràn.</string>
+    <string name="toast_save_location_fallback">Fódà àdáni kò sí, ń fipamọ́ sí /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Pin sí %1$dfps ní %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Àwọn àwòrán ìbòjú nílò ìgbàsílẹ̀ tó ń lọ lọ́wọ́ lórí Android 13 àti ìsàlẹ̀</string>
+    <string name="toast_audio_failed_video_only">Ìgbàsílẹ̀ ohùn kùnà. Fídíò nìkan ló ń gba sílẹ̀.</string>
+    <string name="toast_video_config_adjusted">Ìgbàsílẹ̀ ti ṣàtúnṣe sí %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Ìrísí AMOLED Gidi &amp; Fódà Ìpamọ́ Àdáni</string>
+    <string name="whats_new_amoled_desc">Ìrísí AMOLED dúdú gidi pẹ̀lú àwọn àwọ̀ àfíkún aládàáṣe, bọ́bù kékeré 40dp lójú òfuurufú, àti Ibi Ìgbàsílẹ̀ àdáni tó hàn ní orí.</string>
+    <string name="toast_no_browser">Kò rí ohun èlò aṣàwárí kankan</string>
+    <string name="header_extras_subsystem">ÀWỌN IRINṢẸ́ ÀTI ÀKỌLÉ</string>
+    <string name="shizuku_label">ÌSOPỌ̀ SHIZUKU</string>
+    <string name="shizuku_btn_connect">SO PỌ̀</string>
+    <string name="shizuku_btn_connected">TÚN FÚN LÁṢẸ</string>
+    <string name="shizuku_btn_disconnect">YỌ KÚRÒ</string>
+    <string name="shizuku_status_not_running">Kò ṣiṣẹ́ (bẹ̀rẹ̀ ohun èlò Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Ó ń ṣiṣẹ́ — tẹ SO PỌ̀ láti fún láṣẹ</string>
+    <string name="shizuku_status_disconnected">Ti yọ kúrò — tẹ SO PỌ̀ láti ṣí i</string>
+    <string name="shizuku_status_ready">Ti fún láṣẹ — ń sopọ̀…</string>
+    <string name="shizuku_status_connected">Ti sopọ̀ (ìkárí gíga ń ṣiṣẹ́)</string>
+    <string name="toast_shizuku_not_running">Shizuku kò ṣiṣẹ́. Bẹ̀rẹ̀ Shizuku kọ́kọ́.</string>
+    <string name="toast_shizuku_granted">Shizuku ti sopọ̀ &amp; àwọn àṣẹ ti fúnni</string>
+    <string name="toast_shizuku_disconnected">Shizuku ti yọ kúrò</string>
+    <string name="show_touches_label">FI ÌFỌWỌ́KÀN HÀN NÍGBÀ ÌGBÀSÍLẸ̀</string>
+    <string name="toast_show_touches_needs_permission">So Shizuku pọ̀ tàbí fún WRITE_SECURE_SETTINGS nípasẹ̀ ADB láti fi ìfọwọ́kàn hàn</string>
+    <string name="camera_shape_square">Onígun mẹ́rin</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ÀṢÀ KÁMẸ́RÀ OJÚ</string>
+    <string name="facecam_customize_btn">ṢÀTÚNTÒ</string>
+    <string name="facecam_dialog_title">Ṣàtúntò Kámẹ́rà Ojú</string>
+    <string name="facecam_shape_label">Àwòrán</string>
+    <string name="facecam_lens_label">Lẹ́ńsì Kámẹ́rà</string>
+    <string name="facecam_size_label">Ìwọ̀n: %1$d dp</string>
+    <string name="facecam_opacity_label">Ìfẹ́jú: %1$d%%</string>
+    <string name="facecam_border_label">Fi etí hàn</string>
+    <string name="facecam_lock_label">Ti ipò mọ́lẹ̀</string>
+    <string name="btn_done">PARÍ</string>
+    <string name="bubble_rec_mode_label">BỌ́BÙ NÍGBÀ ÌGBÀSÍLẸ̀</string>
+    <string name="bubble_rec_mode_hint">FI PAMỌ́ máa ń yọ bọ́bù kúrò nígbà ìgbàsílẹ̀; Ẹ̀MÍ máa ń sọ bọ́bù tí a ká di àìrí nínú fídíò nígbà tó ṣì ṣeé tẹ̀. Ìgbàsílẹ̀ ohun èlò kan ṣoṣo máa ń fi àwọn àkọlé pamọ́ fúnra rẹ̀.</string>
+    <string name="stats_overlay_label">ÀKỌLÉ FPS / CPU / GPU LÁÀYÈ</string>
+    <string name="toast_stats_overlay_permission">Fún ní àṣẹ Fihàn Lórí Àwọn Ohun Èlò Mìíràn láti fi àkọlé àkójọ ìṣirò hàn</string>
+    <string name="capture_mode_label">ÌṢẸ̀ ÌGBÀSÍLẸ̀</string>
+    <string name="crop_area_btn_select">YAN AGBÈGBÈ</string>
+    <string name="crop_btn_save">FIPAMỌ́ AGBÈGBÈ</string>
+    <string name="crop_live_handle">SÚN AGBÈGBÈ</string>
+    <string name="crop_live_handle_locked">AGBÈGBÈ TI TÌÍ</string>
+    <string name="toast_single_app_android14">Ìdáwà ohun èlò kan ṣoṣo nílò Android 14+</string>
+    <string name="toast_crop_area_saved">Agbègbè ìgbàsílẹ̀ àdáni ti fipamọ́</string>
+    <string name="toast_crop_overlay_permission">Fún ní àṣẹ Fihàn Lórí Àwọn Ohun Èlò Mìíràn láti yan agbègbè ìgbàsílẹ̀</string>
+    <string name="header_appearance">ÌRÍSÍ</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">SLATE</string>
+    <string name="accent_color_label">ÀWỌ̀ ÀFÍKÚN</string>
+    <string name="header_capture_controls">ÌGBÀSÍLẸ̀ ÀTI ÌDARÍ</string>
+    <string name="header_storage_naming">ÌPAMỌ́ ÀTI ÌSỌLÓRÚKỌ</string>
+    <string name="btn_edit">ṢÀTÚNṢE</string>
+    <string name="rust_engine_badge">Ẹ̀RỌ RUST NDK</string>
+    <string name="notif_recovered_title">A Dá Ìgbàsílẹ̀ Padà</string>
+    <string name="notif_recovered_text">A ti dá ìgbàsílẹ̀ tẹ́lẹ̀ padà fúnra rẹ̀ sí %1$s</string>
+    <string name="notif_low_memory_saved_title">Ìgbàsílẹ̀ fipamọ́ fúnra rẹ̀ (Ìrántí kéré)</string>
+    <string name="audio_mix_balance_label">ÌDỌ́GBÀ ÀDÀPỌ̀ OHÙN</string>
+    <string name="audio_mix_game">ERÉ</string>
+    <string name="audio_mix_balanced">DỌ́GBÀ</string>
+    <string name="audio_mix_voice">OHÙN+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Àwọn ìgbàsílẹ̀ lọ́wọ́lọ́wọ́</string>
+    <string name="btn_play">ṢERÉ</string>
+    <string name="btn_share">PÍN IN</string>
+    <string name="countdown_label">ÌKÀSÍLẸ̀ KÍ A TÓ BẸ̀RẸ̀ ÌGBÀSÍLẸ̀</string>
+    <string name="stop_screen_off_label">DÁWỌ́ DÚRÓ NÍGBÀ TÍ ÌBÒJÚ BÁ PA</string>
+    <string name="toast_low_storage_start">Ààyè ọ̀fẹ́ kò tó láti bẹ̀rẹ̀ ìgbàsílẹ̀</string>
+    <string name="notif_low_storage_saved_title">Ìgbàsílẹ̀ fipamọ́ fúnra rẹ̀ (Ààyè kéré)</string>
+    <string name="notif_screen_off_saved_title">Ìgbàsílẹ̀ Fipamọ́ (Ìbòjú Pa)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">NÍPA RẸ̀</string>
+    <string name="about_title">NÍPA RẸ̀</string>
+    <string name="about_body">Àtúnkọ Rust tó lágbára, tó ṣí sílẹ̀ ti agbohùn ìbòjú Android snap24/RecorderX, tí ẹ̀rọ ìgbàsílẹ̀ Rust NDK abínibí ń ṣiṣẹ́ rẹ̀, olùdàpọ̀ Fragmented MP4 (fMP4) Rust mímọ́ tó fúyẹ́ tí kò sì ṣeé pa pẹ̀lú SIGKILL, ìgbàsílẹ̀ 4K àti ìgbàsílẹ̀ agbègbè, pẹ̀lú ìrísí Rust kan ṣoṣo tó ní àkòrí AMOLED, Frost, àti Slate láàyè nínú APK kan ṣoṣo — kò sí ìtọ́pinpin dátà, kò sí ìpolówó, kò sí ìṣọ́ni.</string>
+    <string name="about_thanks">O ṣeun púpọ̀ fún lílo Screen RecorderX! Tí ó bá ti ràn ọ́ lọ́wọ́, jọ̀wọ́ rò láti ṣe ìtọrẹ Ko-fi. Ó ṣe pàtàkì gan-an fún wa, o ṣeun fún àtìlẹyìn rẹ.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">TÌÍ</string>
 </resources>

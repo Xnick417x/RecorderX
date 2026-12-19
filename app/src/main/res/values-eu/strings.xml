@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">HASI GRABAKETA</string>
     <string name="stop_recording">GELDITU GRABAKETA</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Ulertzen dut (%d)</string>
     <string name="dialog_auto_orientation_button">Ulertzen dut</string>
     <string name="dialog_overlay_permission_title">Gainjartzeko baimena behar da</string>
-    <string name="dialog_overlay_permission_message">Kontrolagailu flotagarria bistaratzeko, RecorderX-ek beste aplikazio batzuen gainean bistaratzeko baimena behar du. Mesedez, eman hurrengo pantailan.</string>
+    <string name="dialog_overlay_permission_message">Kontrolagailu flotagarria bistaratzeko, Screen RecorderX-ek beste aplikazio batzuen gainean bistaratzeko baimena behar du. Mesedez, eman hurrengo pantailan.</string>
     <string name="btn_grant">Eman</string>
     <string name="btn_cancel">Utzi</string>
     <string name="dialog_av1_software_title">⚠ AV1 softwarearen kodeketa</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Sistema lehenetsia</string>
     <string name="naming_template_helper">Idatzi nahiago duzun aurrizkia txantiloiaren koadroan gordetako bideo-tituluak pertsonalizatzeko.\nGehitu {timestamp} leku-marka fitxategi guztiak dataren arabera sekuentzialki antolatuta daudela ziurtatzeko.\nBaliogabeko karaktereak automatikoki kentzen dira, eta hutsik egonez gero ordu-zigilu garbia izango da.\nFormatua: yyyyMMdd_e.Hmms. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Irristatu birkoloreztatzeko</string>
-    <string name="onboarding_swipe_description">Irristatu hatza ezkerrera edo eskuinera edonondik RecorderX izenburuaren eremuan 12 gaiaren azentu kolore ederren artean ibiltzeko!</string>
+    <string name="onboarding_swipe_description">Irristatu hatza ezkerrera edo eskuinera edonondik Screen RecorderX izenburuaren eremuan 12 gaiaren azentu kolore ederren artean ibiltzeko!</string>
     <string name="btn_got_it">Lortu</string>
     <string name="camera_front">Aurrealdea</string>
     <string name="camera_back">Itzuli</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Grabaketa gordeta</string>
     <string name="notification_saved_text">Sakatu zure grabaketa ikusteko /Movies/RecorderX atalean</string>
     <string name="notification_action_delete">Ezabatu</string>
-    <string name="notification_active_title">RecorderX aktibo dago</string>
-    <string name="notification_paused_title">RecorderX pausatuta dago</string>
+    <string name="notification_active_title">Screen RecorderX aktibo dago</string>
+    <string name="notification_paused_title">Screen RecorderX pausatuta dago</string>
     <string name="notification_action_pause">Eten grabaketa</string>
     <string name="notification_action_resume">Berrekin grabaketari</string>
     <string name="notification_action_show">Erakutsi</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Pantaila harrapatzeko baimena ukatu da</string>
     <string name="toast_start_recorder_failed">Ezin izan da abiarazi grabagailua</string>
     <string name="toast_copied_timestamp">{timestamp} arbelean kopiatu da</string>
-    <string name="toast_accessibility_permission_mic">Mesedez, gaitu RecorderX-en irisgarritasun-baimena mikrofonoa kontrolatzeko</string>
-    <string name="toast_camera_permission_required">Mesedez, eman kameraren baimena RecorderX-en</string>
-    <string name="toast_accessibility_permission_screenshot">Mesedez, gaitu RecorderX-ek pantaila-argazkiak egiteko erabilerraztasun-baimena</string>
+    <string name="toast_accessibility_permission_mic">Mesedez, gaitu Screen RecorderX-en irisgarritasun-baimena mikrofonoa kontrolatzeko</string>
+    <string name="toast_camera_permission_required">Mesedez, eman kameraren baimena Screen RecorderX-en</string>
+    <string name="toast_accessibility_permission_screenshot">Mesedez, gaitu Screen RecorderX-ek pantaila-argazkiak egiteko erabilerraztasun-baimena</string>
     <string name="toast_recording_deleted">Grabaketa ezabatu da</string>
     <string name="toast_hardware_av1_not_found">Ez da AV1 hardwarea aurkitu. Software AV1 moduan grabatzen...</string>
     <string name="toast_codec_fallback">%1$s-k ez du hardware-kodetzailerik hemen, %2$s-n grabatzen du.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Kameraren gainjartzea: DESAKTIBATUTA</string>
     <string name="toast_camera_armed">Kamera: AKTIBATUTA (Grabaketarekin batera hasten da)</string>
     <string name="whats_new_title">BERRITASUNAK</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI eta karpeta pertsonalizatua</string>
     <string name="whats_new_glass_desc">Aplikazioa, elkarrizketak, kontrol flotagarriak eta pintzel-barra beira izoztuz berrituta (Android 12+ lausotzearekin), 40dp burbuila trinkoa eta goiburuan ikusgai dagoen gordetze-karpeta.</string>
     <string name="whats_new_engine_title">FPS eta Bitrate dinamikoak + Konponketak</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Burbuila, pintzela eta jakinarazpen hobeak</string>
     <string name="whats_new_controls_desc">Beti prest dagoen burbuila gaituta dagoenean, Android jakinarazpen-botoi natiboak (Ezkutatu egoera mantentzen du) eta pantaila korritzea ahalbidetzen duten Move/Cursor automatikoak.</string>
     <string name="whats_new_btn">ULERTUTA</string>
+    <string name="bubble_gear_label">EZARPENEN BOTOIA BURBUILAN</string>
+    <string name="saved_in_path_format">Hemen gordeta: %1$s</string>
+    <string name="btn_change_location">ALDATU</string>
+    <string name="btn_reset">BERREZARRI</string>
+    <string name="channel_floating_controls">Kontrol mugikorrak</string>
+    <string name="notification_idle_title">Screen RecorderX-en kontrolak prest</string>
+    <string name="notification_saved_text_format">Sakatu zure grabazioa hemen ikusteko: %1$s</string>
+    <string name="notification_standby_title">Burbuila mugikorra aktibo</string>
+    <string name="notification_standby_text">Sakatu Hasi grabatzen edo ireki burbuila mugikorra edonoiz.</string>
+    <string name="toast_save_location_updated">Grabazio-kokalekua eguneratuta: %1$s</string>
+    <string name="toast_save_location_reset">Grabazio-kokalekua /Movies/RecorderX karpetara berrezarri da</string>
+    <string name="toast_save_location_invalid">Ezin izan da hautatutako karpeta atzitu. Hautatu beste bat.</string>
+    <string name="toast_save_location_fallback">Karpeta pertsonalizatua ez dago erabilgarri, /Movies/RecorderX karpetan gordetzen</string>
+    <string name="toast_fps_capped">%1$dfps-ra mugatuta %2$dx%3$d bereizmenean</string>
+    <string name="toast_screenshot_needs_recording">Pantaila-argazkiek grabazio aktibo bat behar dute Android 13 edo zaharragoan</string>
+    <string name="toast_audio_failed_video_only">Audioa grabatzeak huts egin du. Bideoa soilik grabatzen.</string>
+    <string name="toast_video_config_adjusted">Grabazioa doituta: %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Benetako AMOLED interfazea eta karpeta pertsonalizatua</string>
+    <string name="whats_new_amoled_desc">AMOLED interfaze beltz hutsa azentu-kolore dinamikoekin, 40dp-ko burbuila mugikor trinkoa eta goiburuan erakusten den grabazio-kokaleku pertsonalizatua.</string>
+    <string name="toast_no_browser">Ez da nabigatzaile-aplikaziorik aurkitu</string>
+    <string name="header_extras_subsystem">TRESNAK ETA GAINJARTZEAK</string>
+    <string name="shizuku_label">SHIZUKU INTEGRAZIOA</string>
+    <string name="shizuku_btn_connect">KONEKTATU</string>
+    <string name="shizuku_btn_connected">BERRIRO EMAN</string>
+    <string name="shizuku_btn_disconnect">DESKONEKTATU</string>
+    <string name="shizuku_status_not_running">Ez dago martxan (abiarazi Shizuku aplikazioa)</string>
+    <string name="shizuku_status_permission_needed">Martxan — sakatu KONEKTATU baimentzeko</string>
+    <string name="shizuku_status_disconnected">Deskonektatuta — sakatu KONEKTATU gaitzeko</string>
+    <string name="shizuku_status_ready">Baimenduta — konektatzen…</string>
+    <string name="shizuku_status_connected">Konektatuta (shell goratua aktibo)</string>
+    <string name="toast_shizuku_not_running">Shizuku ez dago martxan. Abiarazi Shizuku lehenik.</string>
+    <string name="toast_shizuku_granted">Shizuku konektatuta eta baimenak emanda</string>
+    <string name="toast_shizuku_disconnected">Shizuku deskonektatuta</string>
+    <string name="show_touches_label">ERAKUTSI UKIPENAK GRABATZEAN</string>
+    <string name="toast_show_touches_needs_permission">Konektatu Shizuku edo eman WRITE_SECURE_SETTINGS baimena ADB bidez ukipenak erakusteko</string>
+    <string name="camera_shape_square">Karratua</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">AURREKO KAMERAREN ESTILOA</string>
+    <string name="facecam_customize_btn">PERTSONALIZATU</string>
+    <string name="facecam_dialog_title">Pertsonalizatu aurreko kamera</string>
+    <string name="facecam_shape_label">Forma</string>
+    <string name="facecam_lens_label">Kamera-lentea</string>
+    <string name="facecam_size_label">Tamaina: %1$d dp</string>
+    <string name="facecam_opacity_label">Opakutasuna: %1$d%%</string>
+    <string name="facecam_border_label">Erakutsi ertza</string>
+    <string name="facecam_lock_label">Blokeatu kokalekua</string>
+    <string name="btn_done">EGINDA</string>
+    <string name="bubble_rec_mode_label">BURBUILA GRABATZEN ARI DENEAN</string>
+    <string name="bubble_rec_mode_hint">EZKUTATU aukerak burbuila kentzen du grabazioan zehar; MAMU aukerak tolestutako burbuila ikusezin bihurtzen du bideoan, baina sakagarri mantentzen du. Aplikazio bakarreko grabazioak gainjartzeak berez ezkutatzen ditu.</string>
+    <string name="stats_overlay_label">DENBORA ERREALEKO FPS / CPU / GPU GAINJARTZEA</string>
+    <string name="toast_stats_overlay_permission">Eman beste aplikazioen gainean bistaratzeko baimena estatistiken gainjartzea erakusteko</string>
+    <string name="capture_mode_label">GRABAZIO MODUA</string>
+    <string name="crop_area_btn_select">HAUTATU EREMUA</string>
+    <string name="crop_btn_save">GORDE EREMUA</string>
+    <string name="crop_live_handle">MUGITU EREMUA</string>
+    <string name="crop_live_handle_locked">EREMUA BLOKEATUTA</string>
+    <string name="toast_single_app_android14">Aplikazio bakarreko isolamenduak Android 14+ behar du</string>
+    <string name="toast_crop_area_saved">Grabazio-eremu pertsonalizatua gorde da</string>
+    <string name="toast_crop_overlay_permission">Eman beste aplikazioen gainean bistaratzeko baimena grabazio-eremua hautatzeko</string>
+    <string name="header_appearance">ITXURA</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">IZOTZ</string>
+    <string name="theme_slate">ARBEL</string>
+    <string name="accent_color_label">AZENTU-KOLOREA</string>
+    <string name="header_capture_controls">GRABAZIOA ETA KONTROLAK</string>
+    <string name="header_storage_naming">BILTEGIRATZEA ETA IZENDAPENA</string>
+    <string name="btn_edit">EDITATU</string>
+    <string name="rust_engine_badge">RUST NDK MOTORRA</string>
+    <string name="notif_recovered_title">Grabazioa berreskuratu da</string>
+    <string name="notif_recovered_text">Aurreko grabazioa automatikoki berreskuratu da hemen: %1$s</string>
+    <string name="notif_low_memory_saved_title">Grabazioa automatikoki gorde da (memoria gutxi)</string>
+    <string name="audio_mix_balance_label">AUDIO-NAHASKETAREN OREKA</string>
+    <string name="audio_mix_game">JOKOA</string>
+    <string name="audio_mix_balanced">OREKATUA</string>
+    <string name="audio_mix_voice">AHOTSA+</string>
+    <string name="hdr_video_label">10 BITEKO HDR (HLG)</string>
+    <string name="recordings_browser_title">Azken grabazioak</string>
+    <string name="btn_play">ERREPRODUZITU</string>
+    <string name="btn_share">PARTEKATU</string>
+    <string name="countdown_label">GRABAZIO AURREKO ATZERA-KONTAKETA</string>
+    <string name="stop_screen_off_label">GELDITU PANTAILA ITZALTZEAN</string>
+    <string name="toast_low_storage_start">Ez dago behar adina leku libre grabazioa hasteko</string>
+    <string name="notif_low_storage_saved_title">Grabazioa automatikoki gorde da (leku gutxi)</string>
+    <string name="notif_screen_off_saved_title">Grabazioa gorde da (pantaila itzalita)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">HONI BURUZ</string>
+    <string name="about_title">HONI BURUZ</string>
+    <string name="about_body">snap24/RecorderX Android pantaila-grabagailuaren Rust berridazketa erresiliente eta kode irekikoa, Rust NDK grabazio-motor natibo batek, SIGKILL-ekiko erresistentea den Rust hutsezko Fragmented MP4 (fMP4) muxer arin batek, 4K eta eremu-grabazioak bultzatua, eta APK bakar batean AMOLED, Izotz eta Arbel gai bizidun Rust interfaze bateratua duena — zero telemetria, zero iragarki, zero jarraipen.</string>
+    <string name="about_thanks">Mila esker Screen RecorderX erabiltzeagatik! Lagungarria izan bazaizu, mesedez kontuan hartu Ko-fi dohaintza bat egitea. Mundu bat esan nahi du guretzat, eta eskerrik asko zure laguntzagatik.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ITXI</string>
 </resources>

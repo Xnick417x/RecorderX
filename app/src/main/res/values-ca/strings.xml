@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">INICIA GRAVACIÓ</string>
     <string name="stop_recording">ATURA GRAVACIÓ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Ho entenc (%d)</string>
     <string name="dialog_auto_orientation_button">Ho entenc</string>
     <string name="dialog_overlay_permission_title">Es requereix permís de superposició</string>
-    <string name="dialog_overlay_permission_message">Per mostrar la bombolla del controlador flotant, RecorderX necessita permís per mostrar-se sobre altres aplicacions. Si us plau, concediu-ho a la pantalla següent.</string>
+    <string name="dialog_overlay_permission_message">Per mostrar la bombolla del controlador flotant, Screen RecorderX necessita permís per mostrar-se sobre altres aplicacions. Si us plau, concediu-ho a la pantalla següent.</string>
     <string name="btn_grant">Concedeix</string>
     <string name="btn_cancel">Cancel·la</string>
     <string name="dialog_av1_software_title">⚠ Codificació de programari AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Sistema per defecte</string>
     <string name="naming_template_helper">Escriviu el vostre prefix preferit al quadre de la plantilla per personalitzar els títols dels vostres vídeos desats.\nAfegiu el marcador de posició {timestamp} per assegurar-vos que tots els fitxers s\'organitzin seqüencialment per data.\nEls caràcters no vàlids s\'eliminen automàticament, de manera predeterminada, una marca de temps neta si està buida.\nFormat: yyyyMMdd_HHmms 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Llisca per tornar a pintar</string>
-    <string name="onboarding_swipe_description">Fes lliscar el dit cap a l\'esquerra o cap a qualsevol part de l\'àrea del títol de RecorderX per passar entre 12 colors d\'accent temàtics magnífics!</string>
+    <string name="onboarding_swipe_description">Fes lliscar el dit cap a l\'esquerra o cap a qualsevol part de l\'àrea del títol de Screen RecorderX per passar entre 12 colors d\'accent temàtics magnífics!</string>
     <string name="btn_got_it">Entenc</string>
     <string name="camera_front">Davant</string>
     <string name="camera_back">Enrere</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Enregistrament desat</string>
     <string name="notification_saved_text">Toqueu per veure la vostra gravació a /Movies/RecorderX</string>
     <string name="notification_action_delete">Suprimeix</string>
-    <string name="notification_active_title">RecorderX està actiu</string>
-    <string name="notification_paused_title">RecorderX està en pausa</string>
+    <string name="notification_active_title">Screen RecorderX està actiu</string>
+    <string name="notification_paused_title">Screen RecorderX està en pausa</string>
     <string name="notification_action_pause">Posa en pausa la gravació</string>
     <string name="notification_action_resume">Reprendre la gravació</string>
     <string name="notification_action_show">Mostra</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">S\'ha denegat el permís de captura de pantalla</string>
     <string name="toast_start_recorder_failed">No s\'ha pogut iniciar la gravadora</string>
     <string name="toast_copied_timestamp">S\'ha copiat {timestamp} al porta-retalls</string>
-    <string name="toast_accessibility_permission_mic">Activeu el permís d\'accessibilitat perquè RecorderX controli el micròfon</string>
-    <string name="toast_camera_permission_required">Doneu permís a la càmera a RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Si us plau, activeu el permís d\'accessibilitat perquè RecorderX faci captures de pantalla</string>
+    <string name="toast_accessibility_permission_mic">Activeu el permís d\'accessibilitat perquè Screen RecorderX controli el micròfon</string>
+    <string name="toast_camera_permission_required">Doneu permís a la càmera a Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Si us plau, activeu el permís d\'accessibilitat perquè Screen RecorderX faci captures de pantalla</string>
     <string name="toast_recording_deleted">Enregistrament suprimit</string>
     <string name="toast_hardware_av1_not_found">No s\'ha trobat el maquinari AV1. Enregistrament en mode de programari AV1...</string>
     <string name="toast_codec_fallback">%1$s no té cap codificador de maquinari aquí, en canvi es grava a %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Superposició de càmera: DESACTIVADA</string>
     <string name="toast_camera_armed">Càmera: ACTIVADA (Comença amb la gravació)</string>
     <string name="whats_new_title">NOVETATS</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Interfície Liquid-Glass i carpeta pròpia</string>
     <string name="whats_new_glass_desc">Aplicació, diàlegs, controls flotants i barra de pinzell redissenyats amb vidre esmerilat i desenfocament Android 12+, bombolla compacta de 40dp i ubicació de gravació a la capçalera.</string>
     <string name="whats_new_engine_title">FPS i bitrate dinàmics i correccions</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Bombolla, pinzell i notificacions millorats</string>
     <string name="whats_new_controls_desc">Bombolla en espera sempre activa si s\'habilita, botons nadius a les notificacions d\'Android (mantenint l\'estat ocult) i modes Move/Cursor amb ocultació automàtica i desplaçament.</string>
     <string name="whats_new_btn">ENTÈS</string>
+    <string name="bubble_gear_label">BOTÓ DE CONFIGURACIÓ A LA BOMBOLLA</string>
+    <string name="saved_in_path_format">Desat a: %1$s</string>
+    <string name="btn_change_location">CANVIA</string>
+    <string name="btn_reset">RESTABLEIX</string>
+    <string name="channel_floating_controls">Controls flotants</string>
+    <string name="notification_idle_title">Controls de Screen RecorderX preparats</string>
+    <string name="notification_saved_text_format">Toca per veure la teva gravació a %1$s</string>
+    <string name="notification_standby_title">Bombolla flotant activa</string>
+    <string name="notification_standby_text">Toca Inicia la gravació o obre la bombolla flotant en qualsevol moment.</string>
+    <string name="toast_save_location_updated">Ubicació de gravació actualitzada: %1$s</string>
+    <string name="toast_save_location_reset">Ubicació de gravació restablerta a /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">No s\'ha pogut accedir a la carpeta seleccionada. Tria\'n una altra.</string>
+    <string name="toast_save_location_fallback">Carpeta personalitzada no disponible, desant a /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Limitat a %1$dfps a %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Les captures de pantalla requereixen una gravació activa a Android 13 o inferior</string>
+    <string name="toast_audio_failed_video_only">Ha fallat la captura d\'àudio. S\'està gravant només el vídeo.</string>
+    <string name="toast_video_config_adjusted">Gravació ajustada a %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Interfície AMOLED real i carpeta de desat personalitzada</string>
+    <string name="whats_new_amoled_desc">Interfície AMOLED negre pur amb colors d\'èmfasi dinàmics, una bombolla flotant compacta de 40dp i ubicació de gravació personalitzada mostrada a la capçalera.</string>
+    <string name="toast_no_browser">No s\'ha trobat cap aplicació de navegador</string>
+    <string name="header_extras_subsystem">EINES I SUPERPOSICIONS</string>
+    <string name="shizuku_label">INTEGRACIÓ AMB SHIZUKU</string>
+    <string name="shizuku_btn_connect">CONNECTA</string>
+    <string name="shizuku_btn_connected">TORNA A CONCEDIR</string>
+    <string name="shizuku_btn_disconnect">DESCONNECTA</string>
+    <string name="shizuku_status_not_running">No s\'està executant (inicia l\'aplicació Shizuku)</string>
+    <string name="shizuku_status_permission_needed">En execució — toca CONNECTA per autoritzar</string>
+    <string name="shizuku_status_disconnected">Desconnectat — toca CONNECTA per activar-lo</string>
+    <string name="shizuku_status_ready">Autoritzat — connectant…</string>
+    <string name="shizuku_status_connected">Connectat (intèrpret d\'ordres elevat actiu)</string>
+    <string name="toast_shizuku_not_running">Shizuku no s\'està executant. Inicia primer Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku connectat i permisos concedits</string>
+    <string name="toast_shizuku_disconnected">Shizuku desconnectat</string>
+    <string name="show_touches_label">MOSTRA ELS TOCS EN GRAVAR</string>
+    <string name="toast_show_touches_needs_permission">Connecta Shizuku o concedeix WRITE_SECURE_SETTINGS mitjançant ADB per mostrar els tocs</string>
+    <string name="camera_shape_square">Quadrat</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ESTIL DE LA CÀMERA FRONTAL</string>
+    <string name="facecam_customize_btn">PERSONALITZA</string>
+    <string name="facecam_dialog_title">Personalitza la càmera frontal</string>
+    <string name="facecam_shape_label">Forma</string>
+    <string name="facecam_lens_label">Lent de la càmera</string>
+    <string name="facecam_size_label">Mida: %1$d dp</string>
+    <string name="facecam_opacity_label">Opacitat: %1$d%%</string>
+    <string name="facecam_border_label">Mostra la vora</string>
+    <string name="facecam_lock_label">Bloqueja la posició</string>
+    <string name="btn_done">FET</string>
+    <string name="bubble_rec_mode_label">BOMBOLLA DURANT LA GRAVACIÓ</string>
+    <string name="bubble_rec_mode_hint">AMAGA elimina la bombolla durant la captura; FANTASMA fa invisible la bombolla replegada al vídeo mentre es pot tocar. La captura d\'una sola aplicació amaga les superposicions de manera nativa.</string>
+    <string name="stats_overlay_label">SUPERPOSICIÓ FPS / CPU / GPU EN TEMPS REAL</string>
+    <string name="toast_stats_overlay_permission">Concedeix el permís per mostrar sobre altres aplicacions per veure la superposició d\'estadístiques</string>
+    <string name="capture_mode_label">MODE DE CAPTURA</string>
+    <string name="crop_area_btn_select">SELECCIONA ÀREA</string>
+    <string name="crop_btn_save">DESA L\'ÀREA</string>
+    <string name="crop_live_handle">MOU L\'ÀREA</string>
+    <string name="crop_live_handle_locked">ÀREA BLOQUEJADA</string>
+    <string name="toast_single_app_android14">L\'aïllament d\'una sola aplicació requereix Android 14+</string>
+    <string name="toast_crop_area_saved">S\'ha desat l\'àrea de captura personalitzada</string>
+    <string name="toast_crop_overlay_permission">Concedeix el permís per mostrar sobre altres aplicacions per seleccionar l\'àrea de captura</string>
+    <string name="header_appearance">APARENÇA</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">GELADA</string>
+    <string name="theme_slate">PISSARRA</string>
+    <string name="accent_color_label">COLOR D\'ÈMFASI</string>
+    <string name="header_capture_controls">CAPTURA I CONTROLS</string>
+    <string name="header_storage_naming">EMMAGATZEMATGE I NOMS</string>
+    <string name="btn_edit">EDITA</string>
+    <string name="rust_engine_badge">MOTOR RUST NDK</string>
+    <string name="notif_recovered_title">Gravació recuperada</string>
+    <string name="notif_recovered_text">La gravació anterior s\'ha recuperat automàticament a %1$s</string>
+    <string name="notif_low_memory_saved_title">Gravació desada automàticament (Memòria baixa)</string>
+    <string name="audio_mix_balance_label">BALANÇ DE MESCLA D\'ÀUDIO</string>
+    <string name="audio_mix_game">JOC</string>
+    <string name="audio_mix_balanced">EQUILIBRAT</string>
+    <string name="audio_mix_voice">VEU+</string>
+    <string name="hdr_video_label">HDR DE 10 BITS (HLG)</string>
+    <string name="recordings_browser_title">Gravacions recents</string>
+    <string name="btn_play">REPRODUEIX</string>
+    <string name="btn_share">COMPARTEIX</string>
+    <string name="countdown_label">COMPTE ENRERE PREVI A LA GRAVACIÓ</string>
+    <string name="stop_screen_off_label">ATURA EN APAGAR LA PANTALLA</string>
+    <string name="toast_low_storage_start">No hi ha prou espai lliure per iniciar la gravació</string>
+    <string name="notif_low_storage_saved_title">Gravació desada automàticament (Poc espai)</string>
+    <string name="notif_screen_off_saved_title">Gravació desada (Pantalla apagada)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">QUANT A</string>
+    <string name="about_title">QUANT A</string>
+    <string name="about_body">Una reescriptura en Rust resilient i de codi obert del gravador de pantalla d\'Android snap24/RecorderX, impulsada per un motor de gravació natiu Rust NDK, un multiplexor Fragmented MP4 (fMP4) en Rust pur, lleuger i a prova de SIGKILL, captura en 4K i captura d\'àrea, amb una interfície Rust unificada amb temes en viu AMOLED, Frost i Slate en un sol APK — sense telemetria, sense anuncis, sense seguiment.</string>
+    <string name="about_thanks">Moltes gràcies per fer servir Screen RecorderX! Si t\'ha estat útil, considera fer una donació a Ko-fi. Significa molt per a nosaltres i gràcies pel teu suport.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">TANCA</string>
 </resources>

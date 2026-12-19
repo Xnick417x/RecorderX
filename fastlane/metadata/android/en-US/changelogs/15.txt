@@ -1,0 +1,3 @@
+- Rebranded to Screen RecorderX (preserving package ID, upgrades, and /Movies/RecorderX storage path).
+- Added a compact ABOUT pill in the top header and a native theme-coordinated Rust UI About popup with word-wrapped description, snap24 upstream credit, and stacked GitHub & Ko-fi links.
+- Completed 100% localization across all 80 languages (all 93 newer UI, popup, notification, and toast strings translated across all 78 localized locales).

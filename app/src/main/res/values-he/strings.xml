@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">התחל הקלטה</string>
     <string name="stop_recording">הפסק הקלטה</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">אני מבין (%d)</string>
     <string name="dialog_auto_orientation_button">אני מבין</string>
     <string name="dialog_overlay_permission_title">נדרשת הרשאת שכבת-על</string>
-    <string name="dialog_overlay_permission_message">כדי להציג את בועת הבקר הצפה, RecorderX זקוק להרשאה להציג מעל אפליקציות אחרות. אנא הענק זאת במסך הבא.</string>
+    <string name="dialog_overlay_permission_message">כדי להציג את בועת הבקר הצפה, Screen RecorderX זקוק להרשאה להציג מעל אפליקציות אחרות. אנא הענק זאת במסך הבא.</string>
     <string name="btn_grant">גרנט</string>
     <string name="btn_cancel">בטל</string>
     <string name="dialog_av1_software_title">⚠ קידוד תוכנה AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">מערכת ברירת מחדל</string>
     <string name="naming_template_helper">הקלד את הקידומת המועדפת עליך בתיבת התבנית כדי להתאים אישית את כותרות הווידאו השמורות שלך.\nהוסף את מציין המיקום {timestamp} כדי להבטיח שכל קובץ מאורגן ברצף לפי תאריך.\nתווים לא חוקיים נמחקים אוטומטית, ברירת מחדל היא חותמת זמן נקייה אם ריקה.\nפורמט: yyyyMMdd_Hmms. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 החלק כדי לצבוע מחדש</string>
-    <string name="onboarding_swipe_description">החלק שמאלה או ימינה לכל מקום מעל אזור הכותרת של RecorderX כדי לעבור בין 12 צבעי הדגשה מדהימים של נושא!</string>
+    <string name="onboarding_swipe_description">החלק שמאלה או ימינה לכל מקום מעל אזור הכותרת של Screen RecorderX כדי לעבור בין 12 צבעי הדגשה מדהימים של נושא!</string>
     <string name="btn_got_it">הבנתי</string>
     <string name="camera_front">חזית</string>
     <string name="camera_back">חזרה</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">ההקלטה נשמרה</string>
     <string name="notification_saved_text">הקש כדי להציג את ההקלטה שלך ב-/Movies/RecorderX</string>
     <string name="notification_action_delete">מחק</string>
-    <string name="notification_active_title">RecorderX פעיל</string>
-    <string name="notification_paused_title">RecorderX מושהה</string>
+    <string name="notification_active_title">Screen RecorderX פעיל</string>
+    <string name="notification_paused_title">Screen RecorderX מושהה</string>
     <string name="notification_action_pause">השהה את ההקלטה</string>
     <string name="notification_action_resume">המשך הקלטה</string>
     <string name="notification_action_show">הצג</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">הרשאת צילום מסך נדחתה</string>
     <string name="toast_start_recorder_failed">הפעלת מקליט נכשלה</string>
     <string name="toast_copied_timestamp">הועתק {timestamp} ללוח</string>
-    <string name="toast_accessibility_permission_mic">אנא הפעל הרשאת נגישות עבור RecorderX לשלוט במיקרופון</string>
-    <string name="toast_camera_permission_required">אנא הענק הרשאה למצלמה ב-RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">אנא הפעל הרשאת נגישות עבור RecorderX לצלם צילומי מסך</string>
+    <string name="toast_accessibility_permission_mic">אנא הפעל הרשאת נגישות עבור Screen RecorderX לשלוט במיקרופון</string>
+    <string name="toast_camera_permission_required">אנא הענק הרשאה למצלמה ב-Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">אנא הפעל הרשאת נגישות עבור Screen RecorderX לצלם צילומי מסך</string>
     <string name="toast_recording_deleted">ההקלטה נמחקה</string>
     <string name="toast_hardware_av1_not_found">חומרה AV1 לא נמצאה. הקלטה במצב תוכנה AV1...</string>
     <string name="toast_codec_fallback">ל-%1$s אין כאן מקודד חומרה, במקום זאת מקליט ב-%2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">שכבת מצלמה: כבוי</string>
     <string name="toast_camera_armed">מצלמה: פועל (מתחיל עם ההקלטה)</string>
     <string name="whats_new_title">מה חדש</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">ממשק Liquid-Glass ותיקיית שמירה מותאמת</string>
     <string name="whats_new_glass_desc">עיצוב זכוכית חלבית לאפליקציה, חלונות, פקדים צפים וסרגל מברשת עם טשטוש Android 12+, בועה עגולה 40dp ובחירת מיקום שמירה המוצג בכותרת.</string>
     <string name="whats_new_engine_title">FPS וביטרייט דינמיים ותיקוני הקלטה</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">בועה חכמה, מברשת והתראות</string>
     <string name="whats_new_controls_desc">בועת המתנה פעילה תמיד כשהיא מופעלת, כפתורי התראה מקוריים של Android (שומרים על מצב הסתרה בפתיחת האפליקציה) ומצבי Move/Cursor הנצמדים אוטומטית עם גלילה.</string>
     <string name="whats_new_btn">הבנתי</string>
+    <string name="bubble_gear_label">כפתור הגדרות בבועה</string>
+    <string name="saved_in_path_format">נשמר ב: %1$s</string>
+    <string name="btn_change_location">שנה</string>
+    <string name="btn_reset">אפס</string>
+    <string name="channel_floating_controls">פקדים צפים</string>
+    <string name="notification_idle_title">פקדי Screen RecorderX מוכנים</string>
+    <string name="notification_saved_text_format">הקש כדי לצפות בהקלטה שלך ב-%1$s</string>
+    <string name="notification_standby_title">הבועה הצפה פעילה</string>
+    <string name="notification_standby_text">הקש על התחל הקלטה או פתח את הבועה הצפה בכל עת.</string>
+    <string name="toast_save_location_updated">מיקום ההקלטה עודכן: %1$s</string>
+    <string name="toast_save_location_reset">מיקום ההקלטה אופס אל /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">לא ניתן לגשת לתיקייה שנבחרה. אנא בחר תיקייה אחרת.</string>
+    <string name="toast_save_location_fallback">התיקייה המותאמת אישית אינה זמינה, שומר ב-/Movies/RecorderX</string>
+    <string name="toast_fps_capped">הוגבל ל-%1$dfps ברזולוציית %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">צילומי מסך דורשים הקלטה פעילה ב-Android 13 ומטה</string>
+    <string name="toast_audio_failed_video_only">לכידת השמע נכשלה. מקליט וידאו בלבד.</string>
+    <string name="toast_video_config_adjusted">ההקלטה הותאמה ל-%1$dx%2$d ב-%3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">ממשק AMOLED אמיתי ותיקיית שמירה מותאמת אישית</string>
+    <string name="whats_new_amoled_desc">ממשק AMOLED שחור לחלוטין עם צבעי הדגשה דינמיים, בועה צפה קומפקטית בגודל 40dp, ומיקום הקלטה מותאם אישית המוצג בכותרת.</string>
+    <string name="toast_no_browser">לא נמצאה אפליקציית דפדפן</string>
+    <string name="header_extras_subsystem">כלים ושכבות-על</string>
+    <string name="shizuku_label">שילוב SHIZUKU</string>
+    <string name="shizuku_btn_connect">חבר</string>
+    <string name="shizuku_btn_connected">הענק מחדש</string>
+    <string name="shizuku_btn_disconnect">נתק</string>
+    <string name="shizuku_status_not_running">לא פועל (הפעל את אפליקציית Shizuku)</string>
+    <string name="shizuku_status_permission_needed">פועל — הקש על חבר כדי לאשר</string>
+    <string name="shizuku_status_disconnected">מנותק — הקש על חבר כדי להפעיל</string>
+    <string name="shizuku_status_ready">מאושר — מתחבר…</string>
+    <string name="shizuku_status_connected">מחובר (מעטפת מורשית פעילה)</string>
+    <string name="toast_shizuku_not_running">Shizuku אינו פועל. הפעל את Shizuku תחילה.</string>
+    <string name="toast_shizuku_granted">Shizuku חובר וההרשאות הוענקו</string>
+    <string name="toast_shizuku_disconnected">Shizuku נותק</string>
+    <string name="show_touches_label">הצג נגיעות בזמן הקלטה</string>
+    <string name="toast_show_touches_needs_permission">חבר את Shizuku או הענק WRITE_SECURE_SETTINGS דרך ADB כדי להציג נגיעות</string>
+    <string name="camera_shape_square">ריבוע</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">סגנון מצלמת פנים</string>
+    <string name="facecam_customize_btn">התאמה אישית</string>
+    <string name="facecam_dialog_title">התאמת מצלמת פנים</string>
+    <string name="facecam_shape_label">צורה</string>
+    <string name="facecam_lens_label">עדשת מצלמה</string>
+    <string name="facecam_size_label">גודל: %1$d dp</string>
+    <string name="facecam_opacity_label">אטימות: %1$d%%</string>
+    <string name="facecam_border_label">הצג מסגרת</string>
+    <string name="facecam_lock_label">נעל מיקום</string>
+    <string name="btn_done">סיום</string>
+    <string name="bubble_rec_mode_label">בועה בזמן הקלטה</string>
+    <string name="bubble_rec_mode_hint">הסתר מסיר את הבועה בזמן לכידה; רוח רפאים הופך את הבועה המצומצמת לבלתי נראית בווידאו אך עדיין ניתנת ללחיצה. לכידת אפליקציה בודדת מסתירה שכבות-על באופן טבעי.</string>
+    <string name="stats_overlay_label">שכבת-על בזמן אמת: FPS / CPU / GPU</string>
+    <string name="toast_stats_overlay_permission">הענק הרשאת הצגה מעל אפליקציות אחרות כדי להציג שכבת נתונים</string>
+    <string name="capture_mode_label">מצב לכידה</string>
+    <string name="crop_area_btn_select">בחר אזור</string>
+    <string name="crop_btn_save">שמור אזור</string>
+    <string name="crop_live_handle">הזז אזור</string>
+    <string name="crop_live_handle_locked">האזור נעול</string>
+    <string name="toast_single_app_android14">בידוד אפליקציה בודדת דורש Android 14+</string>
+    <string name="toast_crop_area_saved">אזור הלכידה המותאם אישית נשמר</string>
+    <string name="toast_crop_overlay_permission">הענק הרשאת הצגה מעל אפליקציות אחרות כדי לבחור אזור לכידה</string>
+    <string name="header_appearance">מראה</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">כפור</string>
+    <string name="theme_slate">צפחה</string>
+    <string name="accent_color_label">צבע הדגשה</string>
+    <string name="header_capture_controls">לכידה ופקדים</string>
+    <string name="header_storage_naming">אחסון ושמות קבצים</string>
+    <string name="btn_edit">ערוך</string>
+    <string name="rust_engine_badge">מנוע RUST NDK</string>
+    <string name="notif_recovered_title">ההקלטה שוחזרה</string>
+    <string name="notif_recovered_text">ההקלטה הקודמת שוחזרה אוטומטית ב-%1$s</string>
+    <string name="notif_low_memory_saved_title">ההקלטה נשמרה אוטומטית (זיכרון נמוך)</string>
+    <string name="audio_mix_balance_label">איזון מיקס שמע</string>
+    <string name="audio_mix_game">משחק</string>
+    <string name="audio_mix_balanced">מאוזן</string>
+    <string name="audio_mix_voice">קול+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">הקלטות אחרונות</string>
+    <string name="btn_play">נגן</string>
+    <string name="btn_share">שתף</string>
+    <string name="countdown_label">ספירה לאחור לפני הקלטה</string>
+    <string name="stop_screen_off_label">עצור בכיבוי מסך</string>
+    <string name="toast_low_storage_start">אין מספיק שטח אחסון פנוי להתחלת הקלטה</string>
+    <string name="notif_low_storage_saved_title">ההקלטה נשמרה אוטומטית (אחסון נמוך)</string>
+    <string name="notif_screen_off_saved_title">ההקלטה נשמרה (המסך כובה)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">אודות</string>
+    <string name="about_title">אודות</string>
+    <string name="about_body">שכתוב עמיד בקוד פתוח בשפת Rust של מקליט המסך ל-Android ‏snap24/RecorderX, המופעל על ידי מנוע הקלטה טבעי מבוסס Rust NDK, מרבב Fragmented MP4 (fMP4) קל משקל ב-Rust טהור העמיד בפני SIGKILL, לכידה ב-4K ולכידת אזור, עם ממשק Rust אחיד הכולל ערכות נושא חיות של AMOLED, כפור וצפחה ב-APK יחיד — ללא טלמטריה, ללא פרסומות וללא מעקב.</string>
+    <string name="about_thanks">תודה רבה על השימוש ב-Screen RecorderX! אם האפליקציה עזרה לך, נשמח שתשקול תרומה ב-Ko-fi. זה אומר המון עבורנו ותודה על התמיכה.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">סגור</string>
 </resources>

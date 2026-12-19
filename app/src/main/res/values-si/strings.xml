@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">පටිගත කිරීම අරඹන්න</string>
     <string name="stop_recording">පටිගත කිරීම නවත්වන්න</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">මට තේරෙනවා (%d)</string>
     <string name="dialog_auto_orientation_button">මට තේරෙනවා</string>
     <string name="dialog_overlay_permission_title">උඩැතිරි අවසරය අවශ්‍යයි</string>
-    <string name="dialog_overlay_permission_message">පාවෙන පාලක බුබුල සංදර්ශන කිරීමට, RecorderX හට අනෙකුත් යෙදුම් මත සංදර්ශන කිරීමට අවසරය අවශ්‍ය වේ. කරුණාකර එය ඊළඟ තිරය මත ලබා දෙන්න.</string>
+    <string name="dialog_overlay_permission_message">පාවෙන පාලක බුබුල සංදර්ශන කිරීමට, Screen RecorderX හට අනෙකුත් යෙදුම් මත සංදර්ශන කිරීමට අවසරය අවශ්‍ය වේ. කරුණාකර එය ඊළඟ තිරය මත ලබා දෙන්න.</string>
     <string name="btn_grant">අවසර දෙන්න</string>
     <string name="btn_cancel">අවලංගු කරන්න</string>
     <string name="dialog_av1_software_title">⚠ AV1 මෘදුකාංග කේතනය</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">පද්ධති පෙරනිමිය</string>
     <string name="naming_template_helper">ඔබගේ සුරකින ලද වීඩියෝ මාතෘකා පෞද්ගලීකරණය කිරීමට අච්චු පෙට්ටිය තුළ ඔබ කැමති උපසර්ගය ටයිප් කරන්න.\nසෑම ගොනුවක්ම දිනය අනුව අනුපිළිවෙලින් සංවිධානය කර ඇති බව සහතික කිරීමට {timestamp} ස්ථාන දරණුව එක් කරන්න.\nඅවලංගු අක්ෂර ස්වයංක්‍රීයව ඉවත් කර, හිස් නම් පිරිසිදු කාල මුද්‍රාවකට පෙරනිමි වේ.\nHmm.Mgs ආකෘතිය: 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Recolor වෙත ස්වයිප් කරන්න</string>
-    <string name="onboarding_swipe_description">අලංකාර තේමා උච්චාරණ වර්ණ 12ක් අතර චක්‍රය කිරීමට RecorderX මාතෘකා ප්‍රදේශය හරහා ඕනෑම තැනක වමට හෝ දකුණට ස්වයිප් කරන්න!</string>
+    <string name="onboarding_swipe_description">අලංකාර තේමා උච්චාරණ වර්ණ 12ක් අතර චක්‍රය කිරීමට Screen RecorderX මාතෘකා ප්‍රදේශය හරහා ඕනෑම තැනක වමට හෝ දකුණට ස්වයිප් කරන්න!</string>
     <string name="btn_got_it">තේරුනා</string>
     <string name="camera_front">ඉදිරිපස</string>
     <string name="camera_back">ආපසු</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">පටිගත කිරීම සුරකින ලදී</string>
     <string name="notification_saved_text">/Movies/RecorderX හි ඔබගේ පටිගත කිරීම බැලීමට තට්ටු කරන්න</string>
     <string name="notification_action_delete">මකන්න</string>
-    <string name="notification_active_title">RecorderX සක්‍රීයයි</string>
-    <string name="notification_paused_title">RecorderX විරාම කර ඇත</string>
+    <string name="notification_active_title">Screen RecorderX සක්‍රීයයි</string>
+    <string name="notification_paused_title">Screen RecorderX විරාම කර ඇත</string>
     <string name="notification_action_pause">පටිගත කිරීම විරාම කරන්න</string>
     <string name="notification_action_resume">පටිගත කිරීම නැවත අරඹන්න</string>
     <string name="notification_action_show">පෙන්වන්න</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">තිර ග්‍රහණ අවසරය ප්‍රතික්ෂේප විය</string>
     <string name="toast_start_recorder_failed">රෙකෝඩරය ආරම්භ කිරීමට අසමත් විය</string>
     <string name="toast_copied_timestamp">{timestamp} පසුරු පුවරුවට පිටපත් කරන ලදී</string>
-    <string name="toast_accessibility_permission_mic">කරුණාකර මයික්‍රෆෝනය පාලනය කිරීමට RecorderX සඳහා ප්‍රවේශ්‍යතා අවසරය සබල කරන්න</string>
-    <string name="toast_camera_permission_required">කරුණාකර RecorderX හි කැමරා අවසරය ලබා දෙන්න</string>
-    <string name="toast_accessibility_permission_screenshot">කරුණාකර RecorderX සඳහා තිර රූ ගැනීමට ප්‍රවේශ්‍යතා අවසරය සබල කරන්න</string>
+    <string name="toast_accessibility_permission_mic">කරුණාකර මයික්‍රෆෝනය පාලනය කිරීමට Screen RecorderX සඳහා ප්‍රවේශ්‍යතා අවසරය සබල කරන්න</string>
+    <string name="toast_camera_permission_required">කරුණාකර Screen RecorderX හි කැමරා අවසරය ලබා දෙන්න</string>
+    <string name="toast_accessibility_permission_screenshot">කරුණාකර Screen RecorderX සඳහා තිර රූ ගැනීමට ප්‍රවේශ්‍යතා අවසරය සබල කරන්න</string>
     <string name="toast_recording_deleted">පටිගත කිරීම මකා දමන ලදී</string>
     <string name="toast_hardware_av1_not_found">දෘඪාංග AV1 හමු නොවීය. මෘදුකාංග AV1 ආකාරයෙන් පටිගත කරමින්...</string>
     <string name="toast_codec_fallback">%1$s හට මෙහි දෘඩාංග කේතකයක් නොමැත, ඒ වෙනුවට %2$s හි පටිගත වේ.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">කැමරා ආවරණය: අක්‍රියයි</string>
     <string name="toast_camera_armed">කැමරාව: ක්‍රියාත්මකයි (පටිගත කිරීම සමඟ ආරම්භ වේ)</string>
     <string name="whats_new_title">අලුත් මොනවාද</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI සහ අභිරුචි සුරැකුම් ෆෝල්ඩරය</string>
     <string name="whats_new_glass_desc">Android 12+ බ්ලර් සමඟ යෙදුම, සංවාද, පාවෙන පාලන සහ බුරුසු තීරුව ෆ්‍රොස්ටඩ් වීදුරු ලෙස, කුඩා 40dp බුබුල සහ ශීර්ෂයේ පෙන්වන අභිරුචි පටිගත කිරීමේ ස්ථානය සමඟ යාවත්කාලීන කළා.</string>
     <string name="whats_new_engine_title">ගතික FPS, Bitrate සහ පටිගත කිරීමේ දෝෂ නිවැරදි කිරීම්</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">වඩා බුද්ධිමත් බුබුල, බුරුසුව සහ දැනුම්දීම්</string>
     <string name="whats_new_controls_desc">සක්‍රිය විට නිරන්තර පොරොත්තු බුබුල, සැබෑ Android දැනුම්දීම් බොත්තම් (යෙදුම විවෘත කළත් Hide තත්ත්වය රැකගනී) සහ තිරය ස්ක්‍රෝල් කළ හැකි ස්වයං-සැඟවෙන Move/Cursor.</string>
     <string name="whats_new_btn">තේරුණා</string>
+    <string name="bubble_gear_label">බුබුල තුළ සැකසුම් බොත්තම</string>
+    <string name="saved_in_path_format">සුරකින ලද ස්ථානය: %1$s</string>
+    <string name="btn_change_location">වෙනස් කරන්න</string>
+    <string name="btn_reset">යළි සකසන්න</string>
+    <string name="channel_floating_controls">පාවෙන පාලක</string>
+    <string name="notification_idle_title">Screen RecorderX පාලක සූදානම්</string>
+    <string name="notification_saved_text_format">%1$s හි ඔබේ පටිගත කිරීම බැලීමට තට්ටු කරන්න</string>
+    <string name="notification_standby_title">පාවෙන බුබුල සක්‍රියයි</string>
+    <string name="notification_standby_text">ඕනෑම වේලාවක පටිගත කිරීම අරඹන්න තට්ටු කරන්න හෝ පාවෙන බුබුල විවෘත කරන්න.</string>
+    <string name="toast_save_location_updated">පටිගත කිරීමේ ස්ථානය යාවත්කාලීන විය: %1$s</string>
+    <string name="toast_save_location_reset">පටිගත කිරීමේ ස්ථානය /Movies/RecorderX වෙත යළි සකසන ලදී</string>
+    <string name="toast_save_location_invalid">තෝරාගත් ෆෝල්ඩරයට ප්‍රවේශ විය නොහැක. කරුණාකර වෙනත් එකක් තෝරන්න.</string>
+    <string name="toast_save_location_fallback">අභිරුචි ෆෝල්ඩරය ලබා ගත නොහැක, /Movies/RecorderX හි සුරකිමින් පවතී</string>
+    <string name="toast_fps_capped">%2$dx%3$d හි %1$dfps වෙත සීමා කරන ලදී</string>
+    <string name="toast_screenshot_needs_recording">Android 13 සහ ඊට පහළ අනුවාදවල තිර රූ සඳහා සක්‍රිය පටිගත කිරීමක් අවශ්‍ය වේ</string>
+    <string name="toast_audio_failed_video_only">ශ්‍රව්‍ය ග්‍රහණය අසාර්ථක විය. වීඩියෝ පමණක් පටිගත කෙරේ.</string>
+    <string name="toast_video_config_adjusted">පටිගත කිරීම %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) ලෙස සකසන ලදී</string>
+    <string name="whats_new_amoled_title">සැබෑ AMOLED අතුරුමුහුණත සහ අභිරුචි සුරැකුම් ෆෝල්ඩරය</string>
+    <string name="whats_new_amoled_desc">ගතික උද්දීපන වර්ණ, සංයුක්ත 40dp පාවෙන බුබුලක් සහ ශීර්ෂයේ පෙන්වන අභිරුචි පටිගත කිරීමේ ස්ථානය සහිත පිරිසිදු තද කළු AMOLED අතුරුමුහුණත.</string>
+    <string name="toast_no_browser">බ්‍රවුසර යෙදුමක් හමු නොවීය</string>
+    <string name="header_extras_subsystem">මෙවලම් සහ උඩු ස්තර</string>
+    <string name="shizuku_label">Shizuku ඒකාබද්ධ කිරීම</string>
+    <string name="shizuku_btn_connect">සම්බන්ධ කරන්න</string>
+    <string name="shizuku_btn_connected">යළි දෙන්න</string>
+    <string name="shizuku_btn_disconnect">විසන්ධි කරන්න</string>
+    <string name="shizuku_status_not_running">ක්‍රියාත්මක නොවේ (Shizuku යෙදුම අරඹන්න)</string>
+    <string name="shizuku_status_permission_needed">ක්‍රියාත්මකයි — අවසර දීමට සම්බන්ධ කරන්න තට්ටු කරන්න</string>
+    <string name="shizuku_status_disconnected">විසන්ධි කර ඇත — සක්‍රිය කිරීමට සම්බන්ධ කරන්න තට්ටු කරන්න</string>
+    <string name="shizuku_status_ready">අවසර දෙන ලදී — සම්බන්ධ වෙමින්…</string>
+    <string name="shizuku_status_connected">සම්බන්ධයි (උසස් කළ shell සක්‍රියයි)</string>
+    <string name="toast_shizuku_not_running">Shizuku ක්‍රියාත්මක නොවේ. පළමුව Shizuku අරඹන්න.</string>
+    <string name="toast_shizuku_granted">Shizuku සම්බන්ධ වී අවසර ලබා දෙන ලදී</string>
+    <string name="toast_shizuku_disconnected">Shizuku විසන්ධි කරන ලදී</string>
+    <string name="show_touches_label">පටිගත කරන අතරතුර ස්පර්ශ පෙන්වන්න</string>
+    <string name="toast_show_touches_needs_permission">ස්පර්ශ පෙන්වීමට Shizuku සම්බන්ධ කරන්න හෝ ADB හරහා WRITE_SECURE_SETTINGS ලබා දෙන්න</string>
+    <string name="camera_shape_square">හතරැස්</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">මුහුණු කැමරා විලාසය</string>
+    <string name="facecam_customize_btn">අභිරුචිකරණය</string>
+    <string name="facecam_dialog_title">මුහුණු කැමරාව අභිරුචිකරණය</string>
+    <string name="facecam_shape_label">හැඩය</string>
+    <string name="facecam_lens_label">කැමරා කාචය</string>
+    <string name="facecam_size_label">ප්‍රමාණය: %1$d dp</string>
+    <string name="facecam_opacity_label">පාරාන්ධතාව: %1$d%%</string>
+    <string name="facecam_border_label">මායිම පෙන්වන්න</string>
+    <string name="facecam_lock_label">ස්ථානය අගුළු දමන්න</string>
+    <string name="btn_done">නිමයි</string>
+    <string name="bubble_rec_mode_label">පටිගත කරන අතරතුර බුබුල</string>
+    <string name="bubble_rec_mode_hint">සඟවන්න මඟින් ග්‍රහණය අතරතුර බුබුල ඉවත් කරයි; අවතාර මඟින් හකුළන ලද බුබුල වීඩියෝවේ නොපෙනෙන නමුත් තට්ටු කළ හැකි ලෙස තබයි. තනි යෙදුම් ග්‍රහණය උඩු ස්තර ස්වයංක්‍රීයව සඟවයි.</string>
+    <string name="stats_overlay_label">තත්‍ය කාලීන FPS / CPU / GPU උඩු ස්තරය</string>
+    <string name="toast_stats_overlay_permission">සංඛ්‍යාලේඛන උඩු ස්තරය පෙන්වීමට වෙනත් යෙදුම් මත පෙන්වීමේ අවසරය ලබා දෙන්න</string>
+    <string name="capture_mode_label">ග්‍රහණ ප්‍රකාරය</string>
+    <string name="crop_area_btn_select">ප්‍රදේශය තෝරන්න</string>
+    <string name="crop_btn_save">ප්‍රදේශය සුරකින්න</string>
+    <string name="crop_live_handle">ප්‍රදේශය ගෙනයන්න</string>
+    <string name="crop_live_handle_locked">ප්‍රදේශය අගුළු දමා ඇත</string>
+    <string name="toast_single_app_android14">තනි යෙදුම් හුදකලා කිරීම සඳහා Android 14+ අවශ්‍ය වේ</string>
+    <string name="toast_crop_area_saved">අභිරුචි ග්‍රහණ ප්‍රදේශය සුරකින ලදී</string>
+    <string name="toast_crop_overlay_permission">ග්‍රහණ ප්‍රදේශය තේරීමට වෙනත් යෙදුම් මත පෙන්වීමේ අවසරය ලබා දෙන්න</string>
+    <string name="header_appearance">පෙනුම</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">හිම</string>
+    <string name="theme_slate">ස්ලේට්</string>
+    <string name="accent_color_label">උද්දීපන වර්ණය</string>
+    <string name="header_capture_controls">ග්‍රහණය සහ පාලක</string>
+    <string name="header_storage_naming">ආචයනය සහ නම් කිරීම</string>
+    <string name="btn_edit">සංස්කරණය</string>
+    <string name="rust_engine_badge">Rust NDK එන්ජිම</string>
+    <string name="notif_recovered_title">පටිගත කිරීම ප්‍රතිසාධනය විය</string>
+    <string name="notif_recovered_text">පෙර පටිගත කිරීම %1$s හි ස්වයංක්‍රීයව ප්‍රතිසාධනය කරන ලදී</string>
+    <string name="notif_low_memory_saved_title">පටිගත කිරීම ස්වයං-සුරකින ලදී (මතකය අඩුයි)</string>
+    <string name="audio_mix_balance_label">ශ්‍රව්‍ය මිශ්‍රණ සමතුලිතතාව</string>
+    <string name="audio_mix_game">ක්‍රීඩා</string>
+    <string name="audio_mix_balanced">සමතුලිත</string>
+    <string name="audio_mix_voice">හඬ+</string>
+    <string name="hdr_video_label">10-bit HDR (HLG)</string>
+    <string name="recordings_browser_title">මෑත පටිගත කිරීම්</string>
+    <string name="btn_play">ධාවනය</string>
+    <string name="btn_share">බෙදාගන්න</string>
+    <string name="countdown_label">පූර්ව-පටිගත ගණන් කිරීම</string>
+    <string name="stop_screen_off_label">තිරය නිවුණු විට නවතන්න</string>
+    <string name="toast_low_storage_start">පටිගත කිරීම ඇරඹීමට ප්‍රමාණවත් නිදහස් ඉඩක් නොමැත</string>
+    <string name="notif_low_storage_saved_title">පටිගත කිරීම ස්වයං-සුරකින ලදී (ඉඩ අඩුයි)</string>
+    <string name="notif_screen_off_saved_title">පටිගත කිරීම සුරකින ලදී (තිරය නිවුණි)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">පිළිබඳව</string>
+    <string name="about_title">පිළිබඳව</string>
+    <string name="about_body">ස්වදේශීය Rust NDK පටිගත කිරීමේ එන්ජිමක්, සැහැල්ලු සහ SIGKILL-ප්‍රතිරෝධී පිරිසිදු-Rust Fragmented MP4 (fMP4) මක්සරයක්, 4K ග්‍රහණය සහ ප්‍රදේශ ග්‍රහණය සමඟින්, තනි APK ගොනුවක සජීවී AMOLED, හිම සහ ස්ලේට් තේමා සහිත ඒකාබද්ධ Rust UI එකක් මඟින් බලගැන්වෙන, Android තිර පටිගත කරන snap24/RecorderX හි ඔරොත්තු දෙන විවෘත-මූලාශ්‍ර Rust නැවත ලිවීමකි — ටෙලිමෙට්‍රි නැත, දැන්වීම් නැත, ලුහුබැඳීම් නැත.</string>
+    <string name="about_thanks">Screen RecorderX භාවිතා කිරීම ගැන බොහොම ස්තූතියි! මෙය ඔබට උපකාරී වූවා නම්, කරුණාකර Ko-fi පරිත්‍යාගයක් ගැන සලකා බලන්න. එය අපට මහත් ශක්තියක් වන අතර ඔබේ සහයෝගයට ස්තූතියි.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">වසන්න</string>
 </resources>

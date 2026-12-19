@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">เริ่มบันทึกหน้าจอ</string>
     <string name="stop_recording">หยุดบันทึกหน้าจอ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">ฉันเข้าใจ (%d)</string>
     <string name="dialog_auto_orientation_button">ฉันเข้าใจ</string>
     <string name="dialog_overlay_permission_title">จำเป็นต้องได้รับอนุญาตซ้อนทับ</string>
-    <string name="dialog_overlay_permission_message">หากต้องการแสดงฟองตัวควบคุมแบบลอย RecorderX ต้องได้รับอนุญาตจึงจะแสดงเหนือแอปอื่นๆ โปรดอนุญาตในหน้าจอถัดไป</string>
+    <string name="dialog_overlay_permission_message">หากต้องการแสดงฟองตัวควบคุมแบบลอย Screen RecorderX ต้องได้รับอนุญาตจึงจะแสดงเหนือแอปอื่นๆ โปรดอนุญาตในหน้าจอถัดไป</string>
     <string name="btn_grant">แกรนท์</string>
     <string name="btn_cancel">ยกเลิก</string>
     <string name="dialog_av1_software_title">⚠ การเข้ารหัสซอฟต์แวร์ AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">ค่าเริ่มต้นของระบบ</string>
     <string name="naming_template_helper">พิมพ์คำนำหน้าที่คุณต้องการในกล่องเทมเพลตเพื่อปรับแต่งชื่อวิดีโอที่บันทึกไว้\nเพิ่มตัวยึดตำแหน่ง {timestamp} เพื่อให้แน่ใจว่าทุกไฟล์ได้รับการจัดระเบียบตามลำดับตามวันที่\nอักขระที่ไม่ถูกต้องจะถูกตัดออกโดยอัตโนมัติ โดยจะใช้ค่าเริ่มต้นเป็นการประทับเวลาใหม่ทั้งหมดหากว่างเปล่า\nรูปแบบ: yyyyMMdd_HHmmss (เช่น 20260712_143000)</string>
     <string name="onboarding_swipe_title">🎨 ปัดเพื่อเปลี่ยนสี</string>
-    <string name="onboarding_swipe_description">ปัดไปทางซ้ายหรือขวาที่ใดก็ได้เหนือพื้นที่ชื่อ RecorderX เพื่อวนไปมาระหว่างสีเน้นธีมอันงดงาม 12 สี!</string>
+    <string name="onboarding_swipe_description">ปัดไปทางซ้ายหรือขวาที่ใดก็ได้เหนือพื้นที่ชื่อ Screen RecorderX เพื่อวนไปมาระหว่างสีเน้นธีมอันงดงาม 12 สี!</string>
     <string name="btn_got_it">เข้าใจแล้ว</string>
     <string name="camera_front">ด้านหน้า</string>
     <string name="camera_back">กลับ</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">บันทึกการบันทึกแล้ว</string>
     <string name="notification_saved_text">แตะเพื่อดูการบันทึกของคุณใน /Movies/RecorderX</string>
     <string name="notification_action_delete">ลบ</string>
-    <string name="notification_active_title">RecorderX ทำงานอยู่</string>
-    <string name="notification_paused_title">RecorderX ถูกหยุดชั่วคราว</string>
+    <string name="notification_active_title">Screen RecorderX ทำงานอยู่</string>
+    <string name="notification_paused_title">Screen RecorderX ถูกหยุดชั่วคราว</string>
     <string name="notification_action_pause">หยุดการบันทึกชั่วคราว</string>
     <string name="notification_action_resume">บันทึกต่อ</string>
     <string name="notification_action_show">แสดง</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">สิทธิ์ในการจับภาพหน้าจอถูกปฏิเสธ</string>
     <string name="toast_start_recorder_failed">ไม่สามารถเริ่มโปรแกรมบันทึกได้</string>
     <string name="toast_copied_timestamp">คัดลอก {timestamp} ไปยังคลิปบอร์ดแล้ว</string>
-    <string name="toast_accessibility_permission_mic">โปรดเปิดใช้งานการอนุญาตการเข้าถึงสำหรับ RecorderX เพื่อควบคุมไมโครโฟน</string>
-    <string name="toast_camera_permission_required">โปรดให้สิทธิ์กล้องใน RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">โปรดเปิดใช้งานการอนุญาตการเข้าถึงสำหรับ RecorderX เพื่อจับภาพหน้าจอ</string>
+    <string name="toast_accessibility_permission_mic">โปรดเปิดใช้งานการอนุญาตการเข้าถึงสำหรับ Screen RecorderX เพื่อควบคุมไมโครโฟน</string>
+    <string name="toast_camera_permission_required">โปรดให้สิทธิ์กล้องใน Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">โปรดเปิดใช้งานการอนุญาตการเข้าถึงสำหรับ Screen RecorderX เพื่อจับภาพหน้าจอ</string>
     <string name="toast_recording_deleted">ลบการบันทึกแล้ว</string>
     <string name="toast_hardware_av1_not_found">ไม่พบฮาร์ดแวร์ AV1 กำลังบันทึกในโหมดซอฟต์แวร์ AV1...</string>
     <string name="toast_codec_fallback">%1$s ไม่มีตัวเข้ารหัสฮาร์ดแวร์ที่นี่ โดยบันทึกเป็น %2$s แทน</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">กล้องโอเวอร์เลย์: ปิด</string>
     <string name="toast_camera_armed">กล้อง: เปิด (เริ่มพร้อมกับการบันทึก)</string>
     <string name="whats_new_title">มีอะไรใหม่</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">ดีไซน์ Liquid-Glass และเลือกโฟลเดอร์บันทึก</string>
     <string name="whats_new_glass_desc">ปรับโฉมแอป กล่องโต้ตอบ ปุ่มลอย และแถบแปรงเป็นกระจกฝ้าพร้อมเบลอ Android 12+, ฟองอากาศเล็ก 40dp และตัวเลือกตำแหน่งบันทึกที่แสดงบนแถบด้านบน</string>
     <string name="whats_new_engine_title">FPS/Bitrate ไดนามิก &amp; แก้ไขการบันทึก</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">ปุ่มลอย แปรง และการแจ้งเตือนที่ฉลาดขึ้น</string>
     <string name="whats_new_controls_desc">แสดงปุ่มลอยสแตนด์บายตลอดเมื่อเปิดใช้, ปุ่มแจ้งเตือน Android แท้ (คงสถานะซ่อนไว้เมื่อเปิดแอป) และโหมด Move/Cursor พับเก็บอัตโนมัติพร้อมเลื่อนหน้าจอได้</string>
     <string name="whats_new_btn">เข้าใจแล้ว</string>
+    <string name="bubble_gear_label">ปุ่มตั้งค่าในฟองลอย</string>
+    <string name="saved_in_path_format">บันทึกไว้ใน: %1$s</string>
+    <string name="btn_change_location">เปลี่ยน</string>
+    <string name="btn_reset">รีเซ็ต</string>
+    <string name="channel_floating_controls">ตัวควบคุมแบบลอย</string>
+    <string name="notification_idle_title">ตัวควบคุม Screen RecorderX พร้อมใช้งาน</string>
+    <string name="notification_saved_text_format">แตะเพื่อดูวิดีโอที่บันทึกใน %1$s</string>
+    <string name="notification_standby_title">ฟองลอยทำงานอยู่</string>
+    <string name="notification_standby_text">แตะเริ่มบันทึกหรือเปิดฟองลอยได้ทุกเมื่อ</string>
+    <string name="toast_save_location_updated">อัปเดตตำแหน่งบันทึกแล้ว: %1$s</string>
+    <string name="toast_save_location_reset">รีเซ็ตตำแหน่งบันทึกเป็น /Movies/RecorderX แล้ว</string>
+    <string name="toast_save_location_invalid">ไม่สามารถเข้าถึงโฟลเดอร์ที่เลือกได้ โปรดเลือกโฟลเดอร์อื่น</string>
+    <string name="toast_save_location_fallback">ไม่พบโฟลเดอร์ที่กำหนดเอง กำลังบันทึกไปที่ /Movies/RecorderX</string>
+    <string name="toast_fps_capped">จำกัดไว้ที่ %1$dfps ที่ความละเอียด %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">การจับภาพหน้าจอต้องมีการบันทึกที่กำลังทำงานอยู่บน Android 13 และต่ำกว่า</string>
+    <string name="toast_audio_failed_video_only">บันทึกเสียงไม่สำเร็จ กำลังบันทึกเฉพาะวิดีโอ</string>
+    <string name="toast_video_config_adjusted">ปรับการบันทึกเป็น %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">UI แบบ AMOLED แท้และโฟลเดอร์บันทึกที่กำหนดเอง</string>
+    <string name="whats_new_amoled_desc">อินเทอร์เฟซ AMOLED สีดำสนิทพร้อมสีเน้นแบบไดนามิก ฟองลอยขนาดกะทัดรัด 40dp และตำแหน่งบันทึกที่กำหนดเองซึ่งแสดงในส่วนหัว</string>
+    <string name="toast_no_browser">ไม่พบแอปเบราว์เซอร์</string>
+    <string name="header_extras_subsystem">เครื่องมือและโอเวอร์เลย์</string>
+    <string name="shizuku_label">การเชื่อมต่อ SHIZUKU</string>
+    <string name="shizuku_btn_connect">เชื่อมต่อ</string>
+    <string name="shizuku_btn_connected">อนุญาตใหม่</string>
+    <string name="shizuku_btn_disconnect">ยกเลิกการเชื่อมต่อ</string>
+    <string name="shizuku_status_not_running">ไม่ได้ทำงาน (เปิดแอป Shizuku)</string>
+    <string name="shizuku_status_permission_needed">กำลังทำงาน — แตะ เชื่อมต่อ เพื่ออนุญาต</string>
+    <string name="shizuku_status_disconnected">ไม่ได้เชื่อมต่อ — แตะ เชื่อมต่อ เพื่อเปิดใช้งาน</string>
+    <string name="shizuku_status_ready">อนุญาตแล้ว — กำลังเชื่อมต่อ…</string>
+    <string name="shizuku_status_connected">เชื่อมต่อแล้ว (ใช้งานเชลล์สิทธิ์สูงอยู่)</string>
+    <string name="toast_shizuku_not_running">Shizuku ไม่ได้ทำงาน โปรดเปิด Shizuku ก่อน</string>
+    <string name="toast_shizuku_granted">เชื่อมต่อ Shizuku และให้สิทธิ์แล้ว</string>
+    <string name="toast_shizuku_disconnected">ยกเลิกการเชื่อมต่อ Shizuku แล้ว</string>
+    <string name="show_touches_label">แสดงจุดสัมผัสขณะบันทึก</string>
+    <string name="toast_show_touches_needs_permission">เชื่อมต่อ Shizuku หรือให้สิทธิ์ WRITE_SECURE_SETTINGS ผ่าน ADB เพื่อแสดงจุดสัมผัส</string>
+    <string name="camera_shape_square">สี่เหลี่ยม</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">รูปแบบกล้องหน้า</string>
+    <string name="facecam_customize_btn">ปรับแต่ง</string>
+    <string name="facecam_dialog_title">ปรับแต่งกล้องหน้า</string>
+    <string name="facecam_shape_label">รูปทรง</string>
+    <string name="facecam_lens_label">เลนส์กล้อง</string>
+    <string name="facecam_size_label">ขนาด: %1$d dp</string>
+    <string name="facecam_opacity_label">ความทึบ: %1$d%%</string>
+    <string name="facecam_border_label">แสดงเส้นขอบ</string>
+    <string name="facecam_lock_label">ล็อกตำแหน่ง</string>
+    <string name="btn_done">เสร็จสิ้น</string>
+    <string name="bubble_rec_mode_label">ฟองลอยขณะบันทึก</string>
+    <string name="bubble_rec_mode_hint">ซ่อน จะนำฟองลอยออกระหว่างบันทึก; โหมดโปร่งใส จะทำให้ฟองลอยที่ยุบอยู่ไม่ปรากฏในวิดีโอแต่ยังแตะได้ การบันทึกเฉพาะแอปจะซ่อนโอเวอร์เลย์โดยอัตโนมัติ</string>
+    <string name="stats_overlay_label">โอเวอร์เลย์ FPS / CPU / GPU แบบเรียลไทม์</string>
+    <string name="toast_stats_overlay_permission">ให้สิทธิ์แสดงทับแอปอื่นเพื่อแสดงโอเวอร์เลย์สถิติ</string>
+    <string name="capture_mode_label">โหมดการบันทึก</string>
+    <string name="crop_area_btn_select">เลือกพื้นที่</string>
+    <string name="crop_btn_save">บันทึกพื้นที่</string>
+    <string name="crop_live_handle">ย้ายพื้นที่</string>
+    <string name="crop_live_handle_locked">ล็อกพื้นที่แล้ว</string>
+    <string name="toast_single_app_android14">การแยกบันทึกเฉพาะแอปต้องใช้ Android 14 ขึ้นไป</string>
+    <string name="toast_crop_area_saved">บันทึกพื้นที่จับภาพที่กำหนดเองแล้ว</string>
+    <string name="toast_crop_overlay_permission">ให้สิทธิ์แสดงทับแอปอื่นเพื่อเลือกพื้นที่จับภาพ</string>
+    <string name="header_appearance">รูปลักษณ์</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ฟรอสต์</string>
+    <string name="theme_slate">สเลต</string>
+    <string name="accent_color_label">สีเน้น</string>
+    <string name="header_capture_controls">การจับภาพและการควบคุม</string>
+    <string name="header_storage_naming">พื้นที่จัดเก็บและการตั้งชื่อ</string>
+    <string name="btn_edit">แก้ไข</string>
+    <string name="rust_engine_badge">เอ็นจิน RUST NDK</string>
+    <string name="notif_recovered_title">กู้คืนการบันทึกแล้ว</string>
+    <string name="notif_recovered_text">กู้คืนการบันทึกก่อนหน้าโดยอัตโนมัติใน %1$s</string>
+    <string name="notif_low_memory_saved_title">บันทึกอัตโนมัติแล้ว (หน่วยความจำเหลือน้อย)</string>
+    <string name="audio_mix_balance_label">สมดุลการมิกซ์เสียง</string>
+    <string name="audio_mix_game">เกม</string>
+    <string name="audio_mix_balanced">สมดุล</string>
+    <string name="audio_mix_voice">เสียง+</string>
+    <string name="hdr_video_label">HDR 10 บิต (HLG)</string>
+    <string name="recordings_browser_title">การบันทึกล่าสุด</string>
+    <string name="btn_play">เล่น</string>
+    <string name="btn_share">แชร์</string>
+    <string name="countdown_label">นับถอยหลังก่อนบันทึก</string>
+    <string name="stop_screen_off_label">หยุดเมื่อหน้าจอดับ</string>
+    <string name="toast_low_storage_start">พื้นที่จัดเก็บว่างไม่เพียงพอที่จะเริ่มบันทึก</string>
+    <string name="notif_low_storage_saved_title">บันทึกอัตโนมัติแล้ว (พื้นที่จัดเก็บเหลือน้อย)</string>
+    <string name="notif_screen_off_saved_title">บันทึกวิดีโอแล้ว (หน้าจอดับ)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">เกี่ยวกับ</string>
+    <string name="about_title">เกี่ยวกับ</string>
+    <string name="about_body">การเขียนโปรแกรมบันทึกหน้าจอ Android snap24/RecorderX ขึ้นใหม่ด้วย Rust ที่ทนทานและเป็นโอเพนซอร์ส ขับเคลื่อนด้วยเอ็นจินบันทึก Rust NDK เนทีฟ ตัวรวมไฟล์ Fragmented MP4 (fMP4) ด้วย Rust ล้วนที่เบาและทนต่อ SIGKILL การบันทึก 4K และการบันทึกเฉพาะพื้นที่ พร้อม UI Rust แบบรวมที่มีธีม AMOLED, ฟรอสต์ และสเลตแบบสดใน APK เดียว — ไร้การเก็บข้อมูล ไร้โฆษณา ไร้การติดตาม</string>
+    <string name="about_thanks">ขอบคุณมากที่ใช้ Screen RecorderX! หากแอปนี้ช่วยคุณได้ โปรดพิจารณาบริจาคผ่าน Ko-fi การสนับสนุนของคุณมีความหมายกับเรามาก ขอบคุณสำหรับกำลังใจ</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ปิด</string>
 </resources>

@@ -108,7 +108,12 @@ impl UiEngine {
         // 4. Pinned Bottom Action Dock (START / STOP RECORDING)
         self.draw_bottom_dock(pad, content_w, dock_h, &pal);
 
-        // 5. Mirror geometry and hit-boxes cleanly when running under an RTL locale
+        // 5. Optional Theme-Coordinated About Modal Overlay
+        if self.about_open {
+            self.draw_about_modal(content_w, &pal);
+        }
+
+        // 6. Mirror geometry and hit-boxes cleanly when running under an RTL locale
         if self.settings.is_rtl {
             self.draw_list.mirror_horizontal(w);
             for hb in &mut self.hit_boxes {
@@ -131,57 +136,67 @@ impl UiEngine {
 
         let top_row_y = self.top_inset + self.dp(12.0);
 
-        // Compact top-right utility pills: [LANG] [GUIDE] [REC]
-        let pill_h = self.dp(32.0);
-        let gap = self.dp(6.0);
+        // Compact top-right utility pills: [ABOUT] [LANG] [GUIDE] [LAST]
+        let pill_h = self.dp(30.0);
+        let pill_y = top_row_y + self.dp(5.0);
+        let gap = self.dp(4.0);
         let right_edge = pad + content_w;
 
-        let rec_w = self.dp(60.0);
+        let rec_w = self.dp(44.0);
         let rec_x = right_edge - rec_w;
-        self.draw_small_pill(
+        self.draw_header_pill(
             rec_x,
-            top_row_y + self.dp(4.0),
+            pill_y,
             rec_w,
             pill_h,
             StrId::BtnRecordings,
             ControlId::BtnRecordings,
             pal,
-            true,
         );
 
-        let guide_w = self.dp(54.0);
+        let guide_w = self.dp(46.0);
         let guide_x = rec_x - gap - guide_w;
-        self.draw_small_pill(
+        self.draw_header_pill(
             guide_x,
-            top_row_y + self.dp(4.0),
+            pill_y,
             guide_w,
             pill_h,
             StrId::BtnGuide,
             ControlId::BtnGuide,
             pal,
-            true,
         );
 
-        let lang_w = self.dp(52.0);
+        let lang_w = self.dp(42.0);
         let lang_x = guide_x - gap - lang_w;
-        self.draw_small_pill(
+        self.draw_header_pill(
             lang_x,
-            top_row_y + self.dp(4.0),
+            pill_y,
             lang_w,
             pill_h,
             StrId::BtnLang,
             ControlId::BtnLang,
             pal,
-            true,
         );
 
-        // Brand title + Rust NDK badge sized cleanly up to the LANG pill
-        let title_max_w = (lang_x - pad - self.dp(8.0)).max(self.dp(120.0));
+        let about_w = self.dp(46.0);
+        let about_x = lang_x - gap - about_w;
+        self.draw_header_pill(
+            about_x,
+            pill_y,
+            about_w,
+            pill_h,
+            StrId::BtnAbout,
+            ControlId::BtnAbout,
+            pal,
+        );
+
+        // Compact brand title ("Screen RecorderX") + Rust NDK badge sized cleanly up to ABOUT pill
+        let title_max_w = (about_x - pad - self.dp(6.0)).max(self.dp(116.0));
         self.draw_list.text(
             pad,
-            top_row_y + self.dp(20.0),
+            top_row_y + self.dp(19.0),
             title_max_w,
-            self.dp(19.5),
+            self.dp(15.0),
             pal.accent,
             ALIGN_LEFT,
             WEIGHT_BOLD,
@@ -189,9 +204,9 @@ impl UiEngine {
         );
         self.draw_list.text(
             pad,
-            top_row_y + self.dp(37.0),
+            top_row_y + self.dp(35.0),
             title_max_w,
-            self.dp(10.0),
+            self.dp(9.5),
             pal.text_muted,
             ALIGN_LEFT,
             WEIGHT_MONO_BOLD,
@@ -221,6 +236,332 @@ impl UiEngine {
             WEIGHT_MONO_BOLD,
             StrId::LiveSpec,
         );
+    }
+
+    #[allow(clippy::too_many_arguments)]
+    fn draw_header_pill(
+        &mut self,
+        x: f32,
+        y: f32,
+        w: f32,
+        h: f32,
+        label: StrId,
+        id: ControlId,
+        pal: &ThemePalette,
+    ) {
+        let pressed = self.pressed_control == Some(id);
+        self.draw_list.round_rect(
+            x,
+            y,
+            w,
+            h,
+            self.dp(8.5),
+            if pressed { pal.accent_soft } else { pal.pill_bg },
+            pal.pill_stroke,
+            self.dp(1.1),
+        );
+        self.draw_list.text(
+            x + w * 0.5,
+            y + h * 0.64,
+            w - self.dp(4.0),
+            self.dp(9.5),
+            pal.text_primary,
+            ALIGN_CENTER,
+            WEIGHT_BOLD,
+            label,
+        );
+        self.hit_boxes.push(HitBox {
+            x,
+            y,
+            w,
+            h,
+            id,
+            stops: 0,
+            pinned: true,
+        });
+    }
+
+    fn draw_about_modal(&mut self, content_w: f32, pal: &ThemePalette) {
+        let w = self.width;
+        let h = self.height;
+
+        // Dimmed backdrop scrim (tapping outside the card dismisses the popup)
+        self.draw_list
+            .round_rect(0.0, 0.0, w, h, 0.0, 0xCC00_0000, 0, 0.0);
+        self.hit_boxes.push(HitBox {
+            x: 0.0,
+            y: 0.0,
+            w,
+            h,
+            id: ControlId::AboutBackdrop,
+            stops: 0,
+            pinned: true,
+        });
+
+        let card_w = content_w.min(self.dp(348.0));
+        let inner_w = card_w - self.dp(32.0);
+        let inner_w_dp = inner_w / self.density;
+        let chars_per_line = (inner_w_dp / 5.4).max(34.0) * 0.86;
+        let est_line_h = self.dp(18.0);
+        let body_h = if self.about_body_h > 1.0 {
+            self.about_body_h
+        } else {
+            (385.0 / chars_per_line).ceil().clamp(6.0, 12.0) * est_line_h
+        };
+        let thanks_h = if self.about_thanks_h > 1.0 {
+            self.about_thanks_h
+        } else {
+            (180.0 / chars_per_line).ceil().clamp(3.0, 6.0) * est_line_h
+        };
+        let card_h = self.dp(207.0) + body_h + thanks_h;
+        let card_x = (w - card_w) * 0.5;
+        let card_y = (h - card_h) * 0.5;
+        let radius = self.dp(pal.card_radius_dp);
+
+        let (card_top, card_bot, card_stroke) = match self.settings.theme {
+            UiTheme::Amoled => (0xFF06_070A, 0xFF02_0304, pal.pill_stroke),
+            UiTheme::Frost => (
+                with_alpha(blend(0xFF14_1E30, pal.accent, 0.28), 0xEC),
+                with_alpha(blend(0xFF07_0B14, pal.accent, 0.14), 0xF5),
+                pal.pill_stroke,
+            ),
+            UiTheme::Slate => (
+                pal.card_top,
+                blend(pal.card_bottom, 0xFF00_0000, 0.10),
+                pal.pill_stroke,
+            ),
+        };
+
+        if self.settings.theme == UiTheme::Frost {
+            self.draw_list.radial_glow(
+                card_x + card_w * 0.82,
+                card_y + card_h * 0.22,
+                card_w * 0.65,
+                with_alpha(pal.accent, 0x38),
+                with_alpha(pal.accent, 0x00),
+            );
+        }
+
+        self.draw_list.gradient_round_rect(
+            card_x,
+            card_y,
+            card_w,
+            card_h,
+            radius,
+            card_top,
+            card_bot,
+            card_stroke,
+            self.dp(1.3),
+        );
+
+        if self.settings.theme == UiTheme::Frost {
+            self.draw_list.gradient_round_rect(
+                card_x + self.dp(1.5),
+                card_y + self.dp(1.5),
+                card_w - self.dp(3.0),
+                self.dp(18.0),
+                (radius - self.dp(1.5)).max(self.dp(4.0)),
+                0x1AFF_FFFF,
+                0x00FF_FFFF,
+                0,
+                0.0,
+            );
+            self.draw_list.line(
+                card_x + radius * 0.75,
+                card_y + self.dp(1.3),
+                card_x + card_w - radius * 0.75,
+                card_y + self.dp(1.3),
+                0x44FF_FFFF,
+                self.dp(1.0),
+            );
+        }
+
+        // Card hit-box absorbs taps on non-button areas so the modal stays open
+        self.hit_boxes.push(HitBox {
+            x: card_x,
+            y: card_y,
+            w: card_w,
+            h: card_h,
+            id: ControlId::AboutCard,
+            stops: 0,
+            pinned: true,
+        });
+
+        let inner_x = card_x + self.dp(16.0);
+        let mut cy = card_y + self.dp(16.0);
+
+        // Top row: ABOUT label (left) + Version tag + subtle close X button (right)
+        let close_sz = self.dp(24.0);
+        let close_x = inner_x + inner_w - close_sz;
+        let close_y = cy - self.dp(4.0);
+        let close_pressed = self.pressed_control == Some(ControlId::BtnAboutClose);
+        self.draw_list.text(
+            inner_x,
+            cy + self.dp(10.0),
+            inner_w * 0.5,
+            self.dp(11.0),
+            pal.accent,
+            ALIGN_LEFT,
+            WEIGHT_MONO_BOLD,
+            StrId::AboutTitle,
+        );
+        self.draw_list.text(
+            close_x - self.dp(8.0),
+            cy + self.dp(10.0),
+            inner_w * 0.35,
+            self.dp(10.5),
+            pal.text_muted,
+            ALIGN_RIGHT,
+            WEIGHT_MONO_BOLD,
+            StrId::AboutVersion,
+        );
+        self.draw_list.round_rect(
+            close_x,
+            close_y,
+            close_sz,
+            close_sz,
+            close_sz * 0.5,
+            if close_pressed { pal.accent_soft } else { pal.pill_bg },
+            pal.card_stroke,
+            self.dp(1.0),
+        );
+        let cx_mid = close_x + close_sz * 0.5;
+        let cy_mid = close_y + close_sz * 0.5;
+        let x_arm = self.dp(4.2);
+        let x_col = if close_pressed { pal.accent } else { pal.text_secondary };
+        self.draw_list.line(cx_mid - x_arm, cy_mid - x_arm, cx_mid + x_arm, cy_mid + x_arm, x_col, self.dp(1.6));
+        self.draw_list.line(cx_mid + x_arm, cy_mid - x_arm, cx_mid - x_arm, cy_mid + x_arm, x_col, self.dp(1.6));
+        self.hit_boxes.push(HitBox {
+            x: close_x - self.dp(6.0),
+            y: close_y - self.dp(6.0),
+            w: close_sz + self.dp(12.0),
+            h: close_sz + self.dp(12.0),
+            id: ControlId::BtnAboutClose,
+            stops: 0,
+            pinned: true,
+        });
+
+        // App Title
+        cy += self.dp(22.0);
+        self.draw_list.text(
+            inner_x,
+            cy + self.dp(13.0),
+            inner_w,
+            self.dp(17.0),
+            pal.text_primary,
+            ALIGN_LEFT,
+            WEIGHT_BOLD,
+            StrId::AppTitle,
+        );
+
+        // Word-wrapped About description
+        cy += self.dp(24.0);
+        self.draw_list.text_wrap(
+            inner_x,
+            cy,
+            inner_w,
+            self.dp(11.5),
+            pal.text_secondary,
+            ALIGN_LEFT,
+            WEIGHT_REGULAR,
+            StrId::AboutBody,
+        );
+
+        // Word-wrapped thank-you & Ko-fi support message (clean 14dp paragraph gap)
+        cy += body_h + self.dp(14.0);
+        self.draw_list.text_wrap(
+            inner_x,
+            cy,
+            inner_w,
+            self.dp(11.5),
+            blend(pal.text_primary, pal.accent, 0.25),
+            ALIGN_LEFT,
+            WEIGHT_REGULAR,
+            StrId::AboutThanks,
+        );
+
+        // Subtle divider (clean 16dp gap below second paragraph)
+        cy += thanks_h + self.dp(16.0);
+        self.draw_list.line(
+            inner_x,
+            cy,
+            inner_x + inner_w,
+            cy,
+            pal.card_stroke,
+            self.dp(1.0),
+        );
+
+        // Stacked full-width GitHub + Ko-fi footer pills (no unused 3rd footer pill)
+        cy += self.dp(14.0);
+        let btn_h = self.dp(38.0);
+        let btn_gap = self.dp(9.0);
+        let btn_r = self.dp(pal.pill_radius_dp.min(11.0));
+
+        let gh_pressed = self.pressed_control == Some(ControlId::BtnAboutGithub);
+        self.draw_list.round_rect(
+            inner_x,
+            cy,
+            inner_w,
+            btn_h,
+            btn_r,
+            if gh_pressed { pal.accent_soft } else { pal.pill_bg },
+            pal.pill_stroke,
+            self.dp(1.2),
+        );
+        self.draw_list.text(
+            inner_x + inner_w * 0.5,
+            cy + btn_h * 0.63,
+            inner_w - self.dp(12.0),
+            self.dp(12.0),
+            pal.text_primary,
+            ALIGN_CENTER,
+            WEIGHT_BOLD,
+            StrId::AboutBtnGithub,
+        );
+        self.hit_boxes.push(HitBox {
+            x: inner_x,
+            y: cy,
+            w: inner_w,
+            h: btn_h,
+            id: ControlId::BtnAboutGithub,
+            stops: 0,
+            pinned: true,
+        });
+
+        cy += btn_h + btn_gap;
+        let kofi_pressed = self.pressed_control == Some(ControlId::BtnAboutKofi);
+        let kofi_top = blend(pal.accent, 0xFFFF_FFFF, if kofi_pressed { 0.16 } else { 0.04 });
+        let kofi_bot = blend(pal.accent, 0xFF00_0000, 0.14);
+        self.draw_list.gradient_round_rect(
+            inner_x,
+            cy,
+            inner_w,
+            btn_h,
+            btn_r,
+            kofi_top,
+            kofi_bot,
+            with_alpha(0xFFFF_FFFF, 0x24),
+            self.dp(1.0),
+        );
+        self.draw_list.text(
+            inner_x + inner_w * 0.5,
+            cy + btn_h * 0.63,
+            inner_w - self.dp(12.0),
+            self.dp(12.0),
+            pal.accent_on,
+            ALIGN_CENTER,
+            WEIGHT_BOLD,
+            StrId::AboutBtnKofi,
+        );
+        self.hit_boxes.push(HitBox {
+            x: inner_x,
+            y: cy,
+            w: inner_w,
+            h: btn_h,
+            id: ControlId::BtnAboutKofi,
+            stops: 0,
+            pinned: true,
+        });
     }
 
     fn draw_bottom_dock(&mut self, pad: f32, content_w: f32, dock_h: f32, pal: &ThemePalette) {
@@ -1338,5 +1679,57 @@ mod tests {
             .copied()
             .unwrap();
         assert!((rtl_rec.x - (1200.0 - (ltr_rec.x + ltr_rec.w))).abs() < 0.5);
+    }
+
+    #[test]
+    fn about_pill_opens_themed_modal_with_links_and_dismisses_cleanly() {
+        let mut ui = UiEngine::new();
+        ui.set_viewport(1200.0, 2600.0, 3.0, 120.0, 120.0);
+        ui.settings.theme = UiTheme::Frost;
+        ui.layout_and_draw();
+
+        let about = ui
+            .hit_boxes
+            .iter()
+            .find(|h| h.id == ControlId::BtnAbout)
+            .copied()
+            .expect("ABOUT pill hit box missing");
+        let ax = about.x + about.w * 0.5;
+        let ay = about.y + about.h * 0.5;
+        assert!(ui.handle_touch(TOUCH_DOWN, ax, ay, 10).is_empty());
+        assert!(ui.handle_touch(TOUCH_UP, ax, ay, 40).is_empty());
+        assert!(ui.about_open);
+
+        ui.layout_and_draw();
+        // While open, a11y only exposes modal buttons (GitHub, Ko-fi, Close)
+        let modal_nodes = ui.visible_a11y_nodes();
+        assert_eq!(modal_nodes.len(), 15);
+
+        let gh = ui
+            .hit_boxes
+            .iter()
+            .find(|h| h.id == ControlId::BtnAboutGithub)
+            .copied()
+            .unwrap();
+        ui.handle_touch(TOUCH_DOWN, gh.x + gh.w * 0.5, gh.y + gh.h * 0.5, 50);
+        let gh_acts = ui.handle_touch(TOUCH_UP, gh.x + gh.w * 0.5, gh.y + gh.h * 0.5, 80);
+        assert_eq!(gh_acts.len(), 1);
+        assert_eq!(gh_acts[0].id, UiActionId::TapAboutGithub);
+
+        let kofi = ui
+            .hit_boxes
+            .iter()
+            .find(|h| h.id == ControlId::BtnAboutKofi)
+            .copied()
+            .unwrap();
+        ui.handle_touch(TOUCH_DOWN, kofi.x + kofi.w * 0.5, kofi.y + kofi.h * 0.5, 90);
+        let kofi_acts = ui.handle_touch(TOUCH_UP, kofi.x + kofi.w * 0.5, kofi.y + kofi.h * 0.5, 120);
+        assert_eq!(kofi_acts.len(), 1);
+        assert_eq!(kofi_acts[0].id, UiActionId::TapAboutKofi);
+
+        // Tapping backdrop outside the modal dismisses it
+        ui.handle_touch(TOUCH_DOWN, 20.0, 20.0, 130);
+        ui.handle_touch(TOUCH_UP, 20.0, 20.0, 160);
+        assert!(!ui.about_open);
     }
 }

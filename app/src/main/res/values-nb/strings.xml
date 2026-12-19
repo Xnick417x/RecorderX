@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">START OPPTAK</string>
     <string name="stop_recording">STOPP OPPTAK</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Jeg forstår (%d)</string>
     <string name="dialog_auto_orientation_button">Jeg forstår</string>
     <string name="dialog_overlay_permission_title">Overleggstillatelse kreves</string>
-    <string name="dialog_overlay_permission_message">For å vise den flytende kontrollerboblen trenger RecorderX tillatelse til å vises over andre apper. Vennligst gi det på neste skjermbilde.</string>
+    <string name="dialog_overlay_permission_message">For å vise den flytende kontrollerboblen trenger Screen RecorderX tillatelse til å vises over andre apper. Vennligst gi det på neste skjermbilde.</string>
     <string name="btn_grant">Gi tillatelse</string>
     <string name="btn_cancel">Avbryt</string>
     <string name="dialog_av1_software_title">⚠ AV1-programvarekoding</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Systemstandard</string>
     <string name="naming_template_helper">Skriv inn ditt foretrukne prefiks i malboksen for å tilpasse de lagrede videotitlene dine.\nLegg til plassholderen {timestamp} for å sikre at hver fil er organisert sekvensielt etter dato.\nUgyldige tegn fjernes automatisk, og som standard brukes et rent tidsstempel hvis det er tomt.\nFormat: ååååMMdd_e.Hmms. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Sveip for å fargelegge på nytt</string>
-    <string name="onboarding_swipe_description">Sveip til venstre eller høyre hvor som helst over RecorderX-tittelområdet for å sykle mellom 12 nydelige temaaksentfarger!</string>
+    <string name="onboarding_swipe_description">Sveip til venstre eller høyre hvor som helst over Screen RecorderX-tittelområdet for å sykle mellom 12 nydelige temaaksentfarger!</string>
     <string name="btn_got_it">Skjønner det</string>
     <string name="camera_front">Foran</string>
     <string name="camera_back">Tilbake</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Opptaket er lagret</string>
     <string name="notification_saved_text">Trykk for å se opptaket ditt i /Movies/RecorderX</string>
     <string name="notification_action_delete">Slett</string>
-    <string name="notification_active_title">RecorderX er aktiv</string>
-    <string name="notification_paused_title">RecorderX er satt på pause</string>
+    <string name="notification_active_title">Screen RecorderX er aktiv</string>
+    <string name="notification_paused_title">Screen RecorderX er satt på pause</string>
     <string name="notification_action_pause">Pause opptaket</string>
     <string name="notification_action_resume">Fortsett opptak</string>
     <string name="notification_action_show">Vis</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Tillatelse til skjermopptak nektet</string>
     <string name="toast_start_recorder_failed">Kunne ikke starte opptakeren</string>
     <string name="toast_copied_timestamp">Kopierte {timestamp} til utklippstavlen</string>
-    <string name="toast_accessibility_permission_mic">Aktiver tilgjengelighetstillatelse for RecorderX for å kontrollere mikrofonen</string>
-    <string name="toast_camera_permission_required">Vennligst gi kameratillatelse i RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Aktiver tilgjengelighetstillatelse for RecorderX for å ta skjermbilder</string>
+    <string name="toast_accessibility_permission_mic">Aktiver tilgjengelighetstillatelse for Screen RecorderX for å kontrollere mikrofonen</string>
+    <string name="toast_camera_permission_required">Vennligst gi kameratillatelse i Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Aktiver tilgjengelighetstillatelse for Screen RecorderX for å ta skjermbilder</string>
     <string name="toast_recording_deleted">Opptaket slettet</string>
     <string name="toast_hardware_av1_not_found">Finner ikke maskinvare AV1. Opptak i Software AV1-modus...</string>
     <string name="toast_codec_fallback">%1$s har ingen maskinvarekoder her, tar opp i %2$s i stedet.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Kameraoverlegg: AV</string>
     <string name="toast_camera_armed">Kamera: PÅ (Starter med opptak)</string>
     <string name="whats_new_title">HVA ER NYTT</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI og egen lagringsmappe</string>
     <string name="whats_new_glass_desc">Nydesignet app, dialoger, flytende kontroller og pensellinje i frostet glass med Android 12+-uskarphet, kompakt 40dp-boble og valgfri opptaksmappe vist i topplinjen.</string>
     <string name="whats_new_engine_title">Dynamisk FPS, bitrate og opptaksfikser</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Smartere boble, pensel og varsler</string>
     <string name="whats_new_controls_desc">Alltid-på hvileboble når aktivert, ekte Android-varslingsknapper (beholder Skjul-status ved åpning av app) og auto-dokkende Move/Cursor med rullbar skjerm.</string>
     <string name="whats_new_btn">FORSTÅTT</string>
+    <string name="bubble_gear_label">INNSTILLINGSKNAPP I BOBLE</string>
+    <string name="saved_in_path_format">Lagret i: %1$s</string>
+    <string name="btn_change_location">ENDRE</string>
+    <string name="btn_reset">TILBAKESTILL</string>
+    <string name="channel_floating_controls">Flytende kontroller</string>
+    <string name="notification_idle_title">Screen RecorderX-kontroller klare</string>
+    <string name="notification_saved_text_format">Trykk for å se opptaket ditt i %1$s</string>
+    <string name="notification_standby_title">Flytende boble aktiv</string>
+    <string name="notification_standby_text">Trykk på Start opptak eller åpne den flytende boblen når som helst.</string>
+    <string name="toast_save_location_updated">Opptaksplassering oppdatert: %1$s</string>
+    <string name="toast_save_location_reset">Opptaksplassering tilbakestilt til /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Kunne ikke åpne den valgte mappen. Velg en annen.</string>
+    <string name="toast_save_location_fallback">Egendefinert mappe er utilgjengelig, lagrer til /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Begrenset til %1$dfps ved %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Skjermbilder krever et aktivt opptak på Android 13 og eldre</string>
+    <string name="toast_audio_failed_video_only">Lydopptak mislyktes. Tar opp kun video.</string>
+    <string name="toast_video_config_adjusted">Opptak justert til %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Ekte AMOLED-grensesnitt og egendefinert lagringsmappe</string>
+    <string name="whats_new_amoled_desc">Heldekkende beksvart AMOLED-grensesnitt med dynamiske aksentfarger, en kompakt 40dp flytende boble og egendefinert opptaksplassering vist i toppteksten.</string>
+    <string name="toast_no_browser">Ingen nettleserapp funnet</string>
+    <string name="header_extras_subsystem">VERKTØY OG OVERLEGG</string>
+    <string name="shizuku_label">SHIZUKU-INTEGRASJON</string>
+    <string name="shizuku_btn_connect">KOBLE TIL</string>
+    <string name="shizuku_btn_connected">GI TILLATELSE PÅ NYTT</string>
+    <string name="shizuku_btn_disconnect">KOBLE FRA</string>
+    <string name="shizuku_status_not_running">Kjører ikke (start Shizuku-appen)</string>
+    <string name="shizuku_status_permission_needed">Kjører — trykk på KOBLE TIL for å autorisere</string>
+    <string name="shizuku_status_disconnected">Frakoblet — trykk på KOBLE TIL for å aktivere</string>
+    <string name="shizuku_status_ready">Autorisert — kobler til…</string>
+    <string name="shizuku_status_connected">Tilkoblet (utvidet shell aktivt)</string>
+    <string name="toast_shizuku_not_running">Shizuku kjører ikke. Start Shizuku først.</string>
+    <string name="toast_shizuku_granted">Shizuku tilkoblet og tillatelser gitt</string>
+    <string name="toast_shizuku_disconnected">Shizuku frakoblet</string>
+    <string name="show_touches_label">VIS BERØRINGER UNDER OPPTAK</string>
+    <string name="toast_show_touches_needs_permission">Koble til Shizuku eller gi WRITE_SECURE_SETTINGS via ADB for å vise berøringer</string>
+    <string name="camera_shape_square">Firkant</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">FACECAM-STIL</string>
+    <string name="facecam_customize_btn">TILPASS</string>
+    <string name="facecam_dialog_title">Tilpass Facecam</string>
+    <string name="facecam_shape_label">Form</string>
+    <string name="facecam_lens_label">Kameralinse</string>
+    <string name="facecam_size_label">Størrelse: %1$d dp</string>
+    <string name="facecam_opacity_label">Ugjennomsiktighet: %1$d%%</string>
+    <string name="facecam_border_label">Vis kantlinje</string>
+    <string name="facecam_lock_label">Lås posisjon</string>
+    <string name="btn_done">FERDIG</string>
+    <string name="bubble_rec_mode_label">BOBLE UNDER OPPTAK</string>
+    <string name="bubble_rec_mode_hint">SKJUL fjerner boblen under opptak; GHOST gjør den sammenfoldede boblen usynlig i videoen mens den fortsatt kan trykkes på. Opptak av én app skjuler overlegg automatisk.</string>
+    <string name="stats_overlay_label">SANNTIDS FPS / CPU / GPU-OVERLEGG</string>
+    <string name="toast_stats_overlay_permission">Gi tillatelse til å vise over andre apper for å vise statistikkoverlegget</string>
+    <string name="capture_mode_label">OPPTAKSMODUS</string>
+    <string name="crop_area_btn_select">VELG OMRÅDE</string>
+    <string name="crop_btn_save">LAGRE OMRÅDE</string>
+    <string name="crop_live_handle">FLYTT OMRÅDE</string>
+    <string name="crop_live_handle_locked">OMRÅDE LÅST</string>
+    <string name="toast_single_app_android14">Isolering av én app krever Android 14+</string>
+    <string name="toast_crop_area_saved">Egendefinert opptaksområde lagret</string>
+    <string name="toast_crop_overlay_permission">Gi tillatelse til å vise over andre apper for å velge opptaksområde</string>
+    <string name="header_appearance">UTSEENDE</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">SKIFER</string>
+    <string name="accent_color_label">AKSENTFARGE</string>
+    <string name="header_capture_controls">OPPTAK OG KONTROLLER</string>
+    <string name="header_storage_naming">LAGRING OG NAVNGIVING</string>
+    <string name="btn_edit">REDIGER</string>
+    <string name="rust_engine_badge">RUST NDK-MOTOR</string>
+    <string name="notif_recovered_title">Opptak gjenopprettet</string>
+    <string name="notif_recovered_text">Forrige opptak ble automatisk gjenopprettet i %1$s</string>
+    <string name="notif_low_memory_saved_title">Opptak automatisk lagret (lite minne)</string>
+    <string name="audio_mix_balance_label">LYDMIKSBALANSE</string>
+    <string name="audio_mix_game">SPILL</string>
+    <string name="audio_mix_balanced">BALANSERT</string>
+    <string name="audio_mix_voice">STEMME+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Nylige opptak</string>
+    <string name="btn_play">SPILL AV</string>
+    <string name="btn_share">DEL</string>
+    <string name="countdown_label">NEDTELLING FØR OPPTAK</string>
+    <string name="stop_screen_off_label">STOPP NÅR SKJERMEN SLÅS AV</string>
+    <string name="toast_low_storage_start">Ikke nok ledig lagringsplass til å starte opptak</string>
+    <string name="notif_low_storage_saved_title">Opptak automatisk lagret (lite lagringsplass)</string>
+    <string name="notif_screen_off_saved_title">Opptak lagret (skjerm av)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">OM</string>
+    <string name="about_title">OM</string>
+    <string name="about_body">En robust, åpen kildekode-omskriving i Rust av Android-skjermopptakeren snap24/RecorderX, drevet av en innebygd Rust NDK-opptaksmotor, en lettvekts, SIGKILL-sikker ren Rust Fragmented MP4 (fMP4)-mukser, 4K-opptak og områdeopptak, med et enhetlig Rust-grensesnitt med levende AMOLED-, Frost- og Skifer-temaer i én enkelt APK — null telemetri, null reklame, null sporing.</string>
+    <string name="about_thanks">Tusen takk for at du bruker Screen RecorderX! Hvis den har vært til hjelp for deg, kan du vurdere en donasjon på Ko-fi. Det betyr utrolig mye for oss, og takk for støtten.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">LUKK</string>
 </resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">রেকর্ডিং শুরু করুন</string>
     <string name="stop_recording">রেকর্ডিং বন্ধ করুন</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">আমি বুঝি (%d)</string>
     <string name="dialog_auto_orientation_button">আমি বুঝতে পারি</string>
     <string name="dialog_overlay_permission_title">ওভারলে অনুমতি প্রয়োজন</string>
-    <string name="dialog_overlay_permission_message">ভাসমান কন্ট্রোলার বুদ্বুদ প্রদর্শন করতে, RecorderX-এর অন্যান্য অ্যাপের উপর প্রদর্শনের অনুমতি প্রয়োজন। অনুগ্রহ করে পরবর্তী স্ক্রিনে এটি মঞ্জুর করুন।</string>
+    <string name="dialog_overlay_permission_message">ভাসমান কন্ট্রোলার বুদ্বুদ প্রদর্শন করতে, Screen RecorderX-এর অন্যান্য অ্যাপের উপর প্রদর্শনের অনুমতি প্রয়োজন। অনুগ্রহ করে পরবর্তী স্ক্রিনে এটি মঞ্জুর করুন।</string>
     <string name="btn_grant">অনুদান</string>
     <string name="btn_cancel">বাতিল করুন</string>
     <string name="dialog_av1_software_title">⚠ AV1 সফ্টওয়্যার এনকোডিং</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">সিস্টেম ডিফল্ট</string>
     <string name="naming_template_helper">আপনার সংরক্ষিত ভিডিও শিরোনাম ব্যক্তিগতকৃত করতে টেমপ্লেট বাক্সে আপনার পছন্দের উপসর্গটি টাইপ করুন৷\nপ্রতিটি ফাইল তারিখ অনুসারে ক্রমানুসারে সংগঠিত হয়েছে তা নিশ্চিত করতে {timestamp} স্থানধারক যোগ করুন৷\nঅবৈধ অক্ষরগুলি স্বয়ংক্রিয়ভাবে ছিনতাই হয়ে যায়, যদি খালি থাকে তবে একটি পরিষ্কার টাইমস্ট্যাম্পে ডিফল্ট হয়ে থাকে৷\nmmmmat 20260712_143000)।</string>
     <string name="onboarding_swipe_title">🎨 পুনরায় রঙ করতে সোয়াইপ করুন</string>
-    <string name="onboarding_swipe_description">12টি জমকালো থিম অ্যাকসেন্ট রঙের মধ্যে সাইকেল করতে RecorderX শিরোনাম এলাকার যে কোনো জায়গায় বাম বা ডানদিকে সোয়াইপ করুন!</string>
+    <string name="onboarding_swipe_description">12টি জমকালো থিম অ্যাকসেন্ট রঙের মধ্যে সাইকেল করতে Screen RecorderX শিরোনাম এলাকার যে কোনো জায়গায় বাম বা ডানদিকে সোয়াইপ করুন!</string>
     <string name="btn_got_it">বুঝেছি</string>
     <string name="camera_front">সামনে</string>
     <string name="camera_back">ফিরে</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">রেকর্ডিং সংরক্ষিত</string>
     <string name="notification_saved_text">/Movies/RecorderX-এ আপনার রেকর্ডিং দেখতে ট্যাপ করুন</string>
     <string name="notification_action_delete">মুছে দিন</string>
-    <string name="notification_active_title">RecorderX সক্রিয়</string>
-    <string name="notification_paused_title">RecorderX পজ করা হয়েছে</string>
+    <string name="notification_active_title">Screen RecorderX সক্রিয়</string>
+    <string name="notification_paused_title">Screen RecorderX পজ করা হয়েছে</string>
     <string name="notification_action_pause">রেকর্ডিং বিরতি</string>
     <string name="notification_action_resume">রেকর্ডিং পুনরায় শুরু করুন</string>
     <string name="notification_action_show">দেখান</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">স্ক্রীন ক্যাপচারের অনুমতি অস্বীকার করা হয়েছে৷</string>
     <string name="toast_start_recorder_failed">রেকর্ডার শুরু করতে ব্যর্থ হয়েছে৷</string>
     <string name="toast_copied_timestamp">{timestamp} ক্লিপবোর্ডে কপি করা হয়েছে</string>
-    <string name="toast_accessibility_permission_mic">অনুগ্রহ করে মাইক নিয়ন্ত্রণ করতে RecorderX-এর অ্যাক্সেসিবিলিটি অনুমতি সক্ষম করুন</string>
-    <string name="toast_camera_permission_required">RecorderX এ ক্যামেরার অনুমতি দিন</string>
-    <string name="toast_accessibility_permission_screenshot">অনুগ্রহ করে স্ক্রিনশট নেওয়ার জন্য RecorderX-এর অ্যাক্সেসিবিলিটি অনুমতি চালু করুন</string>
+    <string name="toast_accessibility_permission_mic">অনুগ্রহ করে মাইক নিয়ন্ত্রণ করতে Screen RecorderX-এর অ্যাক্সেসিবিলিটি অনুমতি সক্ষম করুন</string>
+    <string name="toast_camera_permission_required">Screen RecorderX এ ক্যামেরার অনুমতি দিন</string>
+    <string name="toast_accessibility_permission_screenshot">অনুগ্রহ করে স্ক্রিনশট নেওয়ার জন্য Screen RecorderX-এর অ্যাক্সেসিবিলিটি অনুমতি চালু করুন</string>
     <string name="toast_recording_deleted">রেকর্ডিং মুছে ফেলা হয়েছে</string>
     <string name="toast_hardware_av1_not_found">হার্ডওয়্যার AV1 পাওয়া যায়নি। সফ্টওয়্যার AV1 মোডে রেকর্ডিং...</string>
     <string name="toast_codec_fallback">%1$s এখানে কোনও হার্ডওয়্যার এনকোডার নেই, পরিবর্তে %2$s-এ রেকর্ড করা হচ্ছে।</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">ক্যামেরা ওভারলে: বন্ধ</string>
     <string name="toast_camera_armed">ক্যামেরা: চালু (রেকর্ডিংয়ের সাথে শুরু হবে)</string>
     <string name="whats_new_title">নতুন কী আছে</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">লিকুইড-গ্লাস UI ও কাস্টম সেভ ফোল্ডার</string>
     <string name="whats_new_glass_desc">অ্যাপ, ডায়ালগ, ফ্লোটিং বাবল ও ব্রাশ টুলবার Android 12+ ব্লারসহ ফ্রস্টেড গ্লাসে নতুনভাবে সাজানো হয়েছে; সাথে আছে ছোট 40dp বাবল ও হেডারে কাস্টম রেকর্ডিং লোকেশন।</string>
     <string name="whats_new_engine_title">ডাইনামিক FPS, বিটরেট ও রেকর্ডিং ফিক্স</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">স্মার্ট বাবল, ব্রাশ ও নোটিফিকেশন</string>
     <string name="whats_new_controls_desc">চালু থাকলে সবসময় স্ট্যান্ডবাই বাবল, আসল Android নোটিফিকেশন অ্যাকশন বাটন (অ্যাপ খুললেও লুকানো অবস্থা বজায় রাখে), ও নিচে স্ক্রল সুবিধাসহ অটো-ডকিং Move/Cursor।</string>
     <string name="whats_new_btn">বুঝেছি</string>
+    <string name="bubble_gear_label">বাবলে সেটিংস বোতাম</string>
+    <string name="saved_in_path_format">সংরক্ষিত হয়েছে: %1$s</string>
+    <string name="btn_change_location">পরিবর্তন</string>
+    <string name="btn_reset">রিসেট</string>
+    <string name="channel_floating_controls">ভাসমান নিয়ন্ত্রণসমূহ</string>
+    <string name="notification_idle_title">Screen RecorderX নিয়ন্ত্রণ প্রস্তুত</string>
+    <string name="notification_saved_text_format">%1$s-এ আপনার রেকর্ডিং দেখতে ট্যাপ করুন</string>
+    <string name="notification_standby_title">ভাসমান বাবল সক্রিয়</string>
+    <string name="notification_standby_text">যেকোনো সময় রেকর্ডিং শুরু করতে ট্যাপ করুন বা ভাসমান বাবল খুলুন।</string>
+    <string name="toast_save_location_updated">রেকর্ডিংয়ের অবস্থান আপডেট হয়েছে: %1$s</string>
+    <string name="toast_save_location_reset">রেকর্ডিংয়ের অবস্থান /Movies/RecorderX-এ রিসেট করা হয়েছে</string>
+    <string name="toast_save_location_invalid">নির্বাচিত ফোল্ডারে প্রবেশ করা যায়নি। অনুগ্রহ করে অন্যটি বেছে নিন।</string>
+    <string name="toast_save_location_fallback">কাস্টম ফোল্ডার পাওয়া যাচ্ছে না, /Movies/RecorderX-এ সংরক্ষণ করা হচ্ছে</string>
+    <string name="toast_fps_capped">%2$dx%3$d রেজোলিউশনে %1$dfps-এ সীমাবদ্ধ</string>
+    <string name="toast_screenshot_needs_recording">Android 13 এবং তার নিচের সংস্করণে স্ক্রিনশটের জন্য সক্রিয় রেকর্ডিং প্রয়োজন</string>
+    <string name="toast_audio_failed_video_only">অডিও ক্যাপচার ব্যর্থ হয়েছে। শুধুমাত্র ভিডিও রেকর্ড করা হচ্ছে।</string>
+    <string name="toast_video_config_adjusted">রেকর্ডিং %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)-এ সমন্বয় করা হয়েছে</string>
+    <string name="whats_new_amoled_title">সত্যিকারের AMOLED UI ও কাস্টম সংরক্ষণ ফোল্ডার</string>
+    <string name="whats_new_amoled_desc">ডাইনামিক অ্যাকসেন্ট রঙ, একটি ছোট 40dp ভাসমান বাবল এবং হেডারে প্রদর্শিত কাস্টম রেকর্ডিং অবস্থানসহ সম্পূর্ণ গাঢ় কালো AMOLED ইন্টারফেস।</string>
+    <string name="toast_no_browser">কোনো ব্রাউজার অ্যাপ পাওয়া যায়নি</string>
+    <string name="header_extras_subsystem">টুলস ও ওভারলে</string>
+    <string name="shizuku_label">SHIZUKU ইন্টিগ্রেশন</string>
+    <string name="shizuku_btn_connect">সংযোগ করুন</string>
+    <string name="shizuku_btn_connected">পুনরায় অনুমতি দিন</string>
+    <string name="shizuku_btn_disconnect">বিচ্ছিন্ন করুন</string>
+    <string name="shizuku_status_not_running">চলছে না (Shizuku অ্যাপ চালু করুন)</string>
+    <string name="shizuku_status_permission_needed">চলছে — অনুমোদন দিতে সংযোগ করুন ট্যাপ করুন</string>
+    <string name="shizuku_status_disconnected">বিচ্ছিন্ন — চালু করতে সংযোগ করুন ট্যাপ করুন</string>
+    <string name="shizuku_status_ready">অনুমোদিত — সংযোগ হচ্ছে…</string>
+    <string name="shizuku_status_connected">সংযুক্ত (উন্নত শেল সক্রিয়)</string>
+    <string name="toast_shizuku_not_running">Shizuku চলছে না। প্রথমে Shizuku চালু করুন।</string>
+    <string name="toast_shizuku_granted">Shizuku সংযুক্ত হয়েছে ও অনুমতি প্রদান করা হয়েছে</string>
+    <string name="toast_shizuku_disconnected">Shizuku বিচ্ছিন্ন হয়েছে</string>
+    <string name="show_touches_label">রেকর্ডিংয়ের সময় স্পর্শ দেখান</string>
+    <string name="toast_show_touches_needs_permission">স্পর্শ দেখাতে Shizuku সংযুক্ত করুন অথবা ADB-এর মাধ্যমে WRITE_SECURE_SETTINGS অনুমতি দিন</string>
+    <string name="camera_shape_square">বর্গাকার</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ফেসক্যাম স্টাইল</string>
+    <string name="facecam_customize_btn">কাস্টমাইজ করুন</string>
+    <string name="facecam_dialog_title">ফেসক্যাম কাস্টমাইজ করুন</string>
+    <string name="facecam_shape_label">আকৃতি</string>
+    <string name="facecam_lens_label">ক্যামেরা লেন্স</string>
+    <string name="facecam_size_label">আকার: %1$d dp</string>
+    <string name="facecam_opacity_label">অস্বচ্ছতা: %1$d%%</string>
+    <string name="facecam_border_label">সীমানা দেখান</string>
+    <string name="facecam_lock_label">অবস্থান লক করুন</string>
+    <string name="btn_done">সম্পন্ন</string>
+    <string name="bubble_rec_mode_label">রেকর্ডিংয়ের সময় বাবল</string>
+    <string name="bubble_rec_mode_hint">লুকান মোড ক্যাপচারের সময় বাবল সরিয়ে দেয়; ঘোস্ট মোড সংকুচিত বাবলকে ভিডিওতে অদৃশ্য রাখে কিন্তু ট্যাপযোগ্য থাকে। একক-অ্যাপ ক্যাপচার নেটিভভাবে ওভারলে লুকিয়ে রাখে।</string>
+    <string name="stats_overlay_label">রিয়েলটাইম FPS / CPU / GPU ওভারলে</string>
+    <string name="toast_stats_overlay_permission">পরিসংখ্যান ওভারলে দেখাতে অন্য অ্যাপের ওপর প্রদর্শন অনুমতি দিন</string>
+    <string name="capture_mode_label">ক্যাপচার মোড</string>
+    <string name="crop_area_btn_select">এলাকা নির্বাচন করুন</string>
+    <string name="crop_btn_save">এলাকা সংরক্ষণ করুন</string>
+    <string name="crop_live_handle">এলাকা সরান</string>
+    <string name="crop_live_handle_locked">এলাকা লক করা হয়েছে</string>
+    <string name="toast_single_app_android14">একক-অ্যাপ বিচ্ছিন্নতার জন্য Android 14+ প্রয়োজন</string>
+    <string name="toast_crop_area_saved">কাস্টম ক্যাপচার এলাকা সংরক্ষিত হয়েছে</string>
+    <string name="toast_crop_overlay_permission">ক্যাপচার এলাকা নির্বাচন করতে অন্য অ্যাপের ওপর প্রদর্শন অনুমতি দিন</string>
+    <string name="header_appearance">চেহারা ও থিম</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ফ্রস্ট</string>
+    <string name="theme_slate">স্লেট</string>
+    <string name="accent_color_label">অ্যাকসেন্ট রঙ</string>
+    <string name="header_capture_controls">ক্যাপচার ও নিয়ন্ত্রণ</string>
+    <string name="header_storage_naming">স্টোরেজ ও নামকরণ</string>
+    <string name="btn_edit">সম্পাদনা</string>
+    <string name="rust_engine_badge">RUST NDK ইঞ্জিন</string>
+    <string name="notif_recovered_title">রেকর্ডিং পুনরুদ্ধার হয়েছে</string>
+    <string name="notif_recovered_text">পূর্ববর্তী রেকর্ডিং স্বয়ংক্রিয়ভাবে %1$s-এ পুনরুদ্ধার করা হয়েছে</string>
+    <string name="notif_low_memory_saved_title">রেকর্ডিং স্বয়ংক্রিয়ভাবে সংরক্ষিত (কম মেমোরি)</string>
+    <string name="audio_mix_balance_label">অডিও মিক্স ব্যালেন্স</string>
+    <string name="audio_mix_game">গেম</string>
+    <string name="audio_mix_balanced">সুষম</string>
+    <string name="audio_mix_voice">ভয়েস+</string>
+    <string name="hdr_video_label">10-বিট HDR (HLG)</string>
+    <string name="recordings_browser_title">সাম্প্রতিক রেকর্ডিংস</string>
+    <string name="btn_play">চালান</string>
+    <string name="btn_share">শেয়ার</string>
+    <string name="countdown_label">রেকর্ডিং-পূর্ব কাউন্টডাউন</string>
+    <string name="stop_screen_off_label">স্ক্রিন বন্ধ হলে থামুন</string>
+    <string name="toast_low_storage_start">রেকর্ডিং শুরু করার জন্য পর্যাপ্ত ফাঁকা স্টোরেজ নেই</string>
+    <string name="notif_low_storage_saved_title">রেকর্ডিং স্বয়ংক্রিয়ভাবে সংরক্ষিত (কম স্টোরেজ)</string>
+    <string name="notif_screen_off_saved_title">রেকর্ডিং সংরক্ষিত হয়েছে (স্ক্রিন বন্ধ)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">সম্পর্কে</string>
+    <string name="about_title">সম্পর্কে</string>
+    <string name="about_body">Android স্ক্রিন রেকর্ডার snap24/RecorderX-এর একটি নির্ভরযোগ্য, ওপেন-সোর্স Rust পুনর্নির্মাণ, যা একটি নেটিভ Rust NDK রেকর্ডিং ইঞ্জিন, হালকা ও SIGKILL-প্রুফ পিওর-Rust Fragmented MP4 (fMP4) মাক্সার, 4K ক্যাপচার ও এরিয়া ক্যাপচার দ্বারা চালিত এবং একটি একক APK-তে লাইভ AMOLED, Frost ও Slate থিমসহ ইউনিফাইড Rust UI প্রদান করে — কোনো টেলিমেট্রি নেই, কোনো বিজ্ঞাপন নেই, কোনো ট্র্যাকিং নেই।</string>
+    <string name="about_thanks">Screen RecorderX ব্যবহার করার জন্য অনেক ধন্যবাদ! এটি আপনার কাজে লেগে থাকলে অনুগ্রহ করে Ko-fi-তে অনুদান দেওয়ার কথা বিবেচনা করুন। এটি আমাদের জন্য অনেক বড় ব্যাপার এবং আপনার সমর্থনের জন্য ধন্যবাদ।</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">বন্ধ করুন</string>
 </resources>

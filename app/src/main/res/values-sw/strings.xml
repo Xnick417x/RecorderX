@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ANZA KUREKODI</string>
     <string name="stop_recording">SIMAMISHA KUREKODI</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Naelewa (%d)</string>
     <string name="dialog_auto_orientation_button">Naelewa</string>
     <string name="dialog_overlay_permission_title">Ruhusa ya Uwekeleaji Inahitajika</string>
-    <string name="dialog_overlay_permission_message">Ili kuonyesha kiputo cha kidhibiti kinachoelea, RecorderX inahitaji ruhusa ya kuonyesha juu ya programu zingine. Tafadhali iruhusu kwenye skrini inayofuata.</string>
+    <string name="dialog_overlay_permission_message">Ili kuonyesha kiputo cha kidhibiti kinachoelea, Screen RecorderX inahitaji ruhusa ya kuonyesha juu ya programu zingine. Tafadhali iruhusu kwenye skrini inayofuata.</string>
     <string name="btn_grant">Ruhusu</string>
     <string name="btn_cancel">Ghairi</string>
     <string name="dialog_av1_software_title">⚠ Usimbaji wa Programu wa AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Chaguomsingi ya Mfumo</string>
     <string name="naming_template_helper">Andika kiambishi awali unachopendelea katika kisanduku cha kiolezo ili kubinafsisha mada zako za video ulizohifadhi.\nOngeza kishikilia nafasi cha {timestamp} ili kuhakikisha kila faili imepangwa kwa mpangilio kulingana na tarehe.\nHerufi zisizo sahihi huondolewa kiotomatiki, ikibadilishwa kuwa muhuri safi wa saa ikiwa tupu.\nMuundo: yyyyMMdd_Hmms. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Telezesha kidole ili upate Rangi upya</string>
-    <string name="onboarding_swipe_description">Telezesha kidole kushoto au kulia popote juu ya eneo la kichwa la RecorderX ili kuzungusha kati ya rangi 12 za lafudhi ya mandhari!</string>
+    <string name="onboarding_swipe_description">Telezesha kidole kushoto au kulia popote juu ya eneo la kichwa la Screen RecorderX ili kuzungusha kati ya rangi 12 za lafudhi ya mandhari!</string>
     <string name="btn_got_it">Nimeipata</string>
     <string name="camera_front">Mbele</string>
     <string name="camera_back">Nyuma</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Rekodi Imehifadhiwa</string>
     <string name="notification_saved_text">Gusa ili kutazama rekodi yako katika /Movies/RecorderX</string>
     <string name="notification_action_delete">Futa</string>
-    <string name="notification_active_title">RecorderX inatumika</string>
-    <string name="notification_paused_title">RecorderX imesitishwa</string>
+    <string name="notification_active_title">Screen RecorderX inatumika</string>
+    <string name="notification_paused_title">Screen RecorderX imesitishwa</string>
     <string name="notification_action_pause">Sitisha Kurekodi</string>
     <string name="notification_action_resume">Endelea Kurekodi</string>
     <string name="notification_action_show">Onyesha</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Ruhusa ya kupiga picha skrini imekataliwa</string>
     <string name="toast_start_recorder_failed">Imeshindwa kuanzisha kinasa sauti</string>
     <string name="toast_copied_timestamp">Imenakiliwa {timestamp} kwenye ubao wa kunakili</string>
-    <string name="toast_accessibility_permission_mic">Tafadhali washa ruhusa ya Ufikivu kwa RecorderX ili kudhibiti maikrofoni</string>
-    <string name="toast_camera_permission_required">Tafadhali toa ruhusa ya Kamera katika RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Tafadhali wezesha ruhusa ya Ufikivu kwa RecorderX kupiga picha za skrini</string>
+    <string name="toast_accessibility_permission_mic">Tafadhali washa ruhusa ya Ufikivu kwa Screen RecorderX ili kudhibiti maikrofoni</string>
+    <string name="toast_camera_permission_required">Tafadhali toa ruhusa ya Kamera katika Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Tafadhali wezesha ruhusa ya Ufikivu kwa Screen RecorderX kupiga picha za skrini</string>
     <string name="toast_recording_deleted">Rekodi imefutwa</string>
     <string name="toast_hardware_av1_not_found">Maunzi AV1 hayajapatikana. Inarekodi katika hali ya Programu ya AV1...</string>
     <string name="toast_codec_fallback">%1$s haina kisimbaji maunzi hapa, inarekodi katika %2$s badala yake.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Uwekeleaji wa Kamera: UMEZIMWA</string>
     <string name="toast_camera_armed">Kamera: IMEWASHWA (Huanza na kurekodi)</string>
     <string name="whats_new_title">YALIYO MAPYA</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Mwonekano wa Liquid-Glass na Folda Maalum</string>
     <string name="whats_new_glass_desc">Programu, visanduku, vitufe vinavyoelea na brashi vimeboreshwa kwa kioo chenye ukungu wa Android 12+, kiputo kidogo cha 40dp na eneo maalum la kuhifadhi juu.</string>
     <string name="whats_new_engine_title">FPS/Bitrate ya Kiotomatiki na Marekebisho</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Kiputo, Brashi na Arifa Bora Zaidi</string>
     <string name="whats_new_controls_desc">Kiputo cha kusubiri daima kikiwashwa, vitufe halisi vya arifa ya Android (vinavyohifadhi hali ya Ficha) na Move/Cursor zinazojificha kiotomatiki huku skrini ikitembea.</string>
     <string name="whats_new_btn">NIMEELEWA</string>
+    <string name="bubble_gear_label">KITUFE CHA MIPANGILIO KWENYE KIPUTO</string>
+    <string name="saved_in_path_format">Imehifadhiwa katika: %1$s</string>
+    <string name="btn_change_location">BADILISHA</string>
+    <string name="btn_reset">WEKA UPYA</string>
+    <string name="channel_floating_controls">Vidhibiti Vinavyoelea</string>
+    <string name="notification_idle_title">Vidhibiti vya Screen RecorderX viko tayari</string>
+    <string name="notification_saved_text_format">Gusa ili kutazama rekodi yako katika %1$s</string>
+    <string name="notification_standby_title">Kiputo kinachoelea kinafanya kazi</string>
+    <string name="notification_standby_text">Gusa Anza Kurekodi au fungua kiputo kinachoelea wakati wowote.</string>
+    <string name="toast_save_location_updated">Mahali pa kurekodi pamesasishwa: %1$s</string>
+    <string name="toast_save_location_reset">Mahali pa kurekodi pamewekwa upya kuwa /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Imeshindwa kufikia folda iliyochaguliwa. Tafadhali chagua nyingine.</string>
+    <string name="toast_save_location_fallback">Folda maalum haipatikani, inahifadhi kwenye /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Imewekewa kikomo cha %1$dfps kwa %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Picha za skrini zinahitaji rekodi inayoendelea kwenye Android 13 na chini yake</string>
+    <string name="toast_audio_failed_video_only">Kunasa sauti kumeshindwa. Inarekodi video pekee.</string>
+    <string name="toast_video_config_adjusted">Rekodi imerekebishwa kuwa %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">UI Halisi ya AMOLED na Folda Maalum ya Kuhifadhi</string>
+    <string name="whats_new_amoled_desc">Kiolesura halisi cha AMOLED cheusi kabisa chenye rangi zinazobadilika za msisitizo, kiputo kinachoelea kidogo cha 40dp, na Mahali Maalum pa Kurekodi panapoonyeshwa kwenye kichwa.</string>
+    <string name="toast_no_browser">Hakuna programu ya kivinjari iliyopatikana</string>
+    <string name="header_extras_subsystem">ZANA NA VIFUNIKO</string>
+    <string name="shizuku_label">MUUNGANISHO WA SHIZUKU</string>
+    <string name="shizuku_btn_connect">UNGANISHA</string>
+    <string name="shizuku_btn_connected">IDHINISHA TENA</string>
+    <string name="shizuku_btn_disconnect">KATISHA</string>
+    <string name="shizuku_status_not_running">Haifanyi kazi (anzisha programu ya Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Inafanya kazi — gusa UNGANISHA ili kuidhinisha</string>
+    <string name="shizuku_status_disconnected">Imekatishwa — gusa UNGANISHA ili kuwezesha</string>
+    <string name="shizuku_status_ready">Imeidhinishwa — inaunganisha…</string>
+    <string name="shizuku_status_connected">Imeunganishwa (shell iliyoinuliwa inafanya kazi)</string>
+    <string name="toast_shizuku_not_running">Shizuku haifanyi kazi. Anzisha Shizuku kwanza.</string>
+    <string name="toast_shizuku_granted">Shizuku imeunganishwa na ruhusa zimetolewa</string>
+    <string name="toast_shizuku_disconnected">Shizuku imekatishwa</string>
+    <string name="show_touches_label">ONYESHA MIGUSO WAKATI WA KUREKODI</string>
+    <string name="toast_show_touches_needs_permission">Unganisha Shizuku au toa WRITE_SECURE_SETTINGS kupitia ADB ili kuonyesha miguso</string>
+    <string name="camera_shape_square">Mraba</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">MTINDO WA KAMERA YA USO</string>
+    <string name="facecam_customize_btn">GEUZA</string>
+    <string name="facecam_dialog_title">Geuza Kamera ya Uso</string>
+    <string name="facecam_shape_label">Umbo</string>
+    <string name="facecam_lens_label">Lenzi ya Kamera</string>
+    <string name="facecam_size_label">Ukubwa: %1$d dp</string>
+    <string name="facecam_opacity_label">Uwazi hafifu: %1$d%%</string>
+    <string name="facecam_border_label">Onyesha Mpaka</string>
+    <string name="facecam_lock_label">Funga Nafasi</string>
+    <string name="btn_done">TAYARI</string>
+    <string name="bubble_rec_mode_label">KIPUTO WAKATI WA KUREKODI</string>
+    <string name="bubble_rec_mode_hint">FICHA huondoa kiputo wakati wa kurekodi; MZUKA hufanya kiputo kilichokunjwa kisionekane kwenye video huku kikiendelea kugusika. Kurekodi Programu Moja huficha vifuniko moja kwa moja.</string>
+    <string name="stats_overlay_label">KIFUNIKO CHA FPS / CPU / GPU CHA MOJA KWA MOJA</string>
+    <string name="toast_stats_overlay_permission">Toa ruhusa ya Onyesha Juu ya Programu Zingine ili kuonyesha kifuniko cha takwimu</string>
+    <string name="capture_mode_label">HALI YA KUREKODI</string>
+    <string name="crop_area_btn_select">CHAGUA ENEO</string>
+    <string name="crop_btn_save">HIFADHI ENEO</string>
+    <string name="crop_live_handle">HAMISHA ENEO</string>
+    <string name="crop_live_handle_locked">ENEO LIMEFUNGWA</string>
+    <string name="toast_single_app_android14">Utenganishaji wa programu moja unahitaji Android 14+</string>
+    <string name="toast_crop_area_saved">Eneo maalum la kurekodi limehifadhiwa</string>
+    <string name="toast_crop_overlay_permission">Toa ruhusa ya Onyesha Juu ya Programu Zingine ili kuchagua eneo la kurekodi</string>
+    <string name="header_appearance">MWONEKANO</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">SLATE</string>
+    <string name="accent_color_label">RANGI YA MSISITIZO</string>
+    <string name="header_capture_controls">KUREKODI NA VIDHIBITI</string>
+    <string name="header_storage_naming">HIFADHI NA UTOAJI MAJINA</string>
+    <string name="btn_edit">HARIRI</string>
+    <string name="rust_engine_badge">INJINI YA RUST NDK</string>
+    <string name="notif_recovered_title">Rekodi Imerejeshwa</string>
+    <string name="notif_recovered_text">Rekodi iliyopita imerejeshwa kiotomatiki katika %1$s</string>
+    <string name="notif_low_memory_saved_title">Rekodi Imehifadhiwa Kiotomatiki (Kumbukumbu Ndogo)</string>
+    <string name="audio_mix_balance_label">USAWA WA MCHANGANYIKO WA SAUTI</string>
+    <string name="audio_mix_game">MCHEZO</string>
+    <string name="audio_mix_balanced">USAWA</string>
+    <string name="audio_mix_voice">SAUTI+</string>
+    <string name="hdr_video_label">HDR YA BITI-10 (HLG)</string>
+    <string name="recordings_browser_title">Rekodi za Hivi Karibuni</string>
+    <string name="btn_play">CHEZA</string>
+    <string name="btn_share">SHIRIKI</string>
+    <string name="countdown_label">HESABU YA NYUMA KABLA YA KUREKODI</string>
+    <string name="stop_screen_off_label">SIMAMISHA SKRINI IKIZIMIKA</string>
+    <string name="toast_low_storage_start">Hakuna nafasi ya kutosha ya kuhifadhi ili kuanza kurekodi</string>
+    <string name="notif_low_storage_saved_title">Rekodi Imehifadhiwa Kiotomatiki (Hifadhi Ndogo)</string>
+    <string name="notif_screen_off_saved_title">Rekodi Imehifadhiwa (Skrini Imezimwa)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">KUHUSU</string>
+    <string name="about_title">KUHUSU</string>
+    <string name="about_body">Uandishi upya thabiti wa chanzo huria katika Rust wa kirekodi skrini cha Android snap24/RecorderX, unaoendeshwa na injini asilia ya kurekodi ya Rust NDK, kichanganya cha Fragmented MP4 (fMP4) cha Rust halisi chepesi na kisichoweza kuzimwa na SIGKILL, kurekodi kwa 4K na kurekodi eneo, pamoja na kiolesura kimoja cha Rust chenye mandhari hai za AMOLED, Frost, na Slate katika APK moja — bila telemetri, bila matangazo, bila ufuatiliaji.</string>
+    <string name="about_thanks">Asante sana kwa kutumia Screen RecorderX! Ikiwa imekusaidia, tafadhali zingatia mchango wa Ko-fi. Inamaanisha mengi kwetu na asante kwa msaada wako.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">FUNGA</string>
 </resources>

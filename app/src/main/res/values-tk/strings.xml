@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ÝAZGYYYY BAŞLAT</string>
     <string name="stop_recording">ÝAZGYYYY DOKAT</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Düşünýärin (%d)</string>
     <string name="dialog_auto_orientation_button">Men düşündim</string>
     <string name="dialog_overlay_permission_title">Örtük rugsady talap edilýär</string>
-    <string name="dialog_overlay_permission_message">Floüzýän gözegçilik ediji köpügini görkezmek üçin RecorderX beýleki programmalarda görkezmäge rugsat almaly. Indiki ekranda bermegiňizi haýyş edýäris.</string>
+    <string name="dialog_overlay_permission_message">Floüzýän gözegçilik ediji köpügini görkezmek üçin Screen RecorderX beýleki programmalarda görkezmäge rugsat almaly. Indiki ekranda bermegiňizi haýyş edýäris.</string>
     <string name="btn_grant">Rugsat ber</string>
     <string name="btn_cancel">Elatyr</string>
     <string name="dialog_av1_software_title">⚠ AV1 programma üpjünçiligini kodlamak</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Ulgam standarty</string>
     <string name="naming_template_helper">Saklanan wideo atlaryňyzy şahsylaşdyrmak üçin şablon gutusyna islän prefiksiňizi ýazyň.\nHer faýlyň senesi boýunça yzygiderli tertipleşdirilmegini üpjün etmek üçin {timestamp} ýer eýesini goşuň.</string>
     <string name="onboarding_swipe_title">Rec Recolora süýşüriň</string>
-    <string name="onboarding_swipe_description">12 sany ajaýyp mowzuk aksent reňkiniň arasynda aýlanmak üçin “RecorderX” adynyň çäginden çepe ýa-da saga süýşüriň!</string>
+    <string name="onboarding_swipe_description">12 sany ajaýyp mowzuk aksent reňkiniň arasynda aýlanmak üçin “Screen RecorderX” adynyň çäginden çepe ýa-da saga süýşüriň!</string>
     <string name="btn_got_it">Düşündim</string>
     <string name="camera_front">Öň tarapy</string>
     <string name="camera_back">Yzyna</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Ekrany almak üçin rugsat berilmedi</string>
     <string name="toast_start_recorder_failed">Diktofony açyp bilmedi</string>
     <string name="toast_copied_timestamp">{timestamp} buferine göçürildi</string>
-    <string name="toast_accessibility_permission_mic">Mikro gözegçilik etmek üçin RecorderX üçin elýeterlilik rugsadyny açmagyňyzy haýyş edýäris</string>
-    <string name="toast_camera_permission_required">RecorderX-da Kamera rugsady bermegiňizi haýyş edýäris</string>
-    <string name="toast_accessibility_permission_screenshot">“RecorderX” -iň ekran suratlaryny almagy üçin elýeterlilik rugsatnamasyny açmagyňyzy haýyş edýäris</string>
+    <string name="toast_accessibility_permission_mic">Mikro gözegçilik etmek üçin Screen RecorderX üçin elýeterlilik rugsadyny açmagyňyzy haýyş edýäris</string>
+    <string name="toast_camera_permission_required">Screen RecorderX-da Kamera rugsady bermegiňizi haýyş edýäris</string>
+    <string name="toast_accessibility_permission_screenshot">“Screen RecorderX” -iň ekran suratlaryny almagy üçin elýeterlilik rugsatnamasyny açmagyňyzy haýyş edýäris</string>
     <string name="toast_recording_deleted">Ordingazgy öçürildi</string>
     <string name="toast_hardware_av1_not_found">AV1 enjamy tapylmady Programma üpjünçiligi AV1 re modeiminde…</string>
     <string name="toast_codec_fallback">%1$s bu ýerde enjam kodlaýjysy ýok, ýerine %2$s ýazga alýar.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Kamera örtügi: ÖÇÜK</string>
     <string name="toast_camera_armed">Kamera: AÇYK (Ýazgy bilen başlaýar)</string>
     <string name="whats_new_title">TÄZELIKLER</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI we Ýörite Bukja</string>
     <string name="whats_new_glass_desc">Programma, penjireler, ýüzýän dolandyryş we çotga paneli Android 12+ bulaşyklygy bilen aýna görnüşe öwrüldi, kiçi 40dp köpürjik we ýokarky setirde ýazgy ýeri goşuldy.</string>
     <string name="whats_new_engine_title">Dinamiki FPS, Bitreýt we Ýazgy Düzedişleri</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Akylly Köpürjik, Çotga we Bildirişler</string>
     <string name="whats_new_controls_desc">Açyk wagty hemişe taýyn köpürjik, hakyky Android bildiriş düwmeleri (Gizle ýagdaýyny saklaýar) we ekrany süýşürmäge mümkinçilik berýän awto-ýapylýan Move/Cursor.</string>
     <string name="whats_new_btn">DÜŞÜNDIM</string>
+    <string name="bubble_gear_label">KÖPÜRJIKDÄKI SAZLAMALAR DÜWMESI</string>
+    <string name="saved_in_path_format">Ýatda saklandy: %1$s</string>
+    <string name="btn_change_location">ÜÝTGET</string>
+    <string name="btn_reset">DIKELT</string>
+    <string name="channel_floating_controls">Ýüzýän dolandyryşlar</string>
+    <string name="notification_idle_title">Screen RecorderX dolandyryşlary taýyn</string>
+    <string name="notification_saved_text_format">%1$s bukjasyndaky ýazgyňyzy görmek üçin basyň</string>
+    <string name="notification_standby_title">Ýüzýän köpürjik işjeň</string>
+    <string name="notification_standby_text">Ýazgyny başlat düwmesine basyň ýa-da islendik wagt ýüzýän köpürjigi açyň.</string>
+    <string name="toast_save_location_updated">Ýazgy ýeri täzelendi: %1$s</string>
+    <string name="toast_save_location_reset">Ýazgy ýeri /Movies/RecorderX salgysyna dikeldildi</string>
+    <string name="toast_save_location_invalid">Saýlanan bukja girip bolmady. Başgasyny saýlaň.</string>
+    <string name="toast_save_location_fallback">Ýörite bukja elýeterli däl, /Movies/RecorderX salgysynda saklanýar</string>
+    <string name="toast_fps_capped">%2$dx%3$d ölçeginde %1$dfps bilen çäklendirildi</string>
+    <string name="toast_screenshot_needs_recording">Android 13 we ondan aşaky wersiýalarda ekran suraty üçin işjeň ýazgy gerek</string>
+    <string name="toast_audio_failed_video_only">Ses ýazgysy şowsuz boldy. Diňe wideo ýazylýar.</string>
+    <string name="toast_video_config_adjusted">Ýazgy %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) görnüşine sazlandy</string>
+    <string name="whats_new_amoled_title">Hakyky AMOLED interfeýs we ýörite ýatda saklama bukjasy</string>
+    <string name="whats_new_amoled_desc">Dinamiki aksent reňkli arassa gara AMOLED interfeýs, ykjam 40dp ýüzýän köpürjik we sözbaşyda görkezilýän ýörite ýazgy ýeri.</string>
+    <string name="toast_no_browser">Brauzer programmasy tapylmady</string>
+    <string name="header_extras_subsystem">GURALLAR WE GATNAKLAR</string>
+    <string name="shizuku_label">SHIZUKU INTEGRASIÝASY</string>
+    <string name="shizuku_btn_connect">BIRIKDIR</string>
+    <string name="shizuku_btn_connected">TÄZEDEN BER</string>
+    <string name="shizuku_btn_disconnect">KES</string>
+    <string name="shizuku_status_not_running">Işlemeýär (Shizuku programmasyny açyň)</string>
+    <string name="shizuku_status_permission_needed">Işleýär — rugsat bermek üçin BIRIKDIR düwmesine basyň</string>
+    <string name="shizuku_status_disconnected">Kesilen — işjeňleşdirmek üçin BIRIKDIR düwmesine basyň</string>
+    <string name="shizuku_status_ready">Rugsat berildi — birikdirilýär…</string>
+    <string name="shizuku_status_connected">Birikdirildi (ýokary hukukly gabyk işjeň)</string>
+    <string name="toast_shizuku_not_running">Shizuku işlemeýär. Ilki Shizuku-ny açyň.</string>
+    <string name="toast_shizuku_granted">Shizuku birikdirildi we rugsatlar berildi</string>
+    <string name="toast_shizuku_disconnected">Shizuku baglanyşygy kesildi</string>
+    <string name="show_touches_label">ÝAZGY WAGTY DEGMELERI GÖRKEZ</string>
+    <string name="toast_show_touches_needs_permission">Degmeleri görkezmek üçin Shizuku-ny birikdiriň ýa-da ADB arkaly WRITE_SECURE_SETTINGS rugsadyny beriň</string>
+    <string name="camera_shape_square">Kwadrat</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ÝÜZ KAMERASYNYŇ STILI</string>
+    <string name="facecam_customize_btn">SAZLA</string>
+    <string name="facecam_dialog_title">Ýüz kamerasyny sazla</string>
+    <string name="facecam_shape_label">Görnüşi</string>
+    <string name="facecam_lens_label">Kamera linzasy</string>
+    <string name="facecam_size_label">Ölçegi: %1$d dp</string>
+    <string name="facecam_opacity_label">Matlyk: %1$d%%</string>
+    <string name="facecam_border_label">Çägi görkez</string>
+    <string name="facecam_lock_label">Ýerini gulpla</string>
+    <string name="btn_done">TAÝÝAR</string>
+    <string name="bubble_rec_mode_label">ÝAZGY WAGTYNDA KÖPÜRJIK</string>
+    <string name="bubble_rec_mode_hint">GIZLE ýazgy wagtynda köpürjigi aýyrýar; ARWAH ýygnalan köpürjigi wideoda görünmeýän edýär, ýöne basyp bolýar. Ýeke programma ýazgysy gatnaklary awtomatik gizleýär.</string>
+    <string name="stats_overlay_label">HAKYKY WAGTLY FPS / CPU / GPU GATNAGY</string>
+    <string name="toast_stats_overlay_permission">Statistika gatnagyny görkezmek üçin «Beýleki programmalaryň üstünde görkez» rugsadyny beriň</string>
+    <string name="capture_mode_label">ÝAZGY REŽIMI</string>
+    <string name="crop_area_btn_select">MEÝDANY SAÝLA</string>
+    <string name="crop_btn_save">MEÝDANY SAKLA</string>
+    <string name="crop_live_handle">MEÝDANY SÜÝŞÜR</string>
+    <string name="crop_live_handle_locked">MEÝDAN GULPLANDY</string>
+    <string name="toast_single_app_android14">Ýeke programma izolýasiýasy üçin Android 14+ gerek</string>
+    <string name="toast_crop_area_saved">Ýörite ýazgy meýdany ýatda saklandy</string>
+    <string name="toast_crop_overlay_permission">Ýazgy meýdanyny saýlamak üçin «Beýleki programmalaryň üstünde görkez» rugsadyny beriň</string>
+    <string name="header_appearance">DAŞKY GÖRNÜŞ</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">GYRAW</string>
+    <string name="theme_slate">KÜLREŇK</string>
+    <string name="accent_color_label">AKSENT REŇKI</string>
+    <string name="header_capture_controls">ÝAZGY WE DOLANDYRYŞ</string>
+    <string name="header_storage_naming">ÝAT WE ATLANDYRMA</string>
+    <string name="btn_edit">DÜZET</string>
+    <string name="rust_engine_badge">RUST NDK HEREKETLENDIRIJI</string>
+    <string name="notif_recovered_title">Ýazgy dikeldildi</string>
+    <string name="notif_recovered_text">Öňki ýazgy %1$s içinde awtomatik dikeldildi</string>
+    <string name="notif_low_memory_saved_title">Ýazgy awtomatik saklandy (Ýat az)</string>
+    <string name="audio_mix_balance_label">SES GARYŞDYRMA DEŇAGRAMLYLYGY</string>
+    <string name="audio_mix_game">OÝUN</string>
+    <string name="audio_mix_balanced">DEŇAGRAMLY</string>
+    <string name="audio_mix_voice">SES+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Soňky ýazgylar</string>
+    <string name="btn_play">OÝNAT</string>
+    <string name="btn_share">PAÝLAŞ</string>
+    <string name="countdown_label">ÝAZGYDAN ÖŇKI SANAW</string>
+    <string name="stop_screen_off_label">EKRAN ÖÇENDE DURUZ</string>
+    <string name="toast_low_storage_start">Ýazgyny başlatmak üçin ýeterlik boş ýat ýok</string>
+    <string name="notif_low_storage_saved_title">Ýazgy awtomatik saklandy (Ýat az)</string>
+    <string name="notif_screen_off_saved_title">Ýazgy saklandy (Ekran öçdi)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">BARADA</string>
+    <string name="about_title">BARADA</string>
+    <string name="about_body">Android ekran ýazgysy snap24/RecorderX programmasynyň çydamly, açyk çeşmeli Rust täzeden ýazgysy; ýerli Rust NDK ýazgy hereketlendirijisi, ýeňil we SIGKILL-e durnukly arassa Rust Fragmented MP4 (fMP4) mukseri, 4K ýazgy we meýdan ýazgysy, şeýle hem bir APK-da janly AMOLED, Gyraw we Külreňk temaly bitewi Rust interfeýsi bilen üpjün edilen — nol telemetriýa, nol mahabat, nol yzarlama.</string>
+    <string name="about_thanks">Screen RecorderX-i ulananyňyz üçin köp sag boluň! Eger ol size peýdaly bolan bolsa, Ko-fi arkaly haýyr-sahawat etmegi göz öňünde tutmagyňyzy haýyş edýäris. Bu biziň üçin örän möhümdir we goldawyňyz üçin sag boluň.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ÝAP</string>
 </resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ПОЧНИ СНИМАЊЕ</string>
     <string name="stop_recording">ЗАУСТАВИ СНИМАЊЕ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Преклапање камере: ИСКЉ</string>
     <string name="toast_camera_armed">Камера: УКЉ (Покреће се са снимањем)</string>
     <string name="whats_new_title">ШТА ЈЕ НОВО</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI и фасцикла снимања</string>
     <string name="whats_new_glass_desc">Апликација, дијалози, плутајуће контроле и палета четкице у мат стаклу уз Android 12+ замућење, компактан 40dp балончић и избор локације у заглављу.</string>
     <string name="whats_new_engine_title">Динамички FPS, битрејт и исправке снимања</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Паметнији балон, четкица и обавештења</string>
     <string name="whats_new_controls_desc">Стални балон у приправности кад је укључен, прави Android дугмићи у обавештењима (чувају стање Сакриј при отварању апликације) и ауто-скривање Move/Cursor уз скрол.</string>
     <string name="whats_new_btn">СХВАТИО САМ</string>
+    <string name="bubble_gear_label">ДУГМЕ ЗА ПОДЕШАВАЊА У ОБЛАЧИЋУ</string>
+    <string name="saved_in_path_format">Сачувано у: %1$s</string>
+    <string name="btn_change_location">ПРОМЕНИ</string>
+    <string name="btn_reset">РЕСЕТУЈ</string>
+    <string name="channel_floating_controls">Плутајуће контроле</string>
+    <string name="notification_idle_title">Screen RecorderX контроле су спремне</string>
+    <string name="notification_saved_text_format">Додирните да видите снимак у %1$s</string>
+    <string name="notification_standby_title">Плутајући облачић је активан</string>
+    <string name="notification_standby_text">Додирните Покрени снимање или отворите плутајући облачић било када.</string>
+    <string name="toast_save_location_updated">Локација снимања ажурирана: %1$s</string>
+    <string name="toast_save_location_reset">Локација снимања ресетована на /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Није могућ приступ изабраној фасцикли. Изаберите другу.</string>
+    <string name="toast_save_location_fallback">Прилагођена фасцикла није доступна, чување у /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Ограничено на %1$dfps при %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Снимци екрана захтевају активно снимање на Android 13 и старијим верзијама</string>
+    <string name="toast_audio_failed_video_only">Снимање звука није успело. Снима се само видео.</string>
+    <string name="toast_video_config_adjusted">Снимање прилагођено на %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Прави AMOLED интерфејс и прилагођена фасцикла</string>
+    <string name="whats_new_amoled_desc">Потпуно црни AMOLED интерфејс са динамичким бојама нагласка, компактним плутајућим облачићем од 40dp и прилагођеном локацијом снимања у заглављу.</string>
+    <string name="toast_no_browser">Није пронађена апликација прегледача</string>
+    <string name="header_extras_subsystem">АЛАТКЕ И ПРЕКЛАПАЊА</string>
+    <string name="shizuku_label">SHIZUKU ИНТЕГРАЦИЈА</string>
+    <string name="shizuku_btn_connect">ПОВЕЖИ</string>
+    <string name="shizuku_btn_connected">ПОНОВО ОДОБРИ</string>
+    <string name="shizuku_btn_disconnect">ПРЕКИНИ</string>
+    <string name="shizuku_status_not_running">Не ради (покрените апликацију Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Ради — додирните ПОВЕЖИ за ауторизацију</string>
+    <string name="shizuku_status_disconnected">Прекинуто — додирните ПОВЕЖИ да бисте омогућили</string>
+    <string name="shizuku_status_ready">Ауторизовано — повезивање…</string>
+    <string name="shizuku_status_connected">Повезано (повишени shell активан)</string>
+    <string name="toast_shizuku_not_running">Shizuku не ради. Прво покрените Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku је повезан и дозволе су одобрене</string>
+    <string name="toast_shizuku_disconnected">Shizuku веза је прекинута</string>
+    <string name="show_touches_label">ПРИКАЖИ ДОДИРЕ ТОКОМ СНИМАЊА</string>
+    <string name="toast_show_touches_needs_permission">Повежите Shizuku или одобрите WRITE_SECURE_SETTINGS преко ADB да бисте приказали додире</string>
+    <string name="camera_shape_square">Квадрат</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">СТИЛ ПРЕДЊЕ КАМЕРЕ</string>
+    <string name="facecam_customize_btn">ПРИЛАГОДИ</string>
+    <string name="facecam_dialog_title">Прилагоди предњу камеру</string>
+    <string name="facecam_shape_label">Облик</string>
+    <string name="facecam_lens_label">Сочиво камере</string>
+    <string name="facecam_size_label">Величина: %1$d dp</string>
+    <string name="facecam_opacity_label">Непрозирност: %1$d%%</string>
+    <string name="facecam_border_label">Прикажи ивицу</string>
+    <string name="facecam_lock_label">Закључај положај</string>
+    <string name="btn_done">ГОТОВО</string>
+    <string name="bubble_rec_mode_label">ОБЛАЧИЋ ТОКОМ СНИМАЊА</string>
+    <string name="bubble_rec_mode_hint">САКРИЈ уклања облачић током снимања; ДУХ чини скупљени облачић невидљивим у видеу док остаје додирљив. Снимање једне апликације аутоматски скрива преклапања.</string>
+    <string name="stats_overlay_label">FPS / CPU / GPU ПРЕКЛАПАЊЕ У РЕАЛНОМ ВРЕМЕНУ</string>
+    <string name="toast_stats_overlay_permission">Одобрите дозволу Приказ преко других апликација да бисте приказали статистику</string>
+    <string name="capture_mode_label">РЕЖИМ СНИМАЊА</string>
+    <string name="crop_area_btn_select">ИЗАБЕРИ ОБЛАСТ</string>
+    <string name="crop_btn_save">САЧУВАЈ ОБЛАСТ</string>
+    <string name="crop_live_handle">ПОМЕРИ ОБЛАСТ</string>
+    <string name="crop_live_handle_locked">ОБЛАСТ ЗАКЉУЧАНА</string>
+    <string name="toast_single_app_android14">Изолација једне апликације захтева Android 14+</string>
+    <string name="toast_crop_area_saved">Прилагођена област снимања је сачувана</string>
+    <string name="toast_crop_overlay_permission">Одобрите дозволу Приказ преко других апликација да бисте изабрали област снимања</string>
+    <string name="header_appearance">ИЗГЛЕД</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">МРАЗ</string>
+    <string name="theme_slate">ШКРИЉАЦ</string>
+    <string name="accent_color_label">БОЈА НАГЛАСКА</string>
+    <string name="header_capture_controls">СНИМАЊЕ И КОНТРОЛЕ</string>
+    <string name="header_storage_naming">СКЛАДИШТЕ И ИМЕНОВАЊЕ</string>
+    <string name="btn_edit">ИЗМЕНИ</string>
+    <string name="rust_engine_badge">RUST NDK ПОГОН</string>
+    <string name="notif_recovered_title">Снимак опорављен</string>
+    <string name="notif_recovered_text">Претходни снимак је аутоматски опорављен у %1$s</string>
+    <string name="notif_low_memory_saved_title">Снимак аутоматски сачуван (мало меморије)</string>
+    <string name="audio_mix_balance_label">БАЛАНС ЗВУЧНОГ МИКСА</string>
+    <string name="audio_mix_game">ИГРА</string>
+    <string name="audio_mix_balanced">УРАВНОТЕЖЕНО</string>
+    <string name="audio_mix_voice">ГЛАС+</string>
+    <string name="hdr_video_label">10-БИТНИ HDR (HLG)</string>
+    <string name="recordings_browser_title">Недавни снимци</string>
+    <string name="btn_play">ПУСТИ</string>
+    <string name="btn_share">ПОДЕЛИ</string>
+    <string name="countdown_label">ОДБРОЈАВАЊЕ ПРЕ СНИМАЊА</string>
+    <string name="stop_screen_off_label">ЗАУСТАВИ ПРИ ГАШЕЊУ ЕКРАНА</string>
+    <string name="toast_low_storage_start">Нема довољно слободног простора за почетак снимања</string>
+    <string name="notif_low_storage_saved_title">Снимак аутоматски сачуван (мало простора)</string>
+    <string name="notif_screen_off_saved_title">Снимак сачуван (екран угашен)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">О АПЛИКАЦИЈИ</string>
+    <string name="about_title">О АПЛИКАЦИЈИ</string>
+    <string name="about_body">Поуздана Rust верзија отвореног кода за Android снимач екрана snap24/RecorderX, покретана нативним Rust NDK погоном за снимање, лаганим муксером од чистог Rust-а за Fragmented MP4 (fMP4) отпорним на SIGKILL, уз 4K снимање и снимање области, са обједињеним Rust интерфејсом и живим темама AMOLED, Мраз и Шкриљац у једном APK-у — без телеметрије, без огласа, без праћења.</string>
+    <string name="about_thanks">Хвала вам пуно што користите Screen RecorderX! Ако вам је помогао, размислите о Ko-fi донацији. То нам значи све на свету и хвала вам на подршци.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ЗАТВОРИ</string>
 </resources>

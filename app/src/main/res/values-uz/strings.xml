@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">YOZISHNI BOSHLASH</string>
     <string name="stop_recording">YOZISHNI TOʻXTATISH</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Tushundim (%d)</string>
     <string name="dialog_auto_orientation_button">Tushundim</string>
     <string name="dialog_overlay_permission_title">Overlay ruxsati talab qilinadi</string>
-    <string name="dialog_overlay_permission_message">Suzuvchi kontroller pufakchasini ko\'rsatish uchun RecorderX boshqa ilovalar ustida ko\'rsatishga ruxsat berishi kerak. Iltimos, keyingi ekranda ruxsat bering.</string>
+    <string name="dialog_overlay_permission_message">Suzuvchi kontroller pufakchasini ko\'rsatish uchun Screen RecorderX boshqa ilovalar ustida ko\'rsatishga ruxsat berishi kerak. Iltimos, keyingi ekranda ruxsat bering.</string>
     <string name="btn_grant">Ruxsat berish</string>
     <string name="btn_cancel">Bekor qilish</string>
     <string name="dialog_av1_software_title">⚠ AV1 dasturiy ta\'minotini kodlash</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Tizim standarti</string>
     <string name="naming_template_helper">Saqlangan video nomlaringizni moslashtirish uchun shablon maydoniga oʻzingiz yoqtirgan prefiksni kiriting.\nHar bir fayl sana boʻyicha ketma-ket tartiblanganligiga ishonch hosil qilish uchun {timestamp} oʻrinbosarini qoʻshing.\nYaroqsiz belgilar avtomatik ravishda oʻchiriladi, agar boʻsh boʻlsa, birlamchi vaqt tamgʻasi tozalanadi.\nFormat: yyyy.MMsd_ss. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Rangni oʻzgartirish uchun suring</string>
-    <string name="onboarding_swipe_description">12 ta ajoyib mavzu aksan ranglari o‘rtasida aylanish uchun RecorderX sarlavhasi maydonining istalgan joyida chap yoki o‘ngga suring!</string>
+    <string name="onboarding_swipe_description">12 ta ajoyib mavzu aksan ranglari o‘rtasida aylanish uchun Screen RecorderX sarlavhasi maydonining istalgan joyida chap yoki o‘ngga suring!</string>
     <string name="btn_got_it">Tushundim</string>
     <string name="camera_front">Old</string>
     <string name="camera_back">Orqaga</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Yozuv saqlandi</string>
     <string name="notification_saved_text">Yozuvingizni /Movies/RecorderX da koʻrish uchun bosing</string>
     <string name="notification_action_delete">Oʻchirish</string>
-    <string name="notification_active_title">RecorderX faol</string>
-    <string name="notification_paused_title">RecorderX pauza qilingan</string>
+    <string name="notification_active_title">Screen RecorderX faol</string>
+    <string name="notification_paused_title">Screen RecorderX pauza qilingan</string>
     <string name="notification_action_pause">Yozishni to‘xtatib turish</string>
     <string name="notification_action_resume">Yozishni davom ettirish</string>
     <string name="notification_action_show">Ko\'rsatish</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Ekranni suratga olish ruxsati rad etildi</string>
     <string name="toast_start_recorder_failed">Yozuvchini ishga tushirib bo‘lmadi</string>
     <string name="toast_copied_timestamp">{timestamp} formati vaqtinchalik xotiraga nusxalandi</string>
-    <string name="toast_accessibility_permission_mic">Mikrofonni boshqarish uchun RecorderX uchun maxsus imkoniyatlar ruxsatini yoqing</string>
-    <string name="toast_camera_permission_required">RecorderX da Kameraga ruxsat bering</string>
-    <string name="toast_accessibility_permission_screenshot">Skrinshot olish uchun RecorderX uchun maxsus imkoniyatlar ruxsatini yoqing</string>
+    <string name="toast_accessibility_permission_mic">Mikrofonni boshqarish uchun Screen RecorderX uchun maxsus imkoniyatlar ruxsatini yoqing</string>
+    <string name="toast_camera_permission_required">Screen RecorderX da Kameraga ruxsat bering</string>
+    <string name="toast_accessibility_permission_screenshot">Skrinshot olish uchun Screen RecorderX uchun maxsus imkoniyatlar ruxsatini yoqing</string>
     <string name="toast_recording_deleted">Yozuv oʻchirildi</string>
     <string name="toast_hardware_av1_not_found">AV1 apparati topilmadi. Software AV1 rejimida yozib olinmoqda…</string>
     <string name="toast_codec_fallback">%1$s bu yerda hech qanday apparat enkoderi yo‘q, uning o‘rniga %2$s formatida yozib olinadi.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Kamera qoplamasi: OʻCHIK</string>
     <string name="toast_camera_armed">Kamera: YONIQ (Yozish bilan birga boshlanadi)</string>
     <string name="whats_new_title">YANGILIKLAR</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI va Maxsus Saqlash Papkasi</string>
     <string name="whats_new_glass_desc">Ilova, oynalar, suzuvchi tugma va cho\'tka paneli Android 12+ xiralashtirishli muzli shisha uslubiga, ixcham 40dp pufakchaga va yuqoridagi maxsus saqlash joyiga yangilandi.</string>
     <string name="whats_new_engine_title">Dinamik FPS, Bitreyt va Yozuv Tuzatishlari</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Aqlliroq Pufakcha, Cho\'tka va Bildirishnomalar</string>
     <string name="whats_new_controls_desc">Yoqilganda doimiy kutish pufakchasi, haqiqiy Android bildirishnoma tugmalari (ilova ochilganda Yashirish holatini saqlaydi) va aylantiriladigan ekran bilan avto-yopiluvchi Move/Cursor.</string>
     <string name="whats_new_btn">TUSHUNDIM</string>
+    <string name="bubble_gear_label">PUFAKCHADAGI SOZLAMALAR TUGMASI</string>
+    <string name="saved_in_path_format">Saqlandi: %1$s</string>
+    <string name="btn_change_location">OʻZGARTIRISH</string>
+    <string name="btn_reset">TIKLASH</string>
+    <string name="channel_floating_controls">Suzuvchi boshqaruvlar</string>
+    <string name="notification_idle_title">Screen RecorderX boshqaruvlari tayyor</string>
+    <string name="notification_saved_text_format">%1$s ichidagi yozuvni koʻrish uchun bosing</string>
+    <string name="notification_standby_title">Suzuvchi pufakcha faol</string>
+    <string name="notification_standby_text">Istalgan vaqtda Yozishni boshlash tugmasini bosing yoki suzuvchi pufakchani oching.</string>
+    <string name="toast_save_location_updated">Saqlash joyi yangilandi: %1$s</string>
+    <string name="toast_save_location_reset">Saqlash joyi /Movies/RecorderX ga tiklandi</string>
+    <string name="toast_save_location_invalid">Tanlangan jildga kirib boʻlmadi. Boshqasini tanlang.</string>
+    <string name="toast_save_location_fallback">Maxsus jild mavjud emas, /Movies/RecorderX ga saqlanmoqda</string>
+    <string name="toast_fps_capped">%2$dx%3$d da %1$dfps bilan cheklandi</string>
+    <string name="toast_screenshot_needs_recording">Android 13 va undan past versiyalarda skrinshot olish uchun faol yozuv talab qilinadi</string>
+    <string name="toast_audio_failed_video_only">Audioni yozib boʻlmadi. Faqat video yozilmoqda.</string>
+    <string name="toast_video_config_adjusted">Yozuv %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) ga moslandi</string>
+    <string name="whats_new_amoled_title">Haqiqiy AMOLED interfeys va maxsus saqlash jildi</string>
+    <string name="whats_new_amoled_desc">Dinamik urgʻu ranglariga ega mutlaq qora AMOLED interfeysi, ixcham 40dp suzuvchi pufakcha va sarlavhada koʻrsatiladigan maxsus saqlash joyi.</string>
+    <string name="toast_no_browser">Brauzer ilovasi topilmadi</string>
+    <string name="header_extras_subsystem">VOSITALAR VA QATLAMALAR</string>
+    <string name="shizuku_label">SHIZUKU INTEGRATSIYASI</string>
+    <string name="shizuku_btn_connect">ULASH</string>
+    <string name="shizuku_btn_connected">QAYTA RUXSAT</string>
+    <string name="shizuku_btn_disconnect">UZISH</string>
+    <string name="shizuku_status_not_running">Ishlamayapti (Shizuku ilovasini ishga tushiring)</string>
+    <string name="shizuku_status_permission_needed">Ishlamoqda — ruxsat berish uchun ULASH tugmasini bosing</string>
+    <string name="shizuku_status_disconnected">Uzilgan — yoqish uchun ULASH tugmasini bosing</string>
+    <string name="shizuku_status_ready">Ruxsat berildi — ulanmoqda…</string>
+    <string name="shizuku_status_connected">Ulangan (kengaytirilgan qobiq faol)</string>
+    <string name="toast_shizuku_not_running">Shizuku ishlamayapti. Avval Shizuku ni ishga tushiring.</string>
+    <string name="toast_shizuku_granted">Shizuku ulandi va ruxsatlar berildi</string>
+    <string name="toast_shizuku_disconnected">Shizuku uzildi</string>
+    <string name="show_touches_label">YOZISH PAYTIDA TEGINISHLARNI KOʻRSATISH</string>
+    <string name="toast_show_touches_needs_permission">Teginishlarni koʻrsatish uchun Shizuku ni ulang yoki ADB orqali WRITE_SECURE_SETTINGS ruxsatini bering</string>
+    <string name="camera_shape_square">Kvadrat</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">VEYBKAMERA USLUBI</string>
+    <string name="facecam_customize_btn">MOSLASH</string>
+    <string name="facecam_dialog_title">Veybkamerani moslash</string>
+    <string name="facecam_shape_label">Shakl</string>
+    <string name="facecam_lens_label">Kamera obyektivi</string>
+    <string name="facecam_size_label">Oʻlcham: %1$d dp</string>
+    <string name="facecam_opacity_label">Shaffoflik: %1$d%%</string>
+    <string name="facecam_border_label">Chegarani koʻrsatish</string>
+    <string name="facecam_lock_label">Joylashuvni qulflash</string>
+    <string name="btn_done">TAYYOR</string>
+    <string name="bubble_rec_mode_label">YOZISH PAYTIDA PUFAKCHA</string>
+    <string name="bubble_rec_mode_hint">YASHIRISH yozish paytida pufakchani olib tashlaydi; ARVOH yigʻilgan pufakchani videoda koʻrinmas qiladi, lekin bosish mumkin boʻlib qoladi. Bitta ilovani yozish qatlamlarni tizim darajasida yashiradi.</string>
+    <string name="stats_overlay_label">REAL VAQTDA FPS / CPU / GPU QATLAMI</string>
+    <string name="toast_stats_overlay_permission">Statistika qatlamini koʻrsatish uchun boshqa ilovalar ustidan koʻrsatish ruxsatini bering</string>
+    <string name="capture_mode_label">YOZISH REJIMI</string>
+    <string name="crop_area_btn_select">HUDUDNI TANLASH</string>
+    <string name="crop_btn_save">HUDUDNI SAQLASH</string>
+    <string name="crop_live_handle">HUDUDNI SURISH</string>
+    <string name="crop_live_handle_locked">HUDUD QULFLANGAN</string>
+    <string name="toast_single_app_android14">Bitta ilovani ajratish uchun Android 14+ talab qilinadi</string>
+    <string name="toast_crop_area_saved">Maxsus yozish hududi saqlandi</string>
+    <string name="toast_crop_overlay_permission">Yozish hududini tanlash uchun boshqa ilovalar ustidan koʻrsatish ruxsatini bering</string>
+    <string name="header_appearance">KOʻRINISH</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">QIROV</string>
+    <string name="theme_slate">SHIFER</string>
+    <string name="accent_color_label">URGU RANGI</string>
+    <string name="header_capture_controls">YOZISH VA BOSHQARUV</string>
+    <string name="header_storage_naming">XOTIRA VA NOMLASH</string>
+    <string name="btn_edit">TAHRIRLASH</string>
+    <string name="rust_engine_badge">RUST NDK DVIGATELI</string>
+    <string name="notif_recovered_title">Yozuv tiklandi</string>
+    <string name="notif_recovered_text">Oldingi yozuv %1$s ichida avtomatik tiklandi</string>
+    <string name="notif_low_memory_saved_title">Yozuv avtomatik saqlandi (xotira kam)</string>
+    <string name="audio_mix_balance_label">AUDIO MIKS BALANSI</string>
+    <string name="audio_mix_game">OʻYIN</string>
+    <string name="audio_mix_balanced">MUVOZANATLI</string>
+    <string name="audio_mix_voice">OVOZ+</string>
+    <string name="hdr_video_label">10-BITLI HDR (HLG)</string>
+    <string name="recordings_browser_title">Soʻnggi yozuvlar</string>
+    <string name="btn_play">IJRO ETISH</string>
+    <string name="btn_share">ULASHISH</string>
+    <string name="countdown_label">YOZISHDAN OLDINGI HISOBLASH</string>
+    <string name="stop_screen_off_label">EKRAN OʻCHGANDA TOʻXTATISH</string>
+    <string name="toast_low_storage_start">Yozishni boshlash uchun boʻsh joy yetarli emas</string>
+    <string name="notif_low_storage_saved_title">Yozuv avtomatik saqlandi (joy kam)</string>
+    <string name="notif_screen_off_saved_title">Yozuv saqlandi (ekran oʻchdi)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">HAQIDA</string>
+    <string name="about_title">ILOVA HAQIDA</string>
+    <string name="about_body">Android ekran yozuvchisi snap24/RecorderX ning Rust tilida qayta yozilgan mustahkam, ochiq kodli talqini: mahalliy Rust NDK yozish dvigateli, SIGKILL dan himoyalangan yengil sof Rust Fragmented MP4 (fMP4) mukseri, 4K va hududni yozish imkoniyati hamda bitta APK ichida jonli AMOLED, Qirov va Shifer mavzulariga ega yagona Rust interfeysi — telemetriyasiz, reklamasiz, kuzatuvsiz.</string>
+    <string name="about_thanks">Screen RecorderX dan foydalanganingiz uchun katta rahmat! Agar u sizga yordam bergan boʻlsa, Ko-fi orqali xayriya qilishni koʻrib chiqing. Bu biz uchun juda muhim, qoʻllab-quvvatlaganingiz uchun rahmat.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">YOPISH</string>
 </resources>

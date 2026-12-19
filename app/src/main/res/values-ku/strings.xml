@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">DEST PÊKIRINA TOMARKIRINÊ</string>
     <string name="stop_recording">WESTANDINA TOMARKIRINÊ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Ez fêm dikim (%d)</string>
     <string name="dialog_auto_orientation_button">Ez fêm dikim</string>
     <string name="dialog_overlay_permission_title">Destûra Overlay Pêdivî ye</string>
-    <string name="dialog_overlay_permission_message">Ji bo nîşankirina bilbila kontrolkerê herikîn, RecorderX destûr hewce dike ku li ser sepanên din nîşan bide. Ji kerema xwe wê li ser ekrana paşîn bidin.</string>
+    <string name="dialog_overlay_permission_message">Ji bo nîşankirina bilbila kontrolkerê herikîn, Screen RecorderX destûr hewce dike ku li ser sepanên din nîşan bide. Ji kerema xwe wê li ser ekrana paşîn bidin.</string>
     <string name="btn_grant">Destûr bide</string>
     <string name="btn_cancel">Betal bike</string>
     <string name="dialog_av1_software_title">⚠ Şîfrekirina Nermalava AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Standardê Pergalê</string>
     <string name="naming_template_helper">Pêşgira xweya bijarte di qutiya şablonê de binivîsin da ku sernavên vîdyoya xweya tomarkirî kesane bikin.\nCihgira {timestamp} lê zêde bikin da ku her pel li gorî mêjûyê li pey hev hatine organîzekirin.\nKarekterên nederbasdar bixweber têne hilanîn, heke vala vala bibe nîşana demjimêrek paqij vedigire.\nFormat: yyyymmdsd_eH. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Swipe bo Recolor</string>
-    <string name="onboarding_swipe_description">Li ser qada sernavê RecorderX li her deverek çep an rast bizivirin da ku di navbera 12 rengên devoka mijarê yên spehî de bizivirin!</string>
+    <string name="onboarding_swipe_description">Li ser qada sernavê Screen RecorderX li her deverek çep an rast bizivirin da ku di navbera 12 rengên devoka mijarê yên spehî de bizivirin!</string>
     <string name="btn_got_it">Fêm kir</string>
     <string name="camera_front">Pêşî</string>
     <string name="camera_back">Vegere</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Tomar hate tomarkirin</string>
     <string name="notification_saved_text">Ji bo dîtina tomarkirina xwe li /Movies/RecorderX bitikîne</string>
     <string name="notification_action_delete">Rake</string>
-    <string name="notification_active_title">RecorderX çalak e</string>
-    <string name="notification_paused_title">RecorderX hate rawestandin</string>
+    <string name="notification_active_title">Screen RecorderX çalak e</string>
+    <string name="notification_paused_title">Screen RecorderX hate rawestandin</string>
     <string name="notification_action_pause">Tomarkirinê rawestîne</string>
     <string name="notification_action_resume">Tomarkirinê bidomîne</string>
     <string name="notification_action_show">Nîşan bide</string>
@@ -132,7 +132,7 @@
     <string name="toast_start_recorder_failed">Destpêkirina tomarkirinê biserneket</string>
     <string name="toast_copied_timestamp">{timestamp} li klîpboardê hate kopîkirin</string>
     <string name="toast_accessibility_permission_mic">Ji kerema xwe destûra gihîştinê ji bo kontrolkirina mîkrofonê çalak bike</string>
-    <string name="toast_camera_permission_required">Ji kerema xwe destûra kamerayê li RecorderX bide</string>
+    <string name="toast_camera_permission_required">Ji kerema xwe destûra kamerayê li Screen RecorderX bide</string>
     <string name="toast_accessibility_permission_screenshot">Ji kerema xwe destûra gihîştinê ji bo kişandina dîmenan çalak bike</string>
     <string name="toast_recording_deleted">Tomar hate jêbirin</string>
     <string name="toast_hardware_av1_not_found">Hardware AV1 nehate dîtin. Di moda Software AV1 de tê tomarkirin…</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Pêveka Kamerayê: OFF</string>
     <string name="toast_camera_armed">Kamera: ON (Bi tomarkirinê re dest pê dike)</string>
     <string name="whats_new_title">ÇI NÛ YE</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Navbera Liquid-Glass û Peldanka Taybet</string>
     <string name="whats_new_glass_desc">Sepan, diyalog, kontrolên herikbar û darikê firçeyê bi camê qeşagirtî û nezelaliya Android 12+, bilbila biçûk a 40dp û cihê tomarkirinê li ser sernavê hat nûkirin.</string>
     <string name="whats_new_engine_title">FPS, Bitrate ya Dînamîk û Çareseriyên Tomarkirinê</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Bilbila Zîrek, Firçe û Agahdarî</string>
     <string name="whats_new_controls_desc">Bilbila amade ya herdemî dema çalak be, bişkojkên rastîn ên agahdariya Android (rewşa Veşartinê diparêze) û Move/Cursor yên xweber tên girtin bi şemitandina ekranê.</string>
     <string name="whats_new_btn">FÊM KIR</string>
+    <string name="bubble_gear_label">BIŞKOJKA MÎHENGAN DI PEQIKÊ DE</string>
+    <string name="saved_in_path_format">Hate tomarkirin li: %1$s</string>
+    <string name="btn_change_location">BIGUHERÎNE</string>
+    <string name="btn_reset">VEGERÎNE</string>
+    <string name="channel_floating_controls">Kontrolên Herikbar</string>
+    <string name="notification_idle_title">Kontrolên Screen RecorderX amade ne</string>
+    <string name="notification_saved_text_format">Bikirtîne da ku tomara xwe li %1$s bibînî</string>
+    <string name="notification_standby_title">Peqika herikbar çalak e</string>
+    <string name="notification_standby_text">Her demê bikirtîne Destpêkirina Tomarkirinê an peqika herikbar veke.</string>
+    <string name="toast_save_location_updated">Cihê tomarkirinê hate nûkirin: %1$s</string>
+    <string name="toast_save_location_reset">Cihê tomarkirinê li /Movies/RecorderX hate vegerandin</string>
+    <string name="toast_save_location_invalid">Gihîştina peldanka bijartî pêk nehat. Ji kerema xwe yeke din hilbijêre.</string>
+    <string name="toast_save_location_fallback">Peldanka taybet ne berdest e, li /Movies/RecorderX tê tomarkirin</string>
+    <string name="toast_fps_capped">Li %2$dx%3$d bi %1$dfps hate sînorkirin</string>
+    <string name="toast_screenshot_needs_recording">Li ser Android 13 û kevntir ji bo dîmengirtinê tomarkirineke çalak pêwîst e</string>
+    <string name="toast_audio_failed_video_only">Girtina deng bi ser neket. Tenê vîdyo tê tomarkirin.</string>
+    <string name="toast_video_config_adjusted">Tomarkirin li %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) hate eyarkirin</string>
+    <string name="whats_new_amoled_title">Navrûya AMOLED ya Rastîn û Peldanka Tomarkirinê ya Taybet</string>
+    <string name="whats_new_amoled_desc">Navrûya AMOLED ya reş a xwerû bi rengên balkêş ên dînamîk, peqikeke herikbar a 40dp û cihê tomarkirinê yê taybet di sernavê de.</string>
+    <string name="toast_no_browser">Tu sepana gerokê nehat dîtin</string>
+    <string name="header_extras_subsystem">AMÛR Û SERPÊŞAN</string>
+    <string name="shizuku_label">ENTEGRASYONA SHIZUKU</string>
+    <string name="shizuku_btn_connect">GIRÊDE</string>
+    <string name="shizuku_btn_connected">DÎSA DESTÛR BIDE</string>
+    <string name="shizuku_btn_disconnect">QUT BIKE</string>
+    <string name="shizuku_status_not_running">Naxebite (sepana Shizuku bide destpêkirin)</string>
+    <string name="shizuku_status_permission_needed">Dixebite — ji bo destûrdayînê GIRÊDE bikirtîne</string>
+    <string name="shizuku_status_disconnected">Qutbûyî — ji bo çalakkirinê GIRÊDE bikirtîne</string>
+    <string name="shizuku_status_ready">Destûr hate dayîn — tê girêdan…</string>
+    <string name="shizuku_status_connected">Girêdayî (shella bilindkirî çalak e)</string>
+    <string name="toast_shizuku_not_running">Shizuku naxebite. Pêşî Shizuku bide destpêkirin.</string>
+    <string name="toast_shizuku_granted">Shizuku hate girêdan û destûr hatin dayîn</string>
+    <string name="toast_shizuku_disconnected">Girêdana Shizuku hate qutkirin</string>
+    <string name="show_touches_label">DI DEMA TOMARKIRINÊ DE DESTLÊDANAN NÎŞAN BIDE</string>
+    <string name="toast_show_touches_needs_permission">Ji bo nîşandana destlêdanan Shizuku girêde an bi rêya ADB destûra WRITE_SECURE_SETTINGS bide</string>
+    <string name="camera_shape_square">Çargoşe</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ŞÊWAZÊ FACECAM</string>
+    <string name="facecam_customize_btn">TAYBET BIKE</string>
+    <string name="facecam_dialog_title">Facecam Taybet Bike</string>
+    <string name="facecam_shape_label">Şêwe</string>
+    <string name="facecam_lens_label">Lensa Kamerayê</string>
+    <string name="facecam_size_label">Mezinahî: %1$d dp</string>
+    <string name="facecam_opacity_label">Nezelalî: %1$d%%</string>
+    <string name="facecam_border_label">Çarçoveyê Nîşan Bide</string>
+    <string name="facecam_lock_label">Cihê Wê Qefilîne</string>
+    <string name="btn_done">QEDIYA</string>
+    <string name="bubble_rec_mode_label">PEQIK DI DEMA TOMARKIRINÊ DE</string>
+    <string name="bubble_rec_mode_hint">VEŞÊRE di dema girtinê de peqikê radike; XEYALET peqika daketî di vîdyoyê de nedîtbar dike lê bikirtandin dimîne. Girtina Tek-Sepanê serpêşanan bi awayekî xwezayî vedişêre.</string>
+    <string name="stats_overlay_label">SERPÊŞANA FPS / CPU / GPU YA ZINDÎ</string>
+    <string name="toast_stats_overlay_permission">Ji bo nîşandana serpêşana statîstîkan destûra Nîşandana Li Ser Sepanên Din bide</string>
+    <string name="capture_mode_label">MODA GIRTINÊ</string>
+    <string name="crop_area_btn_select">QADÊ HILBIJÊRE</string>
+    <string name="crop_btn_save">QADÊ TOMAR BIKE</string>
+    <string name="crop_live_handle">QADÊ BIGUHÊZE</string>
+    <string name="crop_live_handle_locked">QAD HATE QEFILANDIN</string>
+    <string name="toast_single_app_android14">Îzolasyona tek-sepanê Android 14+ dixwaze</string>
+    <string name="toast_crop_area_saved">Qada girtinê ya taybet hate tomarkirin</string>
+    <string name="toast_crop_overlay_permission">Ji bo hilbijartina qada girtinê destûra Nîşandana Li Ser Sepanên Din bide</string>
+    <string name="header_appearance">XUYANG</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">QEŞA</string>
+    <string name="theme_slate">ARDEZ</string>
+    <string name="accent_color_label">RENGÊ BALKÊŞ</string>
+    <string name="header_capture_controls">GIRTIN Û KONTROL</string>
+    <string name="header_storage_naming">HILDAN Û NAVKIRIN</string>
+    <string name="btn_edit">SERERAST BIKE</string>
+    <string name="rust_engine_badge">MOTORA RUST NDK</string>
+    <string name="notif_recovered_title">Tomar Hate Vegerandin</string>
+    <string name="notif_recovered_text">Tomara berê li %1$s bixweber hate vegerandin</string>
+    <string name="notif_low_memory_saved_title">Tomar Bixweber Hate Tomarkirin (Bîr Kêm e)</string>
+    <string name="audio_mix_balance_label">HEVSENGIYA TÊKELKIRINA DENG</string>
+    <string name="audio_mix_game">LÎSTIK</string>
+    <string name="audio_mix_balanced">HEVSENG</string>
+    <string name="audio_mix_voice">DENG+</string>
+    <string name="hdr_video_label">HDR YA 10-BÎT (HLG)</string>
+    <string name="recordings_browser_title">Tomarên Dawî</string>
+    <string name="btn_play">LÊDE</string>
+    <string name="btn_share">PARVE BIKE</string>
+    <string name="countdown_label">JIMARTINA BERÎ TOMARKIRINÊ</string>
+    <string name="stop_screen_off_label">LI GIRTINA DÎMENDERÊ RAWESTÎNE</string>
+    <string name="toast_low_storage_start">Ji bo destpêkirina tomarkirinê valahiya hilanînê têrê nake</string>
+    <string name="notif_low_storage_saved_title">Tomar Bixweber Hate Tomarkirin (Hilanîn Kêm e)</string>
+    <string name="notif_screen_off_saved_title">Tomar Hate Tomarkirin (Dîmender Girtî)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">DERBAR</string>
+    <string name="about_title">DERBAR</string>
+    <string name="about_body">Nûjenkirineke Rust a çavkaniya vekirî û xurt a tomarvanê dîmenderê ya Androidê snap24/RecorderX, ku bi motoreke tomarkirinê ya Rust NDK ya xwecihî, mukserê Fragmented MP4 (fMP4) yê Rust a sivik û li hember SIGKILL parastî, girtina 4K û girtina qadê, û navrûyeke Rust a yekgirtî bi mijarên zindî yên AMOLED, Frost û Slate di yek APK de dixebite — bê telemetrî, bê reklam, bê şopandin.</string>
+    <string name="about_thanks">Gelek spas ji bo bikaranîna Screen RecorderX! Heke alîkariya we kiribe, ji kerema xwe bexşînekê li ser Ko-fi bifikirin. Ev ji bo me pir girîng e û spas ji bo piştevaniya we.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">BIGIRE</string>
 </resources>

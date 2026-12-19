@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ALUSTA SALVESTAMIST</string>
     <string name="stop_recording">PEATASALVESTAMINE</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Ma saan aru (%d)</string>
     <string name="dialog_auto_orientation_button">ma saan aru</string>
     <string name="dialog_overlay_permission_title">Ülekatte luba on nõutav</string>
-    <string name="dialog_overlay_permission_message">Ujuva kontrolleri mulli kuvamiseks vajab RecorderX luba kuvamiseks teiste rakenduste kohal. Palun andke see järgmisel ekraanil.</string>
+    <string name="dialog_overlay_permission_message">Ujuva kontrolleri mulli kuvamiseks vajab Screen RecorderX luba kuvamiseks teiste rakenduste kohal. Palun andke see järgmisel ekraanil.</string>
     <string name="btn_grant">Toetus</string>
     <string name="btn_cancel">Tühista</string>
     <string name="dialog_av1_software_title">⚠ AV1 tarkvara kodeering</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Süsteemi vaikeseade</string>
     <string name="naming_template_helper">Salvestatud videote pealkirjade isikupärastamiseks sisestage mallikasti eelistatud eesliide.\nLisage kohatäide {timestamp}, et tagada iga faili järjestamine kuupäeva järgi.\nSobimatud tähemärgid eemaldatakse automaatselt, kui tühi on vaikimisi puhas ajatempel.\nVorming: yyyyMMdd_HHmmss.0_2 (e.4).</string>
     <string name="onboarding_swipe_title">🎨 Ümbervärvimiseks pühkige</string>
-    <string name="onboarding_swipe_description">Pühkige vasakule või paremale kõikjal üle RecorderX pealkirja ala, et liikuda 12 suurepärase teemaaktsentvärvi vahel!</string>
+    <string name="onboarding_swipe_description">Pühkige vasakule või paremale kõikjal üle Screen RecorderX pealkirja ala, et liikuda 12 suurepärase teemaaktsentvärvi vahel!</string>
     <string name="btn_got_it">Sain aru</string>
     <string name="camera_front">Esiosa</string>
     <string name="camera_back">Tagasi</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Salvestus salvestatud</string>
     <string name="notification_saved_text">Puudutage, et vaadata oma salvestist kaustas /Movies/RecorderX</string>
     <string name="notification_action_delete">Kustuta</string>
-    <string name="notification_active_title">RecorderX on aktiivne</string>
-    <string name="notification_paused_title">RecorderX on peatatud</string>
+    <string name="notification_active_title">Screen RecorderX on aktiivne</string>
+    <string name="notification_paused_title">Screen RecorderX on peatatud</string>
     <string name="notification_action_pause">Peata salvestamine</string>
     <string name="notification_action_resume">Jätka salvestamist</string>
     <string name="notification_action_show">Näita</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Ekraani jäädvustamise luba on keelatud</string>
     <string name="toast_start_recorder_failed">Salvesti käivitamine ebaõnnestus</string>
     <string name="toast_copied_timestamp">{timestamp} kopeeriti lõikelauale</string>
-    <string name="toast_accessibility_permission_mic">Lubage mikrofoni juhtimiseks RecorderX-i juurdepääsetavuse luba</string>
-    <string name="toast_camera_permission_required">Andke rakenduses RecorderX kaamera luba</string>
-    <string name="toast_accessibility_permission_screenshot">Ekraanipiltide tegemiseks lubage RecorderX-ile juurdepääsetavuse luba</string>
+    <string name="toast_accessibility_permission_mic">Lubage mikrofoni juhtimiseks Screen RecorderX-i juurdepääsetavuse luba</string>
+    <string name="toast_camera_permission_required">Andke rakenduses Screen RecorderX kaamera luba</string>
+    <string name="toast_accessibility_permission_screenshot">Ekraanipiltide tegemiseks lubage Screen RecorderX-ile juurdepääsetavuse luba</string>
     <string name="toast_recording_deleted">Salvestis kustutatud</string>
     <string name="toast_hardware_av1_not_found">Riistvara AV1 ei leitud. Salvestamine tarkvara AV1 režiimis…</string>
     <string name="toast_codec_fallback">%1$s-l pole siin riistvarakodeerijat, selle asemel salvestatakse failis %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Kaamera ülekate: VÄLJAS</string>
     <string name="toast_camera_armed">Kaamera: SEES (Käivitub salvestamisega)</string>
     <string name="whats_new_title">MIS ON UUT</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI ja kohandatud kaust</string>
     <string name="whats_new_glass_desc">Rakendus, dialoogid, hõljuvad nupud ja pintsliriba said Android 12+ häguga mattklaasi ilme, kompaktse 40dp mulli ja ülaribal kuvatava salvestuskoha valija.</string>
     <string name="whats_new_engine_title">Dünaamiline FPS, bitikiirus ja parandused</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Nutikam mull, pintsel ja teavitused</string>
     <string name="whats_new_controls_desc">Pidev ooterežiimi mull sisselülitamisel, päris Androidi teavitusnupud (säilitab Peida oleku rakenduse avamisel) ning automaatselt dokkivad Move/Cursor režiimid koos kerimisega.</string>
     <string name="whats_new_btn">SAIN ARU</string>
+    <string name="bubble_gear_label">SEADETE NUPP MULLIS</string>
+    <string name="saved_in_path_format">Salvestatud: %1$s</string>
+    <string name="btn_change_location">MUUDA</string>
+    <string name="btn_reset">LÄHTESTA</string>
+    <string name="channel_floating_controls">Hõljuvad juhtnupud</string>
+    <string name="notification_idle_title">Screen RecorderX-i juhtnupud on valmis</string>
+    <string name="notification_saved_text_format">Puuduta, et vaadata salvestist asukohas %1$s</string>
+    <string name="notification_standby_title">Hõljuv mull on aktiivne</string>
+    <string name="notification_standby_text">Puuduta Alusta salvestamist või ava hõljuv mull igal ajal.</string>
+    <string name="toast_save_location_updated">Salvestuskoht uuendatud: %1$s</string>
+    <string name="toast_save_location_reset">Salvestuskoht lähtestati kausta /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Valitud kaustale ei pääsenud ligi. Vali mõni teine.</string>
+    <string name="toast_save_location_fallback">Kohandatud kaust pole saadaval, salvestatakse kausta /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Piiratud tasemele %1$dfps eraldusvõimel %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Ekraanipildid nõuavad Android 13-s ja vanemates aktiivset salvestamist</string>
+    <string name="toast_audio_failed_video_only">Heli salvestamine ebaõnnestus. Salvestatakse ainult videot.</string>
+    <string name="toast_video_config_adjusted">Salvestamine kohandati: %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Tõeline AMOLED-liides ja kohandatud kaust</string>
+    <string name="whats_new_amoled_desc">Süsimust AMOLED-liides dünaamiliste rõhuvärvidega, kompaktne 40dp hõljuv mull ja päises kuvatav kohandatud salvestuskoht.</string>
+    <string name="toast_no_browser">Brauserirakendust ei leitud</string>
+    <string name="header_extras_subsystem">TÖÖRIISTAD JA ÜLEKATTED</string>
+    <string name="shizuku_label">SHIZUKU INTEGRATSIOON</string>
+    <string name="shizuku_btn_connect">ÜHENDA</string>
+    <string name="shizuku_btn_connected">ANNA UUESTI</string>
+    <string name="shizuku_btn_disconnect">KATKESTA</string>
+    <string name="shizuku_status_not_running">Ei tööta (käivita rakendus Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Töötab — puuduta volitamiseks ÜHENDA</string>
+    <string name="shizuku_status_disconnected">Ühendus katkestatud — puuduta lubamiseks ÜHENDA</string>
+    <string name="shizuku_status_ready">Volitatud — ühendamine…</string>
+    <string name="shizuku_status_connected">Ühendatud (kõrgendatud kest aktiivne)</string>
+    <string name="toast_shizuku_not_running">Shizuku ei tööta. Käivita esmalt Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku ühendatud ja load antud</string>
+    <string name="toast_shizuku_disconnected">Shizuku ühendus katkestatud</string>
+    <string name="show_touches_label">NÄITA PUUDUTUSI SALVESTAMISE AJAL</string>
+    <string name="toast_show_touches_needs_permission">Puudutuste kuvamiseks ühenda Shizuku või anna ADB kaudu luba WRITE_SECURE_SETTINGS</string>
+    <string name="camera_shape_square">Ruut</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ESIKAAMERA STIIL</string>
+    <string name="facecam_customize_btn">KOHANDA</string>
+    <string name="facecam_dialog_title">Kohanda esikaamerat</string>
+    <string name="facecam_shape_label">Kuju</string>
+    <string name="facecam_lens_label">Kaamera objektiiv</string>
+    <string name="facecam_size_label">Suurus: %1$d dp</string>
+    <string name="facecam_opacity_label">Läbipaistmatus: %1$d%%</string>
+    <string name="facecam_border_label">Näita äärist</string>
+    <string name="facecam_lock_label">Lukusta asukoht</string>
+    <string name="btn_done">VALMIS</string>
+    <string name="bubble_rec_mode_label">MULL SALVESTAMISE AJAL</string>
+    <string name="bubble_rec_mode_hint">PEIDA eemaldab mulli jäädvustamise ajaks; KUMMITUS muudab ahendatud mulli videos nähtamatuks, kuid puudutatavaks. Ühe rakenduse jäädvustamine peidab ülekatted süsteemselt.</string>
+    <string name="stats_overlay_label">REAALAJAS FPS / CPU / GPU ÜLEKATE</string>
+    <string name="toast_stats_overlay_permission">Statistika ülekatte kuvamiseks anna luba kuvada teiste rakenduste peal</string>
+    <string name="capture_mode_label">JÄÄDVUSTAMISREŽIIM</string>
+    <string name="crop_area_btn_select">VALI ALA</string>
+    <string name="crop_btn_save">SALVESTA ALA</string>
+    <string name="crop_live_handle">LIIGUTA ALA</string>
+    <string name="crop_live_handle_locked">ALA LUKUSTATUD</string>
+    <string name="toast_single_app_android14">Ühe rakenduse eraldamine nõuab Android 14+</string>
+    <string name="toast_crop_area_saved">Kohandatud jäädvustamisala salvestatud</string>
+    <string name="toast_crop_overlay_permission">Jäädvustamisala valimiseks anna luba kuvada teiste rakenduste peal</string>
+    <string name="header_appearance">VÄLIMUS</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">HÄRMATIS</string>
+    <string name="theme_slate">KILT</string>
+    <string name="accent_color_label">RÕHUVÄRV</string>
+    <string name="header_capture_controls">JÄÄDVUSTAMINE JA JUHTIMINE</string>
+    <string name="header_storage_naming">SALVESTUSRUUM JA NIMETAMINE</string>
+    <string name="btn_edit">MUUDA</string>
+    <string name="rust_engine_badge">RUST NDK MOOTOR</string>
+    <string name="notif_recovered_title">Salvestis taastati</string>
+    <string name="notif_recovered_text">Eelmine salvestis taastati automaatselt asukohas %1$s</string>
+    <string name="notif_low_memory_saved_title">Salvestis salvestati automaatselt (vähe mälu)</string>
+    <string name="audio_mix_balance_label">HELIMIKSI TASAKAAL</string>
+    <string name="audio_mix_game">MÄNG</string>
+    <string name="audio_mix_balanced">TASAKAALUS</string>
+    <string name="audio_mix_voice">HÄÄL+</string>
+    <string name="hdr_video_label">10-BITINE HDR (HLG)</string>
+    <string name="recordings_browser_title">Hiljutised salvestised</string>
+    <string name="btn_play">ESITA</string>
+    <string name="btn_share">JAGA</string>
+    <string name="countdown_label">SALVESTUSEELNE LOENDUR</string>
+    <string name="stop_screen_off_label">PEATA EKRAANI VÄLJALÜLITUMISEL</string>
+    <string name="toast_low_storage_start">Salvestamise alustamiseks pole piisavalt vaba ruumi</string>
+    <string name="notif_low_storage_saved_title">Salvestis salvestati automaatselt (vähe ruumi)</string>
+    <string name="notif_screen_off_saved_title">Salvestis salvestati (ekraan väljas)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">TEAVE</string>
+    <string name="about_title">TEAVE</string>
+    <string name="about_body">Vastupidav, avatud lähtekoodiga Rustis ümber kirjutatud Androidi ekraanisalvesti snap24/RecorderX, mida käitab natiivne Rust NDK salvestusmootor, kerge ja SIGKILL-kindel puhtas Rustis Fragmented MP4 (fMP4) mukser, 4K- ja alasalvestus ning ühtne Rust-kasutajaliides reaalajas AMOLED-, Härmatise- ja Kildateemadega ühesainsas APK-s — null telemeetriat, null reklaami, null jälgimist.</string>
+    <string name="about_thanks">Suur aitäh, et kasutate rakendust Screen RecorderX! Kui sellest on abi olnud, kaaluge palun Ko-fi annetust. See tähendab meile väga palju – aitäh toetuse eest!</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">SULGE</string>
 </resources>

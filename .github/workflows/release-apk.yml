@@ -133,8 +133,8 @@ jobs:
           APKSIGNER=$(find "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/build-tools" -name apksigner | sort -V | tail -n 1)
           "${APKSIGNER}" verify --print-certs "${APK_SRC}"
           mkdir -p release-out
-          cp "${APK_SRC}" "release-out/RecorderX-${INPUT_TAG}.apk"
-          (cd release-out && sha256sum "RecorderX-${INPUT_TAG}.apk" > SHA256SUMS.txt)
+          cp "${APK_SRC}" "release-out/Screen-RecorderX-${INPUT_TAG}.apk"
+          (cd release-out && sha256sum "Screen-RecorderX-${INPUT_TAG}.apk" > SHA256SUMS.txt)
           cat release-out/SHA256SUMS.txt
 
       - name: Clean up temp keystore
@@ -146,7 +146,7 @@ jobs:
         with:
           name: release-${{ inputs.tag }}
           path: |
-            release-out/RecorderX-${{ inputs.tag }}.apk
+            release-out/Screen-RecorderX-${{ inputs.tag }}.apk
             release-out/SHA256SUMS.txt
           retention-days: 14
 
@@ -176,16 +176,16 @@ jobs:
           CHANGELOG="fastlane/metadata/android/en-US/changelogs/${VERSION_CODE}.txt"
           if [ -f "${CHANGELOG}" ]; then
             gh release create "${INPUT_TAG}" \
-              "release-out/RecorderX-${INPUT_TAG}.apk" \
+              "release-out/Screen-RecorderX-${INPUT_TAG}.apk" \
               "release-out/SHA256SUMS.txt" \
-              --title "RecorderX ${INPUT_TAG} (Xnick417x Fork — Rust Rewrite)" \
+              --title "Screen RecorderX ${INPUT_TAG} (Rust Rewrite)" \
               --notes-file "${CHANGELOG}" \
               ${FLAGS}
           else
             gh release create "${INPUT_TAG}" \
-              "release-out/RecorderX-${INPUT_TAG}.apk" \
+              "release-out/Screen-RecorderX-${INPUT_TAG}.apk" \
               "release-out/SHA256SUMS.txt" \
-              --title "RecorderX ${INPUT_TAG} (Xnick417x Fork — Rust Rewrite)" \
-              --notes "Signed unified Rust UI & NDK engine release build for RecorderX ${INPUT_TAG}." \
+              --title "Screen RecorderX ${INPUT_TAG} (Rust Rewrite)" \
+              --notes "Signed unified Rust UI & NDK engine release build for Screen RecorderX ${INPUT_TAG}." \
               ${FLAGS}
           fi

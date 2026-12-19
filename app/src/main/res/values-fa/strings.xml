@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">شروع ضبط</string>
     <string name="stop_recording">توقف ضبط</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">من می فهمم (%d)</string>
     <string name="dialog_auto_orientation_button">می فهمم</string>
     <string name="dialog_overlay_permission_title">مجوز پوشش مورد نیاز است</string>
-    <string name="dialog_overlay_permission_message">برای نمایش حباب کنترلر شناور، RecorderX برای نمایش روی برنامه های دیگر به مجوز نیاز دارد. لطفاً آن را در صفحه بعدی اعطا کنید.</string>
+    <string name="dialog_overlay_permission_message">برای نمایش حباب کنترلر شناور، Screen RecorderX برای نمایش روی برنامه های دیگر به مجوز نیاز دارد. لطفاً آن را در صفحه بعدی اعطا کنید.</string>
     <string name="btn_grant">گرانت</string>
     <string name="btn_cancel">لغو کنید</string>
     <string name="dialog_av1_software_title">⚠ رمزگذاری نرم افزار AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">پیش فرض سیستم</string>
     <string name="naming_template_helper">پیشوند دلخواه خود را در کادر الگو تایپ کنید تا عناوین ویدیوی ذخیره شده خود را شخصی کنید.\nجایگاه {timestamp} را اضافه کنید تا مطمئن شوید که همه فایل ها به ترتیب بر اساس تاریخ سازماندهی می شوند.\nکاراکترهای نامعتبر به طور خودکار حذف می شوند و در صورت خالی بودن، به طور پیش فرض یک مهر زمانی تمیز در نظر گرفته می شود.\nقالب: yyyymmdds_H. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 انگشت خود را برای رنگ‌آمیزی مجدد بکشید</string>
-    <string name="onboarding_swipe_description">انگشت خود را به سمت چپ یا راست در هر جایی روی ناحیه عنوان RecorderX بکشید تا بین 12 رنگ برجسته تم زیبا حرکت کنید!</string>
+    <string name="onboarding_swipe_description">انگشت خود را به سمت چپ یا راست در هر جایی روی ناحیه عنوان Screen RecorderX بکشید تا بین 12 رنگ برجسته تم زیبا حرکت کنید!</string>
     <string name="btn_got_it">متوجه شدم</string>
     <string name="camera_front">جلو</string>
     <string name="camera_back">برگشت</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">ضبط ذخیره شد</string>
     <string name="notification_saved_text">برای مشاهده ضبط خود در /Movies/RecorderX ضربه بزنید</string>
     <string name="notification_action_delete">حذف کنید</string>
-    <string name="notification_active_title">RecorderX فعال است</string>
-    <string name="notification_paused_title">RecorderX متوقف شده است</string>
+    <string name="notification_active_title">Screen RecorderX فعال است</string>
+    <string name="notification_paused_title">Screen RecorderX متوقف شده است</string>
     <string name="notification_action_pause">مکث ضبط</string>
     <string name="notification_action_resume">از سرگیری ضبط</string>
     <string name="notification_action_show">نمایش دهید</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">اجازه ضبط صفحه رد شد</string>
     <string name="toast_start_recorder_failed">ضبط کننده شروع نشد</string>
     <string name="toast_copied_timestamp">{timestamp} در کلیپ بورد کپی شد</string>
-    <string name="toast_accessibility_permission_mic">لطفاً مجوز Accessibility را برای RecorderX برای کنترل میکروفون فعال کنید</string>
-    <string name="toast_camera_permission_required">لطفاً اجازه دوربین را در RecorderX بدهید</string>
-    <string name="toast_accessibility_permission_screenshot">لطفاً مجوز Accessibility را برای RecorderX برای گرفتن اسکرین شات فعال کنید</string>
+    <string name="toast_accessibility_permission_mic">لطفاً مجوز Accessibility را برای Screen RecorderX برای کنترل میکروفون فعال کنید</string>
+    <string name="toast_camera_permission_required">لطفاً اجازه دوربین را در Screen RecorderX بدهید</string>
+    <string name="toast_accessibility_permission_screenshot">لطفاً مجوز Accessibility را برای Screen RecorderX برای گرفتن اسکرین شات فعال کنید</string>
     <string name="toast_recording_deleted">ضبط حذف شد</string>
     <string name="toast_hardware_av1_not_found">سخت افزار AV1 یافت نشد. ضبط در حالت نرم افزار AV1…</string>
     <string name="toast_codec_fallback">%1$s در اینجا رمزگذار سخت افزاری ندارد و در عوض در %2$s ضبط می کند.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">پوشش دوربین: خاموش</string>
     <string name="toast_camera_armed">دوربین: روشن (همزمان با شروع ضبط)</string>
     <string name="whats_new_title">تغییرات جدید</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">رابط کاربری شیشه‌ای و پوشه ذخیره دلخواه</string>
     <string name="whats_new_glass_desc">طراحی مجدد برنامه، پنجره‌ها، کنترل‌های شناور و نوار قلم‌مو با شیشه مات و محوشدگی Android 12+، حباب فشرده 40dp و انتخاب مسیر ذخیره در نوار بالا.</string>
     <string name="whats_new_engine_title">FPS و بیت‌ریت پویا + رفع باگ‌های ضبط</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">حباب هوشمندتر، قلم‌مو و اعلان‌ها</string>
     <string name="whats_new_controls_desc">حباب آماده به کار دائمی در صورت فعال بودن، دکمه‌های واقعی اعلان اندروید (حفظ حالت مخفی هنگام باز کردن برنامه) و جمع شدن خودکار Move/Cursor با امکان اسکرول صفحه.</string>
     <string name="whats_new_btn">متوجه شدم</string>
+    <string name="bubble_gear_label">دکمه تنظیمات در حباب</string>
+    <string name="saved_in_path_format">ذخیره شده در: %1$s</string>
+    <string name="btn_change_location">تغییر</string>
+    <string name="btn_reset">بازنشانی</string>
+    <string name="channel_floating_controls">کنترل‌های شناور</string>
+    <string name="notification_idle_title">کنترل‌های Screen RecorderX آماده است</string>
+    <string name="notification_saved_text_format">برای مشاهده ضبط خود در %1$s ضربه بزنید</string>
+    <string name="notification_standby_title">حباب شناور فعال است</string>
+    <string name="notification_standby_text">هر زمان خواستید روی شروع ضبط بزنید یا حباب شناور را باز کنید.</string>
+    <string name="toast_save_location_updated">محل ذخیره ضبط به‌روزرسانی شد: %1$s</string>
+    <string name="toast_save_location_reset">محل ضبط به /Movies/RecorderX بازنشانی شد</string>
+    <string name="toast_save_location_invalid">دسترسی به پوشه انتخاب‌شده ممکن نیست. لطفاً پوشه دیگری انتخاب کنید.</string>
+    <string name="toast_save_location_fallback">پوشه سفارشی در دسترس نیست، در /Movies/RecorderX ذخیره می‌شود</string>
+    <string name="toast_fps_capped">محدود شده به %1$dfps در %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">گرفتن اسکرین‌شات در Android 13 و پایین‌تر نیاز به ضبط فعال دارد</string>
+    <string name="toast_audio_failed_video_only">ضبط صدا ناموفق بود. فقط ویدیو ضبط می‌شود.</string>
+    <string name="toast_video_config_adjusted">ضبط به %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) تنظیم شد</string>
+    <string name="whats_new_amoled_title">رابط کاربری AMOLED واقعی و پوشه ذخیره سفارشی</string>
+    <string name="whats_new_amoled_desc">رابط کاربری AMOLED کاملاً مشکی با رنگ‌های تاکیدی پویا، حباب شناور جمع‌وجور 40dp و نمایش محل ذخیره سفارشی در سربرگ.</string>
+    <string name="toast_no_browser">برنامه مرورگری یافت نشد</string>
+    <string name="header_extras_subsystem">ابزارها و هم‌پوشانی‌ها</string>
+    <string name="shizuku_label">یکپارچه‌سازی Shizuku</string>
+    <string name="shizuku_btn_connect">اتصال</string>
+    <string name="shizuku_btn_connected">اعطای مجدد</string>
+    <string name="shizuku_btn_disconnect">قطع اتصال</string>
+    <string name="shizuku_status_not_running">در حال اجرا نیست (برنامه Shizuku را باز کنید)</string>
+    <string name="shizuku_status_permission_needed">در حال اجرا — برای مجوز دادن روی «اتصال» بزنید</string>
+    <string name="shizuku_status_disconnected">قطع شده — برای فعال‌سازی روی «اتصال» بزنید</string>
+    <string name="shizuku_status_ready">مجوز داده شد — در حال اتصال…</string>
+    <string name="shizuku_status_connected">متصل (دسترسی شل ارتقایافته فعال است)</string>
+    <string name="toast_shizuku_not_running">Shizuku در حال اجرا نیست. ابتدا Shizuku را اجرا کنید.</string>
+    <string name="toast_shizuku_granted">Shizuku متصل شد و مجوزها اعطا گردید</string>
+    <string name="toast_shizuku_disconnected">اتصال Shizuku قطع شد</string>
+    <string name="show_touches_label">نمایش لمس‌ها هنگام ضبط</string>
+    <string name="toast_show_touches_needs_permission">برای نمایش لمس‌ها، Shizuku را متصل کنید یا WRITE_SECURE_SETTINGS را از طریق ADB اعطا نمایید</string>
+    <string name="camera_shape_square">مربع</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">سبک وب‌کم چهره</string>
+    <string name="facecam_customize_btn">سفارشی‌سازی</string>
+    <string name="facecam_dialog_title">سفارشی‌سازی وب‌کم چهره</string>
+    <string name="facecam_shape_label">شکل</string>
+    <string name="facecam_lens_label">لنز دوربین</string>
+    <string name="facecam_size_label">اندازه: %1$d dp</string>
+    <string name="facecam_opacity_label">شفافیت: %1$d%%</string>
+    <string name="facecam_border_label">نمایش حاشیه</string>
+    <string name="facecam_lock_label">قفل موقعیت</string>
+    <string name="btn_done">انجام شد</string>
+    <string name="bubble_rec_mode_label">حباب هنگام ضبط</string>
+    <string name="bubble_rec_mode_hint">گزینه HIDE حباب را هنگام ضبط مخفی می‌کند؛ گزینه GHOST حباب جمع‌شده را در ویدیو نامرئی نگه می‌دارد اما همچنان قابل لمس است. ضبط تک‌برنامه به‌طور بومی هم‌پوشانی‌ها را مخفی می‌کند.</string>
+    <string name="stats_overlay_label">هم‌پوشانی بلادرنگ FPS / CPU / GPU</string>
+    <string name="toast_stats_overlay_permission">برای نمایش هم‌پوشانی آمار، مجوز نمایش روی برنامه‌های دیگر را بدهید</string>
+    <string name="capture_mode_label">حالت ضبط</string>
+    <string name="crop_area_btn_select">انتخاب ناحیه</string>
+    <string name="crop_btn_save">ذخیره ناحیه</string>
+    <string name="crop_live_handle">جابه‌جایی ناحیه</string>
+    <string name="crop_live_handle_locked">ناحیه قفل شد</string>
+    <string name="toast_single_app_android14">جداسازی تک‌برنامه به Android 14+ نیاز دارد</string>
+    <string name="toast_crop_area_saved">ناحیه ضبط سفارشی ذخیره شد</string>
+    <string name="toast_crop_overlay_permission">برای انتخاب ناحیه ضبط، مجوز نمایش روی برنامه‌های دیگر را بدهید</string>
+    <string name="header_appearance">ظاهر</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">یخ‌زده</string>
+    <string name="theme_slate">سربی</string>
+    <string name="accent_color_label">رنگ تاکیدی</string>
+    <string name="header_capture_controls">ضبط و کنترل‌ها</string>
+    <string name="header_storage_naming">حافظه و نام‌گذاری</string>
+    <string name="btn_edit">ویرایش</string>
+    <string name="rust_engine_badge">موتور Rust NDK</string>
+    <string name="notif_recovered_title">ضبط بازیابی شد</string>
+    <string name="notif_recovered_text">ضبط قبلی به‌طور خودکار در %1$s بازیابی شد</string>
+    <string name="notif_low_memory_saved_title">ضبط خودکار ذخیره شد (حافظه کم)</string>
+    <string name="audio_mix_balance_label">تعادل ترکیب صدا</string>
+    <string name="audio_mix_game">بازی</string>
+    <string name="audio_mix_balanced">متعادل</string>
+    <string name="audio_mix_voice">صدا+</string>
+    <string name="hdr_video_label">۱۰ بیتی HDR (HLG)</string>
+    <string name="recordings_browser_title">ضبط‌های اخیر</string>
+    <string name="btn_play">پخش</string>
+    <string name="btn_share">اشتراک‌گذاری</string>
+    <string name="countdown_label">شمارش معکوس پیش از ضبط</string>
+    <string name="stop_screen_off_label">توقف با خاموش شدن صفحه</string>
+    <string name="toast_low_storage_start">فضای ذخیره آزاد کافی برای شروع ضبط وجود ندارد</string>
+    <string name="notif_low_storage_saved_title">ضبط خودکار ذخیره شد (فضای کم)</string>
+    <string name="notif_screen_off_saved_title">ضبط ذخیره شد (خاموشی صفحه)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">درباره</string>
+    <string name="about_title">درباره</string>
+    <string name="about_body">بازنویسی مقاوم و متن‌باز ضبط‌کننده صفحه اندروید snap24/RecorderX به زبان Rust، با موتور ضبط بومی Rust NDK، ترکیب‌کننده سبک و مقاوم در برابر SIGKILL با فرمت Fragmented MP4 (fMP4) تماماً به زبان Rust، ضبط 4K و ضبط ناحیه، همراه با رابط کاربری یکپارچه Rust و پوسته‌های زنده AMOLED، یخ‌زده و سربی در یک فایل APK — بدون تله‌متری، بدون تبلیغات و بدون ردیابی.</string>
+    <string name="about_thanks">بسیار سپاسگزاریم که از Screen RecorderX استفاده می‌کنید! اگر این برنامه برای شما مفید بوده است، لطفاً حمایت مالی از طریق Ko-fi را در نظر بگیرید. این کار برای ما بسیار ارزشمند است و از پشتیبانی شما متشکریم.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">بستن</string>
 </resources>

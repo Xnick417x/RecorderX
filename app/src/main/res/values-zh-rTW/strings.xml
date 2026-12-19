@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">開始錄影</string>
     <string name="stop_recording">停止錄影</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">我明白了 (%d)</string>
     <string name="dialog_auto_orientation_button">我明白</string>
     <string name="dialog_overlay_permission_title">需要疊加權限</string>
-    <string name="dialog_overlay_permission_message">若要顯示浮動控制器氣泡，RecorderX 需要在其他應用程式上顯示的權限。請在下一個畫面上授予它。</string>
+    <string name="dialog_overlay_permission_message">若要顯示浮動控制器氣泡，Screen RecorderX 需要在其他應用程式上顯示的權限。請在下一個畫面上授予它。</string>
     <string name="btn_grant">格蘭特</string>
     <string name="btn_cancel">取消</string>
     <string name="dialog_av1_software_title">⚠ AV1 軟體編碼</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">系統預設值</string>
     <string name="naming_template_helper">在範本框中鍵入您的首選前綴，以個性化您儲存的影片標題。 \n新增 {timestamp} 佔位符，以確保每個檔案都按日期順序組織。 \n無效字元將自動刪除，如果為空，則預設為乾淨的時間戳記。 \n格式：yyyyMMdd_HHmmss（例如 20260712_143000）。</string>
     <string name="onboarding_swipe_title">🎨 滑動即可重新著色</string>
-    <string name="onboarding_swipe_description">在 RecorderX 標題區域的任何位置向左或向右滑動即可在 12 種華麗的主題強調色之間循環！</string>
+    <string name="onboarding_swipe_description">在 Screen RecorderX 標題區域的任何位置向左或向右滑動即可在 12 種華麗的主題強調色之間循環！</string>
     <string name="btn_got_it">明白了</string>
     <string name="camera_front">正面</string>
     <string name="camera_back">返回</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">錄音已儲存</string>
     <string name="notification_saved_text">點擊即可在 /Movies/RecorderX 中查看您的錄製內容</string>
     <string name="notification_action_delete">刪除</string>
-    <string name="notification_active_title">RecorderX 處於活動狀態</string>
-    <string name="notification_paused_title">RecorderX 已暫停</string>
+    <string name="notification_active_title">Screen RecorderX 處於活動狀態</string>
+    <string name="notification_paused_title">Screen RecorderX 已暫停</string>
     <string name="notification_action_pause">暫停錄音</string>
     <string name="notification_action_resume">恢復錄音</string>
     <string name="notification_action_show">顯示</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">螢幕截圖權限被拒絕</string>
     <string name="toast_start_recorder_failed">無法啟動錄音機</string>
     <string name="toast_copied_timestamp">已將 {timestamp} 複製到剪貼簿</string>
-    <string name="toast_accessibility_permission_mic">請啟用 RecorderX 的輔助功能來控制麥克風</string>
-    <string name="toast_camera_permission_required">請在 RecorderX 中授予相機權限</string>
-    <string name="toast_accessibility_permission_screenshot">請啟用RecorderX的輔助權限才能截圖</string>
+    <string name="toast_accessibility_permission_mic">請啟用 Screen RecorderX 的輔助功能來控制麥克風</string>
+    <string name="toast_camera_permission_required">請在 Screen RecorderX 中授予相機權限</string>
+    <string name="toast_accessibility_permission_screenshot">請啟用Screen RecorderX的輔助權限才能截圖</string>
     <string name="toast_recording_deleted">錄音已刪除</string>
     <string name="toast_hardware_av1_not_found">未找到硬件 AV1。以軟體 AV1 模式錄製...</string>
     <string name="toast_codec_fallback">%1$s 這裡沒有硬體編碼器，而是在 %2$s 中錄製。</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">相機畫面：關閉</string>
     <string name="toast_camera_armed">相機：開啟（隨錄影一同啟動）</string>
     <string name="whats_new_title">最新功能</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">液態玻璃 UI 與自訂儲存目錄</string>
     <string name="whats_new_glass_desc">全新霧面玻璃介面、對話框、懸浮球與畫筆工具列（支援 Android 12+ 背景模糊），精巧 40dp 圓形懸浮球，並於頂欄顯示自訂錄製儲存位置。</string>
     <string name="whats_new_engine_title">動態 FPS / 位元率與核心錄製修復</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">更智慧的懸浮球、畫筆與通知欄</string>
     <string name="whats_new_controls_desc">開啟後常駐待機懸浮球，採用原生 Android 通知按鈕（開啟應用程式仍維持隱藏狀態），畫筆移動與游標模式自動收合並可捲動底層畫面。</string>
     <string name="whats_new_btn">知道了</string>
+    <string name="bubble_gear_label">懸浮球內的設定按鈕</string>
+    <string name="saved_in_path_format">儲存位置：%1$s</string>
+    <string name="btn_change_location">變更</string>
+    <string name="btn_reset">重設</string>
+    <string name="channel_floating_controls">懸浮控制</string>
+    <string name="notification_idle_title">Screen RecorderX 控制項已就緒</string>
+    <string name="notification_saved_text_format">輕觸即可在 %1$s 中檢視您的錄影</string>
+    <string name="notification_standby_title">懸浮球已啟用</string>
+    <string name="notification_standby_text">隨時輕觸「開始錄製」或開啟懸浮球。</string>
+    <string name="toast_save_location_updated">已更新錄影儲存位置：%1$s</string>
+    <string name="toast_save_location_reset">已將錄影位置重設為 /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">無法存取所選資料夾，請選擇其他資料夾。</string>
+    <string name="toast_save_location_fallback">自訂資料夾無法使用，改為儲存至 /Movies/RecorderX</string>
+    <string name="toast_fps_capped">在 %2$dx%3$d 解析度下已限制為 %1$dfps</string>
+    <string name="toast_screenshot_needs_recording">在 Android 13 及以下版本中，擷取螢幕畫面需要正在進行錄影</string>
+    <string name="toast_audio_failed_video_only">音訊擷取失敗，僅錄製視訊。</string>
+    <string name="toast_video_config_adjusted">已將錄影調整為 %1$dx%2$d @ %3$d FPS（%4$.1f Mbps %5$s）</string>
+    <string name="whats_new_amoled_title">純黑 AMOLED 介面與自訂儲存資料夾</string>
+    <string name="whats_new_amoled_desc">純粹極黑的 AMOLED 介面搭配動態強調色、精巧的 40dp 懸浮球，以及顯示於頂部標題列的自訂錄影位置。</string>
+    <string name="toast_no_browser">找不到瀏覽器應用程式</string>
+    <string name="header_extras_subsystem">工具與懸浮視窗</string>
+    <string name="shizuku_label">Shizuku 整合</string>
+    <string name="shizuku_btn_connect">連線</string>
+    <string name="shizuku_btn_connected">重新授權</string>
+    <string name="shizuku_btn_disconnect">中斷連線</string>
+    <string name="shizuku_status_not_running">未執行（請啟動 Shizuku 應用程式）</string>
+    <string name="shizuku_status_permission_needed">執行中 — 輕觸「連線」以授權</string>
+    <string name="shizuku_status_disconnected">已中斷連線 — 輕觸「連線」以啟用</string>
+    <string name="shizuku_status_ready">已授權 — 正在連線…</string>
+    <string name="shizuku_status_connected">已連線（已啟用高權限 Shell）</string>
+    <string name="toast_shizuku_not_running">Shizuku 未執行，請先啟動 Shizuku。</string>
+    <string name="toast_shizuku_granted">已連線至 Shizuku 並授予權限</string>
+    <string name="toast_shizuku_disconnected">已中斷 Shizuku 連線</string>
+    <string name="show_touches_label">錄影時顯示輕觸操作</string>
+    <string name="toast_show_touches_needs_permission">請連線 Shizuku 或透過 ADB 授予 WRITE_SECURE_SETTINGS 權限以顯示輕觸操作</string>
+    <string name="camera_shape_square">方形</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">前鏡頭樣式</string>
+    <string name="facecam_customize_btn">自訂</string>
+    <string name="facecam_dialog_title">自訂前鏡頭</string>
+    <string name="facecam_shape_label">形狀</string>
+    <string name="facecam_lens_label">相機鏡頭</string>
+    <string name="facecam_size_label">大小：%1$d dp</string>
+    <string name="facecam_opacity_label">不透明度：%1$d%%</string>
+    <string name="facecam_border_label">顯示邊框</string>
+    <string name="facecam_lock_label">鎖定位置</string>
+    <string name="btn_done">完成</string>
+    <string name="bubble_rec_mode_label">錄影時懸浮球模式</string>
+    <string name="bubble_rec_mode_hint">「隱藏」會在錄製期間移除懸浮球；「幽靈」會使收合的懸浮球在影片中隱藏但仍可輕觸。單一應用程式擷取會由系統原生隱藏懸浮視窗。</string>
+    <string name="stats_overlay_label">即時 FPS / CPU / GPU 懸浮資訊</string>
+    <string name="toast_stats_overlay_permission">請授予「顯示在其他應用程式上層」權限以顯示效能懸浮資訊</string>
+    <string name="capture_mode_label">擷取模式</string>
+    <string name="crop_area_btn_select">選取區域</string>
+    <string name="crop_btn_save">儲存區域</string>
+    <string name="crop_live_handle">移動區域</string>
+    <string name="crop_live_handle_locked">區域已鎖定</string>
+    <string name="toast_single_app_android14">單一應用程式隔離錄影需要 Android 14+</string>
+    <string name="toast_crop_area_saved">已儲存自訂擷取區域</string>
+    <string name="toast_crop_overlay_permission">請授予「顯示在其他應用程式上層」權限以選取擷取區域</string>
+    <string name="header_appearance">外觀</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">冰霜</string>
+    <string name="theme_slate">岩灰</string>
+    <string name="accent_color_label">強調色</string>
+    <string name="header_capture_controls">擷取與控制</string>
+    <string name="header_storage_naming">儲存與命名</string>
+    <string name="btn_edit">編輯</string>
+    <string name="rust_engine_badge">RUST NDK 引擎</string>
+    <string name="notif_recovered_title">已復原錄影</string>
+    <string name="notif_recovered_text">先前的錄影已自動復原於 %1$s</string>
+    <string name="notif_low_memory_saved_title">錄影已自動儲存（記憶體不足）</string>
+    <string name="audio_mix_balance_label">混音平衡</string>
+    <string name="audio_mix_game">遊戲</string>
+    <string name="audio_mix_balanced">均衡</string>
+    <string name="audio_mix_voice">人聲+</string>
+    <string name="hdr_video_label">10 位元 HDR (HLG)</string>
+    <string name="recordings_browser_title">近期錄影</string>
+    <string name="btn_play">播放</string>
+    <string name="btn_share">分享</string>
+    <string name="countdown_label">錄影前倒數</string>
+    <string name="stop_screen_off_label">關閉螢幕時停止</string>
+    <string name="toast_low_storage_start">可用儲存空間不足，無法開始錄影</string>
+    <string name="notif_low_storage_saved_title">錄影已自動儲存（儲存空間不足）</string>
+    <string name="notif_screen_off_saved_title">錄影已儲存（螢幕已關閉）</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">關於</string>
+    <string name="about_title">關於</string>
+    <string name="about_body">這是 Android 螢幕錄影程式 snap24/RecorderX 的高穩定性開源 Rust 重寫版本，搭載原生 Rust NDK 錄影引擎、輕量且抗 SIGKILL 的純 Rust 分段 MP4 (fMP4) 封裝器、4K 錄影與區域擷取，並在單一 APK 內整合支援即時 AMOLED、冰霜與岩灰主題的統一 Rust 介面——零遙測、零廣告、零追蹤。</string>
+    <string name="about_thanks">非常感謝您使用 Screen RecorderX！如果這款工具對您有所幫助，歡迎考慮透過 Ko-fi 贊助支持。您的支持對我們意義重大，感謝您的鼓勵！</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">關閉</string>
 </resources>

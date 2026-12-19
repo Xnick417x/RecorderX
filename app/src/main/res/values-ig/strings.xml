@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">MALITE RỊKỌDỤ</string>
     <string name="stop_recording">KWỤSỊ RỊKỌDỤ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Aghọtara m (%d)</string>
     <string name="dialog_auto_orientation_button">Aghọtara m</string>
     <string name="dialog_overlay_permission_title">Achọrọ ikike machie</string>
-    <string name="dialog_overlay_permission_message">Iji gosi afụ njikwa na-ese n\'elu mmiri, RecorderX chọrọ ikike igosipụta n\'elu ngwa ndị ọzọ. Biko nye ya na ihuenyo na-esote.</string>
+    <string name="dialog_overlay_permission_message">Iji gosi afụ njikwa na-ese n\'elu mmiri, Screen RecorderX chọrọ ikike igosipụta n\'elu ngwa ndị ọzọ. Biko nye ya na ihuenyo na-esote.</string>
     <string name="btn_grant">Nye ikike</string>
     <string name="btn_cancel">Kagbuo</string>
     <string name="dialog_av1_software_title">⚠ AV1 Software Encoding</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Sistemụ ndabara</string>
     <string name="naming_template_helper">Pịnye prefix masịrị gị n\'igbe ndebiri iji hazie aha vidiyo echekwara gị.\nTinye ebe nchekwa {timestamp} iji hụ na ahaziri faịlụ ọ bụla n\'usoro site na ụbọchị.\nA na-ewepụ mkpụrụedemede ndị na-ezighi ezi na-akpaghị aka, na-edobe na stampụ oge dị ọcha ma ọ bụrụ na ọ tọgbọ chakoo.\nFormat: yyyyMMdd_HHmmss (dịka ọmụmaatụ).</string>
     <string name="onboarding_swipe_title">🎨 Sịgharịa ka ọ bụrụ Recolor</string>
-    <string name="onboarding_swipe_description">Sụgharịa aka ekpe ma ọ bụ aka nri ebe ọ bụla n\'elu mpaghara aha ndekọ RecorderX ka ị gbaa gburugburu n\'etiti agba agba isiokwu 12 mara mma!</string>
+    <string name="onboarding_swipe_description">Sụgharịa aka ekpe ma ọ bụ aka nri ebe ọ bụla n\'elu mpaghara aha ndekọ Screen RecorderX ka ị gbaa gburugburu n\'etiti agba agba isiokwu 12 mara mma!</string>
     <string name="btn_got_it">Nwetara ya</string>
     <string name="camera_front">N\'ihu</string>
     <string name="camera_back">Azu</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Echekwara Ndekọ</string>
     <string name="notification_saved_text">Pịa iji lelee ndekọ gị na /Movies/RecorderX</string>
     <string name="notification_action_delete">Hichapụ</string>
-    <string name="notification_active_title">RecorderX na-arụ ọrụ</string>
-    <string name="notification_paused_title">A kwụsịtụrụ RecorderX</string>
+    <string name="notification_active_title">Screen RecorderX na-arụ ọrụ</string>
+    <string name="notification_paused_title">A kwụsịtụrụ Screen RecorderX</string>
     <string name="notification_action_pause">Kwụsịtụ Ndekọ</string>
     <string name="notification_action_resume">Gaa n\'ihu Ndekọ</string>
     <string name="notification_action_show">Show</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Ajụrụ ikike ijide ihuenyo</string>
     <string name="toast_start_recorder_failed">Kụrụ afọ n\'ala ịmalite ndekọ</string>
     <string name="toast_copied_timestamp">E depụtaghachiri {timestamp} na klipbọọdụ</string>
-    <string name="toast_accessibility_permission_mic">Biko kwe ka ikike Nnweta maka RecorderX chịkwaa igwe okwu</string>
-    <string name="toast_camera_permission_required">Biko nye ikike igwefoto na RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Biko kwe ka ikike Nnweta maka RecorderX see foto ihuenyo</string>
+    <string name="toast_accessibility_permission_mic">Biko kwe ka ikike Nnweta maka Screen RecorderX chịkwaa igwe okwu</string>
+    <string name="toast_camera_permission_required">Biko nye ikike igwefoto na Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Biko kwe ka ikike Nnweta maka Screen RecorderX see foto ihuenyo</string>
     <string name="toast_recording_deleted">Ehichapụrụ ndekọ ahụ</string>
     <string name="toast_hardware_av1_not_found">Ahụghị ngwaike AV1. Na-edekọ na Software AV1…</string>
     <string name="toast_codec_fallback">%1$s enweghị ngwaike koodu ebe a, na-edekọ na %2$s kama.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Mkpuchi Igwefoto: GBANYỤỌ</string>
     <string name="toast_camera_armed">Igwefoto: GBANYE (Na-amalite na ndekọ)</string>
     <string name="whats_new_title">IHE ỌHỤRỤ</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Nchekwa Faịlụ Pụrụ Iche</string>
     <string name="whats_new_glass_desc">Emegharịrị ngwa, windo na ngwaọrụ n\'ụdị enyo nwere Android 12+ blur, obere bọọlụ 40dp, na nhọrọ ebe nchekwa vidiyo nke pụtara n\'elu.</string>
     <string name="whats_new_engine_title">DYN FPS, Bitrate &amp; Ndozi Ndị Isi Ndekọ</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Bọọlụ, Brọsh &amp; Nkwupụta Ka Mma</string>
     <string name="whats_new_controls_desc">Bọọlụ nchebe mgbe ọ na-agbanye, bọtịnụ ngosi Android n\'ezie (na-echekwa ọnọdụ Zoo), na Move/Cursor na-emechi onwe ha ka e nwee ike ịgagharị na ihuenyo.</string>
     <string name="whats_new_btn">AGHỌTARA M</string>
+    <string name="bubble_gear_label">BỌTỊN NTỌALA N\'IME BỌBỤL</string>
+    <string name="saved_in_path_format">Echekwara na: %1$s</string>
+    <string name="btn_change_location">GBANWEE</string>
+    <string name="btn_reset">TỌGHAỊA</string>
+    <string name="channel_floating_controls">Njikwa Na-ese n\'Elu</string>
+    <string name="notification_idle_title">Njikwa Screen RecorderX dị njikere</string>
+    <string name="notification_saved_text_format">Pịa ka i lee ndekọ gị na %1$s</string>
+    <string name="notification_standby_title">Bọbụl na-ese n\'elu na-arụ ọrụ</string>
+    <string name="notification_standby_text">Pịa Malite Ndekọ ma ọ bụ meghee bọbụl na-ese n\'elu oge ọ bụla.</string>
+    <string name="toast_save_location_updated">Emelitere ebe nchekwa ndekọ: %1$s</string>
+    <string name="toast_save_location_reset">Etọgharịrị ebe nchekwa ndekọ gaa na /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Enweghị ike ịbanye na folda ahọpụtara. Biko họrọ nke ọzọ.</string>
+    <string name="toast_save_location_fallback">Folda ahaziri adịghị, na-echekwa na /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Ebelatara ya ruo %1$dfps na %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Nseta ihuenyo chọrọ ndekọ na-arụ ọrụ na Android 13 na nke dị n\'okpuru</string>
+    <string name="toast_audio_failed_video_only">Njide ụda dara. Na-edekọ naanị vidiyo.</string>
+    <string name="toast_video_config_adjusted">Ahaziri ndekọ ka ọ bụrụ %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Ihu AMOLED Ezigbo &amp; Folda Nchekwa Ahaziri</string>
+    <string name="whats_new_amoled_desc">Ihu AMOLED ojii zuru oke nwere agba mgbakwunye na-agbanwe agbanwe, bọbụl na-ese n\'elu dị ntakịrị nke 40dp, na Ebe Ndekọ ahaziri nke egosiri n\'isiokwu.</string>
+    <string name="toast_no_browser">Ahụghị ngwa ihe nchọgharị</string>
+    <string name="header_extras_subsystem">NGWAỌRỤ &amp; MGBECHI</string>
+    <string name="shizuku_label">NJIKỌ SHIZUKU</string>
+    <string name="shizuku_btn_connect">JIKỌỌ</string>
+    <string name="shizuku_btn_connected">NYEGHARỊA IKIKE</string>
+    <string name="shizuku_btn_disconnect">KWỤSỊ NJIKỌ</string>
+    <string name="shizuku_status_not_running">Ọ naghị arụ ọrụ (malite ngwa Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Ọ na-arụ ọrụ — pịa JIKỌỌ ka i nye ikike</string>
+    <string name="shizuku_status_disconnected">Ọ kwụsịrị njikọ — pịa JIKỌỌ ka i gbanye</string>
+    <string name="shizuku_status_ready">Enyela ikike — na-ejikọ…</string>
+    <string name="shizuku_status_connected">Ejikọọla (shell dị elu na-arụ ọrụ)</string>
+    <string name="toast_shizuku_not_running">Shizuku anaghị arụ ọrụ. Buru ụzọ malite Shizuku.</string>
+    <string name="toast_shizuku_granted">Ejikọrọ Shizuku ma nye ikike</string>
+    <string name="toast_shizuku_disconnected">Ekwụsịrị njikọ Shizuku</string>
+    <string name="show_touches_label">GOSI MMETỤ MGBE A NA-EDEKỌ</string>
+    <string name="toast_show_touches_needs_permission">Jikọọ Shizuku ma ọ bụ nye WRITE_SECURE_SETTINGS site na ADB ka i gosi mmetụ</string>
+    <string name="camera_shape_square">Skwea</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ỤDỊ FACECAM</string>
+    <string name="facecam_customize_btn">HAZIE</string>
+    <string name="facecam_dialog_title">Hazie Facecam</string>
+    <string name="facecam_shape_label">Ọdịdị</string>
+    <string name="facecam_lens_label">Lensị Igwefoto</string>
+    <string name="facecam_size_label">Ogo: %1$d dp</string>
+    <string name="facecam_opacity_label">Nkpuchi ìhè: %1$d%%</string>
+    <string name="facecam_border_label">Gosi Oke</string>
+    <string name="facecam_lock_label">Kpọchie Ọnọdụ</string>
+    <string name="btn_done">EMECHAALA</string>
+    <string name="bubble_rec_mode_label">BỌBỤL MGBE A NA-EDEKỌ</string>
+    <string name="bubble_rec_mode_hint">ZOO na-ewepụ bọbụl n\'oge ndekọ; MMỤỌ na-eme ka bọbụl apịakọtara ghara ịhụ anya na vidiyo ka ọ na-adị mfe ịpị. Ndekọ Otu Ngwa na-ezochi mgbechi n\'onwe ya.</string>
+    <string name="stats_overlay_label">MGBECHI FPS / CPU / GPU N\'OGE DỊ UGBU A</string>
+    <string name="toast_stats_overlay_permission">Nye ikike Ngosi n\'Elu Ngwa Ndị Ọzọ ka i gosi mgbechi ọnụọgụ</string>
+    <string name="capture_mode_label">ỌNỌDỤ NDEKỌ</string>
+    <string name="crop_area_btn_select">HỌRỌ EBE</string>
+    <string name="crop_btn_save">CHEKWAA EBE</string>
+    <string name="crop_live_handle">BUGHARỊA EBE</string>
+    <string name="crop_live_handle_locked">AKPỌCHIRI EBE</string>
+    <string name="toast_single_app_android14">Nkewa otu ngwa chọrọ Android 14+</string>
+    <string name="toast_crop_area_saved">Echekwara ebe ndekọ ahaziri</string>
+    <string name="toast_crop_overlay_permission">Nye ikike Ngosi n\'Elu Ngwa Ndị Ọzọ ka i họrọ ebe ndekọ</string>
+    <string name="header_appearance">ỌDỊDỊ</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">SLATE</string>
+    <string name="accent_color_label">AGBA MGBAKWUNYE</string>
+    <string name="header_capture_controls">NDEKỌ &amp; NJIKWA</string>
+    <string name="header_storage_naming">NCHEKWA &amp; AHA</string>
+    <string name="btn_edit">DEZI</string>
+    <string name="rust_engine_badge">INJỊN RUST NDK</string>
+    <string name="notif_recovered_title">Eweghachiri Ndekọ</string>
+    <string name="notif_recovered_text">Eweghachiri ndekọ gara aga na akpaghị aka na %1$s</string>
+    <string name="notif_low_memory_saved_title">Echekwara Ndekọ na Akpaghị Aka (Ncheta Dị Ala)</string>
+    <string name="audio_mix_balance_label">NHATA NGWAKỌ ỤDA</string>
+    <string name="audio_mix_game">EGWUREGWU</string>
+    <string name="audio_mix_balanced">NHATA</string>
+    <string name="audio_mix_voice">OLU+</string>
+    <string name="hdr_video_label">HDR 10-BIT (HLG)</string>
+    <string name="recordings_browser_title">Ndekọ Ndị Nso A</string>
+    <string name="btn_play">KPỌỌ</string>
+    <string name="btn_share">KEE</string>
+    <string name="countdown_label">NGỤKỌTA TUPU NDEKỌ</string>
+    <string name="stop_screen_off_label">KWỤSỊ MGBE IHUENYO GBANYỤRỤ</string>
+    <string name="toast_low_storage_start">Ohere nchekwa ezughị iji malite ndekọ</string>
+    <string name="notif_low_storage_saved_title">Echekwara Ndekọ na Akpaghị Aka (Nchekwa Dị Ala)</string>
+    <string name="notif_screen_off_saved_title">Echekwara Ndekọ (Ihuenyo Gbanyụrụ)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">BANYERE</string>
+    <string name="about_title">BANYERE</string>
+    <string name="about_body">Ntugharị Rust siri ike nke mepere emepe nke ngwa ndekọ ihuenyo Android snap24/RecorderX, nke injịn ndekọ Rust NDK dị n\'ime na-akwado, ihe njikọ Fragmented MP4 (fMP4) Rust dị mfe ma guzogide SIGKILL, ndekọ 4K na ndekọ ebe, nwere ihu Rust dị n\'otu nke nwere isiokwu AMOLED, Frost, na Slate na otu APK — enweghị telemetry, enweghị mgbasa ozi, enweghị nsochi.</string>
+    <string name="about_thanks">Daalụ nke ukwuu maka iji Screen RecorderX! Ọ bụrụ na o nyeere gị aka, biko tụlee inye onyinye Ko-fi. Ọ pụtara ọtụtụ ihe nye anyị ma daalụ maka nkwado gị.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">MECHIE</string>
 </resources>

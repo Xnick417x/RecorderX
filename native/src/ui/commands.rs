@@ -12,6 +12,7 @@ pub const OP_TEXT: u8 = 6;
 pub const OP_CLIP_RECT: u8 = 7;
 pub const OP_RESTORE_CLIP: u8 = 8;
 pub const OP_RADIAL_GLOW: u8 = 9;
+pub const OP_TEXT_WRAP: u8 = 10;
 
 pub const ALIGN_LEFT: u8 = 0;
 pub const ALIGN_CENTER: u8 = 1;
@@ -134,6 +135,14 @@ pub enum StrId {
     Countdown3s = 97,
     Countdown5s = 98,
     LblStopScreenOff = 99,
+    BtnAbout = 100,
+    AboutTitle = 101,
+    AboutVersion = 102,
+    AboutBody = 103,
+    AboutThanks = 104,
+    AboutBtnGithub = 105,
+    AboutBtnKofi = 106,
+    AboutBtnClose = 107,
 }
 
 #[derive(Debug, Default)]
@@ -272,6 +281,29 @@ impl DrawList {
         self.push_u16(str_id as u16);
     }
 
+    #[allow(clippy::too_many_arguments)]
+    pub fn text_wrap(
+        &mut self,
+        x: f32,
+        y: f32,
+        max_w: f32,
+        size_px: f32,
+        color: u32,
+        align: u8,
+        weight: u8,
+        str_id: StrId,
+    ) {
+        self.push_u8(OP_TEXT_WRAP);
+        self.push_f32(x);
+        self.push_f32(y);
+        self.push_f32(max_w);
+        self.push_f32(size_px);
+        self.push_u32(color);
+        self.push_u8(align);
+        self.push_u8(weight);
+        self.push_u16(str_id as u16);
+    }
+
     pub fn clip_rect(&mut self, x: f32, y: f32, w: f32, h: f32) {
         self.push_u8(OP_CLIP_RECT);
         self.push_f32(x);
@@ -369,6 +401,21 @@ impl DrawList {
                     let cx = read_f32(&self.buf, p);
                     write_f32(&mut self.buf, p, viewport_w - cx);
                     p += 20;
+                }
+                OP_TEXT_WRAP => {
+                    if p + 24 > len {
+                        break;
+                    }
+                    let x = read_f32(&self.buf, p);
+                    let w = read_f32(&self.buf, p + 8);
+                    write_f32(&mut self.buf, p, viewport_w - (x + w));
+                    let align = self.buf[p + 20];
+                    self.buf[p + 20] = match align {
+                        ALIGN_LEFT => ALIGN_RIGHT,
+                        ALIGN_RIGHT => ALIGN_LEFT,
+                        other => other,
+                    };
+                    p += 24;
                 }
                 _ => break,
             }

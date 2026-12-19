@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ÎNCEPE ÎNREGISTRAREA</string>
     <string name="stop_recording">OPREȘTE ÎNREGISTRAREA</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Am înțeles (%d)</string>
     <string name="dialog_auto_orientation_button">Înțeleg</string>
     <string name="dialog_overlay_permission_title">Este necesară permisiunea de suprapunere</string>
-    <string name="dialog_overlay_permission_message">Pentru a afișa balonul plutitor al controlerului, RecorderX are nevoie de permisiunea de a se afișa peste alte aplicații. Vă rugăm să o acordați pe următorul ecran.</string>
+    <string name="dialog_overlay_permission_message">Pentru a afișa balonul plutitor al controlerului, Screen RecorderX are nevoie de permisiunea de a se afișa peste alte aplicații. Vă rugăm să o acordați pe următorul ecran.</string>
     <string name="btn_grant">Acordă</string>
     <string name="btn_cancel">Anulează</string>
     <string name="dialog_av1_software_title">⚠ Codificare software AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Implicit sistem</string>
     <string name="naming_template_helper">Introduceți prefixul preferat în caseta șablonului pentru a personaliza titlurile videoclipurilor salvate.\nAdăugați substituentul {timestamp} pentru a vă asigura că fiecare fișier este organizat secvențial în funcție de dată.\nCaracterele nevalide sunt eliminate automat, implicit la un marcaj de timp curat dacă este gol.\nFormat: aaaaMMdd_Hmms (e.Hmms. 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Glisați pentru a recolora</string>
-    <string name="onboarding_swipe_description">Glisați la stânga sau la dreapta oriunde peste zona de titlu al RecorderX pentru a comuta între 12 culori de accent minunate ale temei!</string>
+    <string name="onboarding_swipe_description">Glisați la stânga sau la dreapta oriunde peste zona de titlu al Screen RecorderX pentru a comuta între 12 culori de accent minunate ale temei!</string>
     <string name="btn_got_it">Am înțeles</string>
     <string name="camera_front">Față</string>
     <string name="camera_back">Înapoi</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Înregistrare salvată</string>
     <string name="notification_saved_text">Atingeți pentru a vizualiza înregistrarea în /Filme/RecorderX</string>
     <string name="notification_action_delete">Ștergeți</string>
-    <string name="notification_active_title">RecorderX este activ</string>
-    <string name="notification_paused_title">RecorderX este întrerupt</string>
+    <string name="notification_active_title">Screen RecorderX este activ</string>
+    <string name="notification_paused_title">Screen RecorderX este întrerupt</string>
     <string name="notification_action_pause">Întrerupeți înregistrarea</string>
     <string name="notification_action_resume">Reluați înregistrarea</string>
     <string name="notification_action_show">Arată</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Permisiunea de captură de ecran a fost refuzată</string>
     <string name="toast_start_recorder_failed">Nu s-a pornit înregistratorul</string>
     <string name="toast_copied_timestamp">{timestamp} a fost copiat în clipboard</string>
-    <string name="toast_accessibility_permission_mic">Vă rugăm să activați permisiunea de accesibilitate pentru RecorderX pentru a controla microfonul</string>
-    <string name="toast_camera_permission_required">Vă rugăm să acordați permisiunea Camerei în RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Vă rugăm să activați permisiunea de accesibilitate pentru RecorderX pentru a face capturi de ecran</string>
+    <string name="toast_accessibility_permission_mic">Vă rugăm să activați permisiunea de accesibilitate pentru Screen RecorderX pentru a controla microfonul</string>
+    <string name="toast_camera_permission_required">Vă rugăm să acordați permisiunea Camerei în Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Vă rugăm să activați permisiunea de accesibilitate pentru Screen RecorderX pentru a face capturi de ecran</string>
     <string name="toast_recording_deleted">Înregistrarea a fost ștearsă</string>
     <string name="toast_hardware_av1_not_found">Hardware AV1 nu a fost găsit. Înregistrare în modul software AV1...</string>
     <string name="toast_codec_fallback">%1$s nu are nici un codificator hardware aici, înregistrând în schimb în %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Suprapunere cameră: DEZACTIVATĂ</string>
     <string name="toast_camera_armed">Cameră: PORNITĂ (Începe cu înregistrarea)</string>
     <string name="whats_new_title">CE ESTE NOU</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Interfață Liquid-Glass și folder propriu</string>
     <string name="whats_new_glass_desc">Aplicație, dialoguri, controale plutitoare și pensulă refăcute în sticlă mată cu estompare Android 12+, bulă compactă de 40dp și locație de salvare afișată în antet.</string>
     <string name="whats_new_engine_title">FPS și Bitrate dinamic + Corecții majore</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Bulă, pensulă și notificări mai inteligente</string>
     <string name="whats_new_controls_desc">Bulă de așteptare activă permanent când e pornită, butoane reale de notificare Android (păstrează Ascunde la deschiderea aplicației) și Move/Cursor cu ascundere automată și derulare.</string>
     <string name="whats_new_btn">AM ÎNȚELES</string>
+    <string name="bubble_gear_label">BUTON DE SETĂRI ÎN BULĂ</string>
+    <string name="saved_in_path_format">Salvat în: %1$s</string>
+    <string name="btn_change_location">SCHIMBĂ</string>
+    <string name="btn_reset">RESETEAZĂ</string>
+    <string name="channel_floating_controls">Controale plutitoare</string>
+    <string name="notification_idle_title">Controalele Screen RecorderX sunt gata</string>
+    <string name="notification_saved_text_format">Atinge pentru a vedea înregistrarea în %1$s</string>
+    <string name="notification_standby_title">Bulă plutitoare activă</string>
+    <string name="notification_standby_text">Atinge Începe înregistrarea sau deschide bula plutitoare oricând.</string>
+    <string name="toast_save_location_updated">Locația de salvare actualizată: %1$s</string>
+    <string name="toast_save_location_reset">Locația de salvare resetată la /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Nu s-a putut accesa folderul selectat. Alege altul.</string>
+    <string name="toast_save_location_fallback">Folderul personalizat este indisponibil, se salvează în /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Limitat la %1$dfps la %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Capturile de ecran necesită o înregistrare activă pe Android 13 și versiunile anterioare</string>
+    <string name="toast_audio_failed_video_only">Capturarea audio a eșuat. Se înregistrează doar video.</string>
+    <string name="toast_video_config_adjusted">Înregistrare ajustată la %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Interfață AMOLED autentică și folder de salvare personalizat</string>
+    <string name="whats_new_amoled_desc">Interfață AMOLED negru pur cu culori de accent dinamice, o bulă plutitoare compactă de 40dp și locația personalizată de înregistrare afișată în antet.</string>
+    <string name="toast_no_browser">Nu s-a găsit nicio aplicație de browser</string>
+    <string name="header_extras_subsystem">INSTRUMENTE ȘI SUPRAPUNERI</string>
+    <string name="shizuku_label">INTEGRARE SHIZUKU</string>
+    <string name="shizuku_btn_connect">CONECTEAZĂ</string>
+    <string name="shizuku_btn_connected">REACORDĂ</string>
+    <string name="shizuku_btn_disconnect">DECONECTEAZĂ</string>
+    <string name="shizuku_status_not_running">Nu rulează (pornește aplicația Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Rulează — atinge CONECTEAZĂ pentru autorizare</string>
+    <string name="shizuku_status_disconnected">Deconectat — atinge CONECTEAZĂ pentru activare</string>
+    <string name="shizuku_status_ready">Autorizat — se conectează…</string>
+    <string name="shizuku_status_connected">Conectat (shell cu privilegii activ)</string>
+    <string name="toast_shizuku_not_running">Shizuku nu rulează. Pornește mai întâi Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku conectat și permisiuni acordate</string>
+    <string name="toast_shizuku_disconnected">Shizuku deconectat</string>
+    <string name="show_touches_label">ARATĂ ATINGERILE ÎN TIMPUL ÎNREGISTRĂRII</string>
+    <string name="toast_show_touches_needs_permission">Conectează Shizuku sau acordă WRITE_SECURE_SETTINGS prin ADB pentru a afișa atingerile</string>
+    <string name="camera_shape_square">Pătrat</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">STIL FACECAM</string>
+    <string name="facecam_customize_btn">PERSONALIZEAZĂ</string>
+    <string name="facecam_dialog_title">Personalizează Facecam</string>
+    <string name="facecam_shape_label">Formă</string>
+    <string name="facecam_lens_label">Obiectiv cameră</string>
+    <string name="facecam_size_label">Dimensiune: %1$d dp</string>
+    <string name="facecam_opacity_label">Opacitate: %1$d%%</string>
+    <string name="facecam_border_label">Afișează chenar</string>
+    <string name="facecam_lock_label">Blochează poziția</string>
+    <string name="btn_done">GATA</string>
+    <string name="bubble_rec_mode_label">BULĂ ÎN TIMPUL ÎNREGISTRĂRII</string>
+    <string name="bubble_rec_mode_hint">ASCUNDE elimină bula în timpul capturii; FANTOMĂ face bula restrânsă invizibilă în video, rămânând activă la atingere. Captura unei singure aplicații ascunde suprapunerile nativ.</string>
+    <string name="stats_overlay_label">SUPRAPUNERE FPS / CPU / GPU ÎN TIMP REAL</string>
+    <string name="toast_stats_overlay_permission">Acordă permisiunea de afișare peste alte aplicații pentru a vedea statisticile</string>
+    <string name="capture_mode_label">MOD DE CAPTURĂ</string>
+    <string name="crop_area_btn_select">SELECTEAZĂ ZONA</string>
+    <string name="crop_btn_save">SALVEAZĂ ZONA</string>
+    <string name="crop_live_handle">MUTĂ ZONA</string>
+    <string name="crop_live_handle_locked">ZONĂ BLOCATĂ</string>
+    <string name="toast_single_app_android14">Izolarea unei singure aplicații necesită Android 14+</string>
+    <string name="toast_crop_area_saved">Zona de captură personalizată a fost salvată</string>
+    <string name="toast_crop_overlay_permission">Acordă permisiunea de afișare peste alte aplicații pentru a selecta zona de captură</string>
+    <string name="header_appearance">ASPECT</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">BRUMĂ</string>
+    <string name="theme_slate">ARDEZIE</string>
+    <string name="accent_color_label">CULOARE DE ACCENT</string>
+    <string name="header_capture_controls">CAPTURĂ ȘI CONTROALE</string>
+    <string name="header_storage_naming">STOCARE ȘI DENUMIRE</string>
+    <string name="btn_edit">EDITEAZĂ</string>
+    <string name="rust_engine_badge">MOTOR RUST NDK</string>
+    <string name="notif_recovered_title">Înregistrare recuperată</string>
+    <string name="notif_recovered_text">Înregistrarea anterioară a fost recuperată automat în %1$s</string>
+    <string name="notif_low_memory_saved_title">Înregistrare salvată automat (Memorie redusă)</string>
+    <string name="audio_mix_balance_label">ECHILIBRU MIXAJ AUDIO</string>
+    <string name="audio_mix_game">JOC</string>
+    <string name="audio_mix_balanced">ECHILIBRAT</string>
+    <string name="audio_mix_voice">VOCE+</string>
+    <string name="hdr_video_label">HDR PE 10 BIȚI (HLG)</string>
+    <string name="recordings_browser_title">Înregistrări recente</string>
+    <string name="btn_play">REDĂ</string>
+    <string name="btn_share">DISTRIBUIE</string>
+    <string name="countdown_label">NUMĂRĂTOARE INVERSĂ</string>
+    <string name="stop_screen_off_label">OPREȘTE LA STINGEREA ECRANULUI</string>
+    <string name="toast_low_storage_start">Spațiu liber insuficient pentru a începe înregistrarea</string>
+    <string name="notif_low_storage_saved_title">Înregistrare salvată automat (Spațiu redus)</string>
+    <string name="notif_screen_off_saved_title">Înregistrare salvată (Ecran stins)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">DESPRE</string>
+    <string name="about_title">DESPRE</string>
+    <string name="about_body">O rescriere rezistentă, open-source în Rust a aplicației de înregistrare a ecranului Android snap24/RecorderX, propulsată de un motor nativ Rust NDK, un muxer Fragmented MP4 (fMP4) ușor și imun la SIGKILL în Rust pur, captură 4K și captură de zonă, cu o interfață unificată în Rust și teme live AMOLED, Brumă și Ardezie într-un singur APK — zero telemetrie, zero reclame, zero urmărire.</string>
+    <string name="about_thanks">Îți mulțumim mult că folosești Screen RecorderX! Dacă ți-a fost de ajutor, ia în considerare o donație pe Ko-fi. Înseamnă enorm pentru noi și îți mulțumim pentru susținere.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ÎNCHIDE</string>
 </resources>

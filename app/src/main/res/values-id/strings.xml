@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">MULAI MEREKAM</string>
     <string name="stop_recording">HENTIKAN REKAMAN</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Saya Mengerti (%d)</string>
     <string name="dialog_auto_orientation_button">Saya Mengerti</string>
     <string name="dialog_overlay_permission_title">Izin Hamparan Diperlukan</string>
-    <string name="dialog_overlay_permission_message">Untuk menampilkan gelembung pengontrol mengambang, RecorderX memerlukan izin untuk menampilkannya di aplikasi lain. Silakan mengabulkannya di layar berikutnya.</string>
+    <string name="dialog_overlay_permission_message">Untuk menampilkan gelembung pengontrol mengambang, Screen RecorderX memerlukan izin untuk menampilkannya di aplikasi lain. Silakan mengabulkannya di layar berikutnya.</string>
     <string name="btn_grant">Hibah</string>
     <string name="btn_cancel">Batalkan</string>
     <string name="dialog_av1_software_title">⚠ Pengkodean Perangkat Lunak AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Bawaan Sistem</string>
     <string name="naming_template_helper">Ketik awalan pilihan Anda di kotak templat untuk mempersonalisasi judul video yang disimpan.\nTambahkan placeholder {timestamp} untuk memastikan setiap file disusun secara berurutan berdasarkan tanggal.\nKarakter yang tidak valid akan dihapus secara otomatis, dan ditetapkan secara default ke stempel waktu yang bersih jika kosong.\nFormat: yyyyMMdd_HHmmss (misalnya 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Gesek untuk mewarnai ulang</string>
-    <string name="onboarding_swipe_description">Gesek ke kiri atau kanan di mana saja pada area judul RecorderX untuk beralih di antara 12 warna aksen tema yang menawan!</string>
+    <string name="onboarding_swipe_description">Gesek ke kiri atau kanan di mana saja pada area judul Screen RecorderX untuk beralih di antara 12 warna aksen tema yang menawan!</string>
     <string name="btn_got_it">Mengerti</string>
     <string name="camera_front">Depan</string>
     <string name="camera_back">Kembali</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Rekaman Disimpan</string>
     <string name="notification_saved_text">Ketuk untuk melihat rekaman Anda di /Movies/RecorderX</string>
     <string name="notification_action_delete">Hapus</string>
-    <string name="notification_active_title">RecorderX aktif</string>
-    <string name="notification_paused_title">RecorderX dijeda</string>
+    <string name="notification_active_title">Screen RecorderX aktif</string>
+    <string name="notification_paused_title">Screen RecorderX dijeda</string>
     <string name="notification_action_pause">Jeda Perekaman</string>
     <string name="notification_action_resume">Lanjutkan Perekaman</string>
     <string name="notification_action_show">Tunjukkan</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Izin tangkapan layar ditolak</string>
     <string name="toast_start_recorder_failed">Gagal memulai perekam</string>
     <string name="toast_copied_timestamp">Menyalin {timestamp} ke papan klip</string>
-    <string name="toast_accessibility_permission_mic">Harap aktifkan izin Aksesibilitas bagi RecorderX untuk mengontrol mikrofon</string>
-    <string name="toast_camera_permission_required">Harap berikan izin Kamera di RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Harap aktifkan izin Aksesibilitas bagi RecorderX untuk mengambil tangkapan layar</string>
+    <string name="toast_accessibility_permission_mic">Harap aktifkan izin Aksesibilitas bagi Screen RecorderX untuk mengontrol mikrofon</string>
+    <string name="toast_camera_permission_required">Harap berikan izin Kamera di Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Harap aktifkan izin Aksesibilitas bagi Screen RecorderX untuk mengambil tangkapan layar</string>
     <string name="toast_recording_deleted">Rekaman dihapus</string>
     <string name="toast_hardware_av1_not_found">Perangkat keras AV1 tidak ditemukan. Merekam dalam mode Perangkat Lunak AV1…</string>
     <string name="toast_codec_fallback">%1$s tidak memiliki encoder perangkat keras di sini, melainkan merekam dalam %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Hamparan Kamera: NONAKTIF</string>
     <string name="toast_camera_armed">Kamera: AKTIF (Mulai saat merekam)</string>
     <string name="whats_new_title">YANG BARU</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">UI Liquid-Glass &amp; Folder Simpan Kustom</string>
     <string name="whats_new_glass_desc">Desain baru kaca buram untuk aplikasi, dialog, kontrol melayang &amp; bilah kuas dengan blur Android 12+, gelembung ringkas 40dp, serta pemilih lokasi rekam di bar atas.</string>
     <string name="whats_new_engine_title">FPS &amp; Bitrate Dinamis + Perbaikan Rekam</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Gelembung, Kuas &amp; Notifikasi Lebih Cerdas</string>
     <string name="whats_new_controls_desc">Gelembung standby selalu aktif saat dihidupkan, tombol notifikasi Android asli (menjaga status Sembunyikan), serta mode Move/Cursor kuas otomatis menutup agar layar bisa digulir.</string>
     <string name="whats_new_btn">MENGERTI</string>
+    <string name="bubble_gear_label">TOMBOL PENGATURAN DI GELEMBUNG</string>
+    <string name="saved_in_path_format">Disimpan di: %1$s</string>
+    <string name="btn_change_location">UBAH</string>
+    <string name="btn_reset">RESET</string>
+    <string name="channel_floating_controls">Kontrol Mengambang</string>
+    <string name="notification_idle_title">Kontrol Screen RecorderX siap</string>
+    <string name="notification_saved_text_format">Ketuk untuk melihat rekaman Anda di %1$s</string>
+    <string name="notification_standby_title">Gelembung mengambang aktif</string>
+    <string name="notification_standby_text">Ketuk Mulai Rekam atau buka gelembung mengambang kapan saja.</string>
+    <string name="toast_save_location_updated">Lokasi perekaman diperbarui: %1$s</string>
+    <string name="toast_save_location_reset">Lokasi perekaman direset ke /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Tidak dapat mengakses folder yang dipilih. Silakan pilih yang lain.</string>
+    <string name="toast_save_location_fallback">Folder kustom tidak tersedia, menyimpan ke /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Dibatasi ke %1$dfps pada %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Tangkapan layar memerlukan perekaman aktif di Android 13 ke bawah</string>
+    <string name="toast_audio_failed_video_only">Perekaman audio gagal. Hanya merekam video.</string>
+    <string name="toast_video_config_adjusted">Perekaman disesuaikan ke %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">UI AMOLED Sejati &amp; Folder Simpan Kustom</string>
+    <string name="whats_new_amoled_desc">Antarmuka AMOLED hitam pekat murni dengan warna aksen dinamis, gelembung mengambang ringkas 40dp, dan Lokasi Perekaman kustom yang ditampilkan di header.</string>
+    <string name="toast_no_browser">Aplikasi browser tidak ditemukan</string>
+    <string name="header_extras_subsystem">ALAT &amp; OVERLAY</string>
+    <string name="shizuku_label">INTEGRASI SHIZUKU</string>
+    <string name="shizuku_btn_connect">HUBUNGKAN</string>
+    <string name="shizuku_btn_connected">IZINKAN ULANG</string>
+    <string name="shizuku_btn_disconnect">PUTUSKAN</string>
+    <string name="shizuku_status_not_running">Tidak berjalan (mulai aplikasi Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Berjalan — ketuk HUBUNGKAN untuk mengizinkan</string>
+    <string name="shizuku_status_disconnected">Terputus — ketuk HUBUNGKAN untuk mengaktifkan</string>
+    <string name="shizuku_status_ready">Diizinkan — menghubungkan…</string>
+    <string name="shizuku_status_connected">Terhubung (shell elevated aktif)</string>
+    <string name="toast_shizuku_not_running">Shizuku tidak berjalan. Jalankan Shizuku terlebih dahulu.</string>
+    <string name="toast_shizuku_granted">Shizuku terhubung &amp; izin diberikan</string>
+    <string name="toast_shizuku_disconnected">Shizuku terputus</string>
+    <string name="show_touches_label">TAMPILKAN SENTUHAN SAAT MEREKAM</string>
+    <string name="toast_show_touches_needs_permission">Hubungkan Shizuku atau berikan WRITE_SECURE_SETTINGS melalui ADB untuk menampilkan sentuhan</string>
+    <string name="camera_shape_square">Persegi</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">GAYA FACECAM</string>
+    <string name="facecam_customize_btn">SESUAIKAN</string>
+    <string name="facecam_dialog_title">Sesuaikan Facecam</string>
+    <string name="facecam_shape_label">Bentuk</string>
+    <string name="facecam_lens_label">Lensa Kamera</string>
+    <string name="facecam_size_label">Ukuran: %1$d dp</string>
+    <string name="facecam_opacity_label">Opasitas: %1$d%%</string>
+    <string name="facecam_border_label">Tampilkan Batas</string>
+    <string name="facecam_lock_label">Kunci Posisi</string>
+    <string name="btn_done">SELESAI</string>
+    <string name="bubble_rec_mode_label">GELEMBUNG SAAT MEREKAM</string>
+    <string name="bubble_rec_mode_hint">SEMBUNYIKAN menghapus gelembung selama perekaman; SAMAR membuat gelembung yang diciutkan tidak terlihat di video namun tetap bisa diketuk. Perekaman Satu Aplikasi menyembunyikan overlay secara bawaan.</string>
+    <string name="stats_overlay_label">OVERLAY FPS / CPU / GPU REALTIME</string>
+    <string name="toast_stats_overlay_permission">Berikan izin Tampilkan di Atas Aplikasi Lain untuk menampilkan overlay statistik</string>
+    <string name="capture_mode_label">MODE PEREKAMAN</string>
+    <string name="crop_area_btn_select">PILIH AREA</string>
+    <string name="crop_btn_save">SIMPAN AREA</string>
+    <string name="crop_live_handle">GESER AREA</string>
+    <string name="crop_live_handle_locked">AREA TERKUNCI</string>
+    <string name="toast_single_app_android14">Isolasi satu aplikasi memerlukan Android 14+</string>
+    <string name="toast_crop_area_saved">Area perekaman kustom disimpan</string>
+    <string name="toast_crop_overlay_permission">Berikan izin Tampilkan di Atas Aplikasi Lain untuk memilih area perekaman</string>
+    <string name="header_appearance">TAMPILAN</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">SLATE</string>
+    <string name="accent_color_label">WARNA AKSEN</string>
+    <string name="header_capture_controls">PEREKAMAN &amp; KONTROL</string>
+    <string name="header_storage_naming">PENYIMPANAN &amp; PENAMAAN</string>
+    <string name="btn_edit">EDIT</string>
+    <string name="rust_engine_badge">MESIN RUST NDK</string>
+    <string name="notif_recovered_title">Rekaman Dipulihkan</string>
+    <string name="notif_recovered_text">Rekaman sebelumnya dipulihkan otomatis di %1$s</string>
+    <string name="notif_low_memory_saved_title">Rekaman Disimpan Otomatis (Memori Rendah)</string>
+    <string name="audio_mix_balance_label">KESEIMBANGAN MIX AUDIO</string>
+    <string name="audio_mix_game">GAME</string>
+    <string name="audio_mix_balanced">SEIMBANG</string>
+    <string name="audio_mix_voice">SUARA+</string>
+    <string name="hdr_video_label">HDR 10-BIT (HLG)</string>
+    <string name="recordings_browser_title">Rekaman Terbaru</string>
+    <string name="btn_play">PUTAR</string>
+    <string name="btn_share">BAGIKAN</string>
+    <string name="countdown_label">HITUNG MUNDUR PRA-REKAM</string>
+    <string name="stop_screen_off_label">BERHENTI SAAT LAYAR MATI</string>
+    <string name="toast_low_storage_start">Penyimpanan kosong tidak cukup untuk mulai merekam</string>
+    <string name="notif_low_storage_saved_title">Rekaman Disimpan Otomatis (Penyimpanan Rendah)</string>
+    <string name="notif_screen_off_saved_title">Rekaman Disimpan (Layar Mati)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">TENTANG</string>
+    <string name="about_title">TENTANG</string>
+    <string name="about_body">Penulisan ulang Rust sumber terbuka yang tangguh dari perekam layar Android snap24/RecorderX, ditenagai mesin perekaman Rust NDK bawaan, muxer Fragmented MP4 (fMP4) Rust murni yang ringan dan tahan SIGKILL, perekaman 4K dan perekaman area, dengan UI Rust terpadu bertema AMOLED, Frost, dan Slate langsung dalam satu APK — tanpa telemetri, tanpa iklan, tanpa pelacakan.</string>
+    <string name="about_thanks">Terima kasih banyak telah menggunakan Screen RecorderX! Jika aplikasi ini membantu Anda, silakan pertimbangkan donasi Ko-fi. Itu sangat berarti bagi kami dan terima kasih atas dukungan Anda.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">TUTUP</string>
 </resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">START RECORDING</string>
     <string name="stop_recording">STOP RECORDING</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -89,7 +89,7 @@
         <item>MAX</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Advanced settings are automatically saved.</string>
     <string name="accessibility_desc">Used solely to trigger native system screenshots during screen recording sessions without interrupting the video capture.</string>
 
@@ -117,7 +117,7 @@
 
     <!-- Overlay Permission Dialog -->
     <string name="dialog_overlay_permission_title">Overlay Permission Required</string>
-    <string name="dialog_overlay_permission_message">To display the floating controller bubble, RecorderX needs permission to display over other apps. Please grant it on the next screen.</string>
+    <string name="dialog_overlay_permission_message">To display the floating controller bubble, Screen RecorderX needs permission to display over other apps. Please grant it on the next screen.</string>
     <string name="btn_grant">Grant</string>
     <string name="btn_cancel">Cancel</string>
 
@@ -139,7 +139,7 @@
 
     <!-- Swipe Onboarding Overlay -->
     <string name="onboarding_swipe_title">🎨 Swipe to Recolor</string>
-    <string name="onboarding_swipe_description">Swipe left or right anywhere over the RecorderX title area to cycle between 12 gorgeous theme accent colors!</string>
+    <string name="onboarding_swipe_description">Swipe left or right anywhere over the Screen RecorderX title area to cycle between 12 gorgeous theme accent colors!</string>
     <string name="btn_got_it">Got It</string>
 
     <!-- Floating Bubble Facecam Controls -->
@@ -161,13 +161,13 @@
     <string name="channel_recorder_service">Recorder Service</string>
     <string name="channel_recording_saved">Recording Saved</string>
     <string name="channel_floating_controls">Floating Controls</string>
-    <string name="notification_idle_title">RecorderX controls ready</string>
+    <string name="notification_idle_title">Screen RecorderX controls ready</string>
     <string name="notification_saved_title">Recording Saved</string>
     <string name="notification_saved_text">Tap to view your recording in /Movies/RecorderX</string>
     <string name="notification_saved_text_format" tools:ignore="MissingTranslation">Tap to view your recording in %1$s</string>
     <string name="notification_action_delete">Delete</string>
-    <string name="notification_active_title">RecorderX is active</string>
-    <string name="notification_paused_title">RecorderX is paused</string>
+    <string name="notification_active_title">Screen RecorderX is active</string>
+    <string name="notification_paused_title">Screen RecorderX is paused</string>
     <string name="notification_standby_title" tools:ignore="MissingTranslation">Floating bubble active</string>
     <string name="notification_standby_text" tools:ignore="MissingTranslation">Tap Start Recording or open the floating bubble anytime.</string>
     <string name="notification_action_pause">Pause Recording</string>
@@ -191,9 +191,9 @@
     <string name="toast_save_location_reset" tools:ignore="MissingTranslation">Recording location reset to /Movies/RecorderX</string>
     <string name="toast_save_location_invalid" tools:ignore="MissingTranslation">Could not access selected folder. Please pick another.</string>
     <string name="toast_save_location_fallback" tools:ignore="MissingTranslation">Custom folder unavailable, saving to /Movies/RecorderX</string>
-    <string name="toast_accessibility_permission_mic">Please enable Accessibility permission for RecorderX to control mic</string>
-    <string name="toast_camera_permission_required">Please grant Camera permission in RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Please enable Accessibility permission for RecorderX to take screenshots</string>
+    <string name="toast_accessibility_permission_mic">Please enable Accessibility permission for Screen RecorderX to control mic</string>
+    <string name="toast_camera_permission_required">Please grant Camera permission in Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Please enable Accessibility permission for Screen RecorderX to take screenshots</string>
     <string name="toast_recording_deleted">Recording deleted</string>
     <string name="toast_hardware_av1_not_found">Hardware AV1 not found. Recording in Software AV1 mode…</string>
     <string name="toast_codec_fallback">%1$s has no hardware encoder here, recording in %2$s instead.</string>
@@ -230,9 +230,9 @@
     <string name="toast_camera_off">Camera Overlay: OFF</string>
     <string name="toast_camera_armed">Camera: ON (Starts with recording)</string>
 
-    <!-- What's New Dialog (v3.2.2b) -->
+    <!-- What's New Dialog (v3.2.3) -->
     <string name="whats_new_title">WHAT\'S NEW</string>
-    <string name="whats_new_version">v3.2.2b</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Custom Save Folder</string>
     <string name="whats_new_glass_desc">Redesigned app, dialogs, floating controls &amp; brush toolbar in frosted glass with Android 12+ blur, a compact 40dp bubble, and custom Recording Location shown in the header.</string>
     <string name="whats_new_amoled_title" tools:ignore="MissingTranslation">True AMOLED UI &amp; Custom Save Folder</string>
@@ -322,4 +322,12 @@
     <string name="toast_low_storage_start" tools:ignore="MissingTranslation">Not enough free storage to start recording</string>
     <string name="notif_low_storage_saved_title" tools:ignore="MissingTranslation">Recording Auto-Saved (Low Storage)</string>
     <string name="notif_screen_off_saved_title" tools:ignore="MissingTranslation">Recording Saved (Screen Off)</string>
+    <string name="header_brand_title" tools:ignore="MissingTranslation">Screen RecorderX</string>
+    <string name="btn_about" tools:ignore="MissingTranslation">ABOUT</string>
+    <string name="about_title" tools:ignore="MissingTranslation">ABOUT</string>
+    <string name="about_body" tools:ignore="MissingTranslation">A resilient, open-source Rust rewrite of Android screen recorder snap24/RecorderX, powered by a native Rust NDK recording engine, a lightweight, SIGKILL-proof pure-Rust Fragmented MP4 (fMP4) muxer, 4K capture and area capture, with a unified Rust UI with live AMOLED, Frost, and Slate themes in a single APK — zero telemetry, zero ads, zero tracking.</string>
+    <string name="about_thanks" tools:ignore="MissingTranslation">Thank you so much for using Screen RecorderX! If it has helped you, please consider a Ko-fi donation. It means the world to us and thank you for your support.</string>
+    <string name="about_btn_github" tools:ignore="MissingTranslation">GITHUB</string>
+    <string name="about_btn_kofi" tools:ignore="MissingTranslation">KO-FI</string>
+    <string name="about_btn_close" tools:ignore="MissingTranslation">CLOSE</string>
 </resources>

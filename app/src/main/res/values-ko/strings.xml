@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">녹화 시작</string>
     <string name="stop_recording">녹화 중지</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">이해합니다 (%d)</string>
     <string name="dialog_auto_orientation_button">나는 이해한다</string>
     <string name="dialog_overlay_permission_title">오버레이 권한이 필요합니다</string>
-    <string name="dialog_overlay_permission_message">플로팅 컨트롤러 버블을 표시하려면 RecorderX에 다른 앱 위에 표시할 수 있는 권한이 필요합니다. 다음 화면에서 승인해 주세요.</string>
+    <string name="dialog_overlay_permission_message">플로팅 컨트롤러 버블을 표시하려면 Screen RecorderX에 다른 앱 위에 표시할 수 있는 권한이 필요합니다. 다음 화면에서 승인해 주세요.</string>
     <string name="btn_grant">그랜트</string>
     <string name="btn_cancel">취소</string>
     <string name="dialog_av1_software_title">⚠ AV1 소프트웨어 인코딩</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">시스템 기본값</string>
     <string name="naming_template_helper">템플릿 상자에 원하는 접두사를 입력하여 저장된 비디오 타이틀을 맞춤 설정하세요.\n{timestamp} 자리 표시자를 추가하여 모든 파일이 날짜별로 순차적으로 구성되도록 하세요.\n잘못된 문자는 자동으로 제거되며, 비어 있으면 기본적으로 깨끗한 타임스탬프가 됩니다.\n형식: yyyyMMdd_HHmmss(예: 20260712_143000)</string>
     <string name="onboarding_swipe_title">🎨 스와이프하여 다시 칠하기</string>
-    <string name="onboarding_swipe_description">RecorderX 제목 영역 어디에서나 왼쪽이나 오른쪽으로 스와이프하면 12가지 멋진 테마 강조 색상이 순환됩니다!</string>
+    <string name="onboarding_swipe_description">Screen RecorderX 제목 영역 어디에서나 왼쪽이나 오른쪽으로 스와이프하면 12가지 멋진 테마 강조 색상이 순환됩니다!</string>
     <string name="btn_got_it">알았어</string>
     <string name="camera_front">전면</string>
     <string name="camera_back">뒤로</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">녹음이 저장되었습니다</string>
     <string name="notification_saved_text">/Movies/RecorderX에서 녹화 내용을 보려면 탭하세요.</string>
     <string name="notification_action_delete">삭제</string>
-    <string name="notification_active_title">RecorderX가 활성화되었습니다</string>
-    <string name="notification_paused_title">RecorderX가 일시중지되었습니다.</string>
+    <string name="notification_active_title">Screen RecorderX가 활성화되었습니다</string>
+    <string name="notification_paused_title">Screen RecorderX가 일시중지되었습니다.</string>
     <string name="notification_action_pause">녹음 일시 정지</string>
     <string name="notification_action_resume">녹음 재개</string>
     <string name="notification_action_show">쇼</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">화면 캡처 권한이 거부되었습니다.</string>
     <string name="toast_start_recorder_failed">녹음기를 시작하지 못했습니다.</string>
     <string name="toast_copied_timestamp">{timestamp}를 클립보드에 복사했습니다.</string>
-    <string name="toast_accessibility_permission_mic">마이크를 제어하려면 RecorderX에 대한 접근성 권한을 활성화하세요.</string>
-    <string name="toast_camera_permission_required">RecorderX에서 카메라 권한을 부여하세요.</string>
-    <string name="toast_accessibility_permission_screenshot">스크린샷을 찍으려면 RecorderX에 대한 접근성 권한을 활성화하세요.</string>
+    <string name="toast_accessibility_permission_mic">마이크를 제어하려면 Screen RecorderX에 대한 접근성 권한을 활성화하세요.</string>
+    <string name="toast_camera_permission_required">Screen RecorderX에서 카메라 권한을 부여하세요.</string>
+    <string name="toast_accessibility_permission_screenshot">스크린샷을 찍으려면 Screen RecorderX에 대한 접근성 권한을 활성화하세요.</string>
     <string name="toast_recording_deleted">녹음이 삭제되었습니다.</string>
     <string name="toast_hardware_av1_not_found">하드웨어 AV1을 찾을 수 없습니다. 소프트웨어 AV1 모드로 녹화 중…</string>
     <string name="toast_codec_fallback">%1$s에는 여기에 하드웨어 인코더가 없으며 대신 %2$s에 기록됩니다.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">카메라 오버레이: 꺼짐</string>
     <string name="toast_camera_armed">카메라: 켜짐 (녹화 시작 시 표시)</string>
     <string name="whats_new_title">업데이트 소식</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI 및 사용자 지정 저장 폴더</string>
     <string name="whats_new_glass_desc">앱, 대화상자, 플로팅 컨트롤 및 브러시 툴바를 Android 12+ 블러가 적용된 반투명 글래스로 개편하고, 40dp 소형 버블과 상단 바에 표시되는 저장 위치 선택기를 추가했습니다.</string>
     <string name="whats_new_engine_title">동적 FPS/비트레이트 및 주요 녹화 수정</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">더 똑똑해진 버블, 브러시 및 알림</string>
     <string name="whats_new_controls_desc">켜짐 시 상시 대기 버블 표시, 실제 Android 알림 버튼(앱 열어도 숨김 상태 유지), 화면 스크롤이 가능한 Move/Cursor 자동 도킹을 지원합니다.</string>
     <string name="whats_new_btn">확인</string>
+    <string name="bubble_gear_label">플로팅 버튼 내 설정 버튼</string>
+    <string name="saved_in_path_format">저장 위치: %1$s</string>
+    <string name="btn_change_location">변경</string>
+    <string name="btn_reset">초기화</string>
+    <string name="channel_floating_controls">플로팅 컨트롤</string>
+    <string name="notification_idle_title">Screen RecorderX 컨트롤 준비됨</string>
+    <string name="notification_saved_text_format">탭하여 %1$s에서 녹화 영상 보기</string>
+    <string name="notification_standby_title">플로팅 버튼 활성화됨</string>
+    <string name="notification_standby_text">언제든 녹화 시작을 탭하거나 플로팅 버튼을 여세요.</string>
+    <string name="toast_save_location_updated">녹화 저장 위치가 업데이트됨: %1$s</string>
+    <string name="toast_save_location_reset">녹화 저장 위치가 /Movies/RecorderX로 초기화되었습니다</string>
+    <string name="toast_save_location_invalid">선택한 폴더에 접근할 수 없습니다. 다른 폴더를 선택하세요.</string>
+    <string name="toast_save_location_fallback">사용자 지정 폴더를 사용할 수 없어 /Movies/RecorderX에 저장합니다</string>
+    <string name="toast_fps_capped">%2$dx%3$d 해상도에서 %1$dfps로 제한됨</string>
+    <string name="toast_screenshot_needs_recording">Android 13 이하에서는 녹화 중에만 스크린샷을 찍을 수 있습니다</string>
+    <string name="toast_audio_failed_video_only">오디오 캡처에 실패했습니다. 비디오만 녹화합니다.</string>
+    <string name="toast_video_config_adjusted">녹화 설정이 %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)(으)로 조정됨</string>
+    <string name="whats_new_amoled_title">트루 AMOLED UI 및 사용자 지정 저장 폴더</string>
+    <string name="whats_new_amoled_desc">다이내믹 강조 색상을 적용한 순수 리얼 블랙 AMOLED 인터페이스, 컴팩트한 40dp 플로팅 버튼, 헤더에 표시되는 사용자 지정 녹화 저장 위치.</string>
+    <string name="toast_no_browser">브라우저 앱을 찾을 수 없습니다</string>
+    <string name="header_extras_subsystem">도구 및 오버레이</string>
+    <string name="shizuku_label">SHIZUKU 연동</string>
+    <string name="shizuku_btn_connect">연결</string>
+    <string name="shizuku_btn_connected">권한 재부여</string>
+    <string name="shizuku_btn_disconnect">연결 해제</string>
+    <string name="shizuku_status_not_running">실행 중이 아님 (Shizuku 앱을 시작하세요)</string>
+    <string name="shizuku_status_permission_needed">실행 중 — 연결을 탭하여 권한 승인</string>
+    <string name="shizuku_status_disconnected">연결 해제됨 — 연결을 탭하여 활성화</string>
+    <string name="shizuku_status_ready">승인됨 — 연결 중…</string>
+    <string name="shizuku_status_connected">연결됨 (상위 셸 활성화)</string>
+    <string name="toast_shizuku_not_running">Shizuku가 실행 중이 아닙니다. 먼저 Shizuku를 시작하세요.</string>
+    <string name="toast_shizuku_granted">Shizuku 연결 및 권한 부여 완료</string>
+    <string name="toast_shizuku_disconnected">Shizuku 연결 해제됨</string>
+    <string name="show_touches_label">녹화 중 터치 표시</string>
+    <string name="toast_show_touches_needs_permission">터치를 표시하려면 Shizuku를 연결하거나 ADB로 WRITE_SECURE_SETTINGS 권한을 부여하세요</string>
+    <string name="camera_shape_square">정사각형</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">페이스캠 스타일</string>
+    <string name="facecam_customize_btn">사용자 지정</string>
+    <string name="facecam_dialog_title">페이스캠 사용자 지정</string>
+    <string name="facecam_shape_label">모양</string>
+    <string name="facecam_lens_label">카메라 렌즈</string>
+    <string name="facecam_size_label">크기: %1$d dp</string>
+    <string name="facecam_opacity_label">불투명도: %1$d%%</string>
+    <string name="facecam_border_label">테두리 표시</string>
+    <string name="facecam_lock_label">위치 잠금</string>
+    <string name="btn_done">완료</string>
+    <string name="bubble_rec_mode_label">녹화 중 플로팅 버튼</string>
+    <string name="bubble_rec_mode_hint">숨기기(HIDE)는 녹화 중 버튼을 숨기며, 고스트(GHOST)는 축소된 버튼을 영상에서 보이지 않게 하면서 터치는 유지합니다. 단일 앱 캡처는 기본적으로 오버레이를 숨깁니다.</string>
+    <string name="stats_overlay_label">실시간 FPS / CPU / GPU 오버레이</string>
+    <string name="toast_stats_overlay_permission">통계 오버레이를 표시하려면 다른 앱 위에 표시 권한을 허용하세요</string>
+    <string name="capture_mode_label">캡처 모드</string>
+    <string name="crop_area_btn_select">영역 선택</string>
+    <string name="crop_btn_save">영역 저장</string>
+    <string name="crop_live_handle">영역 이동</string>
+    <string name="crop_live_handle_locked">영역 잠금됨</string>
+    <string name="toast_single_app_android14">단일 앱 격리 캡처에는 Android 14 이상이 필요합니다</string>
+    <string name="toast_crop_area_saved">사용자 지정 캡처 영역이 저장되었습니다</string>
+    <string name="toast_crop_overlay_permission">캡처 영역을 선택하려면 다른 앱 위에 표시 권한을 허용하세요</string>
+    <string name="header_appearance">모양</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">프로스트</string>
+    <string name="theme_slate">슬레이트</string>
+    <string name="accent_color_label">강조 색상</string>
+    <string name="header_capture_controls">캡처 및 컨트롤</string>
+    <string name="header_storage_naming">저장소 및 파일명</string>
+    <string name="btn_edit">편집</string>
+    <string name="rust_engine_badge">RUST NDK 엔진</string>
+    <string name="notif_recovered_title">녹화 복구됨</string>
+    <string name="notif_recovered_text">이전 녹화가 %1$s에 자동 복구되었습니다</string>
+    <string name="notif_low_memory_saved_title">녹화 자동 저장됨 (메모리 부족)</string>
+    <string name="audio_mix_balance_label">오디오 믹스 균형</string>
+    <string name="audio_mix_game">게임</string>
+    <string name="audio_mix_balanced">균형</string>
+    <string name="audio_mix_voice">음성+</string>
+    <string name="hdr_video_label">10비트 HDR (HLG)</string>
+    <string name="recordings_browser_title">최근 녹화</string>
+    <string name="btn_play">재생</string>
+    <string name="btn_share">공유</string>
+    <string name="countdown_label">녹화 시작 카운트다운</string>
+    <string name="stop_screen_off_label">화면 꺼짐 시 중지</string>
+    <string name="toast_low_storage_start">녹화를 시작할 여유 저장 공간이 부족합니다</string>
+    <string name="notif_low_storage_saved_title">녹화 자동 저장됨 (저장 공간 부족)</string>
+    <string name="notif_screen_off_saved_title">녹화 저장됨 (화면 꺼짐)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">정보</string>
+    <string name="about_title">정보</string>
+    <string name="about_body">네이티브 Rust NDK 녹화 엔진, 가볍고 SIGKILL에도 안전한 순수 Rust 기반 조각화 MP4(fMP4) 먹서, 4K 캡처 및 영역 캡처를 탑재하고, 단일 APK 내에서 실시간 AMOLED, Frost, Slate 테마를 갖춘 통합 Rust UI를 제공하는 안정적인 오픈소스 Rust 재작성 Android 화면 녹화 앱 snap24/RecorderX입니다. 텔레메트리, 광고, 추적은 전혀 없습니다.</string>
+    <string name="about_thanks">Screen RecorderX를 사용해 주셔서 진심으로 감사합니다! 도움이 되셨다면 Ko-fi 후원을 고려해 주세요. 큰 힘이 되며 응원에 감사드립니다.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">닫기</string>
 </resources>

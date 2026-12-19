@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ჩაწერის დაწყება</string>
     <string name="stop_recording">ჩაწერის შეჩერება</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">მე მესმის (%d)</string>
     <string name="dialog_auto_orientation_button">მესმის</string>
     <string name="dialog_overlay_permission_title">საჭიროა გადაფარვის ნებართვა</string>
-    <string name="dialog_overlay_permission_message">მცურავი კონტროლერის ბუშტის საჩვენებლად, RecorderX საჭიროებს ნებართვას სხვა აპებზე გამოსატანად. გთხოვთ, მიაწოდოთ ის შემდეგ ეკრანზე.</string>
+    <string name="dialog_overlay_permission_message">მცურავი კონტროლერის ბუშტის საჩვენებლად, Screen RecorderX საჭიროებს ნებართვას სხვა აპებზე გამოსატანად. გთხოვთ, მიაწოდოთ ის შემდეგ ეკრანზე.</string>
     <string name="btn_grant">გრანტი</string>
     <string name="btn_cancel">გაუქმება</string>
     <string name="dialog_av1_software_title">⚠ AV1 პროგრამული კოდირება</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">სისტემის ნაგულისხმევი</string>
     <string name="naming_template_helper">შეიყვანეთ სასურველი პრეფიქსი შაბლონის ველში თქვენი შენახული ვიდეოს სათაურების პერსონალიზებისთვის.\nდაამატეთ {timestamp} ჩანაცვლების ველი, რათა დარწმუნდეთ, რომ ყველა ფაილი თანმიმდევრულად არის ორგანიზებული თარიღის მიხედვით.\nარასწორი სიმბოლოები ავტომატურად წაიშლება, ნაგულისხმევად სუფთა დროის შტამპი, თუ ცარიელია.\nფორმატი: yyyymmdsd_H 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 გადაფურცლეთ ხელახლა ფერისთვის</string>
-    <string name="onboarding_swipe_description">გადაფურცლეთ მარცხნივ ან მარჯვნივ სადმე RecorderX სათაურის არეზე, რომ გადაიტანოთ ციკლი 12 მშვენიერი თემის აქცენტის ფერს შორის!</string>
+    <string name="onboarding_swipe_description">გადაფურცლეთ მარცხნივ ან მარჯვნივ სადმე Screen RecorderX სათაურის არეზე, რომ გადაიტანოთ ციკლი 12 მშვენიერი თემის აქცენტის ფერს შორის!</string>
     <string name="btn_got_it">გავიგე</string>
     <string name="camera_front">წინა</string>
     <string name="camera_back">უკან</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">ჩანაწერი შენახულია</string>
     <string name="notification_saved_text">შეეხეთ თქვენი ჩანაწერის სანახავად /Movies/RecorderX-ში</string>
     <string name="notification_action_delete">წაშლა</string>
-    <string name="notification_active_title">RecorderX აქტიურია</string>
-    <string name="notification_paused_title">RecorderX შეჩერებულია</string>
+    <string name="notification_active_title">Screen RecorderX აქტიურია</string>
+    <string name="notification_paused_title">Screen RecorderX შეჩერებულია</string>
     <string name="notification_action_pause">ჩაწერის პაუზა</string>
     <string name="notification_action_resume">ჩაწერის განახლება</string>
     <string name="notification_action_show">ჩვენება</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">ეკრანის გადაღების ნებართვა უარყოფილია</string>
     <string name="toast_start_recorder_failed">ჩამწერის გაშვება ვერ მოხერხდა</string>
     <string name="toast_copied_timestamp">{timestamp} კოპირებულია ბუფერში</string>
-    <string name="toast_accessibility_permission_mic">გთხოვთ, ჩართოთ RecorderX-ისთვის ხელმისაწვდომობის ნებართვა მიკროფონის სამართავად</string>
-    <string name="toast_camera_permission_required">გთხოვთ, მიანიჭოთ კამერის ნებართვა RecorderX-ში</string>
-    <string name="toast_accessibility_permission_screenshot">გთხოვთ, ჩართოთ RecorderX-ისთვის ხელმისაწვდომობის ნებართვა ეკრანის ანაბეჭდების გადასაღებად</string>
+    <string name="toast_accessibility_permission_mic">გთხოვთ, ჩართოთ Screen RecorderX-ისთვის ხელმისაწვდომობის ნებართვა მიკროფონის სამართავად</string>
+    <string name="toast_camera_permission_required">გთხოვთ, მიანიჭოთ კამერის ნებართვა Screen RecorderX-ში</string>
+    <string name="toast_accessibility_permission_screenshot">გთხოვთ, ჩართოთ Screen RecorderX-ისთვის ხელმისაწვდომობის ნებართვა ეკრანის ანაბეჭდების გადასაღებად</string>
     <string name="toast_recording_deleted">ჩანაწერი წაიშალა</string>
     <string name="toast_hardware_av1_not_found">აპარატურა AV1 ვერ მოიძებნა. ჩაწერა პროგრამული უზრუნველყოფის AV1 რეჟიმში…</string>
     <string name="toast_codec_fallback">%1$s-ს აქ არ აქვს აპარატურის შიფრატორი, ჩაწერა %2$s-ში.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">კამერის გადაფარვა: გამორთულია</string>
     <string name="toast_camera_armed">კამერა: ჩართულია (იწყება ჩაწერასთან ერთად)</string>
     <string name="whats_new_title">რა არის ახალი</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI და შენახვის საქაღალდე</string>
     <string name="whats_new_glass_desc">განახლებული მქრქალი შუშის ინტერფეისი Android 12+ ბუნდოვანებით, კომპაქტური 40dp ბუშტი და სათაურში ნაჩვენები ჩაწერის საქაღალდის არჩევა.</string>
     <string name="whats_new_engine_title">დინამიური FPS, ბიტრეიტი და გასწორებები</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">უფრო ჭკვიანი ბუშტი, ფუნჯი და შეტყობინებები</string>
     <string name="whats_new_controls_desc">მუდმივი მოლოდინის ბუშტი ჩართვისას, Android-ის რეალური შეტყობინების ღილაკები (ინახავს დამალულ სტატუსს) და ეკრანის სქროლვით ავტო-ჩაკეცვადი Move/Cursor.</string>
     <string name="whats_new_btn">გასაგებია</string>
+    <string name="bubble_gear_label">პარამეტრების ღილაკი ბუშტში</string>
+    <string name="saved_in_path_format">შენახულია აქ: %1$s</string>
+    <string name="btn_change_location">შეცვლა</string>
+    <string name="btn_reset">განულება</string>
+    <string name="channel_floating_controls">მცურავი მართვის ღილაკები</string>
+    <string name="notification_idle_title">Screen RecorderX მართვა მზადაა</string>
+    <string name="notification_saved_text_format">შეეხეთ ჩანაწერის სანახავად აქ: %1$s</string>
+    <string name="notification_standby_title">მცურავი ბუშტი აქტიურია</string>
+    <string name="notification_standby_text">შეეხეთ ჩაწერის დაწყებას ან გახსენით მცურავი ბუშტი ნებისმიერ დროს.</string>
+    <string name="toast_save_location_updated">ჩაწერის მდებარეობა განახლდა: %1$s</string>
+    <string name="toast_save_location_reset">ჩაწერის მდებარეობა დაბრუნდა /Movies/RecorderX-ზე</string>
+    <string name="toast_save_location_invalid">არჩეულ საქაღალდეზე წვდომა ვერ მოხერხდა. გთხოვთ აირჩიოთ სხვა.</string>
+    <string name="toast_save_location_fallback">მორგებული საქაღალდე მიუწვდომელია, ინახება /Movies/RecorderX-ში</string>
+    <string name="toast_fps_capped">შეზღუდულია %1$dfps-მდე %2$dx%3$d-ზე</string>
+    <string name="toast_screenshot_needs_recording">ეკრანის ანაბეჭდებს Android 13-სა და უფრო ძველ ვერსიებზე აქტიური ჩაწერა სჭირდება</string>
+    <string name="toast_audio_failed_video_only">აუდიოს ჩაწერა ვერ მოხერხდა. იწერება მხოლოდ ვიდეო.</string>
+    <string name="toast_video_config_adjusted">ჩაწერა მორგებულია: %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">ნამდვილი AMOLED UI და მორგებული შესანახი საქაღალდე</string>
+    <string name="whats_new_amoled_desc">სუფთა შავი AMOLED ინტერფეისი დინამიკური აქცენტის ფერებით, კომპაქტური 40dp მცურავი ბუშტით და სათაურში ნაჩვენები ჩაწერის მორგებული მდებარეობით.</string>
+    <string name="toast_no_browser">ბრაუზერის აპი ვერ მოიძებნა</string>
+    <string name="header_extras_subsystem">ხელსაწყოები და ზედდებები</string>
+    <string name="shizuku_label">SHIZUKU ინტეგრაცია</string>
+    <string name="shizuku_btn_connect">დაკავშირება</string>
+    <string name="shizuku_btn_connected">ხელახლა მინიჭება</string>
+    <string name="shizuku_btn_disconnect">გათიშვა</string>
+    <string name="shizuku_status_not_running">არ მუშაობს (გაუშვით Shizuku აპი)</string>
+    <string name="shizuku_status_permission_needed">მუშაობს — ავტორიზაციისთვის შეეხეთ ღილაკს დაკავშირება</string>
+    <string name="shizuku_status_disconnected">გათიშულია — ჩასართავად შეეხეთ ღილაკს დაკავშირება</string>
+    <string name="shizuku_status_ready">ავტორიზებულია — მიმდინარეობს დაკავშირება…</string>
+    <string name="shizuku_status_connected">დაკავშირებულია (ამაღლებული გარსი აქტიურია)</string>
+    <string name="toast_shizuku_not_running">Shizuku არ მუშაობს. ჯერ გაუშვით Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku დაკავშირებულია და ნებართვები მინიჭებულია</string>
+    <string name="toast_shizuku_disconnected">Shizuku გათიშულია</string>
+    <string name="show_touches_label">შეხებების ჩვენება ჩაწერისას</string>
+    <string name="toast_show_touches_needs_permission">შეხებების საჩვენებლად დააკავშირეთ Shizuku ან მიანიჭეთ WRITE_SECURE_SETTINGS ADB-ის მეშვეობით</string>
+    <string name="camera_shape_square">კვადრატი</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">ფეისკამის სტილი</string>
+    <string name="facecam_customize_btn">მორგება</string>
+    <string name="facecam_dialog_title">ფეისკამის მორგება</string>
+    <string name="facecam_shape_label">ფორმა</string>
+    <string name="facecam_lens_label">კამერის ობიექტივი</string>
+    <string name="facecam_size_label">ზომა: %1$d dp</string>
+    <string name="facecam_opacity_label">გაუმჭვირვალობა: %1$d%%</string>
+    <string name="facecam_border_label">ჩარჩოს ჩვენება</string>
+    <string name="facecam_lock_label">პოზიციის დაბლოკვა</string>
+    <string name="btn_done">მზადაა</string>
+    <string name="bubble_rec_mode_label">ბუშტი ჩაწერის დროს</string>
+    <string name="bubble_rec_mode_hint">დამალვა აშორებს ბუშტს ჩაწერის დროს; მოჩვენება ჩაკეცილ ბუშტს ვიდეოში უხილავს ხდის, მაგრამ დაჭერა კვლავ შესაძლებელია. ერთი აპის ჩაწერა ავტომატურად მალავს ზედდებებს.</string>
+    <string name="stats_overlay_label">რეალური დროის FPS / CPU / GPU ზედდება</string>
+    <string name="toast_stats_overlay_permission">სტატისტიკის ზედდების საჩვენებლად მიანიჭეთ სხვა აპების თავზე ჩვენების ნებართვა</string>
+    <string name="capture_mode_label">ჩაწერის რეჟიმი</string>
+    <string name="crop_area_btn_select">არის არჩევა</string>
+    <string name="crop_btn_save">არის შენახვა</string>
+    <string name="crop_live_handle">არის გადატანა</string>
+    <string name="crop_live_handle_locked">არე დაბლოკილია</string>
+    <string name="toast_single_app_android14">ერთი აპის იზოლაცია საჭიროებს Android 14+-ს</string>
+    <string name="toast_crop_area_saved">ჩაწერის მორგებული არე შენახულია</string>
+    <string name="toast_crop_overlay_permission">ჩაწერის არის ასარჩევად მიანიჭეთ სხვა აპების თავზე ჩვენების ნებართვა</string>
+    <string name="header_appearance">გარეგნობა</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ყინვა</string>
+    <string name="theme_slate">ფიქალი</string>
+    <string name="accent_color_label">აქცენტის ფერი</string>
+    <string name="header_capture_controls">ჩაწერა და მართვა</string>
+    <string name="header_storage_naming">საცავი და სახელდება</string>
+    <string name="btn_edit">რედაქტირება</string>
+    <string name="rust_engine_badge">RUST NDK ძრავა</string>
+    <string name="notif_recovered_title">ჩანაწერი აღდგენილია</string>
+    <string name="notif_recovered_text">წინა ჩანაწერი ავტომატურად აღდგა აქ: %1$s</string>
+    <string name="notif_low_memory_saved_title">ჩანაწერი ავტომატურად შეინახა (მეხსიერება იწურება)</string>
+    <string name="audio_mix_balance_label">აუდიო მიქსის ბალანსი</string>
+    <string name="audio_mix_game">თამაში</string>
+    <string name="audio_mix_balanced">დაბალანსებული</string>
+    <string name="audio_mix_voice">ხმა+</string>
+    <string name="hdr_video_label">10-ბიტიანი HDR (HLG)</string>
+    <string name="recordings_browser_title">ბოლო ჩანაწერები</string>
+    <string name="btn_play">დაკვრა</string>
+    <string name="btn_share">გაზიარება</string>
+    <string name="countdown_label">ჩაწერამდე უკუთვლა</string>
+    <string name="stop_screen_off_label">გაჩერება ეკრანის გამორთვისას</string>
+    <string name="toast_low_storage_start">ჩაწერის დასაწყებად არასაკმარისი თავისუფალი ადგილია</string>
+    <string name="notif_low_storage_saved_title">ჩანაწერი ავტომატურად შეინახა (მცირე მეხსიერება)</string>
+    <string name="notif_screen_off_saved_title">ჩანაწერი შენახულია (ეკრანი გამოირთო)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">შესახებ</string>
+    <string name="about_title">შესახებ</string>
+    <string name="about_body">Android ეკრანის ჩამწერი snap24/RecorderX-ის გამძლე, ღია კოდის Rust-ზე გადაწერილი ვერსია, რომელიც მუშაობს ადგილობრივ Rust NDK ჩაწერის ძრავაზე, მსუბუქ და SIGKILL-გამძლე სუფთა Rust Fragmented MP4 (fMP4) მუქსერზე, 4K და არის ჩაწერით, ერთიანი Rust ინტერფეისით ცოცხალი AMOLED, ყინვის და ფიქალის თემებით ერთ APK-ში — ტელემეტრიის, რეკლამების და თვალთვალის გარეშე.</string>
+    <string name="about_thanks">დიდი მადლობა Screen RecorderX-ის გამოყენებისთვის! თუ ის დაგეხმარათ, გთხოვთ განიხილოთ Ko-fi დონაცია. ეს ჩვენთვის ძალიან ბევრს ნიშნავს — მადლობა მხარდაჭერისთვის.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">დახურვა</string>
 </resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">START OPNOME</string>
     <string name="stop_recording">STOP OPNOME</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Ik begrijp het (%d)</string>
     <string name="dialog_auto_orientation_button">Ik begrijp het</string>
     <string name="dialog_overlay_permission_title">Overlay-toestemming vereist</string>
-    <string name="dialog_overlay_permission_message">Om de zwevende controllerbubbel weer te geven, heeft RecorderX toestemming nodig om over andere apps heen weer te geven. Geef deze toestemming op het volgende scherm.</string>
+    <string name="dialog_overlay_permission_message">Om de zwevende controllerbubbel weer te geven, heeft Screen RecorderX toestemming nodig om over andere apps heen weer te geven. Geef deze toestemming op het volgende scherm.</string>
     <string name="btn_grant">Verleen</string>
     <string name="btn_cancel">Annuleer</string>
     <string name="dialog_av1_software_title">⚠ AV1-softwarecodering</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Systeemstandaard</string>
     <string name="naming_template_helper">Typ het voorvoegsel van uw voorkeur in het sjabloonvak om uw opgeslagen videotitels te personaliseren.\nVoeg de tijdelijke aanduiding {timestamp} toe om ervoor te zorgen dat elk bestand opeenvolgend op datum wordt geordend.\nOngeldige tekens worden automatisch verwijderd en krijgen standaard een schone tijdstempel als ze leeg zijn.\nFormaat: jjjjMMdd_HHmmss (bijvoorbeeld 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Veeg naar Opnieuw kleuren</string>
-    <string name="onboarding_swipe_description">Veeg ergens naar links of rechts over het RecorderX-titelgebied om te schakelen tussen 12 prachtige thema-accentkleuren!</string>
+    <string name="onboarding_swipe_description">Veeg ergens naar links of rechts over het Screen RecorderX-titelgebied om te schakelen tussen 12 prachtige thema-accentkleuren!</string>
     <string name="btn_got_it">Ik heb het</string>
     <string name="camera_front">Voorkant</string>
     <string name="camera_back">Terug</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Opname opgeslagen</string>
     <string name="notification_saved_text">Tik om uw opname te bekijken in /Movies/RecorderX</string>
     <string name="notification_action_delete">Verwijderen</string>
-    <string name="notification_active_title">RecorderX is actief</string>
-    <string name="notification_paused_title">RecorderX is gepauzeerd</string>
+    <string name="notification_active_title">Screen RecorderX is actief</string>
+    <string name="notification_paused_title">Screen RecorderX is gepauzeerd</string>
     <string name="notification_action_pause">Pauzeer de opname</string>
     <string name="notification_action_resume">Hervat de opname</string>
     <string name="notification_action_show">Toon</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Toestemming voor schermopname geweigerd</string>
     <string name="toast_start_recorder_failed">Kan de recorder niet starten</string>
     <string name="toast_copied_timestamp">{timestamp} naar klembord gekopieerd</string>
-    <string name="toast_accessibility_permission_mic">Schakel de toegankelijkheidstoestemming in zodat RecorderX de microfoon kan bedienen</string>
-    <string name="toast_camera_permission_required">Geef cameratoestemming in RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Schakel de toegankelijkheidstoestemming in zodat RecorderX schermafbeeldingen kan maken</string>
+    <string name="toast_accessibility_permission_mic">Schakel de toegankelijkheidstoestemming in zodat Screen RecorderX de microfoon kan bedienen</string>
+    <string name="toast_camera_permission_required">Geef cameratoestemming in Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Schakel de toegankelijkheidstoestemming in zodat Screen RecorderX schermafbeeldingen kan maken</string>
     <string name="toast_recording_deleted">Opname verwijderd</string>
     <string name="toast_hardware_av1_not_found">Hardware AV1 niet gevonden. Opnemen in Software AV1-modus…</string>
     <string name="toast_codec_fallback">%1$s heeft hier geen hardware-encoder, maar neemt in plaats daarvan op in %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Camera-overlay: UIT</string>
     <string name="toast_camera_armed">Camera: AAN (Start met opname)</string>
     <string name="whats_new_title">WAT IS ER NIEUW</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Eigen Opslagmap</string>
     <string name="whats_new_glass_desc">App, dialogen, zwevende bediening en penseelbalk vernieuwd in matglas met Android 12+ vervaging, compacte 40dp-bubbel en opnamelocatie zichtbaar in de kopbalk.</string>
     <string name="whats_new_engine_title">Dynamische FPS, Bitrate &amp; Opnamefixes</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Slimmere Bubbel, Penseel &amp; Meldingen</string>
     <string name="whats_new_controls_desc">Altijd actieve stand-by bubbel indien ingeschakeld, echte Android-meldingsknoppen (behoudt Verberg-status bij openen van app) en auto-dock Move/Cursor met scrollbaar scherm.</string>
     <string name="whats_new_btn">BEGREPEN</string>
+    <string name="bubble_gear_label">INSTELLINGSKNOP IN BUBBEL</string>
+    <string name="saved_in_path_format">Opgeslagen in: %1$s</string>
+    <string name="btn_change_location">WIJZIGEN</string>
+    <string name="btn_reset">HERSTEL</string>
+    <string name="channel_floating_controls">Zwevende bediening</string>
+    <string name="notification_idle_title">Screen RecorderX-bediening gereed</string>
+    <string name="notification_saved_text_format">Tik om je opname te bekijken in %1$s</string>
+    <string name="notification_standby_title">Zwevende bubbel actief</string>
+    <string name="notification_standby_text">Tik op Opname starten of open de zwevende bubbel op elk moment.</string>
+    <string name="toast_save_location_updated">Opnamelocatie bijgewerkt: %1$s</string>
+    <string name="toast_save_location_reset">Opnamelocatie hersteld naar /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Geen toegang tot de geselecteerde map. Kies een andere.</string>
+    <string name="toast_save_location_fallback">Aangepaste map niet beschikbaar, opslaan naar /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Beperkt tot %1$dfps bij %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Schermafbeeldingen vereisen een actieve opname op Android 13 en lager</string>
+    <string name="toast_audio_failed_video_only">Audio-opname mislukt. Alleen video wordt opgenomen.</string>
+    <string name="toast_video_config_adjusted">Opname aangepast naar %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Echte AMOLED-interface en aangepaste opslagmap</string>
+    <string name="whats_new_amoled_desc">Gitzwarte AMOLED-interface met dynamische accentkleuren, een compacte 40dp zwevende bubbel en aangepaste opnamelocatie weergegeven in de koptekst.</string>
+    <string name="toast_no_browser">Geen browser-app gevonden</string>
+    <string name="header_extras_subsystem">HULPMIDDELEN &amp; OVERLAYS</string>
+    <string name="shizuku_label">SHIZUKU-INTEGRATIE</string>
+    <string name="shizuku_btn_connect">VERBINDEN</string>
+    <string name="shizuku_btn_connected">OPNIEUW VERLENEN</string>
+    <string name="shizuku_btn_disconnect">VERBREKEN</string>
+    <string name="shizuku_status_not_running">Niet actief (start de Shizuku-app)</string>
+    <string name="shizuku_status_permission_needed">Actief — tik op VERBINDEN om te autoriseren</string>
+    <string name="shizuku_status_disconnected">Verbinding verbroken — tik op VERBINDEN om in te schakelen</string>
+    <string name="shizuku_status_ready">Geautoriseerd — verbinden…</string>
+    <string name="shizuku_status_connected">Verbonden (shell met verhoogde rechten actief)</string>
+    <string name="toast_shizuku_not_running">Shizuku is niet actief. Start eerst Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku verbonden en rechten verleend</string>
+    <string name="toast_shizuku_disconnected">Shizuku-verbinding verbroken</string>
+    <string name="show_touches_label">AANRAKINGEN TONEN TIJDENS OPNAME</string>
+    <string name="toast_show_touches_needs_permission">Verbind Shizuku of verleen WRITE_SECURE_SETTINGS via ADB om aanrakingen te tonen</string>
+    <string name="camera_shape_square">Vierkant</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">FACECAM-STIJL</string>
+    <string name="facecam_customize_btn">AANPASSEN</string>
+    <string name="facecam_dialog_title">Facecam aanpassen</string>
+    <string name="facecam_shape_label">Vorm</string>
+    <string name="facecam_lens_label">Cameralens</string>
+    <string name="facecam_size_label">Grootte: %1$d dp</string>
+    <string name="facecam_opacity_label">Dekking: %1$d%%</string>
+    <string name="facecam_border_label">Rand tonen</string>
+    <string name="facecam_lock_label">Positie vergrendelen</string>
+    <string name="btn_done">KLAAR</string>
+    <string name="bubble_rec_mode_label">BUBBEL TIJDENS OPNAME</string>
+    <string name="bubble_rec_mode_hint">VERBERG verwijdert de bubbel tijdens de opname; GHOST maakt de ingeklapte bubbel onzichtbaar in de video terwijl hij tikbaar blijft. Opname van één app verbergt overlays automatisch.</string>
+    <string name="stats_overlay_label">REALTIME FPS / CPU / GPU-OVERLAY</string>
+    <string name="toast_stats_overlay_permission">Verleen toestemming om over andere apps weer te geven om de statistiekenoverlay te tonen</string>
+    <string name="capture_mode_label">OPNAMEMODUS</string>
+    <string name="crop_area_btn_select">GEBIED KIEZEN</string>
+    <string name="crop_btn_save">GEBIED OPSLAAN</string>
+    <string name="crop_live_handle">GEBIED VERPLAATSEN</string>
+    <string name="crop_live_handle_locked">GEBIED VERGRENDELD</string>
+    <string name="toast_single_app_android14">Isolatie van één app vereist Android 14+</string>
+    <string name="toast_crop_area_saved">Aangepast opnamegebied opgeslagen</string>
+    <string name="toast_crop_overlay_permission">Verleen toestemming om over andere apps weer te geven om een opnamegebied te kiezen</string>
+    <string name="header_appearance">UITERLIJK</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">LEISTEEN</string>
+    <string name="accent_color_label">ACCENTKLEUR</string>
+    <string name="header_capture_controls">OPNAME &amp; BEDIENING</string>
+    <string name="header_storage_naming">OPSLAG &amp; NAAMGEVING</string>
+    <string name="btn_edit">BEWERK</string>
+    <string name="rust_engine_badge">RUST NDK-ENGINE</string>
+    <string name="notif_recovered_title">Opname hersteld</string>
+    <string name="notif_recovered_text">Vorige opname is automatisch hersteld in %1$s</string>
+    <string name="notif_low_memory_saved_title">Opname automatisch opgeslagen (weinig geheugen)</string>
+    <string name="audio_mix_balance_label">AUDIOMIXBALANS</string>
+    <string name="audio_mix_game">GAME</string>
+    <string name="audio_mix_balanced">GEBALANCEERD</string>
+    <string name="audio_mix_voice">STEM+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">Recente opnames</string>
+    <string name="btn_play">AFSPELEN</string>
+    <string name="btn_share">DELEN</string>
+    <string name="countdown_label">AFTELLEN VOOR OPNAME</string>
+    <string name="stop_screen_off_label">STOPPEN BIJ SCHERM UIT</string>
+    <string name="toast_low_storage_start">Niet genoeg vrije opslagruimte om opname te starten</string>
+    <string name="notif_low_storage_saved_title">Opname automatisch opgeslagen (weinig opslagruimte)</string>
+    <string name="notif_screen_off_saved_title">Opname opgeslagen (scherm uit)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">OVER</string>
+    <string name="about_title">OVER</string>
+    <string name="about_body">Een veerkrachtige, open-source Rust-herschrijving van de Android-schermrecorder snap24/RecorderX, aangedreven door een native Rust NDK-opname-engine, een lichte, SIGKILL-bestendige pure-Rust Fragmented MP4 (fMP4)-muxer, 4K-opname en gebiedsopname, met een uniforme Rust-interface met live AMOLED-, Frost- en Leisteen-thema\'s in één enkele APK — nul telemetrie, nul advertenties, nul tracking.</string>
+    <string name="about_thanks">Ontzettend bedankt voor het gebruik van Screen RecorderX! Als het je heeft geholpen, overweeg dan een Ko-fi-donatie. Het betekent ontzettend veel voor ons en bedankt voor je steun.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">SLUITEN</string>
 </resources>

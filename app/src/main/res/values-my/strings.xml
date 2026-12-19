@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">စတင် အသံဖမ်းမည်</string>
     <string name="stop_recording">ရပ်တန့်မည်</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">နားလည်ပါတယ် (%d)</string>
     <string name="dialog_auto_orientation_button">နားလည်ပါတယ်။</string>
     <string name="dialog_overlay_permission_title">ထပ်ဆင့်ခွင့်ပြုချက် လိုအပ်ပါသည်။</string>
-    <string name="dialog_overlay_permission_message">Floating Controller bubble ကိုပြသရန် RecorderX သည် အခြားအက်ပ်များပေါ်တွင်ပြသရန် ခွင့်ပြုချက်လိုအပ်သည်။ ကျေးဇူးပြု၍ နောက်မျက်နှာပြင်တွင် ၎င်းကိုခွင့်ပြုပါ။</string>
+    <string name="dialog_overlay_permission_message">Floating Controller bubble ကိုပြသရန် Screen RecorderX သည် အခြားအက်ပ်များပေါ်တွင်ပြသရန် ခွင့်ပြုချက်လိုအပ်သည်။ ကျေးဇူးပြု၍ နောက်မျက်နှာပြင်တွင် ၎င်းကိုခွင့်ပြုပါ။</string>
     <string name="btn_grant">ပြုသည်။</string>
     <string name="btn_cancel">မလုပ်တော့</string>
     <string name="dialog_av1_software_title">⚠ AV1 ဆော့ဖ်ဝဲလ် ကုဒ်လုပ်ခြင်း။</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">စနစ် ပုံသေ</string>
     <string name="naming_template_helper">သင်သိမ်းဆည်းထားသော ဗီဒီယိုခေါင်းစဉ်များကို စိတ်ကြိုက်ပြင်ဆင်ရန် နမူနာအကွက်တွင် သင်နှစ်သက်သော ရှေ့တန်းကို ရိုက်ထည့်ပါ။\nဖိုင်တိုင်းကို ရက်စွဲအလိုက် စီစဥ်ထားကြောင်း သေချာစေရန် {timestamp} နေရာကို ထည့်ပါ။\nမမှန်ကန်သော စာလုံးများကို အလိုအလျောက် ဖယ်ထုတ်ပြီး ဗလာဖြစ်နေပါက သန့်ရှင်းသော အချိန်တံဆိပ်အဖြစ် ပုံသေသတ်မှတ်ထားသည်။\nဖော်မတ်- yyyyMMdd_Hmms ( 20260712_143000)။</string>
     <string name="onboarding_swipe_title">🎨 အရောင်ပြန်ပြောင်းရန် ပွတ်ဆွဲပါ။</string>
-    <string name="onboarding_swipe_description">RecorderX ခေါင်းစဉ်ဧရိယာပေါ်မှ ဘယ် သို့မဟုတ် ညာသို့ ပွတ်ဆွဲပြီး လှပသော အပြင်အဆင် လေယူလေသိမ်းအရောင် 12 ခုကြားတွင် လည်ပတ်ပါ။</string>
+    <string name="onboarding_swipe_description">Screen RecorderX ခေါင်းစဉ်ဧရိယာပေါ်မှ ဘယ် သို့မဟုတ် ညာသို့ ပွတ်ဆွဲပြီး လှပသော အပြင်အဆင် လေယူလေသိမ်းအရောင် 12 ခုကြားတွင် လည်ပတ်ပါ။</string>
     <string name="btn_got_it">ရပြီ။</string>
     <string name="camera_front">ရှေ့</string>
     <string name="camera_back">ကျော</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">မှတ်တမ်းတင် သိမ်းဆည်းပြီးပါပြီ။</string>
     <string name="notification_saved_text">/Movies/RecorderX တွင် သင်၏ အသံသွင်းမှုကို ကြည့်ရှုရန် တို့ပါ။</string>
     <string name="notification_action_delete">ဖျက်ပါ။</string>
-    <string name="notification_active_title">RecorderX သည် အသက်ဝင်ပါသည်။</string>
-    <string name="notification_paused_title">RecorderX ကို ခေတ္တရပ်ထားသည်။</string>
+    <string name="notification_active_title">Screen RecorderX သည် အသက်ဝင်ပါသည်။</string>
+    <string name="notification_paused_title">Screen RecorderX ကို ခေတ္တရပ်ထားသည်။</string>
     <string name="notification_action_pause">ရိုက်ကူးခြင်းကို ခဏရပ်ပါ။</string>
     <string name="notification_action_resume">မှတ်တမ်းတင်ခြင်းကို ပြန်လည်စတင်ပါ။</string>
     <string name="notification_action_show">ရှိုး</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">မျက်နှာပြင်ရိုက်ကူးခွင့်ကို ငြင်းဆိုထားသည်။</string>
     <string name="toast_start_recorder_failed">အသံဖမ်းစက်ကို စတင်၍မရပါ။</string>
     <string name="toast_copied_timestamp">{timestamp} ကို ကလစ်ဘုတ်သို့ ကူးယူထားသည်။</string>
-    <string name="toast_accessibility_permission_mic">မိုက်ကို ထိန်းချုပ်ရန် RecorderX အတွက် Accessibility ခွင့်ပြုချက်ကို ဖွင့်ပါ။</string>
-    <string name="toast_camera_permission_required">RecorderX တွင် ကင်မရာခွင့်ပြုချက်ပေးပါ။</string>
-    <string name="toast_accessibility_permission_screenshot">ဖန်သားပြင်ဓာတ်ပုံများရိုက်ရန် RecorderX အတွက် Accessibility ခွင့်ပြုချက်ကို ဖွင့်ပါ။</string>
+    <string name="toast_accessibility_permission_mic">မိုက်ကို ထိန်းချုပ်ရန် Screen RecorderX အတွက် Accessibility ခွင့်ပြုချက်ကို ဖွင့်ပါ။</string>
+    <string name="toast_camera_permission_required">Screen RecorderX တွင် ကင်မရာခွင့်ပြုချက်ပေးပါ။</string>
+    <string name="toast_accessibility_permission_screenshot">ဖန်သားပြင်ဓာတ်ပုံများရိုက်ရန် Screen RecorderX အတွက် Accessibility ခွင့်ပြုချက်ကို ဖွင့်ပါ။</string>
     <string name="toast_recording_deleted">အသံသွင်းခြင်းကို ဖျက်လိုက်ပါပြီ။</string>
     <string name="toast_hardware_av1_not_found">ဟာ့ဒ်ဝဲ AV1 ကို ရှာမတွေ့ပါ။ ဆော့ဖ်ဝဲလ် AV1 မုဒ်တွင် ရိုက်ကူးနေသည်...</string>
     <string name="toast_codec_fallback">%1$s တွင် ဤနေရာတွင် ဟာ့ဒ်ဝဲကုဒ်နံပါတ်မရှိပါ၊ ၎င်းအစား %2$s တွင် အသံဖမ်းပါသည်။</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">ကင်မရာ အလွှာ: ပိတ်ထားသည်</string>
     <string name="toast_camera_armed">ကင်မရာ: ဖွင့်ထားသည် (ဖမ်းယူမှုနှင့်အတူ စတင်မည်)</string>
     <string name="whats_new_title">အသစ်ပါဝင်မှုများ</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI နှင့် စိတ်ကြိုက်သိမ်းဆည်းရန် နေရာ</string>
     <string name="whats_new_glass_desc">အက်ပ်၊ ဒိုင်ယာလော့ခ်၊ ဘောလုံးခလုတ်နှင့် စုတ်တံတူးလ်ဘားကို Android 12+ မှုန်ဝါးမှုပါ ဖန်သားပုံစံသစ်၊ 40dp ဘောလုံးအသေးနှင့် အပေါ်ဘားတွင် ဖော်ပြသော မှတ်တမ်းတင်ရာနေရာဖြင့် မွမ်းမံထားသည်။</string>
     <string name="whats_new_engine_title">Dynamic FPS, Bitrate နှင့် ရိုက်ကူးမှု ပြင်ဆင်ချက်များ</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">ပိုမိုစမတ်ကျသော Bubble, Brush နှင့် အသိပေးချက်များ</string>
     <string name="whats_new_controls_desc">ဖွင့်ထားချိန် အမြဲအသင့်ရှိ Bubble၊ Android အသိပေးချက် ခလုတ်အစစ်များ (Hide အခြေအနေ ထိန်းသိမ်းသည်) နှင့် မျက်နှာပြင်ဆွဲရွှေ့နိုင်သော Auto-dock Move/Cursor များပါဝင်သည်။</string>
     <string name="whats_new_btn">နားလည်ပါပြီ</string>
+    <string name="bubble_gear_label">ရေပေါ်ဘောလုံးရှိ ဆက်တင်ခလုတ်</string>
+    <string name="saved_in_path_format">သိမ်းဆည်းထားရာ- %1$s</string>
+    <string name="btn_change_location">ပြောင်းမည်</string>
+    <string name="btn_reset">ပြန်လည်သတ်မှတ်</string>
+    <string name="channel_floating_controls">ရေပေါ်ထိန်းချုပ်ခလုတ်များ</string>
+    <string name="notification_idle_title">Screen RecorderX ထိန်းချုပ်ခလုတ်များ အသင့်ဖြစ်ပါပြီ</string>
+    <string name="notification_saved_text_format">%1$s တွင် သင်၏ရိုက်ကူးမှုကို ကြည့်ရှုရန် နှိပ်ပါ</string>
+    <string name="notification_standby_title">ရေပေါ်ဘောလုံး ဖွင့်ထားသည်</string>
+    <string name="notification_standby_text">စတင်ရိုက်ကူးရန် နှိပ်ပါ သို့မဟုတ် ရေပေါ်ဘောလုံးကို အချိန်မရွေး ဖွင့်ပါ။</string>
+    <string name="toast_save_location_updated">ရိုက်ကူးမှုသိမ်းဆည်းမည့်နေရာ ပြောင်းလဲပြီးပါပြီ- %1$s</string>
+    <string name="toast_save_location_reset">ရိုက်ကူးမှုသိမ်းဆည်းမည့်နေရာကို /Movies/RecorderX သို့ ပြန်သတ်မှတ်ပြီးပါပြီ</string>
+    <string name="toast_save_location_invalid">ရွေးချယ်ထားသော ဖိုဒါကို ဝင်ရောက်၍မရပါ။ အခြားတစ်ခုကို ရွေးချယ်ပါ။</string>
+    <string name="toast_save_location_fallback">စိတ်ကြိုက်ဖိုဒါကို အသုံးပြု၍မရပါ၊ /Movies/RecorderX တွင် သိမ်းဆည်းနေသည်</string>
+    <string name="toast_fps_capped">%2$dx%3$d တွင် %1$dfps ဖြင့် ကန့်သတ်ထားသည်</string>
+    <string name="toast_screenshot_needs_recording">Android 13 နှင့် ၎င်းအောက်ဗားရှင်းများတွင် စခရင်ရှော့ရိုက်ရန် ဖန်သားပြင်ရိုက်ကူးနေစဉ်ဖြစ်ရန် လိုအပ်သည်</string>
+    <string name="toast_audio_failed_video_only">အသံဖမ်းယူမှု မအောင်မြင်ပါ။ ဗီဒီယိုသာ ရိုက်ကူးနေသည်။</string>
+    <string name="toast_video_config_adjusted">ရိုက်ကူးမှုကို %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) သို့ ချိန်ညှိပြီးပါပြီ</string>
+    <string name="whats_new_amoled_title">စစ်မှန်သော AMOLED UI နှင့် စိတ်ကြိုက်သိမ်းဆည်းမည့် ဖိုဒါ</string>
+    <string name="whats_new_amoled_desc">ပြောင်းလဲနိုင်သော အလှဆင်အရောင်များပါဝင်သည့် အနက်ရောင်စစ်စစ် AMOLED အသွင်အပြင်၊ ကျစ်လစ်သော 40dp ရေပေါ်ဘောလုံးနှင့် ခေါင်းစီးတွင် ပြသထားသော စိတ်ကြိုက်ရိုက်ကူးမှုသိမ်းဆည်းမည့်နေရာ။</string>
+    <string name="toast_no_browser">ဘရောက်ဆာအက်ပ် မတွေ့ပါ</string>
+    <string name="header_extras_subsystem">ကိရိယာများနှင့် အပေါ်ထပ်ပြသမှုများ</string>
+    <string name="shizuku_label">SHIZUKU ချိတ်ဆက်မှု</string>
+    <string name="shizuku_btn_connect">ချိတ်ဆက်မည်</string>
+    <string name="shizuku_btn_connected">ခွင့်ပြုချက်ပြန်ပေး</string>
+    <string name="shizuku_btn_disconnect">ချိတ်ဆက်မှုဖြုတ်</string>
+    <string name="shizuku_status_not_running">အလုပ်မလုပ်ပါ (Shizuku အက်ပ်ကို ဖွင့်ပါ)</string>
+    <string name="shizuku_status_permission_needed">အလုပ်လုပ်နေသည် — ခွင့်ပြုချက်ပေးရန် ချိတ်ဆက်မည် ကို နှိပ်ပါ</string>
+    <string name="shizuku_status_disconnected">ချိတ်ဆက်မှုပြတ်နေသည် — ဖွင့်ရန် ချိတ်ဆက်မည် ကို နှိပ်ပါ</string>
+    <string name="shizuku_status_ready">ခွင့်ပြုပြီး — ချိတ်ဆက်နေသည်…</string>
+    <string name="shizuku_status_connected">ချိတ်ဆက်ပြီး (အဆင့်မြှင့်ထားသော shell အသုံးပြုနေသည်)</string>
+    <string name="toast_shizuku_not_running">Shizuku အလုပ်မလုပ်ပါ။ Shizuku ကို ဦးစွာဖွင့်ပါ။</string>
+    <string name="toast_shizuku_granted">Shizuku ချိတ်ဆက်ပြီး ခွင့်ပြုချက်များ ပေးပြီးပါပြီ</string>
+    <string name="toast_shizuku_disconnected">Shizuku ချိတ်ဆက်မှု ဖြုတ်ပြီးပါပြီ</string>
+    <string name="show_touches_label">ရိုက်ကူးနေစဉ် ထိတွေ့မှုများကို ပြသမည်</string>
+    <string name="toast_show_touches_needs_permission">ထိတွေ့မှုများကို ပြသရန် Shizuku ကို ချိတ်ဆက်ပါ သို့မဟုတ် ADB မှတစ်ဆင့် WRITE_SECURE_SETTINGS ခွင့်ပြုချက်ပေးပါ</string>
+    <string name="camera_shape_square">စတုရန်း</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">FACECAM ပုံစံ</string>
+    <string name="facecam_customize_btn">စိတ်ကြိုက်ပြင်မည်</string>
+    <string name="facecam_dialog_title">Facecam စိတ်ကြိုက်ပြင်ဆင်ရန်</string>
+    <string name="facecam_shape_label">ပုံသဏ္ဌာန်</string>
+    <string name="facecam_lens_label">ကင်မရာမှန်ဘီလူး</string>
+    <string name="facecam_size_label">အရွယ်အစား- %1$d dp</string>
+    <string name="facecam_opacity_label">အလင်းပိတ်နှုန်း- %1$d%%</string>
+    <string name="facecam_border_label">အနားဘောင်ပြသမည်</string>
+    <string name="facecam_lock_label">တည်နေရာ လော့ခ်ချမည်</string>
+    <string name="btn_done">ပြီးပြီ</string>
+    <string name="bubble_rec_mode_label">ရိုက်ကူးနေစဉ် ရေပေါ်ဘောလုံး</string>
+    <string name="bubble_rec_mode_hint">HIDE သည် ရိုက်ကူးနေစဉ် ဘောလုံးကို ဖျောက်ထားပေးသည်၊ GHOST သည် ခေါက်သိမ်းထားသော ဘောလုံးကို နှိပ်၍ရနေဆဲဖြစ်သော်လည်း ဗီဒီယိုတွင် မမြင်ရအောင် ပြုလုပ်ပေးသည်။ အက်ပ်တစ်ခုတည်းရိုက်ကူးမှုတွင် အပေါ်ထပ်ပြသမှုများကို အလိုအလျောက် ဖျောက်ပေးသည်။</string>
+    <string name="stats_overlay_label">အချိန်နှင့်တစ်ပြေးညီ FPS / CPU / GPU ပြသမှု</string>
+    <string name="toast_stats_overlay_permission">စာရင်းအင်းပြသမှုကို ပြသရန် အခြားအက်ပ်များအပေါ်တွင် ပြသခွင့် ပေးပါ</string>
+    <string name="capture_mode_label">ရိုက်ကူးမှုပုံစံ</string>
+    <string name="crop_area_btn_select">ဧရိယာရွေးမည်</string>
+    <string name="crop_btn_save">ဧရိယာသိမ်းမည်</string>
+    <string name="crop_live_handle">ဧရိယာရွှေ့မည်</string>
+    <string name="crop_live_handle_locked">ဧရိယာလော့ခ်ချပြီး</string>
+    <string name="toast_single_app_android14">အက်ပ်တစ်ခုတည်း သီးသန့်ရိုက်ကူးရန် Android 14+ လိုအပ်သည်</string>
+    <string name="toast_crop_area_saved">စိတ်ကြိုက်ရိုက်ကူးမည့် ဧရိယာကို သိမ်းဆည်းပြီးပါပြီ</string>
+    <string name="toast_crop_overlay_permission">ရိုက်ကူးမည့်ဧရိယာကို ရွေးချယ်ရန် အခြားအက်ပ်များအပေါ်တွင် ပြသခွင့် ပေးပါ</string>
+    <string name="header_appearance">အသွင်အပြင်</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_slate">SLATE</string>
+    <string name="accent_color_label">အလှဆင်အရောင်</string>
+    <string name="header_capture_controls">ရိုက်ကူးမှုနှင့် ထိန်းချုပ်မှုများ</string>
+    <string name="header_storage_naming">သိုလှောင်မှုနှင့် အမည်ပေးခြင်း</string>
+    <string name="btn_edit">ပြင်ဆင်</string>
+    <string name="rust_engine_badge">RUST NDK အင်ဂျင်</string>
+    <string name="notif_recovered_title">ရိုက်ကူးမှုကို ပြန်လည်ရရှိပြီးပါပြီ</string>
+    <string name="notif_recovered_text">ယခင်ရိုက်ကူးမှုကို %1$s တွင် အလိုအလျောက် ပြန်လည်ရရှိပြီးပါပြီ</string>
+    <string name="notif_low_memory_saved_title">ရိုက်ကူးမှုကို အလိုအလျောက် သိမ်းဆည်းပြီး (မှတ်ဉာဏ်နည်းပါး)</string>
+    <string name="audio_mix_balance_label">အသံရောစပ်မှု ချိန်ညှိခြင်း</string>
+    <string name="audio_mix_game">ဂိမ်း</string>
+    <string name="audio_mix_balanced">မျှတ</string>
+    <string name="audio_mix_voice">အသံ+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">လတ်တလော ရိုက်ကူးမှုများ</string>
+    <string name="btn_play">ဖွင့်မည်</string>
+    <string name="btn_share">မျှဝေမည်</string>
+    <string name="countdown_label">မရိုက်ကူးမီ အချိန်ရေတွက်မှု</string>
+    <string name="stop_screen_off_label">ဖန်သားပြင်ပိတ်လျှင် ရပ်မည်</string>
+    <string name="toast_low_storage_start">စတင်ရိုက်ကူးရန် လွတ်နေသော သိုလှောင်မှုနေရာ မလုံလောက်ပါ</string>
+    <string name="notif_low_storage_saved_title">ရိုက်ကူးမှုကို အလိုအလျောက် သိမ်းဆည်းပြီး (သိုလှောင်မှုနည်းပါး)</string>
+    <string name="notif_screen_off_saved_title">ရိုက်ကူးမှုကို သိမ်းဆည်းပြီး (ဖန်သားပြင်ပိတ်)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">အကြောင်းအရာ</string>
+    <string name="about_title">အကြောင်းအရာ</string>
+    <string name="about_body">Android ဖန်သားပြင်ရိုက်ကူးသည့် snap24/RecorderX အက်ပ်ကို Rust ဖြင့် ခိုင်ခံ့စွာ အသစ်ပြန်လည်ရေးသားထားသော Open-Source အက်ပ်ဖြစ်ပြီး၊ မူလ Rust NDK ရိုက်ကူးရေးအင်ဂျင်၊ ပေါ့ပါးပြီး SIGKILL ဒဏ်ခံနိုင်သော Rust စစ်စစ် Fragmented MP4 (fMP4) muxer၊ 4K ရိုက်ကူးမှုနှင့် ဧရိယာရွေးချယ်ရိုက်ကူးမှုတို့အပြင် APK တစ်ခုတည်းတွင် AMOLED၊ Frost နှင့် Slate အပြင်အဆင်များပါဝင်သော ပေါင်းစည်း Rust UI တို့ဖြင့် ပံ့ပိုးထားသည် — ဒေတာကောက်ယူမှု လုံးဝမရှိ၊ ကြော်ငြာ လုံးဝမရှိ၊ ခြေရာခံမှု လုံးဝမရှိပါ။</string>
+    <string name="about_thanks">Screen RecorderX ကို အသုံးပြုပေးသည့်အတွက် ကျေးဇူးအထူးတင်ရှိပါသည်။ ဤအက်ပ်သည် သင့်အတွက် အထောက်အကူဖြစ်စေခဲ့ပါက Ko-fi မှတစ်ဆင့် လှူဒါန်းပေးရန် စဉ်းစားပေးပါ။ သင်၏ ပံ့ပိုးမှုသည် ကျွန်ုပ်တို့အတွက် အလွန်တန်ဖိုးရှိပါသည်။</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ပိတ်မည်</string>
 </resources>

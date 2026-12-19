@@ -1,24 +1,25 @@
 <div align="center">
-  <h1>RecorderX (Xnick417x Fork — Rust Rewrite)</h1>
-  <p>A resilient, open-source <strong>Rust rewrite</strong> of Android screen recorder <a href="https://github.com/snap24/RecorderX">snap24/RecorderX</a>, powered by a native <strong>Rust NDK recording engine</strong>, a <strong>SIGKILL-proof pure-Rust Fragmented MP4 (fMP4) muxer</strong>, and a unified <strong>Rust UI</strong> with live <strong>AMOLED</strong>, <strong>Frost</strong>, and <strong>Slate</strong> themes in a single APK — zero telemetry, zero ads.</p>
+  <h1>Screen RecorderX</h1>
+  <p>A resilient, open-source <strong>Rust rewrite</strong> of Android screen recorder <a href="https://github.com/snap24/RecorderX">snap24/RecorderX</a>, powered by a native <strong>Rust NDK recording engine</strong>, a lightweight, <strong>SIGKILL-proof pure-Rust Fragmented MP4 (fMP4) muxer</strong>, 4K &amp; custom-area capture, and a unified <strong>Rust UI</strong> with live <strong>AMOLED</strong>, <strong>Frost</strong>, and <strong>Slate</strong> themes in a single APK — zero telemetry, zero ads, zero tracking.</p>
   <img src=".github/assets/iconz.png" width="256" height="256" />
   <br>
 
-  [![Latest Version](https://img.shields.io/badge/Version-v3.2.2b-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
+  [![Latest Version](https://img.shields.io/badge/Version-v3.2.3-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
   ![Rust Rewrite](https://img.shields.io/badge/Rust-Rewrite-DEA584?style=flat&logo=rust&logoColor=black)
   ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
   ![Android](https://img.shields.io/badge/API-29%2B-3DDC84?style=flat&logo=android&logoColor=white)
   [![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat&logo=apache&logoColor=white)](LICENSE)
+  [![Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/xnick417x)
   <img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/Xnick417x/RecorderX/total">
 
 </div>
 
 ---
-<h3>RecorderX is an Android application built for high-fidelity, crash-safe, privacy-first screen capture.</h3>
+<h3>Screen RecorderX is an Android application built for high-fidelity, crash-safe, privacy-first screen capture.</h3>
 
-This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside official [`snap24/RecorderX`](https://github.com/snap24/RecorderX) releases. Starting with **v3.2.2a (Rust Rewrite)**, the core recording engine, muxer, audio mixer, area crop, telemetry, and main UI are rewritten in native **Rust**, shipping **AMOLED**, **Frost**, and **Slate** together in **one unified APK** with live theme switching.
+**Screen RecorderX** (maintained by **Xnick417x**) installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside upstream [`snap24/RecorderX`](https://github.com/snap24/RecorderX) releases. Starting with **v3.2.2a (Rust Rewrite)**, the core recording engine, muxer, audio mixer, area crop, telemetry, and main UI are rewritten in native **Rust**, shipping **AMOLED**, **Frost**, and **Slate** together in **one unified APK** with live theme switching.
 
-## Core Features (v3.2.2b — Rust Rewrite)
+## Core Features (v3.2.3 — Rust Rewrite)
 
 - **Native Rust NDK Recording Engine (`librecorderx_engine.so`):** Zero-dependency Rust core driving `AMediaCodec`, `AAudio` on-demand mic capture & lock-free PCM mixing, Zero-EGL `AImageReader` custom-area cropping, hardware-first codec fallback, realtime CPU/GPU/FPS telemetry, and filename templating (~470 KB `arm64-v8a` / ~341 KB `armeabi-v7a`).
 - **SIGKILL, Low-RAM, Low-Storage & Thermal Safeguards (Pure-Rust fMP4):** Replaces Android's `AMediaMuxer` with a custom pure-Rust Fragmented MP4 (`fMP4`) muxer supporting **H.264, H.265/HEVC, AV1, and AAC-LC**. Self-contained `moof + mdat` fragments flush to flash every ~2 seconds with `fdatasync` so videos survive `lmkd` `SIGKILL` with automatic startup recovery; `onTrimMemory` and a `StatFs` storage guard auto-save cleanly under critical RAM or low disk space (`< 150 MB`); thermal listeners dynamically step down bitrate on `SEVERE`/`CRITICAL` thermals; plus optional **Pre-Record Countdown (`OFF`/`3s`/`5s`)** and **Auto-Stop on Screen Off**.
@@ -95,7 +96,7 @@ https://github.com/user-attachments/assets/924a5939-d5fe-4549-a741-d51d3577d021
 Low-latency AAudio streams use Android's **MMAP NOIRQ** fast path, which sends audio directly to the hardware DSP and bypasses Android's software `AudioFlinger` mixer. Because third-party screen recorders are restricted by Android to the public `AudioPlaybackCapture` API (which taps the software mixer — unlike system-privileged built-in OEM recorders with `CAPTURE_AUDIO_OUTPUT` / DSP loopback access), Android will not retroactively pull an already-active MMAP stream into the capture mix.
 
 **How to avoid muted audio:**
-- **Start RecorderX before launching the game** — when `AudioPlaybackCapture` is already active, Android automatically falls AAudio back to the capturable software mixer path and audio records normally.
+- **Start Screen RecorderX before launching the game** — when `AudioPlaybackCapture` is already active, Android automatically falls AAudio back to the capturable software mixer path and audio records normally.
 - **Or switch audio modes in your emulator** — use **PulseAudio** or set DirectAudio performance mode to **Normal (`PERF=0`)** if you need to start/stop recordings mid-game.
 - *(If you already started recording mid-game, briefly toggling Bluetooth/headphones or nudging DirectAudio's live buffer/`PERF` setting forces the stream to reopen onto the capturable path.)*
 
@@ -114,5 +115,5 @@ This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE) fo
 
 ---
 <div align="center">
-  Fork maintained by Xnick417x · Upstream by Chinmai H B (snap24)
+  Screen RecorderX by Xnick417x · Built on upstream snap24/RecorderX by Chinmai H B (snap24)
 </div>

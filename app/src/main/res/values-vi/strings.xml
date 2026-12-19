@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">BẮT ĐẦU GHI</string>
     <string name="stop_recording">DỪNG GHI</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Tôi hiểu (%d)</string>
     <string name="dialog_auto_orientation_button">tôi hiểu</string>
     <string name="dialog_overlay_permission_title">Yêu cầu quyền lớp phủ</string>
-    <string name="dialog_overlay_permission_message">Để hiển thị bong bóng bộ điều khiển nổi, RecorderX cần có quyền hiển thị trên các ứng dụng khác. Vui lòng cấp nó trên màn hình tiếp theo.</string>
+    <string name="dialog_overlay_permission_message">Để hiển thị bong bóng bộ điều khiển nổi, Screen RecorderX cần có quyền hiển thị trên các ứng dụng khác. Vui lòng cấp nó trên màn hình tiếp theo.</string>
     <string name="btn_grant">Cấp</string>
     <string name="btn_cancel">Hủy bỏ</string>
     <string name="dialog_av1_software_title">⚠ Mã hóa phần mềm AV1</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Mặc định hệ thống</string>
     <string name="naming_template_helper">Nhập tiền tố ưa thích của bạn vào hộp mẫu để cá nhân hóa tiêu đề video đã lưu của bạn.\nThêm trình giữ chỗ {timestamp} để đảm bảo mọi tệp được sắp xếp tuần tự theo ngày.\nCác ký tự không hợp lệ sẽ tự động bị loại bỏ, mặc định là dấu thời gian rõ ràng nếu trống.\nĐịnh dạng: yyyyMMdd_HHmmss (ví dụ: 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 Vuốt để Đổi màu</string>
-    <string name="onboarding_swipe_description">Vuốt sang trái hoặc phải ở bất kỳ đâu trên khu vực tiêu đề RecorderX để chuyển đổi giữa 12 màu nhấn chủ đề tuyệt đẹp!</string>
+    <string name="onboarding_swipe_description">Vuốt sang trái hoặc phải ở bất kỳ đâu trên khu vực tiêu đề Screen RecorderX để chuyển đổi giữa 12 màu nhấn chủ đề tuyệt đẹp!</string>
     <string name="btn_got_it">hiểu rồi</string>
     <string name="camera_front">phía trước</string>
     <string name="camera_back">Quay lại</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Đã lưu bản ghi</string>
     <string name="notification_saved_text">Nhấn để xem bản ghi của bạn trong /Phim/RecorderX</string>
     <string name="notification_action_delete">Xóa</string>
-    <string name="notification_active_title">RecorderX đang hoạt động</string>
-    <string name="notification_paused_title">RecorderX bị tạm dừng</string>
+    <string name="notification_active_title">Screen RecorderX đang hoạt động</string>
+    <string name="notification_paused_title">Screen RecorderX bị tạm dừng</string>
     <string name="notification_action_pause">Tạm dừng ghi</string>
     <string name="notification_action_resume">Tiếp tục ghi âm</string>
     <string name="notification_action_show">Hiển thị</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Quyền chụp màn hình bị từ chối</string>
     <string name="toast_start_recorder_failed">Không khởi động được máy ghi âm</string>
     <string name="toast_copied_timestamp">Đã sao chép {timestamp} vào bảng nhớ tạm</string>
-    <string name="toast_accessibility_permission_mic">Vui lòng bật quyền Trợ năng cho RecorderX để điều khiển mic</string>
-    <string name="toast_camera_permission_required">Vui lòng cấp quyền cho Máy ảnh trong RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Vui lòng bật quyền Trợ năng để RecorderX chụp ảnh màn hình</string>
+    <string name="toast_accessibility_permission_mic">Vui lòng bật quyền Trợ năng cho Screen RecorderX để điều khiển mic</string>
+    <string name="toast_camera_permission_required">Vui lòng cấp quyền cho Máy ảnh trong Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Vui lòng bật quyền Trợ năng để Screen RecorderX chụp ảnh màn hình</string>
     <string name="toast_recording_deleted">Đã xóa bản ghi</string>
     <string name="toast_hardware_av1_not_found">Không tìm thấy phần cứng AV1. Ghi ở chế độ Phần mềm AV1…</string>
     <string name="toast_codec_fallback">%1$s không có bộ mã hóa phần cứng ở đây, thay vào đó ghi vào %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Lớp phủ máy ảnh: TẮT</string>
     <string name="toast_camera_armed">Máy ảnh: BẬT (Bắt đầu khi ghi hình)</string>
     <string name="whats_new_title">CÓ GÌ MỚI</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Giao diện Liquid-Glass &amp; Thư mục tùy chọn</string>
     <string name="whats_new_glass_desc">Thiết kế lại ứng dụng, hộp thoại, nút nổi và thanh cọ vẽ bằng kính mờ hỗ trợ làm mờ Android 12+, bóng nổi 40dp gọn hơn và chọn thư mục lưu hiển thị ở thanh trên.</string>
     <string name="whats_new_engine_title">FPS/Bitrate động &amp; Sửa lỗi quay màn hình</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Bóng nổi, Cọ vẽ &amp; Thông báo thông minh hơn</string>
     <string name="whats_new_controls_desc">Bóng nổi chờ luôn bật khi kích hoạt, nút thông báo Android chuẩn (giữ nguyên trạng thái Ẩn khi mở app) và tự thu gọn Move/Cursor cho phép cuộn màn hình bên dưới.</string>
     <string name="whats_new_btn">ĐÃ HIỂU</string>
+    <string name="bubble_gear_label">NÚT CÀI ĐẶT TRONG BONG BÓNG</string>
+    <string name="saved_in_path_format">Đã lưu tại: %1$s</string>
+    <string name="btn_change_location">THAY ĐỔI</string>
+    <string name="btn_reset">ĐẶT LẠI</string>
+    <string name="channel_floating_controls">Điều khiển nổi</string>
+    <string name="notification_idle_title">Điều khiển Screen RecorderX đã sẵn sàng</string>
+    <string name="notification_saved_text_format">Nhấn để xem bản ghi của bạn trong %1$s</string>
+    <string name="notification_standby_title">Bong bóng nổi đang hoạt động</string>
+    <string name="notification_standby_text">Nhấn Bắt đầu quay hoặc mở bong bóng nổi bất cứ lúc nào.</string>
+    <string name="toast_save_location_updated">Đã cập nhật vị trí lưu: %1$s</string>
+    <string name="toast_save_location_reset">Vị trí lưu đã đặt lại về /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Không thể truy cập thư mục đã chọn. Vui lòng chọn thư mục khác.</string>
+    <string name="toast_save_location_fallback">Thư mục tùy chỉnh không khả dụng, đang lưu vào /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Giới hạn ở %1$dfps tại %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Chụp ảnh màn hình cần đang quay trên Android 13 trở xuống</string>
+    <string name="toast_audio_failed_video_only">Thu âm thanh thất bại. Chỉ ghi hình video.</string>
+    <string name="toast_video_config_adjusted">Đã điều chỉnh bản ghi thành %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Giao diện AMOLED chuẩn &amp; Thư mục lưu tùy chỉnh</string>
+    <string name="whats_new_amoled_desc">Giao diện AMOLED đen tuyền với màu nhấn động, bong bóng nổi 40dp nhỏ gọn và vị trí lưu tùy chỉnh hiển thị ngay ở tiêu đề.</string>
+    <string name="toast_no_browser">Không tìm thấy ứng dụng trình duyệt</string>
+    <string name="header_extras_subsystem">CÔNG CỤ &amp; LỚP PHỦ</string>
+    <string name="shizuku_label">TÍCH HỢP SHIZUKU</string>
+    <string name="shizuku_btn_connect">KẾT NỐI</string>
+    <string name="shizuku_btn_connected">CẤP LẠI QUYỀN</string>
+    <string name="shizuku_btn_disconnect">NGẮT KẾT NỐI</string>
+    <string name="shizuku_status_not_running">Chưa chạy (hãy mở ứng dụng Shizuku)</string>
+    <string name="shizuku_status_permission_needed">Đang chạy — nhấn KẾT NỐI để cấp phép</string>
+    <string name="shizuku_status_disconnected">Đã ngắt kết nối — nhấn KẾT NỐI để bật</string>
+    <string name="shizuku_status_ready">Đã cấp phép — đang kết nối…</string>
+    <string name="shizuku_status_connected">Đã kết nối (shell nâng quyền đang hoạt động)</string>
+    <string name="toast_shizuku_not_running">Shizuku chưa chạy. Hãy khởi chạy Shizuku trước.</string>
+    <string name="toast_shizuku_granted">Đã kết nối Shizuku và cấp quyền</string>
+    <string name="toast_shizuku_disconnected">Đã ngắt kết nối Shizuku</string>
+    <string name="show_touches_label">HIỂN THỊ CHẠM KHI QUAY</string>
+    <string name="toast_show_touches_needs_permission">Kết nối Shizuku hoặc cấp WRITE_SECURE_SETTINGS qua ADB để hiển thị chạm</string>
+    <string name="camera_shape_square">Hình vuông</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">KIỂU CAMERA KHUÔN MẶT</string>
+    <string name="facecam_customize_btn">TÙY CHỈNH</string>
+    <string name="facecam_dialog_title">Tùy chỉnh camera khuôn mặt</string>
+    <string name="facecam_shape_label">Hình dạng</string>
+    <string name="facecam_lens_label">Ống kính camera</string>
+    <string name="facecam_size_label">Kích thước: %1$d dp</string>
+    <string name="facecam_opacity_label">Độ mờ đục: %1$d%%</string>
+    <string name="facecam_border_label">Hiển thị viền</string>
+    <string name="facecam_lock_label">Khóa vị trí</string>
+    <string name="btn_done">XONG</string>
+    <string name="bubble_rec_mode_label">BONG BÓNG KHI QUAY</string>
+    <string name="bubble_rec_mode_hint">ẨN sẽ bỏ bong bóng khi quay; BÓNG MA làm bong bóng thu gọn vô hình trong video nhưng vẫn chạm được. Chế độ Quay một ứng dụng tự ẩn các lớp phủ.</string>
+    <string name="stats_overlay_label">LỚP PHỦ FPS / CPU / GPU THỜI GIAN THỰC</string>
+    <string name="toast_stats_overlay_permission">Hãy cấp quyền Hiển thị trên ứng dụng khác để hiển thị lớp phủ thông số</string>
+    <string name="capture_mode_label">CHẾ ĐỘ QUAY</string>
+    <string name="crop_area_btn_select">CHỌN VÙNG</string>
+    <string name="crop_btn_save">LƯU VÙNG</string>
+    <string name="crop_live_handle">DI CHUYỂN VÙNG</string>
+    <string name="crop_live_handle_locked">ĐÃ KHÓA VÙNG</string>
+    <string name="toast_single_app_android14">Tách riêng một ứng dụng yêu cầu Android 14+</string>
+    <string name="toast_crop_area_saved">Đã lưu vùng quay tùy chỉnh</string>
+    <string name="toast_crop_overlay_permission">Hãy cấp quyền Hiển thị trên ứng dụng khác để chọn vùng quay</string>
+    <string name="header_appearance">GIAO DIỆN</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">BĂNG GIÁ</string>
+    <string name="theme_slate">ĐÁ PHIẾN</string>
+    <string name="accent_color_label">MÀU NHẤN</string>
+    <string name="header_capture_controls">QUAY &amp; ĐIỀU KHIỂN</string>
+    <string name="header_storage_naming">LƯU TRỮ &amp; ĐẶT TÊN</string>
+    <string name="btn_edit">SỬA</string>
+    <string name="rust_engine_badge">NHÂN RUST NDK</string>
+    <string name="notif_recovered_title">Đã khôi phục bản ghi</string>
+    <string name="notif_recovered_text">Bản ghi trước đã được tự khôi phục trong %1$s</string>
+    <string name="notif_low_memory_saved_title">Đã tự lưu bản ghi (Bộ nhớ thấp)</string>
+    <string name="audio_mix_balance_label">CÂN BẰNG HÒA ÂM THANH</string>
+    <string name="audio_mix_game">TRÒ CHƠI</string>
+    <string name="audio_mix_balanced">CÂN BẰNG</string>
+    <string name="audio_mix_voice">GIỌNG NÓI+</string>
+    <string name="hdr_video_label">HDR 10-BIT (HLG)</string>
+    <string name="recordings_browser_title">Bản ghi gần đây</string>
+    <string name="btn_play">PHÁT</string>
+    <string name="btn_share">CHIA SẺ</string>
+    <string name="countdown_label">ĐẾM NGƯỢC TRƯỚC KHI QUAY</string>
+    <string name="stop_screen_off_label">DỪNG KHI TẮT MÀN HÌNH</string>
+    <string name="toast_low_storage_start">Không đủ dung lượng trống để bắt đầu quay</string>
+    <string name="notif_low_storage_saved_title">Đã tự lưu bản ghi (Dung lượng thấp)</string>
+    <string name="notif_screen_off_saved_title">Đã lưu bản ghi (Tắt màn hình)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">GIỚI THIỆU</string>
+    <string name="about_title">GIỚI THIỆU</string>
+    <string name="about_body">Bản viết lại bằng Rust mã nguồn mở, bền bỉ của trình ghi màn hình Android snap24/RecorderX, vận hành trên nhân ghi hình Rust NDK gốc, bộ ghép kênh Fragmented MP4 (fMP4) thuần Rust nhẹ nhàng chống SIGKILL, quay 4K và quay vùng tùy chọn, cùng giao diện Rust hợp nhất với các chủ đề AMOLED, Băng giá và Đá phiến trong một tệp APK duy nhất — không thu thập dữ liệu, không quảng cáo, không theo dõi.</string>
+    <string name="about_thanks">Cảm ơn bạn rất nhiều vì đã sử dụng Screen RecorderX! Nếu ứng dụng hữu ích với bạn, hãy cân nhắc ủng hộ qua Ko-fi. Điều đó có ý nghĩa rất lớn với chúng tôi, xin cảm ơn sự ủng hộ của bạn.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">ĐÓNG</string>
 </resources>

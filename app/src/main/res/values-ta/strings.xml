@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">பதிவைத் தொடங்கு</string>
     <string name="stop_recording">பதிவை நிறுத்து</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">எனக்கு புரிகிறது (%d)</string>
     <string name="dialog_auto_orientation_button">எனக்கு புரிகிறது</string>
     <string name="dialog_overlay_permission_title">மேலடுக்கு அனுமதி தேவை</string>
-    <string name="dialog_overlay_permission_message">மிதக்கும் கன்ட்ரோலர் குமிழியைக் காட்ட, RecorderX க்கு மற்ற பயன்பாடுகளில் காட்ட அனுமதி தேவை. அடுத்த திரையில் அதை வழங்கவும்.</string>
+    <string name="dialog_overlay_permission_message">மிதக்கும் கன்ட்ரோலர் குமிழியைக் காட்ட, Screen RecorderX க்கு மற்ற பயன்பாடுகளில் காட்ட அனுமதி தேவை. அடுத்த திரையில் அதை வழங்கவும்.</string>
     <string name="btn_grant">மானியம்</string>
     <string name="btn_cancel">ரத்து செய்</string>
     <string name="dialog_av1_software_title">⚠ AV1 மென்பொருள் குறியாக்கம்</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">கணினி இயல்புநிலை</string>
     <string name="naming_template_helper">உங்கள் சேமித்த வீடியோ தலைப்புகளைத் தனிப்பயனாக்க டெம்ப்ளேட் பெட்டியில் உங்களுக்கு விருப்பமான முன்னொட்டைத் தட்டச்சு செய்யவும்.\nஒவ்வொரு கோப்பும் தேதியின்படி வரிசையாக ஒழுங்கமைக்கப்பட்டுள்ளதை உறுதிசெய்ய {timestamp} ஒதுக்கிடத்தைச் சேர்க்கவும்.\nதவறான எழுத்துகள் தானாகவே அகற்றப்பட்டு, இயல்புநிலையாக சுத்தமான நேரமுத்திரையாக இருக்கும்.\nHmm.Mgds format 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨 ரீகலருக்கு ஸ்வைப் செய்யவும்</string>
-    <string name="onboarding_swipe_description">12 அழகான தீம் உச்சரிப்பு வண்ணங்களுக்கு இடையில் சுழற்சி செய்ய, RecorderX தலைப்பு பகுதியில் எங்கும் இடது அல்லது வலதுபுறமாக ஸ்வைப் செய்யவும்!</string>
+    <string name="onboarding_swipe_description">12 அழகான தீம் உச்சரிப்பு வண்ணங்களுக்கு இடையில் சுழற்சி செய்ய, Screen RecorderX தலைப்பு பகுதியில் எங்கும் இடது அல்லது வலதுபுறமாக ஸ்வைப் செய்யவும்!</string>
     <string name="btn_got_it">கிடைத்தது</string>
     <string name="camera_front">முன்</string>
     <string name="camera_back">மீண்டும்</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">பதிவு சேமிக்கப்பட்டது</string>
     <string name="notification_saved_text">/Movies/RecorderX இல் உங்கள் பதிவைக் காண தட்டவும்</string>
     <string name="notification_action_delete">நீக்கு</string>
-    <string name="notification_active_title">RecorderX செயலில் உள்ளது</string>
-    <string name="notification_paused_title">RecorderX இடைநிறுத்தப்பட்டது</string>
+    <string name="notification_active_title">Screen RecorderX செயலில் உள்ளது</string>
+    <string name="notification_paused_title">Screen RecorderX இடைநிறுத்தப்பட்டது</string>
     <string name="notification_action_pause">பதிவை இடைநிறுத்தவும்</string>
     <string name="notification_action_resume">ரெஸ்யூம் ரெக்கார்டிங்</string>
     <string name="notification_action_show">காட்டு</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">திரையைப் பிடிக்க அனுமதி மறுக்கப்பட்டது</string>
     <string name="toast_start_recorder_failed">ரெக்கார்டரைத் தொடங்குவதில் தோல்வி</string>
     <string name="toast_copied_timestamp">{timestamp} கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது</string>
-    <string name="toast_accessibility_permission_mic">மைக்கைக் கட்டுப்படுத்த, RecorderXக்கான அணுகல்தன்மை அனுமதியை இயக்கவும்</string>
-    <string name="toast_camera_permission_required">RecorderX இல் கேமரா அனுமதியை வழங்கவும்</string>
-    <string name="toast_accessibility_permission_screenshot">ஸ்கிரீன்ஷாட்களை எடுக்க RecorderXக்கான அணுகல்தன்மை அனுமதியை இயக்கவும்</string>
+    <string name="toast_accessibility_permission_mic">மைக்கைக் கட்டுப்படுத்த, Screen RecorderXக்கான அணுகல்தன்மை அனுமதியை இயக்கவும்</string>
+    <string name="toast_camera_permission_required">Screen RecorderX இல் கேமரா அனுமதியை வழங்கவும்</string>
+    <string name="toast_accessibility_permission_screenshot">ஸ்கிரீன்ஷாட்களை எடுக்க Screen RecorderXக்கான அணுகல்தன்மை அனுமதியை இயக்கவும்</string>
     <string name="toast_recording_deleted">பதிவு நீக்கப்பட்டது</string>
     <string name="toast_hardware_av1_not_found">வன்பொருள் AV1 கிடைக்கவில்லை. மென்பொருள் AV1 பயன்முறையில் பதிவு செய்கிறது…</string>
     <string name="toast_codec_fallback">%1$s இல் வன்பொருள் குறியாக்கி இல்லை, அதற்குப் பதிலாக %2$s இல் பதிவுசெய்கிறது.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">கேமரா மேலடுக்கு: ஆஃப்</string>
     <string name="toast_camera_armed">கேமரா: ஆன் (பதிவுடன் தொடங்கும்)</string>
     <string name="whats_new_title">புதிய அம்சங்கள்</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">லிக்விட்-கிளாஸ் UI &amp; தனிப்பயன் சேமிப்பு இடம்</string>
     <string name="whats_new_glass_desc">ஆப், உரையாடல்கள், மிதக்கும் குமிழி மற்றும் பிரஷ் கருவிப்பட்டை Android 12+ மங்கலுடன் ஃப்ராஸ்டட் கிளாஸ் தோற்றம், சிறிய 40dp குமிழி மற்றும் மேல் பட்டையில் சேமிப்பு இடத்துடன் மேம்படுத்தப்பட்டன.</string>
     <string name="whats_new_engine_title">டைனமிக் FPS, பிட்ரேட் &amp; பதிவு திருத்தங்கள்</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">ஸ்மார்ட் குமிழி, பிரஷ் &amp; அறிவிப்புகள்</string>
     <string name="whats_new_controls_desc">ஆன் செய்தால் எப்போதும் தயார் நிலையில் இருக்கும் குமிழி, அசல் Android அறிவிப்பு பொத்தான்கள் (ஆப்பை திறந்தாலும் Hide நிலை நீடிக்கும்) மற்றும் திரை நகர்த்தலுடன் தானாக மறையும் Move/Cursor.</string>
     <string name="whats_new_btn">சரி</string>
+    <string name="bubble_gear_label">குமிழியில் அமைப்புகள் பொத்தான்</string>
+    <string name="saved_in_path_format">சேமிக்கப்பட்ட இடம்: %1$s</string>
+    <string name="btn_change_location">மாற்று</string>
+    <string name="btn_reset">மீட்டமை</string>
+    <string name="channel_floating_controls">மிதக்கும் கட்டுப்பாடுகள்</string>
+    <string name="notification_idle_title">Screen RecorderX கட்டுப்பாடுகள் தயார்</string>
+    <string name="notification_saved_text_format">%1$s இல் உங்கள் பதிவைப் பார்க்கத் தட்டவும்</string>
+    <string name="notification_standby_title">மிதக்கும் குமிழி செயலில் உள்ளது</string>
+    <string name="notification_standby_text">எப்போது வேண்டுமானாலும் பதிவைத் தொடங்கு என்பதைத் தட்டவும் அல்லது மிதக்கும் குமிழியைத் திறக்கவும்.</string>
+    <string name="toast_save_location_updated">பதிவு இடம் புதுப்பிக்கப்பட்டது: %1$s</string>
+    <string name="toast_save_location_reset">பதிவு இடம் /Movies/RecorderX ஆக மீட்டமைக்கப்பட்டது</string>
+    <string name="toast_save_location_invalid">தேர்ந்தெடுத்த கோப்புறையை அணுக முடியவில்லை. வேறொன்றைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="toast_save_location_fallback">தனிப்பயன் கோப்புறை கிடைக்கவில்லை, /Movies/RecorderX இல் சேமிக்கப்படுகிறது</string>
+    <string name="toast_fps_capped">%2$dx%3$d இல் %1$dfps ஆக வரம்பிடப்பட்டது</string>
+    <string name="toast_screenshot_needs_recording">Android 13 மற்றும் அதற்குக் கீழ் திரைப்பிடிப்புகளுக்குச் செயலில் உள்ள பதிவு தேவை</string>
+    <string name="toast_audio_failed_video_only">ஒலிப் பதிவு தோல்வியடைந்தது. வீடியோ மட்டும் பதிவு செய்யப்படுகிறது.</string>
+    <string name="toast_video_config_adjusted">பதிவு %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) ஆகச் சரிசெய்யப்பட்டது</string>
+    <string name="whats_new_amoled_title">உண்மையான AMOLED UI &amp; தனிப்பயன் சேமிப்புக் கோப்புறை</string>
+    <string name="whats_new_amoled_desc">மாறும் சிறப்பு வண்ணங்களுடன் தூய கருப்பு AMOLED இடைமுகம், சிறிய 40dp மிதக்கும் குமிழி மற்றும் தலைப்பில் காட்டப்படும் தனிப்பயன் பதிவு இடம்.</string>
+    <string name="toast_no_browser">உலாவிச் செயலி எதுவும் கிடைக்கவில்லை</string>
+    <string name="header_extras_subsystem">கருவிகள் &amp; மேலடுக்குகள்</string>
+    <string name="shizuku_label">SHIZUKU ஒருங்கிணைப்பு</string>
+    <string name="shizuku_btn_connect">இணை</string>
+    <string name="shizuku_btn_connected">மீண்டும் அனுமதி</string>
+    <string name="shizuku_btn_disconnect">துண்டி</string>
+    <string name="shizuku_status_not_running">இயங்கவில்லை (Shizuku செயலியைத் தொடங்கவும்)</string>
+    <string name="shizuku_status_permission_needed">இயங்குகிறது — அங்கீகரிக்க இணை என்பதைத் தட்டவும்</string>
+    <string name="shizuku_status_disconnected">துண்டிக்கப்பட்டது — இயக்க இணை என்பதைத் தட்டவும்</string>
+    <string name="shizuku_status_ready">அங்கீகரிக்கப்பட்டது — இணைக்கிறது…</string>
+    <string name="shizuku_status_connected">இணைக்கப்பட்டது (உயர்த்தப்பட்ட ஷெல் செயலில்)</string>
+    <string name="toast_shizuku_not_running">Shizuku இயங்கவில்லை. முதலில் Shizuku-ஐத் தொடங்கவும்.</string>
+    <string name="toast_shizuku_granted">Shizuku இணைக்கப்பட்டது &amp; அனுமதிகள் வழங்கப்பட்டன</string>
+    <string name="toast_shizuku_disconnected">Shizuku துண்டிக்கப்பட்டது</string>
+    <string name="show_touches_label">பதிவின்போது தொடுதல்களைக் காட்டு</string>
+    <string name="toast_show_touches_needs_permission">தொடுதல்களைக் காட்ட Shizuku-ஐ இணைக்கவும் அல்லது ADB வழியாக WRITE_SECURE_SETTINGS அனுமதியை வழங்கவும்</string>
+    <string name="camera_shape_square">சதுரம்</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">முகக் கேமரா பாணி</string>
+    <string name="facecam_customize_btn">தனிப்பயனாக்கு</string>
+    <string name="facecam_dialog_title">முகக் கேமராவைத் தனிப்பயனாக்கு</string>
+    <string name="facecam_shape_label">வடிவம்</string>
+    <string name="facecam_lens_label">கேமரா லென்ஸ்</string>
+    <string name="facecam_size_label">அளவு: %1$d dp</string>
+    <string name="facecam_opacity_label">ஒளிபுகாநிலை: %1$d%%</string>
+    <string name="facecam_border_label">எல்லையைக் காட்டு</string>
+    <string name="facecam_lock_label">நிலையைப் பூட்டு</string>
+    <string name="btn_done">முடிந்தது</string>
+    <string name="bubble_rec_mode_label">பதிவின்போது குமிழி</string>
+    <string name="bubble_rec_mode_hint">மறை என்பது பதிவின்போது குமிழியை நீக்கும்; நிழல் என்பது சுருக்கப்பட்ட குமிழியை வீடியோவில் தெரியாமல் செய்து, தட்டக்கூடியதாக வைத்திருக்கும். ஒற்றை-செயலி பதிவு மேலடுக்குகளை இயல்பாகவே மறைக்கும்.</string>
+    <string name="stats_overlay_label">நிகழ்நேர FPS / CPU / GPU மேலடுக்கு</string>
+    <string name="toast_stats_overlay_permission">புள்ளிவிவர மேலடுக்கைக் காட்ட மற்ற செயலிகளுக்கு மேல் காட்டு அனுமதியை வழங்கவும்</string>
+    <string name="capture_mode_label">பதிவு முறை</string>
+    <string name="crop_area_btn_select">பகுதியைத் தேர்ந்தெடு</string>
+    <string name="crop_btn_save">பகுதியைச் சேமி</string>
+    <string name="crop_live_handle">பகுதியை நகர்த்து</string>
+    <string name="crop_live_handle_locked">பகுதி பூட்டப்பட்டது</string>
+    <string name="toast_single_app_android14">ஒற்றை-செயலி தனிமைப்படுத்தலுக்கு Android 14+ தேவை</string>
+    <string name="toast_crop_area_saved">தனிப்பயன் பதிவுப் பகுதி சேமிக்கப்பட்டது</string>
+    <string name="toast_crop_overlay_permission">பதிவுப் பகுதியைத் தேர்ந்தெடுக்க மற்ற செயலிகளுக்கு மேல் காட்டு அனுமதியை வழங்கவும்</string>
+    <string name="header_appearance">தோற்றம்</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ஃப்ராஸ்ட்</string>
+    <string name="theme_slate">ஸ்லேட்</string>
+    <string name="accent_color_label">சிறப்பு வண்ணம்</string>
+    <string name="header_capture_controls">பதிவு &amp; கட்டுப்பாடுகள்</string>
+    <string name="header_storage_naming">சேமிப்பகம் &amp; பெயரிடல்</string>
+    <string name="btn_edit">திருத்து</string>
+    <string name="rust_engine_badge">RUST NDK பொறி</string>
+    <string name="notif_recovered_title">பதிவு மீட்டெடுக்கப்பட்டது</string>
+    <string name="notif_recovered_text">முந்தைய பதிவு %1$s இல் தானாக மீட்டெடுக்கப்பட்டது</string>
+    <string name="notif_low_memory_saved_title">பதிவு தானாகச் சேமிக்கப்பட்டது (குறைந்த நினைவகம்)</string>
+    <string name="audio_mix_balance_label">ஒலி கலவை சமநிலை</string>
+    <string name="audio_mix_game">விளையாட்டு</string>
+    <string name="audio_mix_balanced">சமநிலை</string>
+    <string name="audio_mix_voice">குரல்+</string>
+    <string name="hdr_video_label">10-பிட் HDR (HLG)</string>
+    <string name="recordings_browser_title">சமீபத்திய பதிவுகள்</string>
+    <string name="btn_play">இயக்கு</string>
+    <string name="btn_share">பகிர்</string>
+    <string name="countdown_label">பதிவுக்கு முந்தைய கவுண்ட்டவுன்</string>
+    <string name="stop_screen_off_label">திரை அணையும்போது நிறுத்து</string>
+    <string name="toast_low_storage_start">பதிவைத் தொடங்க போதுமான இலவச சேமிப்பகம் இல்லை</string>
+    <string name="notif_low_storage_saved_title">பதிவு தானாகச் சேமிக்கப்பட்டது (குறைந்த சேமிப்பகம்)</string>
+    <string name="notif_screen_off_saved_title">பதிவு சேமிக்கப்பட்டது (திரை அணைப்பு)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">பற்றி</string>
+    <string name="about_title">பற்றி</string>
+    <string name="about_body">Android திரைப் பதிவானான snap24/RecorderX-இன் வலிமையான, திறந்த மூல Rust மறுஉருவாக்கம்; உள்ளமைக்கப்பட்ட Rust NDK பதிவுப் பொறி, இலகுவான மற்றும் SIGKILL-தடுப்பு கொண்ட தூய-Rust Fragmented MP4 (fMP4) மக்ஸர், 4K பதிவு மற்றும் பகுதிப் பதிவு ஆகியவற்றுடன், ஒரே APK-இல் நேரடி AMOLED, Frost மற்றும் Slate தீம்களைக் கொண்ட ஒருங்கிணைந்த Rust இடைமுகம் — டெலிமெட்ரி இல்லை, விளம்பரங்கள் இல்லை, கண்காணிப்பு இல்லை.</string>
+    <string name="about_thanks">Screen RecorderX-ஐப் பயன்படுத்தியதற்கு மிக்க நன்றி! இது உங்களுக்கு உதவியிருந்தால், Ko-fi நன்கொடையை வழங்குவதைக் கருத்தில் கொள்ளுங்கள். இது எங்களுக்கு மிகுந்த மதிப்புடையது, உங்கள் ஆதரவுக்கு நன்றி.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">மூடு</string>
 </resources>

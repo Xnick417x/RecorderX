@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">PRADĖTI ĮRAŠYMĄ</string>
     <string name="stop_recording">SUSTABDYTI ĮRAŠYMĄ</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">Aš suprantu (%d)</string>
     <string name="dialog_auto_orientation_button">Suprantu</string>
     <string name="dialog_overlay_permission_title">Reikalingas perdangos leidimas</string>
-    <string name="dialog_overlay_permission_message">Kad būtų rodomas slankusis valdiklio burbulas, „RecorderX“ reikia leidimo rodyti virš kitų programų. Suteikite tai kitame ekrane.</string>
+    <string name="dialog_overlay_permission_message">Kad būtų rodomas slankusis valdiklio burbulas, „Screen RecorderX“ reikia leidimo rodyti virš kitų programų. Suteikite tai kitame ekrane.</string>
     <string name="btn_grant">Suteikti</string>
     <string name="btn_cancel">Atšaukti</string>
     <string name="dialog_av1_software_title">⚠ AV1 programinės įrangos kodavimas</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Sistema pagal nutylėjimą</string>
     <string name="naming_template_helper">Įveskite pageidaujamą priešdėlį šablono laukelyje, kad suasmenintumėte išsaugotus vaizdo įrašų pavadinimus.\nPridėkite {timestamp} vietos rezervavimo ženklą, kad kiekvienas failas būtų tvarkomas nuosekliai pagal datą.\nNetinkami simboliai pašalinami automatiškai, o jei tuščia, pagal nutylėjimą nustatoma švari laiko žymė.\nFormatas: yyyyMMdd_Hgmmss.0_7_4</string>
     <string name="onboarding_swipe_title">🎨 Perbraukite, kad pakeistumėte spalvą</string>
-    <string name="onboarding_swipe_description">Braukite kairėn arba dešinėn bet kur per RecorderX pavadinimo sritį, kad pasirinktumėte 12 nuostabių temos akcentų spalvų!</string>
+    <string name="onboarding_swipe_description">Braukite kairėn arba dešinėn bet kur per Screen RecorderX pavadinimo sritį, kad pasirinktumėte 12 nuostabių temos akcentų spalvų!</string>
     <string name="btn_got_it">Supratau</string>
     <string name="camera_front">Priekyje</string>
     <string name="camera_back">Atgal</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Įrašas išsaugotas</string>
     <string name="notification_saved_text">Bakstelėkite, kad peržiūrėtumėte įrašą aplanke /Movies/RecorderX</string>
     <string name="notification_action_delete">Ištrinti</string>
-    <string name="notification_active_title">RecorderX aktyvus</string>
-    <string name="notification_paused_title">RecorderX pristabdytas</string>
+    <string name="notification_active_title">Screen RecorderX aktyvus</string>
+    <string name="notification_paused_title">Screen RecorderX pristabdytas</string>
     <string name="notification_action_pause">Pristabdyti įrašymą</string>
     <string name="notification_action_resume">Tęsti įrašymą</string>
     <string name="notification_action_show">Rodyti</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Ekrano fiksavimo leidimas atmestas</string>
     <string name="toast_start_recorder_failed">Nepavyko paleisti įrašymo įrenginio</string>
     <string name="toast_copied_timestamp">{timestamp} nukopijuotas į mainų sritį</string>
-    <string name="toast_accessibility_permission_mic">Įgalinkite „RecorderX“ pritaikymo neįgaliesiems leidimą, kad galėtumėte valdyti mikrofoną</string>
-    <string name="toast_camera_permission_required">Suteikite fotoaparato leidimą programoje RecorderX</string>
-    <string name="toast_accessibility_permission_screenshot">Įgalinkite „RecorderX“ pritaikymo neįgaliesiems leidimą daryti ekrano kopijas</string>
+    <string name="toast_accessibility_permission_mic">Įgalinkite „Screen RecorderX“ pritaikymo neįgaliesiems leidimą, kad galėtumėte valdyti mikrofoną</string>
+    <string name="toast_camera_permission_required">Suteikite fotoaparato leidimą programoje Screen RecorderX</string>
+    <string name="toast_accessibility_permission_screenshot">Įgalinkite „Screen RecorderX“ pritaikymo neįgaliesiems leidimą daryti ekrano kopijas</string>
     <string name="toast_recording_deleted">Įrašas ištrintas</string>
     <string name="toast_hardware_av1_not_found">Aparatinė įranga AV1 nerasta. Įrašymas programinės įrangos AV1 režimu…</string>
     <string name="toast_codec_fallback">%1$s neturi aparatinės įrangos koduotuvo, o įrašymas yra %2$s.</string>
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">Kameros perdanga: IŠJUNGTA</string>
     <string name="toast_camera_armed">Kamera: ĮJUNGTA (Prasideda su įrašu)</string>
     <string name="whats_new_title">KAS NAUJO</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">Liquid-Glass UI ir pasirinktinis aplankas</string>
     <string name="whats_new_glass_desc">Programėlė, dialogai, slankūs valdikliai ir teptuko juosta atnaujinti matiniu stiklu su Android 12+ suliejimu, kompaktišku 40dp burbulu ir antraštėje rodoma įrašymo vieta.</string>
     <string name="whats_new_engine_title">Dinaminis FPS, bitų sparta ir pataisymai</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">Išmanesnis burbulas, teptukas ir pranešimai</string>
     <string name="whats_new_controls_desc">Nuolatinis budėjimo burbulas įjungus, tikri Android pranešimų mygtukai (išlaiko Slėpti būseną atidarius programą) ir automatiškai suskleidžiami Move/Cursor su slinkimu.</string>
     <string name="whats_new_btn">SUPRATAU</string>
+    <string name="bubble_gear_label">NUSTATYMŲ MYGTUKAS BURBULE</string>
+    <string name="saved_in_path_format">Išsaugota: %1$s</string>
+    <string name="btn_change_location">KEISTI</string>
+    <string name="btn_reset">ATSTATYTI</string>
+    <string name="channel_floating_controls">Slankieji valdikliai</string>
+    <string name="notification_idle_title">Screen RecorderX valdikliai paruošti</string>
+    <string name="notification_saved_text_format">Bakstelėkite, kad peržiūrėtumėte įrašą aplanke %1$s</string>
+    <string name="notification_standby_title">Slankusis burbulas aktyvus</string>
+    <string name="notification_standby_text">Bet kada bakstelėkite „Pradėti įrašymą“ arba atidarykite slankųjį burbulą.</string>
+    <string name="toast_save_location_updated">Įrašymo vieta atnaujinta: %1$s</string>
+    <string name="toast_save_location_reset">Įrašymo vieta atstatyta į /Movies/RecorderX</string>
+    <string name="toast_save_location_invalid">Nepavyko pasiekti pasirinkto aplanko. Pasirinkite kitą.</string>
+    <string name="toast_save_location_fallback">Pasirinktinis aplankas nepasiekiamas, išsaugoma į /Movies/RecorderX</string>
+    <string name="toast_fps_capped">Apribota iki %1$dfps esant %2$dx%3$d</string>
+    <string name="toast_screenshot_needs_recording">Ekrano kopijoms Android 13 ir senesnėse versijose būtinas aktyvus įrašymas</string>
+    <string name="toast_audio_failed_video_only">Nepavyko įrašyti garso. Įrašomas tik vaizdas.</string>
+    <string name="toast_video_config_adjusted">Įrašymas pakoreguotas į %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s)</string>
+    <string name="whats_new_amoled_title">Tikra AMOLED sąsaja ir pasirinktinis aplankas</string>
+    <string name="whats_new_amoled_desc">Grynai juoda AMOLED sąsaja su dinaminėmis akcento spalvomis, kompaktišku 40dp slankiuoju burbulu ir antraštėje rodoma pasirinktine įrašymo vieta.</string>
+    <string name="toast_no_browser">Naršyklės programa nerasta</string>
+    <string name="header_extras_subsystem">ĮRANKIAI IR PERDANGOS</string>
+    <string name="shizuku_label">SHIZUKU INTEGRACIJA</string>
+    <string name="shizuku_btn_connect">PRIJUNGTI</string>
+    <string name="shizuku_btn_connected">SUTEIKTI IŠ NAUJO</string>
+    <string name="shizuku_btn_disconnect">ATJUNGTI</string>
+    <string name="shizuku_status_not_running">Neveikia (paleiskite Shizuku programą)</string>
+    <string name="shizuku_status_permission_needed">Veikia — bakstelėkite PRIJUNGTI, kad suteiktumėte leidimą</string>
+    <string name="shizuku_status_disconnected">Atjungta — bakstelėkite PRIJUNGTI, kad įjungtumėte</string>
+    <string name="shizuku_status_ready">Leidimas suteiktas — jungiamasi…</string>
+    <string name="shizuku_status_connected">Prijungta (išplėstinis apvalkalas aktyvus)</string>
+    <string name="toast_shizuku_not_running">Shizuku neveikia. Pirmiausia paleiskite Shizuku.</string>
+    <string name="toast_shizuku_granted">Shizuku prijungtas ir leidimai suteikti</string>
+    <string name="toast_shizuku_disconnected">Shizuku atjungtas</string>
+    <string name="show_touches_label">RODYTI PRILIETIMUS ĮRAŠANT</string>
+    <string name="toast_show_touches_needs_permission">Prijunkite Shizuku arba per ADB suteikite WRITE_SECURE_SETTINGS, kad būtų rodomi prilietimai</string>
+    <string name="camera_shape_square">Kvadratas</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">VEIDO KAMEROS STILIUS</string>
+    <string name="facecam_customize_btn">TINKINTI</string>
+    <string name="facecam_dialog_title">Tinkinti veido kamerą</string>
+    <string name="facecam_shape_label">Forma</string>
+    <string name="facecam_lens_label">Kameros objektyvas</string>
+    <string name="facecam_size_label">Dydis: %1$d dp</string>
+    <string name="facecam_opacity_label">Nepermatomumas: %1$d%%</string>
+    <string name="facecam_border_label">Rodyti rėmelį</string>
+    <string name="facecam_lock_label">Užrakinti padėtį</string>
+    <string name="btn_done">ATLIKTA</string>
+    <string name="bubble_rec_mode_label">BURBULAS ĮRAŠYMO METU</string>
+    <string name="bubble_rec_mode_hint">SLĖPTI pašalina burbulą įrašymo metu; VAIDUOKLIS padaro sutrauktą burbulą nematomą vaizdo įraše, bet jis lieka paspaudžiamas. Vieno lango įrašymas perdangas paslepia automatiškai.</string>
+    <string name="stats_overlay_label">REALIOJO LAIKO FPS / CPU / GPU PERDANGA</string>
+    <string name="toast_stats_overlay_permission">Suteikite leidimą rodyti ant kitų programų, kad matytumėte statistikos perdangą</string>
+    <string name="capture_mode_label">ĮRAŠYMO REŽIMAS</string>
+    <string name="crop_area_btn_select">PASIRINKTI SRITĮ</string>
+    <string name="crop_btn_save">IŠSAUGOTI SRITĮ</string>
+    <string name="crop_live_handle">PERKELTI SRITĮ</string>
+    <string name="crop_live_handle_locked">SRITIS UŽRAKINTA</string>
+    <string name="toast_single_app_android14">Vienos programos izoliacijai reikalinga Android 14+</string>
+    <string name="toast_crop_area_saved">Pasirinktinė įrašymo sritis išsaugota</string>
+    <string name="toast_crop_overlay_permission">Suteikite leidimą rodyti ant kitų programų, kad galėtumėte pasirinkti įrašymo sritį</string>
+    <string name="header_appearance">IŠVAIZDA</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">ŠERKŠNAS</string>
+    <string name="theme_slate">ŠIFERIS</string>
+    <string name="accent_color_label">AKCENTO SPALVA</string>
+    <string name="header_capture_controls">ĮRAŠYMAS IR VALDIKLIAI</string>
+    <string name="header_storage_naming">SAUGYKLA IR PAVADINIMAI</string>
+    <string name="btn_edit">REDAGUOTI</string>
+    <string name="rust_engine_badge">RUST NDK VARIKLIS</string>
+    <string name="notif_recovered_title">Įrašas atkurtas</string>
+    <string name="notif_recovered_text">Ankstesnis įrašas automatiškai atkurtas aplanke %1$s</string>
+    <string name="notif_low_memory_saved_title">Įrašas automatiškai išsaugotas (mažai atminties)</string>
+    <string name="audio_mix_balance_label">GARSO MIKSAVIMO BALANSAS</string>
+    <string name="audio_mix_game">ŽAIDIMAS</string>
+    <string name="audio_mix_balanced">SUBALANSUOTAS</string>
+    <string name="audio_mix_voice">BALSAS+</string>
+    <string name="hdr_video_label">10 BITŲ HDR (HLG)</string>
+    <string name="recordings_browser_title">Naujausi įrašai</string>
+    <string name="btn_play">LEISTI</string>
+    <string name="btn_share">BENDRINTI</string>
+    <string name="countdown_label">ATGALINIS SKAIČIAVIMAS PRIEŠ ĮRAŠANT</string>
+    <string name="stop_screen_off_label">STABDYTI IŠJUNGUS EKRANĄ</string>
+    <string name="toast_low_storage_start">Nepakanka laisvos vietos saugykloje įrašymui pradėti</string>
+    <string name="notif_low_storage_saved_title">Įrašas automatiškai išsaugotas (mažai vietos)</string>
+    <string name="notif_screen_off_saved_title">Įrašas išsaugotas (ekranas išjungtas)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">APIE</string>
+    <string name="about_title">APIE</string>
+    <string name="about_body">Atsparus atvirojo kodo Rust perrašytas Android ekrano įrašymo įrankis snap24/RecorderX su vietiniu Rust NDK įrašymo varikliu, lengvu ir SIGKILL atspariu grynu Rust Fragmented MP4 (fMP4) tankintuvu, 4K ir srities įrašymu bei vieninga Rust sąsaja su dinamiškomis AMOLED, Frost ir Slate temomis viename APK — jokios telemetrijos, jokių reklamų, jokio sekimo.</string>
+    <string name="about_thanks">Labai ačiū, kad naudojate Screen RecorderX! Jei programa jums pravertė, apsvarstykite galimybę paaukoti per Ko-fi. Mums tai be galo svarbu, ačiū už jūsų palaikymą.</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">UŽDARYTI</string>
 </resources>

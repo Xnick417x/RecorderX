@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">RecorderX</string>
+    <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">रिकॉर्डिंग शुरू करें</string>
     <string name="stop_recording">रिकॉर्डिंग बंद करें</string>
     <string name="settings_title">SYSTEM CONFIGURATION</string>
@@ -63,7 +63,7 @@
         <item>CBR</item>
     </string-array>
 
-    <string name="qs_label">RecorderX</string>
+    <string name="qs_label">Screen RecorderX</string>
     <string name="info_text">Saved automatically.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
@@ -165,7 +165,7 @@
     <string name="toast_camera_off">कैमरा ओवरले: बंद</string>
     <string name="toast_camera_armed">कैमरा: चालू (रिकॉर्डिंग के साथ शुरू होगा)</string>
     <string name="whats_new_title">नया क्या है</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.3</string>
     <string name="whats_new_glass_title">लिक्विड-ग्लास UI और कस्टम सेव फ़ोल्डर</string>
     <string name="whats_new_glass_desc">ऐप, डायलॉग, फ्लोटिंग बबल और ब्रश टूलबार को Android 12+ ब्लर के साथ फ्रॉस्टेड ग्लास लुक, कॉम्पैक्ट 40dp बबल और हेडर में दिखने वाले कस्टम रिकॉर्डिंग लोकेशन के साथ अपडेट किया गया।</string>
     <string name="whats_new_engine_title">डायनेमिक FPS, बिटरेट और मुख्य रिकॉर्डिंग सुधार</string>
@@ -173,4 +173,97 @@
     <string name="whats_new_controls_title">स्मार्ट बबल, ब्रश और नोटिफिकेशन</string>
     <string name="whats_new_controls_desc">चालू रहने पर हमेशा दिखने वाला स्टैंडबाय बबल, असली Android नोटिफिकेशन बटन (ऐप खोलने पर भी Hide स्थिति बनी रहती है) और नीचे स्क्रॉल के साथ ऑटो-डॉक Move/Cursor।</string>
     <string name="whats_new_btn">समझ गया</string>
+    <string name="bubble_gear_label">बबल में सेटिंग्स बटन</string>
+    <string name="saved_in_path_format">यहाँ सहेजा गया: %1$s</string>
+    <string name="btn_change_location">बदलें</string>
+    <string name="btn_reset">रीसेट</string>
+    <string name="channel_floating_controls">फ़्लोटिंग नियंत्रण</string>
+    <string name="notification_idle_title">Screen RecorderX नियंत्रण तैयार हैं</string>
+    <string name="notification_saved_text_format">%1$s में अपनी रिकॉर्डिंग देखने के लिए टैप करें</string>
+    <string name="notification_standby_title">फ़्लोटिंग बबल सक्रिय है</string>
+    <string name="notification_standby_text">रिकॉर्डिंग शुरू करें पर टैप करें या कभी भी फ़्लोटिंग बबल खोलें।</string>
+    <string name="toast_save_location_updated">रिकॉर्डिंग स्थान अपडेट किया गया: %1$s</string>
+    <string name="toast_save_location_reset">रिकॉर्डिंग स्थान /Movies/RecorderX पर रीसेट किया गया</string>
+    <string name="toast_save_location_invalid">चयनित फ़ोल्डर तक पहुँच नहीं हो सकी। कृपया कोई अन्य चुनें।</string>
+    <string name="toast_save_location_fallback">कस्टम फ़ोल्डर उपलब्ध नहीं है, /Movies/RecorderX में सहेजा जा रहा है</string>
+    <string name="toast_fps_capped">%2$dx%3$d पर %1$dfps तक सीमित</string>
+    <string name="toast_screenshot_needs_recording">Android 13 और उससे नीचे के संस्करणों पर स्क्रीनशॉट के लिए सक्रिय रिकॉर्डिंग आवश्यक है</string>
+    <string name="toast_audio_failed_video_only">ऑडियो कैप्चर विफल रहा। केवल वीडियो रिकॉर्ड किया जा रहा है।</string>
+    <string name="toast_video_config_adjusted">रिकॉर्डिंग को %1$dx%2$d @ %3$d FPS (%4$.1f Mbps %5$s) पर समायोजित किया गया</string>
+    <string name="whats_new_amoled_title">ट्रू AMOLED UI और कस्टम सेव फ़ोल्डर</string>
+    <string name="whats_new_amoled_desc">डायनामिक एक्सेंट रंगों के साथ शुद्ध पिच-ब्लैक AMOLED इंटरफ़ेस, कॉम्पैक्ट 40dp फ़्लोटिंग बबल, और हेडर में दिखाया गया कस्टम रिकॉर्डिंग स्थान।</string>
+    <string name="toast_no_browser">कोई ब्राउज़र ऐप नहीं मिला</string>
+    <string name="header_extras_subsystem">टूल्स और ओवरले</string>
+    <string name="shizuku_label">SHIZUKU एकीकरण</string>
+    <string name="shizuku_btn_connect">कनेक्ट</string>
+    <string name="shizuku_btn_connected">पुनः अनुमति</string>
+    <string name="shizuku_btn_disconnect">डिस्कनेक्ट</string>
+    <string name="shizuku_status_not_running">चल नहीं रहा है (Shizuku ऐप शुरू करें)</string>
+    <string name="shizuku_status_permission_needed">चल रहा है — अधिकृत करने के लिए कनेक्ट पर टैप करें</string>
+    <string name="shizuku_status_disconnected">डिस्कनेक्ट है — सक्षम करने के लिए कनेक्ट पर टैप करें</string>
+    <string name="shizuku_status_ready">अधिकृत — कनेक्ट हो रहा है…</string>
+    <string name="shizuku_status_connected">कनेक्टेड (उन्नत शेल सक्रिय)</string>
+    <string name="toast_shizuku_not_running">Shizuku चल नहीं रहा है। पहले Shizuku शुरू करें।</string>
+    <string name="toast_shizuku_granted">Shizuku कनेक्ट हो गया और अनुमतियाँ मिल गईं</string>
+    <string name="toast_shizuku_disconnected">Shizuku डिस्कनेक्ट हो गया</string>
+    <string name="show_touches_label">रिकॉर्डिंग के दौरान स्पर्श दिखाएँ</string>
+    <string name="toast_show_touches_needs_permission">स्पर्श दिखाने के लिए Shizuku कनेक्ट करें या ADB के माध्यम से WRITE_SECURE_SETTINGS की अनुमति दें</string>
+    <string name="camera_shape_square">चौकोर</string>
+    <string name="camera_shape_portrait">3:4</string>
+    <string name="camera_shape_landscape">4:3</string>
+    <string name="facecam_customize_label">फ़ेसकैम शैली</string>
+    <string name="facecam_customize_btn">अनुकूलित करें</string>
+    <string name="facecam_dialog_title">फ़ेसकैम अनुकूलित करें</string>
+    <string name="facecam_shape_label">आकार</string>
+    <string name="facecam_lens_label">कैमरा लेंस</string>
+    <string name="facecam_size_label">आकार: %1$d dp</string>
+    <string name="facecam_opacity_label">अपारदर्शिता: %1$d%%</string>
+    <string name="facecam_border_label">बॉर्डर दिखाएँ</string>
+    <string name="facecam_lock_label">स्थिति लॉक करें</string>
+    <string name="btn_done">पूर्ण</string>
+    <string name="bubble_rec_mode_label">रिकॉर्डिंग के दौरान बबल</string>
+    <string name="bubble_rec_mode_hint">छुपाएँ कैप्चर के दौरान बबल हटाता है; घोस्ट सिकुड़े हुए बबल को वीडियो में अदृश्य रखता है जबकि वह टैप करने योग्य रहता है। सिंगल-ऐप कैप्चर ओवरले को स्वाभाविक रूप से छुपाता है।</string>
+    <string name="stats_overlay_label">रियलटाइम FPS / CPU / GPU ओवरले</string>
+    <string name="toast_stats_overlay_permission">आँकड़े ओवरले दिखाने के लिए अन्य ऐप्स के ऊपर दिखाएँ अनुमति दें</string>
+    <string name="capture_mode_label">कैप्चर मोड</string>
+    <string name="crop_area_btn_select">क्षेत्र चुनें</string>
+    <string name="crop_btn_save">क्षेत्र सहेजें</string>
+    <string name="crop_live_handle">क्षेत्र खिसकाएँ</string>
+    <string name="crop_live_handle_locked">क्षेत्र लॉक है</string>
+    <string name="toast_single_app_android14">सिंगल-ऐप आइसोलेशन के लिए Android 14+ आवश्यक है</string>
+    <string name="toast_crop_area_saved">कस्टम कैप्चर क्षेत्र सहेजा गया</string>
+    <string name="toast_crop_overlay_permission">कैप्चर क्षेत्र चुनने के लिए अन्य ऐप्स के ऊपर दिखाएँ अनुमति दें</string>
+    <string name="header_appearance">दिखावट</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_frost">फ़्रॉस्ट</string>
+    <string name="theme_slate">स्लेट</string>
+    <string name="accent_color_label">एक्सेंट रंग</string>
+    <string name="header_capture_controls">कैप्चर और नियंत्रण</string>
+    <string name="header_storage_naming">स्टोरेज और नामकरण</string>
+    <string name="btn_edit">संपादित करें</string>
+    <string name="rust_engine_badge">RUST NDK इंजन</string>
+    <string name="notif_recovered_title">रिकॉर्डिंग पुनर्प्राप्त हुई</string>
+    <string name="notif_recovered_text">पिछली रिकॉर्डिंग %1$s में स्वतः पुनर्प्राप्त हो गई</string>
+    <string name="notif_low_memory_saved_title">रिकॉर्डिंग स्वतः सहेजी गई (कम मेमोरी)</string>
+    <string name="audio_mix_balance_label">ऑडियो मिक्स संतुलन</string>
+    <string name="audio_mix_game">गेम</string>
+    <string name="audio_mix_balanced">संतुलित</string>
+    <string name="audio_mix_voice">आवाज़+</string>
+    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title">हाल की रिकॉर्डिंग</string>
+    <string name="btn_play">चलाएँ</string>
+    <string name="btn_share">साझा करें</string>
+    <string name="countdown_label">प्री-रिकॉर्ड काउंटडाउन</string>
+    <string name="stop_screen_off_label">स्क्रीन बंद होने पर रोकें</string>
+    <string name="toast_low_storage_start">रिकॉर्डिंग शुरू करने के लिए पर्याप्त खाली स्टोरेज नहीं है</string>
+    <string name="notif_low_storage_saved_title">रिकॉर्डिंग स्वतः सहेजी गई (कम स्टोरेज)</string>
+    <string name="notif_screen_off_saved_title">रिकॉर्डिंग सहेजी गई (स्क्रीन बंद)</string>
+    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="btn_about">परिचय</string>
+    <string name="about_title">परिचय</string>
+    <string name="about_body">Android स्क्रीन रिकॉर्डर snap24/RecorderX का एक मज़बूत, ओपन-सोर्स Rust पुनर्लेखन, जो एक नेटिव Rust NDK रिकॉर्डिंग इंजन, हल्के और SIGKILL-प्रूफ़ प्योर-Rust Fragmented MP4 (fMP4) मक्सर, 4K कैप्चर और क्षेत्र कैप्चर से संचालित है, और एक ही APK में लाइव AMOLED, फ़्रॉस्ट और स्लेट थीम के साथ एकीकृत Rust UI प्रदान करता है — शून्य टेलीमेट्री, शून्य विज्ञापन, शून्य ट्रैकिंग।</string>
+    <string name="about_thanks">Screen RecorderX का उपयोग करने के लिए बहुत-बहुत धन्यवाद! यदि इसने आपकी मदद की है, तो कृपया Ko-fi दान देने पर विचार करें। यह हमारे लिए बहुत मायने रखता है और आपके समर्थन के लिए धन्यवाद।</string>
+    <string name="about_btn_github">GITHUB</string>
+    <string name="about_btn_kofi">KO-FI</string>
+    <string name="about_btn_close">बंद करें</string>
 </resources>

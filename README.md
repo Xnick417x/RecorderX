@@ -52,6 +52,20 @@ This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside off
 </div>
 </details>
 
+## How to Enable the Floating Bubble
+
+Watch this quick walkthrough showing how to enable the Floating Bubble in RecorderX:
+
+<div align="center">
+  <a href="https://youtube.com/shorts/noxFBeH2DRY">
+    <img src="https://img.youtube.com/vi/noxFBeH2DRY/maxresdefault.jpg" height="320" alt="How to Enable Floating Bubble in RecorderX (YouTube Short)" />
+  </a>
+  <br><br>
+  <a href="https://youtube.com/shorts/noxFBeH2DRY">
+    <img src="https://img.shields.io/badge/Watch_on_YouTube-How_to_Enable_Floating_Bubble-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" />
+  </a>
+</div>
+
 ## Technical Configuration
 
 - **Video Bitrate:** Manual steps `4, 8, 12, 18, 24, 32 Mbps` plus `DYN` (up to `48 Mbps` auto-scaled), with `VBR` and `CBR` support.

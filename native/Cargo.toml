@@ -1,6 +1,6 @@
 [package]
 name = "recorderx_engine"
-version = "3.2.2-a"
+version = "3.2.2-b"
 edition = "2021"
 description = "Zero-dependency Rust native NDK recording engine for RecorderX (AMediaCodec, AMediaMuxer, AAudio, Zero-EGL Crop)"
 publish = false

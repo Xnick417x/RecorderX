@@ -4,7 +4,7 @@
   <img src=".github/assets/iconz.png" width="256" height="256" />
   <br>
 
-  [![Latest Version](https://img.shields.io/badge/Version-v3.2.2a-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
+  [![Latest Version](https://img.shields.io/badge/Version-v3.2.2b-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
   ![Rust Rewrite](https://img.shields.io/badge/Rust-Rewrite-DEA584?style=flat&logo=rust&logoColor=black)
   ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
   ![Android](https://img.shields.io/badge/API-29%2B-3DDC84?style=flat&logo=android&logoColor=white)
@@ -18,7 +18,7 @@
 
 This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside official [`snap24/RecorderX`](https://github.com/snap24/RecorderX) releases. Starting with **v3.2.2a (Rust Rewrite)**, the core recording engine, muxer, audio mixer, area crop, telemetry, and main UI are rewritten in native **Rust**, shipping **AMOLED**, **Frost**, and **Slate** together in **one unified APK** with live theme switching.
 
-## Core Features (v3.2.2a — Rust Rewrite)
+## Core Features (v3.2.2b — Rust Rewrite)
 
 - **Native Rust NDK Recording Engine (`librecorderx_engine.so`):** Zero-dependency Rust core driving `AMediaCodec`, `AAudio` on-demand mic capture & lock-free PCM mixing, Zero-EGL `AImageReader` custom-area cropping, hardware-first codec fallback, realtime CPU/GPU/FPS telemetry, and filename templating (~470 KB `arm64-v8a` / ~341 KB `armeabi-v7a`).
 - **SIGKILL, Low-RAM, Low-Storage & Thermal Safeguards (Pure-Rust fMP4):** Replaces Android's `AMediaMuxer` with a custom pure-Rust Fragmented MP4 (`fMP4`) muxer supporting **H.264, H.265/HEVC, AV1, and AAC-LC**. Self-contained `moof + mdat` fragments flush to flash every ~2 seconds with `fdatasync` so videos survive `lmkd` `SIGKILL` with automatic startup recovery; `onTrimMemory` and a `StatFs` storage guard auto-save cleanly under critical RAM or low disk space (`< 150 MB`); thermal listeners dynamically step down bitrate on `SEVERE`/`CRITICAL` thermals; plus optional **Pre-Record Countdown (`OFF`/`3s`/`5s`)** and **Auto-Stop on Screen Off**.

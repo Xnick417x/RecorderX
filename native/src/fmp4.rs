@@ -7,6 +7,7 @@
 
 use std::fs::File;
 use std::io::Write;
+use std::os::unix::fs::FileExt;
 use std::os::unix::io::FromRawFd;
 
 extern "C" {
@@ -136,16 +137,29 @@ struct FragmentRef {
     moof_offset: u64,
 }
 
+struct ChunkRecord {
+    offset: u64,
+    sample_count: u32,
+}
+
 struct TrackState {
     track_id: u32,
     config: TrackConfig,
     pending: Vec<PendingSample>,
     /// Next continuous decode time in track timescale units (updated after every flushed fragment).
     next_decode_time: u64,
+    /// First decode timestamp written for this track (in track timescale units).
+    first_decode_time: Option<u64>,
     /// Last written sample PTS in microseconds (used to bridge fragment boundaries cleanly).
     last_pts_us: Option<i64>,
     last_duration_ticks: u32,
     fragment_refs: Vec<FragmentRef>,
+    /// Standard MP4 sample-table state accumulated across fragments for zero-copy finalization.
+    sample_durations: Vec<u32>,
+    sample_sizes: Vec<u32>,
+    sync_samples: Vec<u32>,
+    chunks: Vec<ChunkRecord>,
+    total_media_duration: u64,
 }
 
 /// Generic sink trait so unit tests can mux to `Vec<u8>` while Android muxes to an OS `File` with `sync_data()`.
@@ -155,6 +169,12 @@ pub trait Fmp4Sink: Write + Send {
     }
     fn sync_final(&mut self) -> std::io::Result<()> {
         self.flush()
+    }
+    fn patch_at(&mut self, _offset: u64, _data: &[u8]) -> std::io::Result<()> {
+        Err(std::io::Error::new(
+            std::io::ErrorKind::Unsupported,
+            "sink does not support in-place patching",
+        ))
     }
 }
 
@@ -198,9 +218,28 @@ impl Fmp4Sink for FileSink {
         let _ = self.file.sync_all();
         Ok(())
     }
+
+    fn patch_at(&mut self, offset: u64, data: &[u8]) -> std::io::Result<()> {
+        self.file.flush()?;
+        self.file.write_all_at(data, offset)
+    }
 }
 
-impl Fmp4Sink for Vec<u8> {}
+impl Fmp4Sink for Vec<u8> {
+    fn patch_at(&mut self, offset: u64, data: &[u8]) -> std::io::Result<()> {
+        let start = usize::try_from(offset)
+            .map_err(|_| std::io::Error::new(std::io::ErrorKind::InvalidInput, "offset overflow"))?;
+        let end = start.saturating_add(data.len());
+        if end > self.len() {
+            return Err(std::io::Error::new(
+                std::io::ErrorKind::UnexpectedEof,
+                "patch out of bounds",
+            ));
+        }
+        self[start..end].copy_from_slice(data);
+        Ok(())
+    }
+}
 
 pub struct FragmentedMp4Muxer<S: Fmp4Sink = FileSink> {
     sink: S,
@@ -208,6 +247,8 @@ pub struct FragmentedMp4Muxer<S: Fmp4Sink = FileSink> {
     started: bool,
     stopped: bool,
     bytes_written: u64,
+    init_moov_offset: u64,
+    moof_offsets: Vec<u64>,
     seq_number: u32,
     first_pts_us: Option<i64>,
     fragment_start_pts_us: Option<i64>,
@@ -229,6 +270,8 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
             started: false,
             stopped: false,
             bytes_written: 0,
+            init_moov_offset: 0,
+            moof_offsets: Vec::new(),
             seq_number: 1,
             first_pts_us: None,
             fragment_start_pts_us: None,
@@ -248,9 +291,15 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
             config,
             pending: Vec::with_capacity(128),
             next_decode_time: 0,
+            first_decode_time: None,
             last_pts_us: None,
             last_duration_ticks: default_dur,
             fragment_refs: Vec::new(),
+            sample_durations: Vec::with_capacity(512),
+            sample_sizes: Vec::with_capacity(512),
+            sync_samples: Vec::with_capacity(64),
+            chunks: Vec::with_capacity(32),
+            total_media_duration: 0,
         });
         Ok(idx)
     }
@@ -264,6 +313,7 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
         }
         let mut init_seg = Vec::with_capacity(1024);
         write_ftyp(&mut init_seg);
+        self.init_moov_offset = init_seg.len() as u64;
         write_moov(&mut init_seg, &self.tracks);
         self.write_bytes(&init_seg)?;
         self.sink
@@ -349,7 +399,8 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
         if self.tracks.iter().any(|t| !t.pending.is_empty()) {
             self.flush_fragment(None)?;
         }
-        if self.flushed_fragments > 0 {
+        if self.flushed_fragments > 0 && !self.finalize_as_standard_mp4() {
+            // Fallback for non-seekable sinks: keep valid fMP4 with mfra seek index.
             let mut mfra = Vec::with_capacity(256);
             write_mfra(&mut mfra, &self.tracks);
             self.write_bytes(&mfra)?;
@@ -358,6 +409,38 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
             .sync_final()
             .map_err(|e| format!("fMP4 final sync failed: {e}"))?;
         Ok(())
+    }
+
+    /// Zero-copy conversion from crash-safe fMP4 to a 100% standard non-fragmented MP4.
+    /// Appends a complete standard `moov` (exact durations + full stbl), fsyncs it first,
+    /// then flips the temporary init `moov` and every `moof` header to `free` boxes in-place.
+    fn finalize_as_standard_mp4(&mut self) -> bool {
+        let mut std_moov = Vec::with_capacity(4096);
+        write_standard_moov(&mut std_moov, &self.tracks);
+        if std_moov.is_empty() {
+            return false;
+        }
+        if self.write_bytes(&std_moov).is_err() {
+            return false;
+        }
+        if self.sink.sync_fragment().is_err() {
+            return false;
+        }
+
+        let mut std_ftyp = Vec::with_capacity(28);
+        write_standard_ftyp(&mut std_ftyp);
+        if self.sink.patch_at(0, &std_ftyp).is_err() {
+            return false;
+        }
+        if self.sink.patch_at(self.init_moov_offset + 4, b"free").is_err() {
+            return false;
+        }
+        for &off in &self.moof_offsets {
+            if self.sink.patch_at(off + 4, b"free").is_err() {
+                return false;
+            }
+        }
+        true
     }
 
     pub fn flushed_fragments(&self) -> u32 {
@@ -410,11 +493,26 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
             // Anchor base_decode_time monotonically from track's continuous decode clock
             // (first fragment starts at sample 0's PTS so A/V offset is preserved).
             let first_ts = us_to_ticks(samples[0].pts_us, scale);
+            let prev_next_decode_time = trk.next_decode_time;
             let base_decode_time = if trk.last_pts_us.is_none() {
                 first_ts
             } else {
-                trk.next_decode_time.max(first_ts)
+                prev_next_decode_time.max(first_ts)
             };
+
+            if trk.first_decode_time.is_none() {
+                trk.first_decode_time = Some(base_decode_time);
+            } else if base_decode_time > prev_next_decode_time {
+                // Bridge any inter-fragment VFR gap into the last standard stts sample duration
+                // so cumulative stts PTS matches fMP4 tfdt timestamps to the exact tick.
+                let gap = base_decode_time - prev_next_decode_time;
+                if let Some(last_dur) = trk.sample_durations.last_mut() {
+                    let extended = (*last_dur as u64).saturating_add(gap).min(u32::MAX as u64);
+                    let added = extended.saturating_sub(*last_dur as u64);
+                    *last_dur = extended as u32;
+                    trk.total_media_duration = trk.total_media_duration.saturating_add(added);
+                }
+            }
 
             let mut durations = Vec::with_capacity(samples.len());
             let mut sizes = Vec::with_capacity(samples.len());
@@ -564,6 +662,30 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
         self.sink
             .sync_fragment()
             .map_err(|e| format!("fMP4 fragment sync failed: {e}"))?;
+
+        // Record exact chunk offsets and sample-table metadata for zero-copy MP4 finalization.
+        self.moof_offsets.push(moof_offset);
+        for pt in &prepared {
+            let trk = &mut self.tracks[pt.track_idx];
+            let chunk_offset = moof_offset
+                .saturating_add(moof_size as u64)
+                .saturating_add(8)
+                .saturating_add(pt.mdat_offset_within_payload as u64);
+            let base_sample_idx = trk.sample_sizes.len() as u32;
+            trk.chunks.push(ChunkRecord {
+                offset: chunk_offset,
+                sample_count: pt.durations.len() as u32,
+            });
+            for (i, (&dur, &sz)) in pt.durations.iter().zip(pt.sizes.iter()).enumerate() {
+                trk.sample_durations.push(dur);
+                trk.sample_sizes.push(sz);
+                trk.total_media_duration = trk.total_media_duration.saturating_add(dur as u64);
+                if pt.is_video && (pt.flags[i] & 0x0001_0000) == 0 {
+                    trk.sync_samples.push(base_sample_idx + (i as u32) + 1);
+                }
+            }
+        }
+
         self.seq_number = self.seq_number.wrapping_add(1);
         self.flushed_fragments = self.flushed_fragments.saturating_add(1);
         Ok(())
@@ -859,6 +981,287 @@ fn write_ftyp(out: &mut Vec<u8>) {
     });
 }
 
+fn write_standard_ftyp(out: &mut Vec<u8>) {
+    write_box(out, b"ftyp", |b| {
+        b.extend_from_slice(b"mp42");
+        put_u32(b, 0);
+        b.extend_from_slice(b"isom");
+        b.extend_from_slice(b"mp42");
+        b.extend_from_slice(b"mp41");
+    });
+}
+
+fn write_standard_moov(out: &mut Vec<u8>, tracks: &[TrackState]) {
+    // Emit video track(s) first, then audio track(s) so sniffers always inspect video first.
+    let mut ordered: Vec<&TrackState> = tracks
+        .iter()
+        .filter(|t| t.config.is_video() && !t.sample_sizes.is_empty())
+        .collect();
+    ordered.extend(
+        tracks
+            .iter()
+            .filter(|t| !t.config.is_video() && !t.sample_sizes.is_empty()),
+    );
+    if ordered.is_empty() {
+        return;
+    }
+
+    let mut movie_duration_ms: u64 = 0;
+    for trk in &ordered {
+        let scale = trk.config.timescale() as u64;
+        let first_off = trk.first_decode_time.unwrap_or(0);
+        let end_ticks = first_off.saturating_add(trk.total_media_duration);
+        let dur_ms = ((end_ticks as u128 * MOVIE_TIMESCALE as u128) / scale as u128) as u64;
+        movie_duration_ms = movie_duration_ms.max(dur_ms);
+    }
+
+    write_box(out, b"moov", |b| {
+        if movie_duration_ms <= u32::MAX as u64 {
+            write_full_box(b, b"mvhd", 0, 0, |m| {
+                put_u32(m, 0); // creation_time
+                put_u32(m, 0); // modification_time
+                put_u32(m, MOVIE_TIMESCALE);
+                put_u32(m, movie_duration_ms as u32);
+                put_u32(m, 0x0001_0000); // rate = 1.0
+                put_u16(m, 0x0100); // volume = 1.0
+                m.extend_from_slice(&[0u8; 10]); // reserved
+                write_unity_matrix(m);
+                m.extend_from_slice(&[0u8; 24]); // pre_defined
+                put_u32(m, (ordered.len() as u32) + 1); // next_track_ID
+            });
+        } else {
+            write_full_box(b, b"mvhd", 1, 0, |m| {
+                put_u64(m, 0);
+                put_u64(m, 0);
+                put_u32(m, MOVIE_TIMESCALE);
+                put_u64(m, movie_duration_ms);
+                put_u32(m, 0x0001_0000);
+                put_u16(m, 0x0100);
+                m.extend_from_slice(&[0u8; 10]);
+                write_unity_matrix(m);
+                m.extend_from_slice(&[0u8; 24]);
+                put_u32(m, (ordered.len() as u32) + 1);
+            });
+        }
+
+        for (idx, trk) in ordered.iter().enumerate() {
+            write_standard_trak(b, trk, (idx as u32) + 1);
+        }
+    });
+}
+
+fn write_standard_trak(out: &mut Vec<u8>, trk: &TrackState, track_id: u32) {
+    let (w, h) = match trk.config {
+        TrackConfig::H264 { width, height, .. }
+        | TrackConfig::Hevc { width, height, .. }
+        | TrackConfig::Av1 { width, height, .. } => (width as u32, height as u32),
+        TrackConfig::Aac { .. } => (0, 0),
+    };
+    let is_video = trk.config.is_video();
+    let scale = trk.config.timescale() as u64;
+    let first_ticks = trk.first_decode_time.unwrap_or(0);
+    let media_dur = trk.total_media_duration;
+    let delay_ms = ((first_ticks as u128 * MOVIE_TIMESCALE as u128) / scale as u128) as u64;
+    let active_ms = ((media_dur as u128 * MOVIE_TIMESCALE as u128) / scale as u128) as u64;
+    let track_dur_ms = delay_ms.saturating_add(active_ms);
+
+    write_box(out, b"trak", |b| {
+        if track_dur_ms <= u32::MAX as u64 {
+            write_full_box(b, b"tkhd", 0, 0x00_0003, |tk| {
+                put_u32(tk, 0); // creation_time
+                put_u32(tk, 0); // modification_time
+                put_u32(tk, track_id);
+                put_u32(tk, 0); // reserved
+                put_u32(tk, track_dur_ms as u32);
+                put_u64(tk, 0); // reserved
+                put_u16(tk, 0); // layer
+                put_u16(tk, if is_video { 0 } else { 1 }); // alternate_group
+                put_u16(tk, if is_video { 0 } else { 0x0100 }); // volume
+                put_u16(tk, 0); // reserved
+                write_unity_matrix(tk);
+                put_u32(tk, w << 16);
+                put_u32(tk, h << 16);
+            });
+        } else {
+            write_full_box(b, b"tkhd", 1, 0x00_0003, |tk| {
+                put_u64(tk, 0);
+                put_u64(tk, 0);
+                put_u32(tk, track_id);
+                put_u32(tk, 0);
+                put_u64(tk, track_dur_ms);
+                put_u64(tk, 0);
+                put_u16(tk, 0);
+                put_u16(tk, if is_video { 0 } else { 1 });
+                put_u16(tk, if is_video { 0 } else { 0x0100 });
+                put_u16(tk, 0);
+                write_unity_matrix(tk);
+                put_u32(tk, w << 16);
+                put_u32(tk, h << 16);
+            });
+        }
+
+        // Preserve non-zero initial A/V offset with an ISO BMFF edit list if needed.
+        if delay_ms > 0 && active_ms > 0 {
+            write_box(b, b"edts", |ed| {
+                if delay_ms <= u32::MAX as u64 && active_ms <= u32::MAX as u64 {
+                    write_full_box(ed, b"elst", 0, 0, |el| {
+                        put_u32(el, 2);
+                        put_u32(el, delay_ms as u32);
+                        put_i32(el, -1); // empty edit
+                        put_u32(el, 0x0001_0000);
+                        put_u32(el, active_ms as u32);
+                        put_i32(el, 0);
+                        put_u32(el, 0x0001_0000);
+                    });
+                } else {
+                    write_full_box(ed, b"elst", 1, 0, |el| {
+                        put_u32(el, 2);
+                        put_u64(el, delay_ms);
+                        put_u64(el, u64::MAX); // -1i64
+                        put_u32(el, 0x0001_0000);
+                        put_u64(el, active_ms);
+                        put_u64(el, 0);
+                        put_u32(el, 0x0001_0000);
+                    });
+                }
+            });
+        }
+
+        write_box(b, b"mdia", |md| {
+            if media_dur <= u32::MAX as u64 {
+                write_full_box(md, b"mdhd", 0, 0, |mh| {
+                    put_u32(mh, 0);
+                    put_u32(mh, 0);
+                    put_u32(mh, trk.config.timescale());
+                    put_u32(mh, media_dur as u32);
+                    put_u16(mh, 0x55C4); // "und"
+                    put_u16(mh, 0);
+                });
+            } else {
+                write_full_box(md, b"mdhd", 1, 0, |mh| {
+                    put_u64(mh, 0);
+                    put_u64(mh, 0);
+                    put_u32(mh, trk.config.timescale());
+                    put_u64(mh, media_dur);
+                    put_u16(mh, 0x55C4);
+                    put_u16(mh, 0);
+                });
+            }
+
+            write_full_box(md, b"hdlr", 0, 0, |hd| {
+                put_u32(hd, 0);
+                hd.extend_from_slice(if is_video { b"vide" } else { b"soun" });
+                hd.extend_from_slice(&[0u8; 12]);
+                hd.extend_from_slice(if is_video {
+                    b"VideoHandler\0"
+                } else {
+                    b"SoundHandler\0"
+                });
+            });
+
+            write_box(md, b"minf", |mi| {
+                if is_video {
+                    write_full_box(mi, b"vmhd", 0, 1, |vm| {
+                        vm.extend_from_slice(&[0u8; 8]);
+                    });
+                } else {
+                    write_full_box(mi, b"smhd", 0, 0, |sm| {
+                        sm.extend_from_slice(&[0u8; 4]);
+                    });
+                }
+
+                write_box(mi, b"dinf", |di| {
+                    write_full_box(di, b"dref", 0, 0, |dr| {
+                        put_u32(dr, 1);
+                        write_full_box(dr, b"url ", 0, 1, |_| {});
+                    });
+                });
+
+                write_box(mi, b"stbl", |st| {
+                    write_full_box(st, b"stsd", 0, 0, |sd| {
+                        put_u32(sd, 1);
+                        write_sample_entry_with_id(sd, &trk.config, track_id);
+                    });
+
+                    // stts (run-length encoded sample deltas)
+                    let mut stts_runs: Vec<(u32, u32)> = Vec::new();
+                    for &d in &trk.sample_durations {
+                        if let Some(last) = stts_runs.last_mut() {
+                            if last.1 == d {
+                                last.0 = last.0.saturating_add(1);
+                                continue;
+                            }
+                        }
+                        stts_runs.push((1, d));
+                    }
+                    write_full_box(st, b"stts", 0, 0, |x| {
+                        put_u32(x, stts_runs.len() as u32);
+                        for (cnt, delta) in &stts_runs {
+                            put_u32(x, *cnt);
+                            put_u32(x, *delta);
+                        }
+                    });
+
+                    // stss (keyframe table for video tracks)
+                    if is_video && !trk.sync_samples.is_empty() {
+                        write_full_box(st, b"stss", 0, 0, |x| {
+                            put_u32(x, trk.sync_samples.len() as u32);
+                            for &idx in &trk.sync_samples {
+                                put_u32(x, idx);
+                            }
+                        });
+                    }
+
+                    // stsc (run-length encoded chunk-to-sample mapping)
+                    let mut stsc_runs: Vec<(u32, u32)> = Vec::new();
+                    let mut prev_spc: Option<u32> = None;
+                    for (ci, chunk) in trk.chunks.iter().enumerate() {
+                        if prev_spc != Some(chunk.sample_count) {
+                            stsc_runs.push(((ci as u32) + 1, chunk.sample_count));
+                            prev_spc = Some(chunk.sample_count);
+                        }
+                    }
+                    write_full_box(st, b"stsc", 0, 0, |x| {
+                        put_u32(x, stsc_runs.len() as u32);
+                        for (first_chunk, spc) in &stsc_runs {
+                            put_u32(x, *first_chunk);
+                            put_u32(x, *spc);
+                            put_u32(x, 1); // sample_description_index
+                        }
+                    });
+
+                    // stsz (per-sample byte sizes)
+                    write_full_box(st, b"stsz", 0, 0, |x| {
+                        put_u32(x, 0); // variable sample size
+                        put_u32(x, trk.sample_sizes.len() as u32);
+                        for &sz in &trk.sample_sizes {
+                            put_u32(x, sz);
+                        }
+                    });
+
+                    // stco (32-bit) or co64 (64-bit) chunk offsets into mdat payloads
+                    let needs_co64 = trk.chunks.iter().any(|c| c.offset > u32::MAX as u64);
+                    if needs_co64 {
+                        write_full_box(st, b"co64", 0, 0, |x| {
+                            put_u32(x, trk.chunks.len() as u32);
+                            for c in &trk.chunks {
+                                put_u64(x, c.offset);
+                            }
+                        });
+                    } else {
+                        write_full_box(st, b"stco", 0, 0, |x| {
+                            put_u32(x, trk.chunks.len() as u32);
+                            for c in &trk.chunks {
+                                put_u32(x, c.offset as u32);
+                            }
+                        });
+                    }
+                });
+            });
+        });
+    });
+}
+
 fn write_moov(out: &mut Vec<u8>, tracks: &[TrackState]) {
     write_box(out, b"moov", |b| {
         // mvhd (version 1)
@@ -979,7 +1382,11 @@ fn write_trak(out: &mut Vec<u8>, trk: &TrackState) {
 }
 
 fn write_sample_entry(out: &mut Vec<u8>, trk: &TrackState) {
-    match &trk.config {
+    write_sample_entry_with_id(out, &trk.config, trk.track_id);
+}
+
+fn write_sample_entry_with_id(out: &mut Vec<u8>, config: &TrackConfig, track_id: u32) {
+    match config {
         TrackConfig::H264 { width, height, avcc, color, .. } => {
             write_visual_sample_entry(out, b"avc1", *width, *height, b"avcC", avcc, *color);
         }
@@ -1003,7 +1410,7 @@ fn write_sample_entry(out: &mut Vec<u8>, trk: &TrackState) {
                 put_u16(b, 16); // sample_size
                 put_u32(b, 0);
                 put_u32(b, (*sample_rate) << 16);
-                write_esds(b, trk.track_id as u16, *bitrate_bps, asc);
+                write_esds(b, track_id as u16, *bitrate_bps, asc);
             });
         }
     }
@@ -1330,10 +1737,24 @@ mod tests {
         let nclx_needle = [b'c', b'o', b'l', b'r', b'n', b'c', b'l', b'x', 0, 9, 0, 18, 0, 9, 0];
         assert!(bytes.windows(nclx_needle.len()).any(|w| w == nclx_needle));
 
-        // Verify top-level box sequence ends cleanly with mfra
+        // Verify clean stop() converts the file zero-copy into a standard non-fragmented MP4:
+        // ftyp(mp42), temporary moov/moof headers flipped to free, and final standard moov at EOF.
         let boxes = top_level_boxes(&bytes);
         assert_eq!(&boxes[0].0, b"ftyp");
-        assert_eq!(&boxes[1].0, b"moov");
-        assert_eq!(&boxes.last().unwrap().0, b"mfra");
+        assert_eq!(&bytes[8..12], b"mp42");
+        assert_eq!(&boxes[1].0, b"free");
+        assert_eq!(&boxes.last().unwrap().0, b"moov");
+        assert!(!boxes.iter().any(|(t, _, _)| t == b"moof" || t == b"mfra"));
+
+        // Verify final moov has non-zero mvhd duration and populated stco/stsz/stss tables.
+        let (_, moov_pos, moov_sz) = *boxes.last().unwrap();
+        let moov = &bytes[moov_pos..moov_pos + moov_sz];
+        assert!(moov.windows(4).any(|w| w == b"stco"));
+        assert!(moov.windows(4).any(|w| w == b"stss"));
+        assert!(!moov.windows(4).any(|w| w == b"mvex"));
+        // mvhd starts at moov+8 (box header) -> version 0 -> duration at offset +24..+28
+        assert_eq!(&moov[12..16], b"mvhd");
+        let dur_ms = u32::from_be_bytes([moov[32], moov[33], moov[34], moov[35]]);
+        assert!(dur_ms >= 1300, "expected non-zero mvhd duration, got {dur_ms}ms");
     }
 }

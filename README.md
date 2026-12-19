@@ -85,6 +85,20 @@ https://github.com/user-attachments/assets/924a5939-d5fe-4549-a741-d51d3577d021
    ```
 5. Build APK: Copy `librecorderx_engine.so` into `app/src/main/jniLibs/{arm64-v8a,armeabi-v7a}/` and run `./gradlew assembleDebug` (or `./gradlew assembleRelease` with signing env vars; `dependenciesInfo` disabled for clean, reproducible APKs).
 
+## DirectAudio / Low-Latency AAudio (MMAP) Disclaimer
+
+> [!IMPORTANT]
+> **Recording games using DirectAudio (e.g., Bannerlator / `winedirectaudio.drv`) or other low-latency AAudio apps:**
+> If you start recording **after** the game's DirectAudio stream is already playing, internal system audio (`SYS` / `SYS+MIC`) may be **muted** in the recording.
+
+**Why this happens:**
+Low-latency AAudio streams use Android's **MMAP NOIRQ** fast path, which sends audio directly to the hardware DSP and bypasses Android's software `AudioFlinger` mixer. Because third-party screen recorders are restricted by Android to the public `AudioPlaybackCapture` API (which taps the software mixer — unlike system-privileged built-in OEM recorders with `CAPTURE_AUDIO_OUTPUT` / DSP loopback access), Android will not retroactively pull an already-active MMAP stream into the capture mix.
+
+**How to avoid muted audio:**
+- **Start RecorderX before launching the game** — when `AudioPlaybackCapture` is already active, Android automatically falls AAudio back to the capturable software mixer path and audio records normally.
+- **Or switch audio modes in your emulator** — use **PulseAudio** or set DirectAudio performance mode to **Normal (`PERF=0`)** if you need to start/stop recordings mid-game.
+- *(If you already started recording mid-game, briefly toggling Bluetooth/headphones or nudging DirectAudio's live buffer/`PERF` setting forces the stream to reopen onto the capturable path.)*
+
 ## Upstream & Credits
 
 Built on upstream [**snap24/RecorderX**](https://github.com/snap24/RecorderX), originally created and maintained by **Chinmai H B (snap24)**.

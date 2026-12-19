@@ -52,6 +52,14 @@ This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside off
 </div>
 </details>
 
+## How to Enable the Floating Bubble
+
+Having trouble enabling the Floating Bubble (especially on **Android 16+**, which adds stricter restrictions on *Display over other apps*)? Watch this quick walkthrough showing how to get it working:
+
+https://github.com/user-attachments/assets/924a5939-d5fe-4549-a741-d51d3577d021
+
+<a href="https://m.youtube.com/shorts/noxFBeH2DRY"><img src="https://img.shields.io/badge/Watch_on_YouTube-How_to_Enable_Floating_Bubble-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="32" alt="Watch on YouTube" /></a>
+
 ## Technical Configuration
 
 - **Video Bitrate:** Manual steps `4, 8, 12, 18, 24, 32 Mbps` plus `DYN` (up to `48 Mbps` auto-scaled), with `VBR` and `CBR` support.

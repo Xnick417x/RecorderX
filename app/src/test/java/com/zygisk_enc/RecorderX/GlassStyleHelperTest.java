@@ -34,9 +34,9 @@ public class GlassStyleHelperTest {
     @Test
     public void accentColorIndexingHandlesValidAndOutOfRangeValues() {
         assertEquals(12, GlassStyleHelper.getAccentColorCount());
-        int first = GlassStyleHelper.getAccentColorAt(0);
-        assertEquals(first, GlassStyleHelper.getAccentColorAt(-1));
-        assertEquals(first, GlassStyleHelper.getAccentColorAt(99));
+        int fallback = GlassStyleHelper.getAccentColorAt(GlassStyleHelper.DEFAULT_ACCENT_INDEX);
+        assertEquals(fallback, GlassStyleHelper.getAccentColorAt(-1));
+        assertEquals(fallback, GlassStyleHelper.getAccentColorAt(99));
 
         context.getSharedPreferences("theme_prefs", Context.MODE_PRIVATE)
                 .edit()

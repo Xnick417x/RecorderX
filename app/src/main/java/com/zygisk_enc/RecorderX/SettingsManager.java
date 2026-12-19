@@ -112,11 +112,52 @@ public class SettingsManager {
     public void setShizukuEnabled(boolean enabled) { prefs.edit().putBoolean("shizuku_enabled", enabled).apply(); }
     public boolean isShizukuEnabled() { return prefs.getBoolean("shizuku_enabled", false); }
 
+    public void setShizukuDisconnectedByUser(boolean disconnected) {
+        prefs.edit().putBoolean("shizuku_user_disconnected", disconnected).apply();
+    }
+
+    public boolean isShizukuDisconnectedByUser() {
+        return prefs.getBoolean("shizuku_user_disconnected", false);
+    }
+
     public void setShowTouchesEnabled(boolean enabled) { prefs.edit().putBoolean("show_touches_enabled", enabled).apply(); }
     public boolean isShowTouchesEnabled() { return prefs.getBoolean("show_touches_enabled", false); }
 
     public void setStatsOverlayEnabled(boolean enabled) { prefs.edit().putBoolean("stats_overlay_enabled", enabled).apply(); }
     public boolean isStatsOverlayEnabled() { return prefs.getBoolean("stats_overlay_enabled", false); }
+
+    public void setAudioMixBalance(int balance) {
+        int clamped = Math.max(0, Math.min(2, balance));
+        prefs.edit().putInt("audio_mix_balance", clamped).apply();
+    }
+
+    public int getAudioMixBalance() {
+        int val = prefs.getInt("audio_mix_balance", 0);
+        return (val >= 0 && val <= 2) ? val : 0;
+    }
+
+    public void setHdrEnabled(boolean enabled) { prefs.edit().putBoolean("hdr_enabled", enabled).apply(); }
+    public boolean isHdrEnabled() { return prefs.getBoolean("hdr_enabled", false); }
+
+    public void setCountdownMode(int mode) {
+        int clamped = Math.max(0, Math.min(2, mode));
+        prefs.edit().putInt("countdown_mode", clamped).apply();
+    }
+
+    public int getCountdownMode() {
+        int val = prefs.getInt("countdown_mode", 0);
+        return (val >= 0 && val <= 2) ? val : 0;
+    }
+
+    public int getCountdownSeconds() {
+        int mode = getCountdownMode();
+        if (mode == 1) return 3;
+        if (mode == 2) return 5;
+        return 0;
+    }
+
+    public void setStopOnScreenOff(boolean enabled) { prefs.edit().putBoolean("stop_on_screen_off", enabled).apply(); }
+    public boolean isStopOnScreenOff() { return prefs.getBoolean("stop_on_screen_off", false); }
 
     public void setCaptureMode(int mode) {
         int clamped = Math.max(CAPTURE_MODE_FULL, Math.min(CAPTURE_MODE_CUSTOM_AREA, mode));
@@ -156,6 +197,11 @@ public class SettingsManager {
     public int[] getCropAreaDimensions(int widthAlignment, int heightAlignment) {
         android.graphics.Point screen = getDisplaySize(context);
         RectF norm = getCropAreaNormalized();
+        int[] nativeDims = NativeRecordingEngine.resolveCropDimensions(
+                screen.x, screen.y, norm.left, norm.top, norm.right, norm.bottom, widthAlignment, heightAlignment);
+        if (nativeDims != null && nativeDims.length >= 2) {
+            return nativeDims;
+        }
         int rawW = Math.max(176, Math.round(screen.x * norm.width()));
         int rawH = Math.max(176, Math.round(screen.y * norm.height()));
         int alignedW = Math.max(176, alignDimension(rawW, Math.max(2, widthAlignment)));
@@ -242,9 +288,14 @@ public class SettingsManager {
 
     public int[] getResolutionDimensions(int resolutionIndex, int widthAlignment, int heightAlignment) {
         int[] bounds = getScreenPixelBounds();
+        boolean isLandscape = isLandscapeSelected();
+        int[] nativeDims = NativeRecordingEngine.resolveResolution(
+                bounds[0], bounds[1], resolutionIndex, isLandscape, widthAlignment, heightAlignment);
+        if (nativeDims != null && nativeDims.length >= 2) {
+            return nativeDims;
+        }
         int shortSide = Math.min(bounds[0], bounds[1]);
         int longSide = Math.max(bounds[0], bounds[1]);
-        boolean isLandscape = isLandscapeSelected();
 
         int presetShort;
         switch (resolutionIndex) {

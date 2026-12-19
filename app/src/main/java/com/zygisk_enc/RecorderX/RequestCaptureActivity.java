@@ -14,15 +14,12 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.content.ContextCompat;
 
-/**
- * A transparent activity that acts as a bridge to launch the 
- * MediaProjection permission dialog and runtime permissions (like Camera)
- * without showing the main app UI.
- */
+// Transparent bridge launching MediaProjection and runtime permission prompts
 public class RequestCaptureActivity extends Activity {
     public static final String ACTION_REQUEST_CAMERA = "com.zygisk_enc.RecorderX.ACTION_REQUEST_CAMERA";
     private static final int REQUEST_CODE = 2000;
     private static final int REQUEST_CODE_CAMERA = 2001;
+    private static final int REQUEST_CODE_NOTIF = 2002;
     private static boolean isRequesting = false;
     private boolean ownsProjectionRequest = false;
     private int overrideResolution = -1;
@@ -91,10 +88,20 @@ public class RequestCaptureActivity extends Activity {
         isRequesting = true;
         ownsProjectionRequest = true;
 
-        // Immediately request permission
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+                && !permissionChecker.hasPermission(this, Manifest.permission.POST_NOTIFICATIONS)) {
+            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, REQUEST_CODE_NOTIF);
+            return;
+        }
+        launchProjectionIntent();
+    }
+
+    private void launchProjectionIntent() {
         MediaProjectionManager projectionManager = (MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
         if (projectionManager != null) {
-            Intent captureIntent = new SettingsManager(this).createCaptureIntent(projectionManager);
+            SettingsManager sm = new SettingsManager(this);
+            ShizukuHelper.syncProjectMediaNow(this, sm.getCaptureMode());
+            Intent captureIntent = sm.createCaptureIntent(projectionManager);
             captureIntent.addFlags(Intent.FLAG_ACTIVITY_NO_USER_ACTION | Intent.FLAG_ACTIVITY_NO_ANIMATION);
             startActivityForResult(captureIntent, REQUEST_CODE);
         } else {
@@ -141,6 +148,8 @@ public class RequestCaptureActivity extends Activity {
                 Toast.makeText(getApplicationContext(), R.string.toast_camera_permission_required, Toast.LENGTH_SHORT).show();
             }
             finish();
+        } else if (requestCode == REQUEST_CODE_NOTIF) {
+            launchProjectionIntent();
         }
     }
 

@@ -24,6 +24,10 @@ ijMapper_local.gradle
 .externalNativeBuild/
 .cxx/
 
+# Rust native build outputs
+native/target/
+app/src/main/jniLibs/
+
 # OS files
 .DS_Store
 Thumbs.db

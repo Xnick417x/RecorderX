@@ -11,6 +11,9 @@ import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
+import android.text.SpannableStringBuilder;
+import android.text.Spanned;
+import android.text.style.ForegroundColorSpan;
 import android.util.Log;
 import android.view.Choreographer;
 import android.view.Gravity;
@@ -51,6 +54,16 @@ public class StatsOverlayController {
         return sInstance != null && sInstance.isShowing;
     }
 
+    public static void refreshActiveTheme(Context context) {
+        StatsOverlayController inst;
+        synchronized (StatsOverlayController.class) {
+            inst = sInstance;
+        }
+        if (inst != null && inst.isShowing) {
+            inst.refreshTheme();
+        }
+    }
+
     private final Context context;
     private final WindowManager windowManager;
     private final SharedPreferences prefs;
@@ -60,6 +73,10 @@ public class StatsOverlayController {
     private WindowManager.LayoutParams params;
     private volatile boolean isShowing = false;
     private ScheduledExecutorService scheduler;
+    private String lastFpsStr = "--";
+    private String lastCpuStr = "--";
+    private String lastGpuStr = "--";
+    private String lastRateStr = null;
 
     private long prevCpuTotal = -1L;
     private long prevCpuIdle = -1L;
@@ -127,10 +144,11 @@ public class StatsOverlayController {
             hudView.setTextSize(11f);
             hudView.setTextColor(Color.WHITE);
             hudView.setPadding(dpToPx(10), dpToPx(5), dpToPx(10), dpToPx(5));
-            int accent = GlassStyleHelper.getActiveAccentColor(context);
-            float radiusDp = GlassStyleHelper.isFrostFlavor(context) ? 14f : 8f;
-            hudView.setBackground(GlassStyleHelper.createThemedOverlayDrawable(context, radiusDp, accent));
-            hudView.setText("FPS --  CPU --  GPU --");
+            lastFpsStr = "--";
+            lastCpuStr = "--";
+            lastGpuStr = "--";
+            lastRateStr = null;
+            applyHudThemeLocked();
 
             hudView.setOnTouchListener((v, event) -> {
                 if (params == null || hudView == null) return false;
@@ -169,6 +187,7 @@ public class StatsOverlayController {
                 choreographerFrames = 0;
                 choreographerWindowStartMs = 0L;
                 displayFps = 0;
+                NativeRecordingEngine.resetStatsTracker();
                 Choreographer.getInstance().postFrameCallback(frameCallback);
                 startPolling();
             } catch (Exception e) {
@@ -193,6 +212,52 @@ public class StatsOverlayController {
                 hudView = null;
             }
         });
+    }
+
+    public void refreshTheme() {
+        mainHandler.post(() -> {
+            if (isShowing && hudView != null) {
+                applyHudThemeLocked();
+            }
+        });
+    }
+
+    private void applyHudThemeLocked() {
+        if (hudView == null) return;
+        int accent = GlassStyleHelper.getActiveAccentColor(context);
+        int uiTheme = GlassStyleHelper.getUiTheme(context);
+        float radiusDp = uiTheme == GlassStyleHelper.UI_THEME_FROST ? 14f
+                : (uiTheme == GlassStyleHelper.UI_THEME_SLATE ? 10f : 8f);
+        hudView.setBackground(GlassStyleHelper.createThemedOverlayDrawable(context, radiusDp, accent));
+        hudView.setText(formatThemedHudText(lastFpsStr, lastCpuStr, lastGpuStr, lastRateStr, accent));
+    }
+
+    private CharSequence formatThemedHudText(
+            String fpsStr,
+            String cpuStr,
+            String gpuStr,
+            String rateStr,
+            int accent) {
+        SpannableStringBuilder sb = new SpannableStringBuilder();
+        appendStatSegment(sb, "FPS ", fpsStr, accent);
+        sb.append("  ");
+        appendStatSegment(sb, "CPU ", cpuStr, accent);
+        sb.append("  ");
+        appendStatSegment(sb, "GPU ", gpuStr, accent);
+        if (rateStr != null && !rateStr.isEmpty()) {
+            sb.append("  ");
+            appendStatSegment(sb, "BR ", rateStr, accent);
+        }
+        return sb;
+    }
+
+    private void appendStatSegment(SpannableStringBuilder sb, String label, String value, int accent) {
+        int start = sb.length();
+        sb.append(label);
+        sb.setSpan(new ForegroundColorSpan(accent), start, sb.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        int valStart = sb.length();
+        sb.append(value);
+        sb.setSpan(new ForegroundColorSpan(Color.WHITE), valStart, sb.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
     }
 
     public void onConfigurationChanged() {
@@ -222,18 +287,59 @@ public class StatsOverlayController {
 
     private void sampleAndUpdate() {
         if (!isShowing) return;
-        int fps = readCurrentFps();
-        int cpu = readCpuPercent();
-        int gpu = readGpuPercent();
+        int fps = -1;
+        int cpu = -1;
+        int gpu = -1;
+        int kbps = -1;
 
-        String fpsStr = fps > 0 ? String.valueOf(fps) : "--";
-        String cpuStr = cpu >= 0 ? (cpu + "%") : "--";
-        String gpuStr = gpu >= 0 ? (gpu + "%") : "--";
-        final String line = String.format(Locale.US, "FPS %s  CPU %s  GPU %s", fpsStr, cpuStr, gpuStr);
+        boolean activeRecording = false;
+        if (NativeRecordingEngine.isAvailable()) {
+            RecorderService svc = RecorderService.getInstance();
+            activeRecording = (svc != null && RecorderService.isRecording());
+            long handle = activeRecording ? svc.getNativeSessionHandle() : 0L;
+            int[] sample = NativeRecordingEngine.sampleStats(handle);
+            if (sample != null && sample.length >= 3) {
+                fps = sample[0] > 0 ? sample[0] : displayFps;
+                cpu = sample[1];
+                gpu = sample[2];
+                if (activeRecording && sample.length >= 4 && sample[3] >= 0) {
+                    kbps = sample[3];
+                }
+            }
+            if (cpu < 0 && ShizukuHelper.isServiceConnected()) {
+                cpu = readCpuPercent();
+            }
+            if (gpu < 0 && ShizukuHelper.isServiceConnected()) {
+                gpu = readGpuPercent();
+            }
+        } else {
+            fps = readCurrentFps();
+            cpu = readCpuPercent();
+            gpu = readGpuPercent();
+        }
+
+        final String fpsStr = fps > 0 ? String.valueOf(fps) : "--";
+        final String cpuStr = cpu >= 0 ? (cpu + "%") : "--";
+        final String gpuStr = gpu >= 0 ? (gpu + "%") : "--";
+        final String rateStr;
+        if (!activeRecording) {
+            rateStr = null;
+        } else if (kbps >= 1000) {
+            rateStr = String.format(Locale.US, "%.1fM", kbps / 1000f);
+        } else if (kbps > 0) {
+            rateStr = kbps + "K";
+        } else {
+            rateStr = "0.0M";
+        }
 
         mainHandler.post(() -> {
             if (isShowing && hudView != null) {
-                hudView.setText(line);
+                lastFpsStr = fpsStr;
+                lastCpuStr = cpuStr;
+                lastGpuStr = gpuStr;
+                lastRateStr = rateStr;
+                int accent = GlassStyleHelper.getActiveAccentColor(context);
+                hudView.setText(formatThemedHudText(fpsStr, cpuStr, gpuStr, rateStr, accent));
             }
         });
     }

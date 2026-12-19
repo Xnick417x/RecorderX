@@ -412,19 +412,27 @@ public class BrushController {
 
     private void updateDockHandleStyle(boolean onRight) {
         if (dockHandleView == null) return;
-        boolean amoledMono = GlassStyleHelper.isAmoledMonoTheme(context);
         int accent = GlassStyleHelper.getActiveAccentColor(context);
-        int glassFill = amoledMono ? Color.BLACK : Color.argb(206, 18, 21, 30);
-        int glassStroke = amoledMono
-                ? Color.argb(185, 255, 255, 255)
-                : GlassStyleHelper.blendColors(
-                        Color.argb(132, 255, 255, 255),
-                        GlassStyleHelper.withAlpha(accent, 195),
-                        0.28f);
+        int uiTheme = GlassStyleHelper.getUiTheme(context);
+        int fill;
+        int stroke;
+        if (GlassStyleHelper.isAmoledMonoTheme(context)) {
+            fill = Color.BLACK;
+            stroke = Color.argb(185, 255, 255, 255);
+        } else if (uiTheme == GlassStyleHelper.UI_THEME_FROST) {
+            fill = GlassStyleHelper.withAlpha(GlassStyleHelper.blendColors(0xFF0E1626, accent, 0.24f), 214);
+            stroke = GlassStyleHelper.withAlpha(accent, 200);
+        } else if (uiTheme == GlassStyleHelper.UI_THEME_SLATE) {
+            fill = GlassStyleHelper.withAlpha(GlassStyleHelper.blendColors(0xFF161D27, accent, 0.16f), 238);
+            stroke = GlassStyleHelper.withAlpha(accent, 215);
+        } else {
+            fill = Color.argb(242, 0, 0, 0);
+            stroke = accent;
+        }
 
         GradientDrawable bg = new GradientDrawable();
-        bg.setColor(glassFill);
-        bg.setStroke(Math.max(1, dpToPx(1.25f)), glassStroke);
+        bg.setColor(fill);
+        bg.setStroke(Math.max(1, dpToPx(1.4f)), stroke);
         float r = dpToPx(16);
         if (onRight) {
             bg.setCornerRadii(new float[]{r, r, 0, 0, 0, 0, r, r});

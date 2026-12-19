@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Release tag matching v<versionName> (e.g. v3.1.1)'
+        description: 'Release tag matching v<versionName> (e.g. v3.2.2a)'
         required: true
         type: string
       publish:
@@ -82,7 +82,42 @@ jobs:
           chmod 600 "${RUNNER_TEMP}/recorderx-release.jks"
           test -s "${RUNNER_TEMP}/recorderx-release.jks"
 
-      - name: Build signed release APKs
+      - name: Set up Rust Android targets
+        run: |
+          rustup target add aarch64-linux-android armv7-linux-androideabi
+
+      - name: Cache Rust build artifacts
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry/index/
+            ~/.cargo/registry/cache/
+            ~/.cargo/git/db/
+            native/target
+          key: ${{ runner.os }}-cargo-release-${{ hashFiles('native/Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-release-
+
+      - name: Validate Android XML resources
+        run: |
+          python3 -c 'import pathlib, xml.etree.ElementTree as ET
+          files = list(pathlib.Path("app/src/main/res").rglob("*.xml"))
+          for p in files: ET.parse(p)
+          print(f"Validated {len(files)} XML files OK")'
+
+      - name: Test & build Rust native engine (arm64-v8a + armeabi-v7a)
+        run: |
+          cargo test --manifest-path native/Cargo.toml
+          NDK_BIN="${ANDROID_NDK_LATEST_HOME}/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="${NDK_BIN}/aarch64-linux-android29-clang" \
+            cargo build --release --manifest-path native/Cargo.toml --target aarch64-linux-android
+          CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER="${NDK_BIN}/armv7a-linux-androideabi29-clang" \
+            cargo build --release --manifest-path native/Cargo.toml --target armv7-linux-androideabi
+          mkdir -p app/src/main/jniLibs/arm64-v8a app/src/main/jniLibs/armeabi-v7a
+          cp native/target/aarch64-linux-android/release/librecorderx_engine.so app/src/main/jniLibs/arm64-v8a/
+          cp native/target/armv7-linux-androideabi/release/librecorderx_engine.so app/src/main/jniLibs/armeabi-v7a/
+
+      - name: Build signed unified release APK
         env:
           KEYSTORE_FILE: ${{ runner.temp }}/recorderx-release.jks
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
@@ -93,17 +128,13 @@ jobs:
           rm -f gradle/gradle-daemon-jvm.properties
           chmod +x gradlew
           ./gradlew assembleRelease --stacktrace
-          FROST_SRC="app/build/outputs/apk/frost/release/app-frost-release.apk"
-          AMOLED_SRC="app/build/outputs/apk/amoled/release/app-amoled-release.apk"
-          test -f "${FROST_SRC}"
-          test -f "${AMOLED_SRC}"
+          APK_SRC="app/build/outputs/apk/release/app-release.apk"
+          test -f "${APK_SRC}"
           APKSIGNER=$(find "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/build-tools" -name apksigner | sort -V | tail -n 1)
-          "${APKSIGNER}" verify --print-certs "${FROST_SRC}"
-          "${APKSIGNER}" verify --print-certs "${AMOLED_SRC}"
+          "${APKSIGNER}" verify --print-certs "${APK_SRC}"
           mkdir -p release-out
-          cp "${FROST_SRC}" "release-out/RecorderX-${INPUT_TAG}-Frost.apk"
-          cp "${AMOLED_SRC}" "release-out/RecorderX-${INPUT_TAG}-Amoled.apk"
-          (cd release-out && sha256sum "RecorderX-${INPUT_TAG}-Frost.apk" "RecorderX-${INPUT_TAG}-Amoled.apk" > SHA256SUMS.txt)
+          cp "${APK_SRC}" "release-out/RecorderX-${INPUT_TAG}.apk"
+          (cd release-out && sha256sum "RecorderX-${INPUT_TAG}.apk" > SHA256SUMS.txt)
           cat release-out/SHA256SUMS.txt
 
       - name: Clean up temp keystore
@@ -115,8 +146,7 @@ jobs:
         with:
           name: release-${{ inputs.tag }}
           path: |
-            release-out/RecorderX-${{ inputs.tag }}-Frost.apk
-            release-out/RecorderX-${{ inputs.tag }}-Amoled.apk
+            release-out/RecorderX-${{ inputs.tag }}.apk
             release-out/SHA256SUMS.txt
           retention-days: 14
 
@@ -142,10 +172,20 @@ jobs:
           if [ "${PRERELEASE}" = "true" ]; then
             FLAGS="--prerelease"
           fi
-          gh release create "${INPUT_TAG}" \
-            "release-out/RecorderX-${INPUT_TAG}-Frost.apk" \
-            "release-out/RecorderX-${INPUT_TAG}-Amoled.apk" \
-            "release-out/SHA256SUMS.txt" \
-            --title "RecorderX ${INPUT_TAG} (Xnick417x Fork)" \
-            --notes "Signed Frost & AMOLED release builds for RecorderX ${INPUT_TAG}." \
-            ${FLAGS}
+          VERSION_CODE=$(sed -n 's/^[[:space:]]*versionCode[[:space:]]*\([0-9]*\).*/\1/p' app/build.gradle | head -n 1)
+          CHANGELOG="fastlane/metadata/android/en-US/changelogs/${VERSION_CODE}.txt"
+          if [ -f "${CHANGELOG}" ]; then
+            gh release create "${INPUT_TAG}" \
+              "release-out/RecorderX-${INPUT_TAG}.apk" \
+              "release-out/SHA256SUMS.txt" \
+              --title "RecorderX ${INPUT_TAG} (Xnick417x Fork — Rust Rewrite)" \
+              --notes-file "${CHANGELOG}" \
+              ${FLAGS}
+          else
+            gh release create "${INPUT_TAG}" \
+              "release-out/RecorderX-${INPUT_TAG}.apk" \
+              "release-out/SHA256SUMS.txt" \
+              --title "RecorderX ${INPUT_TAG} (Xnick417x Fork — Rust Rewrite)" \
+              --notes "Signed unified Rust UI & NDK engine release build for RecorderX ${INPUT_TAG}." \
+              ${FLAGS}
+          fi

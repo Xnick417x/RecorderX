@@ -1,0 +1,23 @@
+[package]
+name = "recorderx_engine"
+version = "3.2.2-a"
+edition = "2021"
+description = "Zero-dependency Rust native NDK recording engine for RecorderX (AMediaCodec, AMediaMuxer, AAudio, Zero-EGL Crop)"
+publish = false
+
+[lib]
+name = "recorderx_engine"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Intentionally zero external crates:
+# - Compiles offline in <1s in Termux and GitHub Actions
+# - Dynamically resolves Android NDK libraries (libmediandk.so, libaaudio.so, libandroid.so)
+# - Minimal stripped binary footprint
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

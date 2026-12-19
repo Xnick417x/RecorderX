@@ -506,6 +506,40 @@ public class CameraOverlayController {
         prefs.edit().putBoolean("is_locked", isPositionLocked).apply();
     }
 
+    public void resetDefaults() {
+        boolean needCameraSwitch = !this.isFrontCamera;
+        this.isFrontCamera = true;
+        this.currentShape = SHAPE_CIRCLE;
+        this.currentSizeDp = SIZE_SMALL;
+        this.opacityPercent = 100;
+        this.showBorder = true;
+        this.isPositionLocked = false;
+        prefs.edit()
+                .putBoolean("is_front_camera", true)
+                .putInt("shape", SHAPE_CIRCLE)
+                .putInt("size_dp", SIZE_SMALL)
+                .putInt("opacity_percent", 100)
+                .putBoolean("show_border", true)
+                .putBoolean("is_locked", false)
+                .remove("cam_x")
+                .remove("cam_y")
+                .apply();
+        if (rootLayout != null) {
+            rootLayout.setAlpha(1f);
+            if (params != null) {
+                params.x = dpToPx(20);
+                params.y = dpToPx(100);
+            }
+        }
+        applyDimensionsAndStyle();
+        if (needCameraSwitch && isShowing) {
+            closeCamera();
+            if (textureView != null && textureView.isAvailable()) {
+                openCamera(textureView.getWidth(), textureView.getHeight());
+            }
+        }
+    }
+
     public boolean isPositionLocked() {
         return isPositionLocked;
     }
@@ -733,8 +767,7 @@ public class CameraOverlayController {
     private Size chooseOptimalSize(Size[] choices) {
         if (choices == null || choices.length == 0) return new Size(720, 720);
 
-        // 1. Prefer native 1:1 square preview sizes (e.g. 720x720, 1080x1080, 704x704)
-        // Camera ISP will natively center-crop from sensor, zero squish/stretch
+        // Prefer native 1:1 square preview sizes so camera ISP center-crops without squish
         Size bestSquare = null;
         int bestSquareDiff = Integer.MAX_VALUE;
         for (Size size : choices) {

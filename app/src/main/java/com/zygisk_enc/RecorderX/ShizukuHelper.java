@@ -40,8 +40,8 @@ public final class ShizukuHelper {
 
     private static final Shizuku.OnBinderReceivedListener BINDER_RECEIVED_LISTENER = () -> {
         Log.i(TAG, "Shizuku binder received");
-        if (appContext != null && new SettingsManager(appContext).isShizukuEnabled() && hasPermission()) {
-            ensureBound(appContext);
+        if (appContext != null) {
+            autoEnableIfPermitted(appContext);
         }
         notifyListeners();
     };
@@ -61,7 +61,9 @@ public final class ShizukuHelper {
         boolean granted = grantResult == PackageManager.PERMISSION_GRANTED;
         Log.i(TAG, "Shizuku permission result: granted=" + granted);
         if (granted && appContext != null) {
-            new SettingsManager(appContext).setShizukuEnabled(true);
+            SettingsManager sm = new SettingsManager(appContext);
+            sm.setShizukuDisconnectedByUser(false);
+            sm.setShizukuEnabled(true);
             ensureBound(appContext);
             grantElevatedPermissionsAsync(appContext);
         }
@@ -71,15 +73,20 @@ public final class ShizukuHelper {
     private static final ServiceConnection SERVICE_CONNECTION = new ServiceConnection() {
         @Override
         public void onServiceConnected(ComponentName name, IBinder binder) {
+            boolean connected = false;
             synchronized (LOCK) {
                 if (binder != null && binder.pingBinder()) {
                     shellService = IShizukuShellService.Stub.asInterface(binder);
+                    connected = true;
                     Log.i(TAG, "Shizuku user service connected");
                 } else {
                     shellService = null;
                 }
                 isBinding = false;
                 releaseLatchLocked();
+            }
+            if (connected && appContext != null && new SettingsManager(appContext).isShizukuEnabled()) {
+                grantElevatedPermissionsAsync(appContext);
             }
             notifyListeners();
         }
@@ -157,8 +164,22 @@ public final class ShizukuHelper {
     public static void disconnect(Context context) {
         if (context == null) return;
         Context app = context.getApplicationContext();
-        new SettingsManager(app).setShizukuEnabled(false);
+        SettingsManager sm = new SettingsManager(app);
+        sm.setShizukuDisconnectedByUser(true);
+        sm.setShizukuEnabled(false);
         unbind(app);
+    }
+
+    public static void autoEnableIfPermitted(Context context) {
+        if (context == null || !hasPermission()) return;
+        Context app = context.getApplicationContext();
+        SettingsManager sm = new SettingsManager(app);
+        if (sm.isShizukuDisconnectedByUser()) return;
+        if (!sm.isShizukuEnabled()) {
+            sm.setShizukuEnabled(true);
+        }
+        ensureBound(app);
+        grantElevatedPermissionsAsync(app);
     }
 
     public static boolean isServiceConnected() {
@@ -176,7 +197,9 @@ public final class ShizukuHelper {
         if (!isAvailable()) return false;
         try {
             if (Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED) {
-                new SettingsManager(context).setShizukuEnabled(true);
+                SettingsManager sm = new SettingsManager(context);
+                sm.setShizukuDisconnectedByUser(false);
+                sm.setShizukuEnabled(true);
                 ensureBound(context);
                 grantElevatedPermissionsAsync(context);
                 notifyListeners();
@@ -272,10 +295,40 @@ public final class ShizukuHelper {
         if (context == null || !hasPermission()) return;
         final Context ctx = context.getApplicationContext();
         final String pkg = ctx.getPackageName();
+        final int captureMode = new SettingsManager(ctx).getCaptureMode();
+        final String projectMediaMode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
+                ? "default"
+                : "allow";
         IO_EXECUTOR.execute(() -> {
             exec(ctx, "pm grant " + pkg + " android.permission.WRITE_SECURE_SETTINGS");
-            exec(ctx, "appops set " + pkg + " PROJECT_MEDIA allow");
+            exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + projectMediaMode);
         });
+    }
+
+    public static void syncProjectMediaForCaptureMode(Context context, int captureMode) {
+        if (context == null || !isActive(context)) return;
+        final Context ctx = context.getApplicationContext();
+        final String pkg = ctx.getPackageName();
+        final String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
+                ? "default"
+                : "allow";
+        IO_EXECUTOR.execute(() -> exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + mode));
+    }
+
+    // Ensures PROJECT_MEDIA matches capture mode right before launching capture intent
+    public static void syncProjectMediaNow(Context context, int captureMode) {
+        if (context == null) return;
+        Context ctx = context.getApplicationContext();
+        autoEnableIfPermitted(ctx);
+        if (!isActive(ctx)) return;
+        final String pkg = ctx.getPackageName();
+        final String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
+                ? "default"
+                : "allow";
+        try {
+            IO_EXECUTOR.submit(() -> exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + mode))
+                    .get(450L, TimeUnit.MILLISECONDS);
+        } catch (Exception ignored) {}
     }
 
     public static String getStatusText(Context context) {

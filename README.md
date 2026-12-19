@@ -1,10 +1,11 @@
 <div align="center">
-  <h1>RecorderX (Xnick417x Fork)</h1>
-  <p>A resilient, open-source Android screen recorder built on upstream <a href="https://github.com/snap24/RecorderX">snap24/RecorderX</a>, offered in both true <strong>AMOLED</strong> and frosted <strong>Liquid-Glass (Frost)</strong> flavors with dynamic FPS &amp; bitrate, Shizuku tools, custom area capture, and zero telemetry.</p>
+  <h1>RecorderX (Xnick417x Fork — Rust Rewrite)</h1>
+  <p>A resilient, open-source <strong>Rust rewrite</strong> of Android screen recorder <a href="https://github.com/snap24/RecorderX">snap24/RecorderX</a>, powered by a native <strong>Rust NDK recording engine</strong>, a <strong>SIGKILL-proof pure-Rust Fragmented MP4 (fMP4) muxer</strong>, and a unified <strong>Rust UI</strong> with live <strong>AMOLED</strong>, <strong>Frost</strong>, and <strong>Slate</strong> themes in a single APK — zero telemetry, zero ads.</p>
   <img src=".github/assets/iconz.png" width="256" height="256" />
   <br>
 
-  [![Latest Version](https://img.shields.io/badge/Version-v3.2.2-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
+  [![Latest Version](https://img.shields.io/badge/Version-v3.2.2a-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
+  ![Rust Rewrite](https://img.shields.io/badge/Rust-Rewrite-DEA584?style=flat&logo=rust&logoColor=black)
   ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
   ![Android](https://img.shields.io/badge/API-29%2B-3DDC84?style=flat&logo=android&logoColor=white)
   [![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat&logo=apache&logoColor=white)](LICENSE)
@@ -13,47 +14,41 @@
 </div>
 
 ---
-<h3>RecorderX is an Android application built for high-fidelity, privacy-first screen capture.</h3>
+<h3>RecorderX is an Android application built for high-fidelity, crash-safe, privacy-first screen capture.</h3>
 
-This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside official [`snap24/RecorderX`](https://github.com/snap24/RecorderX) releases.
+This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside official [`snap24/RecorderX`](https://github.com/snap24/RecorderX) releases. Starting with **v3.2.2a (Rust Rewrite)**, the core recording engine, muxer, audio mixer, area crop, telemetry, and main UI are rewritten in native **Rust**, shipping **AMOLED**, **Frost**, and **Slate** together in **one unified APK** with live theme switching.
 
-## Core Features (Upstream v3.2.2 + Xnick417x Fork Enhancements)
+## Core Features (v3.2.2a — Rust Rewrite)
 
-- **Two UI Flavors (AMOLED & Frost):** Offered as **AMOLED** (true pitch-black `#000000` UI, flat cards/dialogs/overlays, 12 swipeable accent colors) and **Frost** (frosted Liquid-Glass surfaces with Android 12+ cross-window blur and Light / Dark / AMOLED Mono switching), built from a single codebase.
-- **Capture Modes — Full, Single-App & Custom Area (Zero EGL):** Standard `FULL` screen and Android 14+ `APP` single-app isolation (natively excluding overlays from video) run directly on `VirtualDisplay`, while `AREA` mode uses a zero-EGL `HardwareBuffer` crop pipeline with a 4-corner resizable selector and an external live `MOVE AREA` drag handle (tap to lock/unlock).
-- **Shizuku Integration (Connect / Disconnect):** Optional privileged Shizuku user service with live status and one-tap **CONNECT / DISCONNECT**, automatically granting `PROJECT_MEDIA` and `WRITE_SECURE_SETTINGS` when connected and cleanly unbinding when disconnected.
+- **Native Rust NDK Recording Engine (`librecorderx_engine.so`):** Zero-dependency Rust core driving `AMediaCodec`, `AAudio` on-demand mic capture & lock-free PCM mixing, Zero-EGL `AImageReader` custom-area cropping, hardware-first codec fallback, realtime CPU/GPU/FPS telemetry, and filename templating (~470 KB `arm64-v8a` / ~341 KB `armeabi-v7a`).
+- **SIGKILL, Low-RAM, Low-Storage & Thermal Safeguards (Pure-Rust fMP4):** Replaces Android's `AMediaMuxer` with a custom pure-Rust Fragmented MP4 (`fMP4`) muxer supporting **H.264, H.265/HEVC, AV1, and AAC-LC**. Self-contained `moof + mdat` fragments flush to flash every ~2 seconds with `fdatasync` so videos survive `lmkd` `SIGKILL` with automatic startup recovery; `onTrimMemory` and a `StatFs` storage guard auto-save cleanly under critical RAM or low disk space (`< 150 MB`); thermal listeners dynamically step down bitrate on `SEVERE`/`CRITICAL` thermals; plus optional **Pre-Record Countdown (`OFF`/`3s`/`5s`)** and **Auto-Stop on Screen Off**.
+- **Unified Hybrid Rust UI (Live AMOLED / Frost / Slate):** Single APK with a custom Rust layout/state/gesture engine rendering via a zero-GC cached-shader Android `Canvas` host (`RustUiView`) — switch live between pure pitch-black **AMOLED**, smoked-glass parallax **Frost**, and accent-coordinated matte **Slate** across 12 accent colors, with full RTL layout mirroring and TalkBack accessibility (`ExploreByTouchHelper`).
+- **Capture Modes — Full, Single-App & Custom Area (Zero EGL):** Standard `FULL` screen and Android 14+ `APP` single-app isolation run directly on `VirtualDisplay`, while `AREA` mode uses a native Rust Zero-EGL `AImageReader` crop pipeline with a 4-corner resizable selector and a live `MOVE AREA` drag handle (tap to lock/unlock).
+- **Shizuku Integration (Smart `PROJECT_MEDIA` Sync):** Optional privileged Shizuku user service with live status and one-tap **CONNECT / DISCONNECT**. Automatically grants `WRITE_SECURE_SETTINGS`, sets `PROJECT_MEDIA allow` for instant zero-popup starts in `FULL`/`AREA` modes, and switches to `PROJECT_MEDIA default` in `APP` mode so Android's single-app picker still appears.
 - **Show Touches While Recording:** Automatically enables Android's touch indicator on recording start (via Shizuku or `WRITE_SECURE_SETTINGS`) and restores your previous setting on stop without overriding manual Developer Options.
-- **Facecam Style Customization:** 5 overlay shapes (`Circle`, `Rounded`, `Square`, `3:4` Portrait, `4:3` Landscape), free size (`80–240dp`), opacity (`30–100%`), border toggle, front/back lens toggle, and position lock, configured in a flavor-matched settings dialog with live preview updates.
+- **Facecam Style Customization:** 5 overlay shapes (`Circle`, `Rounded`, `Square`, `3:4` Portrait, `4:3` Landscape), free size (`80–240dp`), opacity (`30–100%`), border toggle, front/back lens toggle, and position lock with live preview updates.
 - **Bubble While Recording (`VISIBLE` / `HIDE` / `GHOST`):** Keep the compact `40dp` standby/recording bubble visible, `HIDE` it automatically before frame 0 (restoring standby on stop), or use `GHOST` mode (0% opacity so it's invisible in the video while remaining tappable at the screen edge).
-- **Realtime FPS / CPU / GPU Overlay HUD:** Draggable, flavor-matched performance HUD showing live encoded FPS, CPU %, and GPU % while recording.
-- **Clean Frame-0 Capture Start:** Waits for the notification/Quick Settings shade and capture consent dialog to finish collapsing before capturing frame 0 so audio and video start cleanly together.
+- **Theme-Coordinated Realtime FPS / CPU / GPU / Bitrate HUD:** Draggable performance HUD color-coordinated live with your active AMOLED / Frost / Slate theme and accent color, displaying native Rust FPS, CPU %, GPU %, and live encoded bitrate (`BR`).
+- **Clean Frame-0 Capture Start:** Waits for the notification shade and capture consent dialog to finish collapsing before capturing frame 0 so audio and video start cleanly together.
 - **Flexible Resolution & Live Auto Orientation:** Supports Native screen capture alongside `4K (UHD)`, `2K (QHD)`, `1080p`, `720p`, and `480p` with cross-device aspect-ratio preservation, live `DisplayManager` rotation detection (immune to custom-locale staleness), and `Auto` / `Portrait` / `Landscape` locking.
 - **High Refresh Rate & Dynamic FPS:** Captures at `24`, `30`, `60`, `90`, or `120 FPS`, plus `DYN` mode targeting your display's maximum supported refresh rate (up to `240 Hz`).
-- **4 Codecs & Dynamic Bitrate:** Encodes in `H.264 (AVC)`, `H.265 (HEVC)`, `AV1` (hardware-first with automatic Software AV1 fallback), or dedicated `AV1 (SOFTWARE)` (capped at `1080p @ 60fps`), with `4–32 Mbps` manual steps plus `DYN` bitrate (auto-scaled up to `48 Mbps`) and `VBR`/`CBR` rate control.
-- **Audio Capture & Tight A/V Sync:** Records Silence (`OFF`), Microphone (`MIC`), System internal loopback (`SYS`), or mixed (`SYS+MIC`) with deferred audio track start, audio-video sync drift correction, and self-healing audio recovery.
+- **4 Codecs, Dynamic Bitrate, `colr` Metadata & Optional 10-Bit HLG HDR:** Encodes in `H.264 (AVC)`, `H.265 (HEVC)`, `AV1` (hardware-first with automatic Software AV1 fallback), or dedicated `AV1 (SOFTWARE)` (capped at `1080p @ 60fps`), with `4–32 Mbps` manual steps plus `DYN` bitrate (auto-scaled up to `48 Mbps`), `VBR`/`CBR` rate control, accurate `fMP4` `colr` (`nclx`) color metadata, and optional `10-BIT HDR (HLG)` for HEVC/AV1 with automatic 8-bit SDR fallback.
+- **Audio Capture, Mix Balance & Noise Gate:** Records Silence (`OFF`), Microphone (`MIC`), System internal loopback (`SYS`), or mixed (`SYS+MIC`) with on-demand `AAudio` mic open/close on live mute/unmute, live `GAME` / `BALANCED` / `VOICE+` mix presets with smooth peak noise-gate attenuation, pause-interval subtraction, and monotonic timestamp guards.
 - **PiP-Safe Capture Start:** Launches the capture/camera consent trampoline with `FLAG_ACTIVITY_NO_USER_ACTION` and `screenOrientation="behind"`, keeping YouTube and other Picture-in-Picture apps fullscreen when starting recordings.
-- **Enhanced Standby Floating Bubble:** Compact `40dp` bubble backed by a silent, lock-screen-hidden idle channel (`IMPORTANCE_MIN`, `VISIBILITY_SECRET`), combined Record/Stop toggle, draggable expanded menu, dynamic gap-closing layout, long-edge auto-rotate toggle, optional **Settings (gear)** button, bottom-center drag-to-dismiss **X**, always-available Screenshot button (Android 14+), and Facecam quick popup.
-- **Interactive Screen Brush Tool:** Annotate live on screen during capture with undo/clear, auto-docking **Move** and **Cursor** modes (keeping underlying apps scrollable), and automatic rotation re-seating.
-- **Native Notification Controls & Swipe-to-Stop:** Standard Android notification action buttons (`Pause`/`Resume`, `Stop`, `Hide`/`Show`) via `NotificationActionReceiver`, plus Android 14+ swipe-away-to-stop (`deleteIntent`) so dismissing the recording notification cleanly finalizes the recording and releases `MediaProjection`.
-- **Custom Save Location & Naming Templates:** Defaults to `/Movies/RecorderX` with an in-app Storage Access Framework (SAF) folder picker displayed live in the header, plus customizable filename templates (`RecorderX_{timestamp}` default).
+- **Enhanced Standby Floating Bubble & Brush Tool:** Compact `40dp` bubble backed by a silent, lock-screen-hidden idle channel (`IMPORTANCE_MIN`, `VISIBILITY_SECRET`), combined Record/Stop toggle, draggable expanded menu, optional Settings button, Screenshot button (Android 14+), Facecam quick popup, and interactive on-screen Brush with Move/Cursor modes.
+- **Native Notification Controls & Swipe-to-Stop:** Standard Android notification action buttons (`Pause`/`Resume`, `Stop`, `Hide`/`Show`) plus Android 14+ swipe-away-to-stop (`deleteIntent`), and a single unified saved/low-memory/recovered notification with video preview thumbnail and Delete action.
+- **In-App Recordings Browser, Custom Save Location & Naming Templates:** Tap the top-right `LAST` pill to browse up to 15 recent clips with one-tap **PLAY**, **SHARE**, and **DELETE** across `/Movies/RecorderX` or any custom Storage Access Framework (SAF) folder, with customizable filename templates (`RecorderX_{timestamp}` default).
 - **80-Language Localization & Complete Privacy:** Full in-app searchable 80-language picker with zero `INTERNET` permission, zero telemetry, and zero ads.
-
-## Advanced Capabilities
-
-- **Live-Reboot Watchdog:** Self-healing encoder loop catches unexpected MediaCodec/surface failures and restarts encoding seamlessly.
-- **Cross-Device Compatibility & SoC Fallback:** Automatically probes device encoder capabilities and alignment constraints, gracefully downgrading codec mode/tier without crashing.
-- **Display Keep-Awake & RAM Cleanup:** Prevents unexpected screen dimming during capture while cleanly releasing resources after recording.
 
 <details>
 <summary><h3><b>Interface Gallery</b></h3></summary>
 <br>
 <div align="center">
   <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpeg" width="200" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpeg" width="200" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpeg" width="200" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpeg" width="200" />
   <br><br>
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpeg" width="200" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpeg" width="200" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpeg" width="200" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpeg" width="200" />
 </div>
 </details>
 
@@ -62,6 +57,7 @@ This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside off
 - **Video Bitrate:** Manual steps `4, 8, 12, 18, 24, 32 Mbps` plus `DYN` (up to `48 Mbps` auto-scaled), with `VBR` and `CBR` support.
 - **Frame Rate:** `24, 30, 60, 90, 120 FPS` plus `DYN` (up to display max Hz, capped at `240 Hz`).
 - **Audio Fidelity:** Three AAC encoding tiers (`LOW`: `32 kHz / 64 kbps`, `MID`: `44.1 kHz / 128 kbps`, `MAX`: `48 kHz / 320 kbps`).
+- **Container Format:** Crash-safe Fragmented MP4 (`fMP4` / ISO BMFF `ftyp + moov + [moof + mdat]* + mfra`).
 - **Storage Path:** Video recordings default to `/Movies/RecorderX` and support any custom folder via Android SAF; screenshots save to `Pictures/RecorderX`.
 - **Package ID:** `com.zygisk_enc.RecorderX.xnick` (release) / `com.zygisk_enc.RecorderX.xnick.debug` (debug) — installs side-by-side with upstream `com.zygisk_enc.RecorderX`.
 - **Naming Conventions:** Customizable filename templates using date/timestamp variables (defaults to `RecorderX_{timestamp}`).
@@ -69,9 +65,17 @@ This fork installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside off
 ## Build Requirements
 
 1. Clone: `git clone https://github.com/Xnick417x/RecorderX.git`
-2. Environment: Android Studio Koala+, JDK 21.
+2. Environment: JDK 21, Rust toolchain (`aarch64-linux-android` + `armv7-linux-androideabi` targets), Android SDK + NDK.
 3. SDK: `minSdk 29` (Android 10), `compileSdk` & `targetSdk 34` (Android 14).
-4. Execution: Run `./gradlew assembleDebug` (or `./gradlew assembleRelease` with signing env vars; `dependenciesInfo` disabled for clean, reproducible APKs).
+4. Build native engine:
+   ```sh
+   cargo test --manifest-path native/Cargo.toml
+   CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$NDK_BIN/aarch64-linux-android29-clang" \
+     cargo build --release --manifest-path native/Cargo.toml --target aarch64-linux-android
+   CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER="$NDK_BIN/armv7a-linux-androideabi29-clang" \
+     cargo build --release --manifest-path native/Cargo.toml --target armv7-linux-androideabi
+   ```
+5. Build APK: Copy `librecorderx_engine.so` into `app/src/main/jniLibs/{arm64-v8a,armeabi-v7a}/` and run `./gradlew assembleDebug` (or `./gradlew assembleRelease` with signing env vars; `dependenciesInfo` disabled for clean, reproducible APKs).
 
 ## Upstream & Credits
 
@@ -82,7 +86,7 @@ Built on upstream [**snap24/RecorderX**](https://github.com/snap24/RecorderX), o
 <a href="https://github.com/Xnick417x/RecorderX/releases"><img src=".github/assets/badge_github.png" height="60" alt="Get it on GitHub" /></a>
 
 ## License
-<a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge&logo=apache" height="40" alt="Apache 2.0"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge&logo=apache" height="40" alt="Apache 2.0"></a>
 
 This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE) for details.
 

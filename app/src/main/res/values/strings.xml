@@ -230,9 +230,9 @@
     <string name="toast_camera_off">Camera Overlay: OFF</string>
     <string name="toast_camera_armed">Camera: ON (Starts with recording)</string>
 
-    <!-- What's New Dialog (v3.2.2) -->
+    <!-- What's New Dialog (v3.2.2a) -->
     <string name="whats_new_title">WHAT\'S NEW</string>
-    <string name="whats_new_version">v3.2.2</string>
+    <string name="whats_new_version">v3.2.2a</string>
     <string name="whats_new_glass_title">Liquid-Glass UI &amp; Custom Save Folder</string>
     <string name="whats_new_glass_desc">Redesigned app, dialogs, floating controls &amp; brush toolbar in frosted glass with Android 12+ blur, a compact 40dp bubble, and custom Recording Location shown in the header.</string>
     <string name="whats_new_amoled_title" tools:ignore="MissingTranslation">True AMOLED UI &amp; Custom Save Folder</string>
@@ -297,4 +297,29 @@
     <string name="toast_single_app_android14" tools:ignore="MissingTranslation">Single-app isolation requires Android 14+</string>
     <string name="toast_crop_area_saved" tools:ignore="MissingTranslation">Custom capture area saved</string>
     <string name="toast_crop_overlay_permission" tools:ignore="MissingTranslation">Grant Display Over Other Apps permission to select capture area</string>
+    <string name="header_appearance" tools:ignore="MissingTranslation">APPEARANCE</string>
+    <string name="theme_amoled" tools:ignore="MissingTranslation">AMOLED</string>
+    <string name="theme_frost" tools:ignore="MissingTranslation">FROST</string>
+    <string name="theme_slate" tools:ignore="MissingTranslation">SLATE</string>
+    <string name="accent_color_label" tools:ignore="MissingTranslation">ACCENT COLOR</string>
+    <string name="header_capture_controls" tools:ignore="MissingTranslation">CAPTURE &amp; CONTROLS</string>
+    <string name="header_storage_naming" tools:ignore="MissingTranslation">STORAGE &amp; NAMING</string>
+    <string name="btn_edit" tools:ignore="MissingTranslation">EDIT</string>
+    <string name="rust_engine_badge" tools:ignore="MissingTranslation">RUST NDK ENGINE</string>
+    <string name="notif_recovered_title" tools:ignore="MissingTranslation">Recording Recovered</string>
+    <string name="notif_recovered_text" tools:ignore="MissingTranslation">Previous recording was auto-recovered in %1$s</string>
+    <string name="notif_low_memory_saved_title" tools:ignore="MissingTranslation">Recording Auto-Saved (Low Memory)</string>
+    <string name="audio_mix_balance_label" tools:ignore="MissingTranslation">AUDIO MIX BALANCE</string>
+    <string name="audio_mix_game" tools:ignore="MissingTranslation">GAME</string>
+    <string name="audio_mix_balanced" tools:ignore="MissingTranslation">BALANCED</string>
+    <string name="audio_mix_voice" tools:ignore="MissingTranslation">VOICE+</string>
+    <string name="hdr_video_label" tools:ignore="MissingTranslation">10-BIT HDR (HLG)</string>
+    <string name="recordings_browser_title" tools:ignore="MissingTranslation">Recent Recordings</string>
+    <string name="btn_play" tools:ignore="MissingTranslation">PLAY</string>
+    <string name="btn_share" tools:ignore="MissingTranslation">SHARE</string>
+    <string name="countdown_label" tools:ignore="MissingTranslation">PRE-RECORD COUNTDOWN</string>
+    <string name="stop_screen_off_label" tools:ignore="MissingTranslation">STOP ON SCREEN OFF</string>
+    <string name="toast_low_storage_start" tools:ignore="MissingTranslation">Not enough free storage to start recording</string>
+    <string name="notif_low_storage_saved_title" tools:ignore="MissingTranslation">Recording Auto-Saved (Low Storage)</string>
+    <string name="notif_screen_off_saved_title" tools:ignore="MissingTranslation">Recording Saved (Screen Off)</string>
 </resources>

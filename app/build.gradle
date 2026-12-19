@@ -10,8 +10,8 @@ android {
         applicationId "com.zygisk_enc.RecorderX.xnick"
         minSdk 29
         targetSdk 34
-        versionCode 11
-        versionName "3.2.2"
+        versionCode 13
+        versionName "3.2.2a"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -25,16 +25,6 @@ android {
                 keyAlias System.getenv("KEY_ALIAS")
                 keyPassword System.getenv("KEY_PASSWORD")
             }
-        }
-    }
-
-    flavorDimensions += "ui"
-    productFlavors {
-        frost {
-            dimension "ui"
-        }
-        amoled {
-            dimension "ui"
         }
     }
 
@@ -96,5 +86,4 @@ dependencies {
     androidTestImplementation "androidx.test:rules:1.6.1"
     androidTestImplementation "androidx.test.espresso:espresso-core:3.6.1"
     androidTestImplementation "androidx.test.uiautomator:uiautomator:2.3.0"
-    debugImplementation 'com.android.tools.studio.leakcanary:leakcanary:1.1.0'
 }

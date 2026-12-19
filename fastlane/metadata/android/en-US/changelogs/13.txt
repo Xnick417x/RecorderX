@@ -1,0 +1,3 @@
+- Rust Rewrite (NDK Engine): Rewrote recording, AAudio mix balance & noise gate, Zero-EGL crop, live bitrate HUD, thermal scaling & 10-bit HLG HDR in Rust.
+- Crash-Safe Rust fMP4: Pure-Rust Fragmented MP4 flushes every ~2s to survive SIGKILL, with startup recovery, low-RAM & low-storage auto-save.
+- Unified Rust UI & Bubble: AMOLED/Frost/Slate themes, translucent floating menu with live bubble timer & resume restore, Facecam Reset, shade & Shizuku fixes.

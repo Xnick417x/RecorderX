@@ -5,6 +5,7 @@ import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.app.Service;
+import android.content.ComponentCallbacks2;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ServiceInfo;
@@ -23,7 +24,8 @@ import java.io.File;
 public class RecorderService extends Service {
     private static final String TAG = "RecorderX_Service";
     private static final int NOTIFICATION_ID = 1;
-    private static final int SAVED_NOTIFICATION_ID = 2;
+    static final int SAVED_NOTIFICATION_ID = 2;
+    private static final int IDLE_NOTIFICATION_ID = 3;
     private static final String CHANNEL_ID = "recorder_channel";
     private static final String SAVED_CHANNEL_ID = "saved_channel";
     private static final String IDLE_CHANNEL_ID = "bubble_channel_v2";
@@ -35,6 +37,7 @@ public class RecorderService extends Service {
     public static final String ACTION_DELETE = "ACTION_DELETE";
     public static final String ACTION_TOGGLE_BUBBLE = "ACTION_TOGGLE_BUBBLE";
     public static final String ACTION_SYNC_BUBBLE = "ACTION_SYNC_BUBBLE";
+    public static final String EXTRA_RESTORE_DISMISSED = "restore_dismissed";
     public static final String ACTION_DISABLE_BUBBLE = "ACTION_DISABLE_BUBBLE";
     public static final String EXTRA_RESULT_CODE = "EXTRA_RESULT_CODE";
     public static final String EXTRA_DATA = "EXTRA_DATA";
@@ -50,11 +53,24 @@ public class RecorderService extends Service {
     }
 
     private static final long CAPTURE_START_SETTLE_DELAY_MS = 350L;
+    private static final long MIN_START_FREE_BYTES = 50L * 1024L * 1024L;
+    private static final long LOW_STORAGE_STOP_BYTES = 150L * 1024L * 1024L;
+    private static final long STORAGE_CHECK_INTERVAL_MS = 5000L;
 
     public static void refreshFloatingTheme() {
         RecorderService instance = activeInstance;
-        if (instance != null && instance.floatingController != null) {
-            instance.floatingController.refreshTheme();
+        if (instance != null) {
+            if (instance.floatingController != null) {
+                instance.floatingController.refreshTheme();
+            }
+            StatsOverlayController.refreshActiveTheme(instance);
+        }
+    }
+
+    public static void syncAudioMixBalance(int balanceIdx) {
+        RecorderService instance = activeInstance;
+        if (instance != null && instance.recordingSession != null) {
+            instance.recordingSession.setAudioMixBalance(balanceIdx);
         }
     }
 
@@ -66,8 +82,27 @@ public class RecorderService extends Service {
     private volatile int activeSessionAudioSource = -1;
     private final android.os.Handler mainHandler = new android.os.Handler(android.os.Looper.getMainLooper());
     private Runnable pendingStartRunnable;
+    private Runnable countdownTickRunnable;
+    private android.widget.TextView countdownOverlayView;
     private android.media.projection.MediaProjection pendingProjection;
     private android.media.projection.MediaProjection.Callback pendingProjectionCallback;
+    private android.content.BroadcastReceiver screenOffReceiver;
+    private Object thermalListener;
+    private int baselineVideoBitrateBps = 0;
+    private int activeThermalScalePct = 100;
+    private final Runnable storageGuardRunnable = new Runnable() {
+        @Override
+        public void run() {
+            if (!isRecording || recordingSession == null) return;
+            long freeBytes = RecordingStorageHelper.getAvailableStorageBytes(RecorderService.this);
+            if (freeBytes < LOW_STORAGE_STOP_BYTES) {
+                Log.w(TAG, "Low storage detected (" + (freeBytes / (1024L * 1024L)) + " MB); auto-saving");
+                stopRecording(R.string.notif_low_storage_saved_title);
+                return;
+            }
+            mainHandler.postDelayed(this, STORAGE_CHECK_INTERVAL_MS);
+        }
+    };
 
     @SuppressWarnings("deprecation")
     private void acquireWakeLock() {
@@ -149,6 +184,10 @@ public class RecorderService extends Service {
     public static boolean isRecording() { return isRecording; }
 
     public static void syncFloatingBubble(Context context) {
+        syncFloatingBubble(context, false);
+    }
+
+    public static void syncFloatingBubble(Context context, boolean restoreDismissed) {
         SettingsManager settings = new SettingsManager(context);
         boolean wantsStandby = settings.isFloatingControlEnabled()
                 && (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || android.provider.Settings.canDrawOverlays(context));
@@ -157,6 +196,7 @@ public class RecorderService extends Service {
         }
         Intent intent = new Intent(context, RecorderService.class);
         intent.setAction(ACTION_SYNC_BUBBLE);
+        intent.putExtra(EXTRA_RESTORE_DISMISSED, restoreDismissed);
         try {
             if (activeInstance == null && wantsStandby) {
                 androidx.core.content.ContextCompat.startForegroundService(context, intent);
@@ -197,10 +237,14 @@ public class RecorderService extends Service {
     }
 
     private void startStandbyForeground(Notification notification) {
+        NotificationManager manager = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+        if (manager != null) {
+            manager.cancel(NOTIFICATION_ID);
+        }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-            startForeground(NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
+            startForeground(IDLE_NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
         } else {
-            startForeground(NOTIFICATION_ID, notification);
+            startForeground(IDLE_NOTIFICATION_ID, notification);
         }
     }
 
@@ -227,6 +271,10 @@ public class RecorderService extends Service {
     }
 
     private void startRecordingForeground(Notification notification) {
+        NotificationManager manager = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+        if (manager != null) {
+            manager.cancel(IDLE_NOTIFICATION_ID);
+        }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             SettingsManager settings = new SettingsManager(this);
             int type = resolveRecordingForegroundServiceTypes(this, settings.getAudioSource());
@@ -234,15 +282,20 @@ public class RecorderService extends Service {
         } else {
             startForeground(NOTIFICATION_ID, notification);
         }
+        if (manager != null) {
+            manager.notify(NOTIFICATION_ID, notification);
+        }
     }
 
-    private void syncStandbyOrActiveBubble() {
+    private void syncStandbyOrActiveBubble(boolean restoreDismissed) {
         if (pendingStartRunnable != null) return;
         SettingsManager settings = new SettingsManager(this);
         boolean enabled = settings.isFloatingControlEnabled() && hasOverlayPermission();
         if (isRecording) {
             if (enabled) {
-                showOrEnsureFloatingController(true, false);
+                boolean shouldUnhide = restoreDismissed
+                        && settings.getBubbleRecordingMode() != SettingsManager.BUBBLE_REC_AUTO_HIDE;
+                showOrEnsureFloatingController(true, shouldUnhide);
             } else {
                 dismissFloatingController();
             }
@@ -255,7 +308,7 @@ public class RecorderService extends Service {
         if (enabled) {
             createNotificationChannels();
             startStandbyForeground(createStandbyNotification());
-            showOrEnsureFloatingController(false, false);
+            showOrEnsureFloatingController(false, true);
         } else {
             dismissFloatingController();
             stopForeground(true);
@@ -322,6 +375,7 @@ public class RecorderService extends Service {
     public void onCreate() {
         super.onCreate();
         activeInstance = this;
+        RecordingRecoveryHelper.recoverIfNeeded(this);
     }
 
     @Override
@@ -345,11 +399,12 @@ public class RecorderService extends Service {
                 finishSessionToStandbyOrStop();
             }
         } else if (ACTION_SYNC_BUBBLE.equals(action)) {
-            syncStandbyOrActiveBubble();
+            boolean restoreDismissed = intent.getBooleanExtra(EXTRA_RESTORE_DISMISSED, false);
+            syncStandbyOrActiveBubble(restoreDismissed);
         } else if (ACTION_DISABLE_BUBBLE.equals(action)) {
             new SettingsManager(this).setFloatingControlEnabled(false);
             ControlCenterWidgetProvider.updateAllWidgets(this);
-            syncStandbyOrActiveBubble();
+            syncStandbyOrActiveBubble(false);
         } else if (ACTION_STOP.equals(action)) {
             stopRecording();
         } else if (ACTION_PAUSE.equals(action)) {
@@ -421,7 +476,145 @@ public class RecorderService extends Service {
         }
     }
 
+    private void dismissCountdownOverlay() {
+        if (countdownTickRunnable != null) {
+            mainHandler.removeCallbacks(countdownTickRunnable);
+            countdownTickRunnable = null;
+        }
+        if (countdownOverlayView != null) {
+            try {
+                android.view.WindowManager wm = (android.view.WindowManager) getSystemService(Context.WINDOW_SERVICE);
+                if (wm != null) {
+                    wm.removeViewImmediate(countdownOverlayView);
+                }
+            } catch (Exception ignored) {}
+            countdownOverlayView = null;
+        }
+    }
+
+    private void showCountdownOverlayNumber(int secondsLeft) {
+        if (!hasOverlayPermission()) return;
+        android.view.WindowManager wm = (android.view.WindowManager) getSystemService(Context.WINDOW_SERVICE);
+        if (wm == null) return;
+        if (countdownOverlayView == null) {
+            android.widget.TextView tv = new android.widget.TextView(this);
+            int accent = GlassStyleHelper.getActiveAccentColor(this);
+            int sizePx = Math.round(92f * getResources().getDisplayMetrics().density);
+            tv.setGravity(android.view.Gravity.CENTER);
+            tv.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 44f);
+            tv.setTypeface(android.graphics.Typeface.DEFAULT_BOLD);
+            tv.setTextColor(accent);
+            tv.setBackground(GlassStyleHelper.createThemedOverlayDrawable(this, 46f, accent));
+            tv.setMinimumWidth(sizePx);
+            tv.setMinimumHeight(sizePx);
+            int type = Build.VERSION.SDK_INT >= Build.VERSION_CODES.O
+                    ? android.view.WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
+                    : android.view.WindowManager.LayoutParams.TYPE_PHONE;
+            android.view.WindowManager.LayoutParams lp = new android.view.WindowManager.LayoutParams(
+                    sizePx,
+                    sizePx,
+                    type,
+                    android.view.WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE
+                            | android.view.WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
+                            | android.view.WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,
+                    android.graphics.PixelFormat.TRANSLUCENT);
+            lp.gravity = android.view.Gravity.CENTER;
+            try {
+                wm.addView(tv, lp);
+                countdownOverlayView = tv;
+            } catch (Exception e) {
+                Log.w(TAG, "Unable to show countdown overlay: " + e.getMessage());
+                return;
+            }
+        }
+        countdownOverlayView.setText(String.valueOf(secondsLeft));
+    }
+
+    private void registerRecordingGuards() {
+        mainHandler.removeCallbacks(storageGuardRunnable);
+        mainHandler.postDelayed(storageGuardRunnable, STORAGE_CHECK_INTERVAL_MS);
+
+        if (screenOffReceiver == null) {
+            screenOffReceiver = new android.content.BroadcastReceiver() {
+                @Override
+                public void onReceive(Context ctx, Intent intent) {
+                    if (Intent.ACTION_SCREEN_OFF.equals(intent != null ? intent.getAction() : null)
+                            && isRecording && recordingSession != null
+                            && new SettingsManager(RecorderService.this).isStopOnScreenOff()) {
+                        Log.i(TAG, "Screen turned off; auto-saving recording");
+                        stopRecording(R.string.notif_screen_off_saved_title);
+                    }
+                }
+            };
+            try {
+                android.content.IntentFilter filter = new android.content.IntentFilter(Intent.ACTION_SCREEN_OFF);
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                    registerReceiver(screenOffReceiver, filter, Context.RECEIVER_NOT_EXPORTED);
+                } else {
+                    registerReceiver(screenOffReceiver, filter);
+                }
+            } catch (Exception e) {
+                Log.w(TAG, "Screen-off receiver registration skipped: " + e.getMessage());
+                screenOffReceiver = null;
+            }
+        }
+
+        baselineVideoBitrateBps = recordingSession != null ? recordingSession.getActiveBitrate() : 0;
+        activeThermalScalePct = 100;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q && thermalListener == null && baselineVideoBitrateBps > 0) {
+            android.os.PowerManager pm = (android.os.PowerManager) getSystemService(Context.POWER_SERVICE);
+            if (pm != null) {
+                android.os.PowerManager.OnThermalStatusChangedListener listener = status -> mainHandler.post(() -> {
+                    if (!isRecording || recordingSession == null || baselineVideoBitrateBps <= 0) return;
+                    int targetPct = 100;
+                    int targetBps = baselineVideoBitrateBps;
+                    if (status >= android.os.PowerManager.THERMAL_STATUS_CRITICAL) {
+                        targetPct = 50;
+                        targetBps = Math.max(1_500_000, baselineVideoBitrateBps / 2);
+                    } else if (status == android.os.PowerManager.THERMAL_STATUS_SEVERE) {
+                        targetPct = 70;
+                        targetBps = Math.max(2_000_000, (int) (baselineVideoBitrateBps * 0.7f));
+                    } else if (status > android.os.PowerManager.THERMAL_STATUS_MODERATE) {
+                        return;
+                    }
+                    if (targetPct != activeThermalScalePct) {
+                        if (recordingSession.setVideoBitrate(targetBps)) {
+                            activeThermalScalePct = targetPct;
+                            Log.i(TAG, "Thermal status=" + status + " -> video bitrate " + targetPct + "% (" + targetBps + " bps)");
+                        }
+                    }
+                });
+                try {
+                    pm.addThermalStatusListener(listener);
+                    thermalListener = listener;
+                } catch (Exception e) {
+                    Log.w(TAG, "Thermal listener registration skipped: " + e.getMessage());
+                }
+            }
+        }
+    }
+
+    private void unregisterRecordingGuards() {
+        mainHandler.removeCallbacks(storageGuardRunnable);
+        if (screenOffReceiver != null) {
+            try { unregisterReceiver(screenOffReceiver); } catch (Exception ignored) {}
+            screenOffReceiver = null;
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q && thermalListener != null) {
+            try {
+                android.os.PowerManager pm = (android.os.PowerManager) getSystemService(Context.POWER_SERVICE);
+                if (pm != null) {
+                    pm.removeThermalStatusListener((android.os.PowerManager.OnThermalStatusChangedListener) thermalListener);
+                }
+            } catch (Exception ignored) {}
+            thermalListener = null;
+        }
+        baselineVideoBitrateBps = 0;
+        activeThermalScalePct = 100;
+    }
+
     private void cancelPendingStart() {
+        dismissCountdownOverlay();
         if (pendingStartRunnable != null) {
             mainHandler.removeCallbacks(pendingStartRunnable);
             pendingStartRunnable = null;
@@ -438,6 +631,13 @@ public class RecorderService extends Service {
 
     private void startRecording(Intent intent) {
         if (isRecording || pendingStartRunnable != null) return;
+
+        if (RecordingStorageHelper.getAvailableStorageBytes(this) < MIN_START_FREE_BYTES) {
+            Log.w(TAG, "Insufficient free storage to start recording");
+            android.widget.Toast.makeText(this, R.string.toast_low_storage_start, android.widget.Toast.LENGTH_LONG).show();
+            finishSessionToStandbyOrStop();
+            return;
+        }
 
         if (recordingSession != null) {
             Log.w(TAG, "Releasing a leftover session before starting a new one");
@@ -491,8 +691,9 @@ public class RecorderService extends Service {
         };
         mediaProjection.registerCallback(pendingProjectionCallback, mainHandler);
 
-        // Wait for consent dialog and shade collapse to finish before frame 0
+        // Wait for consent dialog and shade collapse (plus optional countdown) before frame 0
         pendingStartRunnable = () -> {
+            dismissCountdownOverlay();
             android.media.projection.MediaProjection readyProjection = pendingProjection;
             android.media.projection.MediaProjection.Callback readyCb = pendingProjectionCallback;
             pendingStartRunnable = null;
@@ -507,7 +708,30 @@ public class RecorderService extends Service {
             }
             beginRecordingSession(readyProjection, overrideResolution);
         };
-        mainHandler.postDelayed(pendingStartRunnable, CAPTURE_START_SETTLE_DELAY_MS);
+        int countdownSec = preSettings.getCountdownSeconds();
+        if (countdownSec > 0) {
+            final int[] remaining = {countdownSec};
+            countdownTickRunnable = new Runnable() {
+                @Override
+                public void run() {
+                    if (pendingStartRunnable == null) {
+                        dismissCountdownOverlay();
+                        return;
+                    }
+                    if (remaining[0] <= 0) {
+                        dismissCountdownOverlay();
+                        mainHandler.postDelayed(pendingStartRunnable, 150L);
+                        return;
+                    }
+                    showCountdownOverlayNumber(remaining[0]);
+                    remaining[0]--;
+                    mainHandler.postDelayed(this, 1000L);
+                }
+            };
+            mainHandler.postDelayed(countdownTickRunnable, CAPTURE_START_SETTLE_DELAY_MS);
+        } else {
+            mainHandler.postDelayed(pendingStartRunnable, CAPTURE_START_SETTLE_DELAY_MS);
+        }
     }
 
     private void beginRecordingSession(android.media.projection.MediaProjection mediaProjection, int overrideResolution) {
@@ -530,6 +754,7 @@ public class RecorderService extends Service {
             }
             isRecording = true;
             isTaskRemovedFromRecents = false;
+            registerRecordingGuards();
             boolean autoHideBubble = settings.getBubbleRecordingMode() == SettingsManager.BUBBLE_REC_AUTO_HIDE;
             isBubbleHidden = autoHideBubble;
             notifyStateChanged();
@@ -569,6 +794,7 @@ public class RecorderService extends Service {
                 notifyStateChanged();
             }
             activeSessionAudioSource = -1;
+            unregisterRecordingGuards();
             ShowTouchesHelper.restoreAfterRecording(this);
             releaseWakeLock();
             finishSessionToStandbyOrStop();
@@ -576,6 +802,10 @@ public class RecorderService extends Service {
     }
 
     private void stopRecording() {
+        stopRecording(R.string.notification_saved_title);
+    }
+
+    private void stopRecording(int savedTitleRes) {
         if (pendingStartRunnable != null || pendingProjection != null) {
             cancelPendingStart();
             if (!isRecording && recordingSession == null) {
@@ -588,6 +818,7 @@ public class RecorderService extends Service {
             return;
         }
         Log.i(TAG, "Stopping recording service...");
+        unregisterRecordingGuards();
 
         if (CameraOverlayController.isOverlayShowing()) {
             CameraOverlayController.getInstance(this).dismiss();
@@ -608,7 +839,7 @@ public class RecorderService extends Service {
             recordingSession = null;
 
             if (lastPath != null || lastUri != null) {
-                showSavedNotification(lastPath, lastUri, saveDisplayPath);
+                showSavedNotification(lastPath, lastUri, saveDisplayPath, savedTitleRes);
             }
         }
 
@@ -630,6 +861,10 @@ public class RecorderService extends Service {
 
     public long getWrittenVideoFrames() {
         return recordingSession != null ? recordingSession.getWrittenVideoFrames() : -1L;
+    }
+
+    public long getNativeSessionHandle() {
+        return recordingSession != null ? recordingSession.getNativeSessionHandle() : 0L;
     }
 
     public void takeScreenshot(Runnable onCompleted) {
@@ -736,9 +971,31 @@ public class RecorderService extends Service {
         }
     }
 
-    private void showSavedNotification(String path, Uri uri, String saveDisplayPath) {
-        NotificationManager manager = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
-        
+    private void showSavedNotification(String path, Uri uri, String saveDisplayPath, int titleRes) {
+        String resolvedDir = (saveDisplayPath != null && !saveDisplayPath.isEmpty())
+                ? saveDisplayPath
+                : new SettingsManager(this).getSaveDirectoryDisplayPath();
+        String text = RecordingStorageHelper.formatNotificationSavedText(this, resolvedDir);
+        postSavedRecordingNotification(this, path, uri, getString(titleRes), text);
+    }
+
+    // Shared saved/low-memory/recovered notification with video preview thumbnail
+    static void postSavedRecordingNotification(
+            Context ctx,
+            String path,
+            Uri uri,
+            String title,
+            String contentText) {
+        NotificationManager manager = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
+        if (manager == null) return;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            NotificationChannel savedChannel = new NotificationChannel(
+                    SAVED_CHANNEL_ID,
+                    ctx.getString(R.string.channel_recording_saved),
+                    NotificationManager.IMPORTANCE_HIGH);
+            manager.createNotificationChannel(savedChannel);
+        }
+
         Intent openIntent = new Intent(Intent.ACTION_VIEW);
         Bitmap thumbnail = null;
 
@@ -748,12 +1005,11 @@ public class RecorderService extends Service {
                 openIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                     try {
-                        thumbnail = getContentResolver().loadThumbnail(uri, new android.util.Size(512, 384), null);
+                        thumbnail = ctx.getContentResolver().loadThumbnail(uri, new android.util.Size(512, 384), null);
                     } catch (Exception e) {
-                        // MediaStore might not have indexed it yet. Fallback to Retriever with bounded size.
                         android.media.MediaMetadataRetriever retriever = new android.media.MediaMetadataRetriever();
                         try {
-                            retriever.setDataSource(this, uri);
+                            retriever.setDataSource(ctx, uri);
                             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O_MR1) {
                                 thumbnail = retriever.getScaledFrameAtTime(
                                         -1L,
@@ -776,7 +1032,7 @@ public class RecorderService extends Service {
                 }
             } else if (path != null) {
                 File file = new File(path);
-                Uri fileUri = FileProvider.getUriForFile(this, getPackageName() + ".provider", file);
+                Uri fileUri = FileProvider.getUriForFile(ctx, ctx.getPackageName() + ".provider", file);
                 openIntent.setDataAndType(fileUri, "video/mp4");
                 openIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
                 thumbnail = ThumbnailUtils.createVideoThumbnail(path, MediaStore.Video.Thumbnails.MINI_KIND);
@@ -785,9 +1041,10 @@ public class RecorderService extends Service {
             Log.w(TAG, "Failed to attach thumbnail to notification: " + e.getMessage());
         }
 
-        PendingIntent pendingIntent = PendingIntent.getActivity(this, 0, openIntent, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
-        
-        Intent deleteIntent = new Intent(this, NotificationActionReceiver.class);
+        PendingIntent pendingIntent = PendingIntent.getActivity(
+                ctx, 0, openIntent, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+
+        Intent deleteIntent = new Intent(ctx, NotificationActionReceiver.class);
         deleteIntent.setAction(NotificationActionReceiver.ACTION_DELETE_RECORDING);
         if (uri != null) {
             deleteIntent.putExtra(NotificationActionReceiver.EXTRA_DELETE_URI, uri.toString());
@@ -796,36 +1053,29 @@ public class RecorderService extends Service {
             deleteIntent.putExtra(NotificationActionReceiver.EXTRA_DELETE_PATH, path);
         }
         PendingIntent deletePendingIntent = PendingIntent.getBroadcast(
-            this,
-            6,
-            deleteIntent,
-            PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE
-        );
+                ctx,
+                6,
+                deleteIntent,
+                PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 
-        String resolvedDir = (saveDisplayPath != null && !saveDisplayPath.isEmpty())
-                ? saveDisplayPath
-                : new SettingsManager(this).getSaveDirectoryDisplayPath();
-
-        NotificationCompat.Builder builder = new NotificationCompat.Builder(this, SAVED_CHANNEL_ID)
-            .setSmallIcon(R.drawable.ic_record)
-            .setContentTitle(getString(R.string.notification_saved_title))
-            .setContentText(RecordingStorageHelper.formatNotificationSavedText(this, resolvedDir))
-            .setPriority(NotificationCompat.PRIORITY_HIGH)
-            .setAutoCancel(true)
-            .setContentIntent(pendingIntent)
-            .addAction(0, getString(R.string.notification_action_delete), deletePendingIntent);
+        NotificationCompat.Builder builder = new NotificationCompat.Builder(ctx, SAVED_CHANNEL_ID)
+                .setSmallIcon(R.drawable.ic_record)
+                .setContentTitle(title)
+                .setContentText(contentText)
+                .setPriority(NotificationCompat.PRIORITY_HIGH)
+                .setAutoCancel(true)
+                .setContentIntent(pendingIntent)
+                .addAction(0, ctx.getString(R.string.notification_action_delete), deletePendingIntent);
 
         if (thumbnail != null) {
             builder.setLargeIcon(thumbnail);
             builder.setStyle(new NotificationCompat.BigPictureStyle()
-                .bigPicture(thumbnail)
-                .bigLargeIcon(null));
+                    .bigPicture(thumbnail)
+                    .bigLargeIcon(null));
         }
 
         try {
-            if (manager != null) {
-                manager.notify(SAVED_NOTIFICATION_ID, builder.build());
-            }
+            manager.notify(SAVED_NOTIFICATION_ID, builder.build());
         } finally {
             if (thumbnail != null && !thumbnail.isRecycled()) {
                 thumbnail.recycle();
@@ -968,6 +1218,7 @@ public class RecorderService extends Service {
             .setOnlyAlertOnce(true)
             .setCategory(NotificationCompat.CATEGORY_SERVICE)
             .setPriority(NotificationCompat.PRIORITY_DEFAULT)
+            .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
             .setForegroundServiceBehavior(NotificationCompat.FOREGROUND_SERVICE_IMMEDIATE)
             .addAction(0, actionLabel, pausePendingIntent)
             .addAction(0, getString(R.string.stop_recording), stopPendingIntent)
@@ -978,6 +1229,7 @@ public class RecorderService extends Service {
     @Override
     public void onDestroy() {
         cancelPendingStart();
+        unregisterRecordingGuards();
         activeInstance = null;
         mainHandler.removeCallbacksAndMessages(null);
         projectionData = null;
@@ -1033,6 +1285,27 @@ public class RecorderService extends Service {
             Log.i(TAG, "onTaskRemoved: Not recording, stopping service.");
             stopForeground(true);
             stopSelf();
+        }
+    }
+
+    @Override
+    public void onTrimMemory(int level) {
+        super.onTrimMemory(level);
+        // Only save on true critical RAM pressure (never on UI_HIDDEN=20)
+        if ((level == ComponentCallbacks2.TRIM_MEMORY_RUNNING_CRITICAL
+                || level == ComponentCallbacks2.TRIM_MEMORY_COMPLETE)
+                && isRecording && recordingSession != null) {
+            Log.w(TAG, "Critical memory pressure (level=" + level + "); auto-saving recording");
+            stopRecording(R.string.notif_low_memory_saved_title);
+        }
+    }
+
+    @Override
+    public void onLowMemory() {
+        super.onLowMemory();
+        if (isRecording && recordingSession != null) {
+            Log.w(TAG, "System onLowMemory(); auto-saving recording");
+            stopRecording(R.string.notif_low_memory_saved_title);
         }
     }
 

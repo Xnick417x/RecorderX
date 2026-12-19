@@ -46,11 +46,20 @@ public class CropAreaOverlayController {
     private final Object rectLock = new Object();
     private final RectF liveNormalizedRect;
 
+    public interface LiveCropListener {
+        void onCropChanged(RectF normalizedRect);
+    }
+
     private FrameLayout selectorRoot;
     private View liveFrameView;
     private TextView liveHandleView;
     private WindowManager.LayoutParams liveHandleParams;
     private boolean liveLocked = false;
+    private volatile LiveCropListener liveCropListener;
+
+    public void setLiveCropListener(LiveCropListener listener) {
+        this.liveCropListener = listener;
+    }
 
     private CropAreaOverlayController(Context context) {
         this.context = context;
@@ -258,8 +267,14 @@ public class CropAreaOverlayController {
                             }
                             float newLeft = Math.max(0f, Math.min(1f - widthNorm, startLeft + dx));
                             float newTop = Math.max(0f, Math.min(1f - heightNorm, startTop + dy));
+                            RectF updated;
                             synchronized (rectLock) {
                                 liveNormalizedRect.set(newLeft, newTop, newLeft + widthNorm, newTop + heightNorm);
+                                updated = new RectF(liveNormalizedRect);
+                            }
+                            LiveCropListener listener = liveCropListener;
+                            if (listener != null) {
+                                listener.onCropChanged(updated);
                             }
                             if (liveFrameView != null) {
                                 liveFrameView.invalidate();

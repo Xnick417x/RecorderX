@@ -35,6 +35,7 @@ public class FloatingController {
     private FrameLayout bubbleView;
     private DraggableMenu menuView;
     private android.widget.TextView tvTimer;
+    private android.widget.TextView tvBubbleTimer;
     private ImageView btnMic;
     private ImageView btnPause;
     private ImageView btnRecordStop;
@@ -65,19 +66,26 @@ public class FloatingController {
         @Override
         public void run() {
             if (!isShowing) return;
+            if (!isExpanded && !isRecordingActive) return;
+            long durationMs = service.getActiveRecordingDurationMs();
+            long seconds = (durationMs / 1000) % 60;
+            long minutes = (durationMs / (1000 * 60)) % 60;
+            long hours = (durationMs / (1000 * 60 * 60)) % 24;
+
+            String timeStr;
+            if (hours > 0) {
+                timeStr = String.format(java.util.Locale.getDefault(), "%02d:%02d:%02d", hours, minutes, seconds);
+            } else {
+                timeStr = String.format(java.util.Locale.getDefault(), "%02d:%02d", minutes, seconds);
+            }
             if (isExpanded && tvTimer != null) {
-                long durationMs = service.getActiveRecordingDurationMs();
-                long seconds = (durationMs / 1000) % 60;
-                long minutes = (durationMs / (1000 * 60)) % 60;
-                long hours = (durationMs / (1000 * 60 * 60)) % 24;
-                
-                String timeStr;
-                if (hours > 0) {
-                    timeStr = String.format(java.util.Locale.getDefault(), "%02d:%02d:%02d", hours, minutes, seconds);
-                } else {
-                    timeStr = String.format(java.util.Locale.getDefault(), "%02d:%02d", minutes, seconds);
-                }
                 tvTimer.setText(timeStr);
+            }
+            if (tvBubbleTimer != null && isRecordingActive) {
+                String compact = hours > 0
+                        ? String.format(java.util.Locale.US, "%d:%02d:%02d", hours, minutes, seconds)
+                        : timeStr;
+                tvBubbleTimer.setText(compact);
             }
             timerHandler.postDelayed(this, 1000);
         }
@@ -100,7 +108,7 @@ public class FloatingController {
             rootLayout.setVisibility(View.VISIBLE);
         }
         if (isShowing) {
-            if (isExpanded) {
+            if (isExpanded || isRecordingActive) {
                 timerHandler.removeCallbacks(timerRunnable);
                 timerHandler.post(timerRunnable);
             }
@@ -169,6 +177,26 @@ public class FloatingController {
             icon.setImageResource(R.mipmap.ic_launcher);
             icon.setAlpha(0.8f);
             bubbleView.addView(icon);
+
+            tvBubbleTimer = new android.widget.TextView(context);
+            FrameLayout.LayoutParams btParams = new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT,
+                FrameLayout.LayoutParams.WRAP_CONTENT,
+                Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL
+            );
+            btParams.bottomMargin = dpToPx(2);
+            tvBubbleTimer.setLayoutParams(btParams);
+            tvBubbleTimer.setGravity(Gravity.CENTER);
+            tvBubbleTimer.setSingleLine(true);
+            tvBubbleTimer.setIncludeFontPadding(false);
+            tvBubbleTimer.setTextColor(Color.WHITE);
+            tvBubbleTimer.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 9f);
+            tvBubbleTimer.setTypeface(android.graphics.Typeface.create(
+                android.graphics.Typeface.MONOSPACE, android.graphics.Typeface.BOLD));
+            tvBubbleTimer.setShadowLayer(2f, 0f, 1f, 0xCC000000);
+            tvBubbleTimer.setText("00:00");
+            tvBubbleTimer.setVisibility(isRecordingActive ? View.VISIBLE : View.GONE);
+            bubbleView.addView(tvBubbleTimer);
             
             // 2. Menu View (Frosted Liquid-Glass Controls)
             menuView = new DraggableMenu(context);
@@ -508,7 +536,8 @@ public class FloatingController {
             return;
         }
         isShowing = true;
-        if (isExpanded) {
+        if (isExpanded || isRecordingActive) {
+            timerHandler.removeCallbacks(timerRunnable);
             timerHandler.post(timerRunnable);
         }
     }
@@ -631,8 +660,9 @@ public class FloatingController {
         if (!isExpanded) return;
 
         dismissFacecamPopup();
-        // Stop duration timer updates
-        timerHandler.removeCallbacks(timerRunnable);
+        if (!isRecordingActive) {
+            timerHandler.removeCallbacks(timerRunnable);
+        }
         isExpanded = false;
 
         // Animate menuView shrinking and fading out
@@ -798,6 +828,18 @@ public class FloatingController {
     private void applyRecordingVisibility() {
         if (bubbleView != null && !isExpanded) {
             bubbleView.setAlpha(getCollapsedBubbleAlpha());
+        }
+        if (tvBubbleTimer != null) {
+            tvBubbleTimer.setVisibility(isRecordingActive ? View.VISIBLE : View.GONE);
+            if (!isRecordingActive) {
+                tvBubbleTimer.setText("00:00");
+            }
+        }
+        if (isShowing) {
+            timerHandler.removeCallbacks(timerRunnable);
+            if (isRecordingActive || isExpanded) {
+                timerHandler.post(timerRunnable);
+            }
         }
         if (menuView == null) return;
         if (btnRecordStop != null) {
@@ -1391,10 +1433,7 @@ public class FloatingController {
         tv.setGravity(Gravity.CENTER);
         tv.setPadding(dpToPx(8), 0, dpToPx(8), 0);
 
-        GradientDrawable itemBg = new GradientDrawable();
-        itemBg.setColor(Color.parseColor("#33FFFFFF"));
-        itemBg.setCornerRadius(dpToPx(14));
-        tv.setBackground(itemBg);
+        tv.setBackground(GlassStyleHelper.createOverlayPillDrawable(context, 14f, getAccentColor(), false));
 
         tv.setOnClickListener(listener);
         return tv;

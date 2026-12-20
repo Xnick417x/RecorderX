@@ -249,7 +249,7 @@
     <string name="audio_mix_game">JOKOA</string>
     <string name="audio_mix_balanced">OREKATUA</string>
     <string name="audio_mix_voice">AHOTSA+</string>
-    <string name="hdr_video_label">10 BITEKO HDR (HLG)</string>
+    <string name="hdr_video_label">10 BITEKO KOLOREA</string>
     <string name="recordings_browser_title">Azken grabazioak</string>
     <string name="btn_play">ERREPRODUZITU</string>
     <string name="btn_share">PARTEKATU</string>

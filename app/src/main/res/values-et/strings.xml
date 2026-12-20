@@ -249,7 +249,7 @@
     <string name="audio_mix_game">MÄNG</string>
     <string name="audio_mix_balanced">TASAKAALUS</string>
     <string name="audio_mix_voice">HÄÄL+</string>
-    <string name="hdr_video_label">10-BITINE HDR (HLG)</string>
+    <string name="hdr_video_label">10-BITINE VÄRV</string>
     <string name="recordings_browser_title">Hiljutised salvestised</string>
     <string name="btn_play">ESITA</string>
     <string name="btn_share">JAGA</string>

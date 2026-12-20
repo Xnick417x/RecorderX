@@ -249,7 +249,7 @@
     <string name="audio_mix_game">بازی</string>
     <string name="audio_mix_balanced">متعادل</string>
     <string name="audio_mix_voice">صدا+</string>
-    <string name="hdr_video_label">۱۰ بیتی HDR (HLG)</string>
+    <string name="hdr_video_label">رنگ ۱۰ بیتی</string>
     <string name="recordings_browser_title">ضبط‌های اخیر</string>
     <string name="btn_play">پخش</string>
     <string name="btn_share">اشتراک‌گذاری</string>

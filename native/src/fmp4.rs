@@ -794,6 +794,9 @@ pub fn build_hvcc_from_csd(csd0: &[u8], csd1: Option<&[u8]>) -> Result<Vec<u8>, 
     let constraint_ind = &rbsp[8..14];
     let general_level_idc = rbsp[14];
 
+    let (chroma_fmt, bd_luma_m8, bd_chroma_m8) =
+        parse_hevc_sps_bit_depth(&rbsp, profile_space_tier_idc & 0x1F);
+
     let mut out = Vec::with_capacity(96);
     out.push(1); // configurationVersion
     out.push(profile_space_tier_idc);
@@ -802,9 +805,9 @@ pub fn build_hvcc_from_csd(csd0: &[u8], csd1: Option<&[u8]>) -> Result<Vec<u8>, 
     out.push(general_level_idc);
     put_u16(&mut out, 0xF000); // min_spatial_segmentation_idc = 0
     out.push(0xFC); // parallelismType = 0
-    out.push(0xFD); // chromaFormat = 1 (4:2:0)
-    out.push(0xF8); // bitDepthLumaMinus8 = 0 (8-bit)
-    out.push(0xF8); // bitDepthChromaMinus8 = 0 (8-bit)
+    out.push(0xFC | (chroma_fmt & 0x03)); // chromaFormat (1 = 4:2:0)
+    out.push(0xF8 | (bd_luma_m8 & 0x07)); // bitDepthLumaMinus8 (0=8-bit, 2=10-bit)
+    out.push(0xF8 | (bd_chroma_m8 & 0x07)); // bitDepthChromaMinus8 (0=8-bit, 2=10-bit)
     put_u16(&mut out, 0); // avgFrameRate = 0 (unspecified)
     // constantFrameRate(2)=0 | numTemporalLayers(3) | temporalIdNested(1) | lengthSizeMinusOne(2)=3
     out.push(((max_sub_layers & 0x07) << 3) | ((temporal_nesting & 0x01) << 2) | 0x03);
@@ -829,6 +832,93 @@ pub fn build_hvcc_from_csd(csd0: &[u8], csd1: Option<&[u8]>) -> Result<Vec<u8>, 
         }
     }
     Ok(out)
+}
+
+/// Parses `(chroma_format_idc, bit_depth_luma_minus8, bit_depth_chroma_minus8)` from an HEVC SPS RBSP.
+fn parse_hevc_sps_bit_depth(rbsp: &[u8], profile_idc: u8) -> (u8, u8, u8) {
+    let default_bd_m8 = if profile_idc == 2 { 2 } else { 0 };
+    if rbsp.len() < 16 {
+        return (1, default_bd_m8, default_bd_m8);
+    }
+    let max_sub_layers_m1 = (rbsp[2] >> 1) & 0x07;
+    // Skip NAL header (2B), byte 2 (1B), and fixed general profile_tier_level (12B) = 15 bytes = 120 bits.
+    let mut bit_pos: usize = 15 * 8;
+    let total_bits = rbsp.len() * 8;
+
+    let read_bits = |pos: &mut usize, n: usize| -> Option<u32> {
+        if *pos + n > total_bits {
+            return None;
+        }
+        let mut val = 0u32;
+        for _ in 0..n {
+            let b = (rbsp[*pos / 8] >> (7 - (*pos % 8))) & 1;
+            val = (val << 1) | (b as u32);
+            *pos += 1;
+        }
+        Some(val)
+    };
+    let read_ue = |pos: &mut usize| -> Option<u32> {
+        let mut zeros = 0usize;
+        while *pos < total_bits {
+            let b = (rbsp[*pos / 8] >> (7 - (*pos % 8))) & 1;
+            *pos += 1;
+            if b == 1 {
+                break;
+            }
+            zeros += 1;
+            if zeros > 31 {
+                return None;
+            }
+        }
+        if zeros == 0 {
+            return Some(0);
+        }
+        let suffix = read_bits(pos, zeros)?;
+        Some(((1u32 << zeros) - 1).saturating_add(suffix))
+    };
+
+    // Skip sub_layer_profile/level_present_flags if max_sub_layers_minus1 > 0
+    if max_sub_layers_m1 > 0 {
+        let mut prof_flags = [false; 8];
+        let mut lvl_flags = [false; 8];
+        for i in 0..(max_sub_layers_m1 as usize) {
+            prof_flags[i] = read_bits(&mut bit_pos, 1).unwrap_or(0) != 0;
+            lvl_flags[i] = read_bits(&mut bit_pos, 1).unwrap_or(0) != 0;
+        }
+        if max_sub_layers_m1 < 8 {
+            let _ = read_bits(&mut bit_pos, (8 - max_sub_layers_m1 as usize) * 2);
+        }
+        for i in 0..(max_sub_layers_m1 as usize) {
+            if prof_flags[i] {
+                bit_pos = bit_pos.saturating_add(88);
+            }
+            if lvl_flags[i] {
+                bit_pos = bit_pos.saturating_add(8);
+            }
+        }
+    }
+
+    let parsed = (|| -> Option<(u8, u8, u8)> {
+        let _sps_id = read_ue(&mut bit_pos)?;
+        let chroma_fmt = read_ue(&mut bit_pos)?.min(3) as u8;
+        if chroma_fmt == 3 {
+            let _separate_colour_plane = read_bits(&mut bit_pos, 1)?;
+        }
+        let _pic_w = read_ue(&mut bit_pos)?;
+        let _pic_h = read_ue(&mut bit_pos)?;
+        let conf_win = read_bits(&mut bit_pos, 1)?;
+        if conf_win != 0 {
+            let _ = read_ue(&mut bit_pos)?;
+            let _ = read_ue(&mut bit_pos)?;
+            let _ = read_ue(&mut bit_pos)?;
+            let _ = read_ue(&mut bit_pos)?;
+        }
+        let bd_luma_m8 = read_ue(&mut bit_pos)?.min(6) as u8;
+        let bd_chroma_m8 = read_ue(&mut bit_pos)?.min(6) as u8;
+        Some((chroma_fmt, bd_luma_m8, bd_chroma_m8))
+    })();
+
+    parsed.unwrap_or((1, default_bd_m8, default_bd_m8))
 }
 
 /// Builds an `av1C` payload from Android AV1 `csd-0`.
@@ -1635,7 +1725,22 @@ mod tests {
         assert_eq!(hvcc[0], 1);
         assert_eq!(hvcc[1], 0x01); // Main profile
         assert_eq!(hvcc[12], 0x78); // Level 4.0 (120)
+        assert_eq!(hvcc[17] & 0x07, 0); // 8-bit luma
         assert_eq!(hvcc[22], 3); // VPS + SPS + PPS arrays
+
+        // Real Qualcomm HEVC Main10 10-bit SPS
+        let mut main10_csd = Vec::new();
+        main10_csd.extend_from_slice(&[0, 0, 0, 1]);
+        main10_csd.extend_from_slice(&[
+            0x42, 0x01, 0x01, 0x02, 0x20, 0x00, 0x00, 0x03, 0x00, 0xb0, 0x00, 0x00, 0x03, 0x00,
+            0x00, 0x03, 0x00, 0x96, 0xa0, 0x02, 0x20, 0x80, 0x09, 0x41, 0xcb, 0x10, 0xd9, 0x6b,
+            0xb9, 0x32, 0x4b, 0xa9, 0xa8, 0x48, 0x90, 0x48, 0x17, 0x68, 0x50, 0x94,
+        ]);
+        let hvcc10 = build_hvcc_from_csd(&main10_csd, None).unwrap();
+        assert_eq!(hvcc10[1] & 0x1F, 2); // Main10 profile
+        assert_eq!(hvcc10[16] & 0x03, 1); // 4:2:0
+        assert_eq!(hvcc10[17] & 0x07, 2); // 10-bit luma (minus8 = 2)
+        assert_eq!(hvcc10[18] & 0x07, 2); // 10-bit chroma (minus8 = 2)
     }
 
     #[test]

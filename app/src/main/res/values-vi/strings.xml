@@ -249,7 +249,7 @@
     <string name="audio_mix_game">TRÒ CHƠI</string>
     <string name="audio_mix_balanced">CÂN BẰNG</string>
     <string name="audio_mix_voice">GIỌNG NÓI+</string>
-    <string name="hdr_video_label">HDR 10-BIT (HLG)</string>
+    <string name="hdr_video_label">MÀU 10-BIT</string>
     <string name="recordings_browser_title">Bản ghi gần đây</string>
     <string name="btn_play">PHÁT</string>
     <string name="btn_share">CHIA SẺ</string>

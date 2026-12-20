@@ -249,7 +249,7 @@
     <string name="audio_mix_game">JOC</string>
     <string name="audio_mix_balanced">EQUILIBRAT</string>
     <string name="audio_mix_voice">VEU+</string>
-    <string name="hdr_video_label">HDR DE 10 BITS (HLG)</string>
+    <string name="hdr_video_label">COLOR DE 10 BITS</string>
     <string name="recordings_browser_title">Gravacions recents</string>
     <string name="btn_play">REPRODUEIX</string>
     <string name="btn_share">COMPARTEIX</string>

@@ -249,7 +249,7 @@
     <string name="audio_mix_game">游戏</string>
     <string name="audio_mix_balanced">均衡</string>
     <string name="audio_mix_voice">人声+</string>
-    <string name="hdr_video_label">10 位 HDR (HLG)</string>
+    <string name="hdr_video_label">10 位色彩</string>
     <string name="recordings_browser_title">最近录制</string>
     <string name="btn_play">播放</string>
     <string name="btn_share">分享</string>

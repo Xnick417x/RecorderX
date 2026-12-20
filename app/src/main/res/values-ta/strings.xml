@@ -249,7 +249,7 @@
     <string name="audio_mix_game">விளையாட்டு</string>
     <string name="audio_mix_balanced">சமநிலை</string>
     <string name="audio_mix_voice">குரல்+</string>
-    <string name="hdr_video_label">10-பிட் HDR (HLG)</string>
+    <string name="hdr_video_label">10-பிட் நிறம்</string>
     <string name="recordings_browser_title">சமீபத்திய பதிவுகள்</string>
     <string name="btn_play">இயக்கு</string>
     <string name="btn_share">பகிர்</string>

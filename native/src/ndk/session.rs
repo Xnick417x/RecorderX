@@ -525,7 +525,7 @@ fn setup_video_encoder(
     let mut last_err = String::from("no video encoder candidates");
 
     for attempt in ladder {
-        // Try 10-bit HLG HDR first when requested on HEVC/AV1, falling back cleanly to 8-bit SDR
+        // Try 10-bit color (Main10/Profile2, BT.709) first when requested on HEVC/AV1, falling back cleanly to 8-bit
         let want_hdr = cfg.hdr_enabled
             && !attempt.is_software
             && (attempt.mime == "video/hevc" || attempt.mime == "video/av01");
@@ -583,14 +583,17 @@ fn setup_video_encoder(
             fmt.set_i32("bitrate-mode", attempt.bitrate_mode as i32);
             if rt_priority {
                 fmt.set_i32("priority", 0);
+                // VirtualDisplay renders sRGB/BT.709; set explicit BT.709 limited-range color
+                // aspects on primary attempts so Qualcomm/vendor encoders don't default to BT.601
+                // PAL or mis-tag sRGB pixels as BT.2020+HLG.
+                fmt.set_i32("color-standard", 1); // COLOR_STANDARD_BT709
+                fmt.set_i32("color-transfer", 3); // COLOR_TRANSFER_SDR_VIDEO (BT.709)
+                fmt.set_i32("color-range", 2); // COLOR_RANGE_LIMITED
             }
             if operating_rate {
                 fmt.set_f32("operating-rate", attempt.fps as f32);
             }
             if try_hdr {
-                fmt.set_i32("color-standard", 6); // BT.2020
-                fmt.set_i32("color-transfer", 7); // HLG
-                fmt.set_i32("color-range", 2); // Limited
                 fmt.set_i32("profile", 2); // HEVCProfileMain10 / AV1ProfileMain10
             }
 

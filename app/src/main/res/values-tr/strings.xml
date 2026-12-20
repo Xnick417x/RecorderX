@@ -249,7 +249,7 @@
     <string name="audio_mix_game">OYUN</string>
     <string name="audio_mix_balanced">DENGELİ</string>
     <string name="audio_mix_voice">SES+</string>
-    <string name="hdr_video_label">10-BİT HDR (HLG)</string>
+    <string name="hdr_video_label">10-BİT RENK</string>
     <string name="recordings_browser_title">Son Kayıtlar</string>
     <string name="btn_play">OYNAT</string>
     <string name="btn_share">PAYLAŞ</string>

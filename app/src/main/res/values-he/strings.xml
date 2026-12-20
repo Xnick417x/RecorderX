@@ -249,7 +249,7 @@
     <string name="audio_mix_game">משחק</string>
     <string name="audio_mix_balanced">מאוזן</string>
     <string name="audio_mix_voice">קול+</string>
-    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="hdr_video_label">צבע 10-BIT</string>
     <string name="recordings_browser_title">הקלטות אחרונות</string>
     <string name="btn_play">נגן</string>
     <string name="btn_share">שתף</string>

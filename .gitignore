@@ -28,7 +28,13 @@ ijMapper_local.gradle
 native/target/
 app/src/main/jniLibs/
 
-# OS files
+# OS & Python files
 .DS_Store
 Thumbs.db
+__pycache__/
+*.py[cod]
+
+# Local-only developer docs & on-device test scripts (never commit)
+docs/
+scripts/
 

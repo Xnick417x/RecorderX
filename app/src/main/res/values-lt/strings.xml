@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ŽAIDIMAS</string>
     <string name="audio_mix_balanced">SUBALANSUOTAS</string>
     <string name="audio_mix_voice">BALSAS+</string>
-    <string name="hdr_video_label">10 BITŲ HDR (HLG)</string>
+    <string name="hdr_video_label">10 BITŲ SPALVA</string>
     <string name="recordings_browser_title">Naujausi įrašai</string>
     <string name="btn_play">LEISTI</string>
     <string name="btn_share">BENDRINTI</string>

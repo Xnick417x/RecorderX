@@ -249,7 +249,7 @@
     <string name="audio_mix_game">गेम</string>
     <string name="audio_mix_balanced">सन्तुलित</string>
     <string name="audio_mix_voice">आवाज+</string>
-    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="hdr_video_label">10-बिट रङ</string>
     <string name="recordings_browser_title">हालैका रेकर्डिङहरू</string>
     <string name="btn_play">चलाउनुहोस्</string>
     <string name="btn_share">साझा गर्नुहोस्</string>

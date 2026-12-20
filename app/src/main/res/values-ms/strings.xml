@@ -249,7 +249,7 @@
     <string name="audio_mix_game">PERMAINAN</string>
     <string name="audio_mix_balanced">SEIMBANG</string>
     <string name="audio_mix_voice">SUARA+</string>
-    <string name="hdr_video_label">HDR 10-BIT (HLG)</string>
+    <string name="hdr_video_label">WARNA 10-BIT</string>
     <string name="recordings_browser_title">Rakaman Terkini</string>
     <string name="btn_play">MAIN</string>
     <string name="btn_share">KONGSI</string>

@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ИГРА</string>
     <string name="audio_mix_balanced">БАЛАНСИРАН</string>
     <string name="audio_mix_voice">ГЛАС+</string>
-    <string name="hdr_video_label">10-БИТОВ HDR (HLG)</string>
+    <string name="hdr_video_label">10-БИТОВ ЦВЯТ</string>
     <string name="recordings_browser_title">Скорошни записи</string>
     <string name="btn_play">ПУСНИ</string>
     <string name="btn_share">СПОДЕЛИ</string>

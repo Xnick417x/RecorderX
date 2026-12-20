@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ГРА</string>
     <string name="audio_mix_balanced">ЗБАЛАНСОВАНО</string>
     <string name="audio_mix_voice">ГОЛОС+</string>
-    <string name="hdr_video_label">10-БІТНИЙ HDR (HLG)</string>
+    <string name="hdr_video_label">10-БІТНИЙ КОЛІР</string>
     <string name="recordings_browser_title">Недавні записи</string>
     <string name="btn_play">ВІДТВОРИТИ</string>
     <string name="btn_share">ПОДІЛИТИСЯ</string>

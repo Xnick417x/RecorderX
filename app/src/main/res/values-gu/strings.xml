@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ગેમ</string>
     <string name="audio_mix_balanced">સંતુલિત</string>
     <string name="audio_mix_voice">અવાજ+</string>
-    <string name="hdr_video_label">10-બિટ HDR (HLG)</string>
+    <string name="hdr_video_label">10-બિટ રંગ</string>
     <string name="recordings_browser_title">તાજેતરના રેકોર્ડિંગ્સ</string>
     <string name="btn_play">ચલાવો</string>
     <string name="btn_share">શેર કરો</string>

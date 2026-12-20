@@ -249,7 +249,7 @@
     <string name="audio_mix_game">เกม</string>
     <string name="audio_mix_balanced">สมดุล</string>
     <string name="audio_mix_voice">เสียง+</string>
-    <string name="hdr_video_label">HDR 10 บิต (HLG)</string>
+    <string name="hdr_video_label">สี 10 บิต</string>
     <string name="recordings_browser_title">การบันทึกล่าสุด</string>
     <string name="btn_play">เล่น</string>
     <string name="btn_share">แชร์</string>

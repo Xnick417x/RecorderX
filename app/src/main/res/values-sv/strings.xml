@@ -249,7 +249,7 @@
     <string name="audio_mix_game">SPEL</string>
     <string name="audio_mix_balanced">BALANSERAT</string>
     <string name="audio_mix_voice">RÖST+</string>
-    <string name="hdr_video_label">10-BITARS HDR (HLG)</string>
+    <string name="hdr_video_label">10-BITARS FÄRG</string>
     <string name="recordings_browser_title">Senaste inspelningar</string>
     <string name="btn_play">SPELA</string>
     <string name="btn_share">DELA</string>

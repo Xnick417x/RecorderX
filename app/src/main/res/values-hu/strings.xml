@@ -249,7 +249,7 @@
     <string name="audio_mix_game">JÁTÉK</string>
     <string name="audio_mix_balanced">KIEGYENSÚLYOZOTT</string>
     <string name="audio_mix_voice">HANG+</string>
-    <string name="hdr_video_label">10 BITES HDR (HLG)</string>
+    <string name="hdr_video_label">10 BITES SZÍN</string>
     <string name="recordings_browser_title">Legutóbbi felvételek</string>
     <string name="btn_play">LEJÁTSZÁS</string>
     <string name="btn_share">MEGOSZTÁS</string>

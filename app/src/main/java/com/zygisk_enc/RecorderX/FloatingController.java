@@ -351,10 +351,6 @@ public class FloatingController {
                 collapse();
                 service.openMainApp();
             });
-
-            ImageView btnCollapse = createMenuButton(new CloseIconDrawable(), v -> {
-                collapse();
-            });
             
             boolean initialCamActive = CameraOverlayController.isOverlayShowing() ||
                     settings.isCameraOverlayEnabled();
@@ -424,7 +420,6 @@ public class FloatingController {
             menuView.addView(btnBrush);
             menuView.addView(btnLayout);
             menuView.addView(btnGear);
-            menuView.addView(btnCollapse);
 
             applyMenuOrientation();
             

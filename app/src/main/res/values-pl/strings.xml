@@ -249,7 +249,7 @@
     <string name="audio_mix_game">GRA</string>
     <string name="audio_mix_balanced">ZRÓWNOWAŻONY</string>
     <string name="audio_mix_voice">GŁOS+</string>
-    <string name="hdr_video_label">10-BITOWY HDR (HLG)</string>
+    <string name="hdr_video_label">10-BITOWY KOLOR</string>
     <string name="recordings_browser_title">Ostatnie nagrania</string>
     <string name="btn_play">ODTWÓRZ</string>
     <string name="btn_share">UDOSTĘPNIJ</string>

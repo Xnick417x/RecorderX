@@ -249,7 +249,7 @@
     <string name="audio_mix_game">게임</string>
     <string name="audio_mix_balanced">균형</string>
     <string name="audio_mix_voice">음성+</string>
-    <string name="hdr_video_label">10비트 HDR (HLG)</string>
+    <string name="hdr_video_label">10비트 색상</string>
     <string name="recordings_browser_title">최근 녹화</string>
     <string name="btn_play">재생</string>
     <string name="btn_share">공유</string>

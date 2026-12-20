@@ -1,3 +1,5 @@
 - Rebranded to Screen RecorderX (preserving package ID, upgrades, and /Movies/RecorderX storage path).
 - Added a compact ABOUT pill in the top header and a native theme-coordinated Rust UI About popup with word-wrapped description, snap24 upstream credit, and stacked GitHub & Ko-fi links.
+- Fixed oversaturated 10-bit HEVC recordings by using accurate BT.709 limited-range color signaling for both 10-bit and 8-bit HEVC/AV1/AVC capture, parsing real HEVC SPS bit depth into the fMP4 hvcC box, and renaming the toggle to 10-BIT COLOR.
+- Removed the redundant close (X) button from the expanded floating bubble menu (tapping anywhere outside collapses it).
 - Completed 100% localization across all 80 languages (all 93 newer UI, popup, notification, and toast strings translated across all 78 localized locales).

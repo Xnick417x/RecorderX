@@ -249,7 +249,7 @@
     <string name="audio_mix_game">اللعبة</string>
     <string name="audio_mix_balanced">متوازن</string>
     <string name="audio_mix_voice">الصوت+</string>
-    <string name="hdr_video_label">10 بت HDR (HLG)</string>
+    <string name="hdr_video_label">ألوان 10 بت</string>
     <string name="recordings_browser_title">التسجيلات الأخيرة</string>
     <string name="btn_play">تشغيل</string>
     <string name="btn_share">مشاركة</string>

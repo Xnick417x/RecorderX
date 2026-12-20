@@ -249,7 +249,7 @@
     <string name="audio_mix_game">GIM</string>
     <string name="audio_mix_balanced">SAIMBANG</string>
     <string name="audio_mix_voice">SORA+</string>
-    <string name="hdr_video_label">HDR 10-BIT (HLG)</string>
+    <string name="hdr_video_label">WARNA 10-BIT</string>
     <string name="recordings_browser_title">Rékaman Anyar</string>
     <string name="btn_play">PUTER</string>
     <string name="btn_share">BAGIKEUN</string>

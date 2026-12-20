@@ -249,7 +249,7 @@
     <string name="audio_mix_game">JOC</string>
     <string name="audio_mix_balanced">ECHILIBRAT</string>
     <string name="audio_mix_voice">VOCE+</string>
-    <string name="hdr_video_label">HDR PE 10 BIȚI (HLG)</string>
+    <string name="hdr_video_label">CULOARE PE 10 BIȚI</string>
     <string name="recordings_browser_title">Înregistrări recente</string>
     <string name="btn_play">REDĂ</string>
     <string name="btn_share">DISTRIBUIE</string>

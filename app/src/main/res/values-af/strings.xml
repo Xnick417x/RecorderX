@@ -249,7 +249,7 @@
     <string name="audio_mix_game">SPEL</string>
     <string name="audio_mix_balanced">GEBALANSEERD</string>
     <string name="audio_mix_voice">STEM+</string>
-    <string name="hdr_video_label">10-BIS HDR (HLG)</string>
+    <string name="hdr_video_label">10-BIS KLEUR</string>
     <string name="recordings_browser_title">Onlangse opnames</string>
     <string name="btn_play">SPEEL</string>
     <string name="btn_share">DEEL</string>

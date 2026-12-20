@@ -313,7 +313,7 @@
     <string name="audio_mix_game" tools:ignore="MissingTranslation">GAME</string>
     <string name="audio_mix_balanced" tools:ignore="MissingTranslation">BALANCED</string>
     <string name="audio_mix_voice" tools:ignore="MissingTranslation">VOICE+</string>
-    <string name="hdr_video_label" tools:ignore="MissingTranslation">10-BIT HDR (HLG)</string>
+    <string name="hdr_video_label">10-BIT COLOR</string>
     <string name="recordings_browser_title" tools:ignore="MissingTranslation">Recent Recordings</string>
     <string name="btn_play" tools:ignore="MissingTranslation">PLAY</string>
     <string name="btn_share" tools:ignore="MissingTranslation">SHARE</string>

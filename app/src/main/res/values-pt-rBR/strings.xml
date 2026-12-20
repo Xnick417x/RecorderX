@@ -249,7 +249,7 @@
     <string name="audio_mix_game">JOGO</string>
     <string name="audio_mix_balanced">EQUILIBRADO</string>
     <string name="audio_mix_voice">VOZ+</string>
-    <string name="hdr_video_label">HDR DE 10 BITS (HLG)</string>
+    <string name="hdr_video_label">COR DE 10 BITS</string>
     <string name="recordings_browser_title">Gravações Recentes</string>
     <string name="btn_play">REPRODUZIR</string>
     <string name="btn_share">COMPARTILHAR</string>

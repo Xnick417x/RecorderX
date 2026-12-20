@@ -249,7 +249,7 @@
     <string name="audio_mix_game">গেম</string>
     <string name="audio_mix_balanced">সুষম</string>
     <string name="audio_mix_voice">ভয়েস+</string>
-    <string name="hdr_video_label">10-বিট HDR (HLG)</string>
+    <string name="hdr_video_label">10-বিট রঙ</string>
     <string name="recordings_browser_title">সাম্প্রতিক রেকর্ডিংস</string>
     <string name="btn_play">চালান</string>
     <string name="btn_share">শেয়ার</string>

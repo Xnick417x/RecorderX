@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ԽԱՂ</string>
     <string name="audio_mix_balanced">ՀԱՎԱՍԱՐ</string>
     <string name="audio_mix_voice">ՁԱՅՆ+</string>
-    <string name="hdr_video_label">10-ԲԻԹԱՆՈՑ HDR (HLG)</string>
+    <string name="hdr_video_label">10-ԲԻԹԱՆՈՑ ԳՈՒՅՆ</string>
     <string name="recordings_browser_title">Վերջին ձայնագրությունները</string>
     <string name="btn_play">ՆՎԱԳԱՐԿԵԼ</string>
     <string name="btn_share">ԿԻՍՎԵԼ</string>

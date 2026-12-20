@@ -249,7 +249,7 @@
     <string name="audio_mix_game">SPĒLE</string>
     <string name="audio_mix_balanced">LĪDZSVAROTS</string>
     <string name="audio_mix_voice">BALSS+</string>
-    <string name="hdr_video_label">10 BITU HDR (HLG)</string>
+    <string name="hdr_video_label">10 BITU KRĀSA</string>
     <string name="recordings_browser_title">Nesenie ieraksti</string>
     <string name="btn_play">ATSKAŅOT</string>
     <string name="btn_share">KOPLIETOT</string>

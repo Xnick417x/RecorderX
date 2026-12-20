@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ጨዋታ</string>
     <string name="audio_mix_balanced">ሚዛናዊ</string>
     <string name="audio_mix_voice">ድምጽ+</string>
-    <string name="hdr_video_label">10-ቢት HDR (HLG)</string>
+    <string name="hdr_video_label">10-ቢት ቀለም</string>
     <string name="recordings_browser_title">የቅርብ ጊዜ ቀረጻዎች</string>
     <string name="btn_play">አጫውት</string>
     <string name="btn_share">አጋራ</string>

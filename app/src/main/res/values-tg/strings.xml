@@ -249,7 +249,7 @@
     <string name="audio_mix_game">БОЗӢ</string>
     <string name="audio_mix_balanced">МУВОЗИН</string>
     <string name="audio_mix_voice">ОВОЗ+</string>
-    <string name="hdr_video_label">10-БИТ HDR (HLG)</string>
+    <string name="hdr_video_label">РАНГИ 10-БИТ</string>
     <string name="recordings_browser_title">Сабтҳои охирин</string>
     <string name="btn_play">ПАХШ</string>
     <string name="btn_share">МУБОДИЛА</string>

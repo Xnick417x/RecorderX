@@ -249,7 +249,7 @@
     <string name="audio_mix_game">თამაში</string>
     <string name="audio_mix_balanced">დაბალანსებული</string>
     <string name="audio_mix_voice">ხმა+</string>
-    <string name="hdr_video_label">10-ბიტიანი HDR (HLG)</string>
+    <string name="hdr_video_label">10-ბიტიანი ფერი</string>
     <string name="recordings_browser_title">ბოლო ჩანაწერები</string>
     <string name="btn_play">დაკვრა</string>
     <string name="btn_share">გაზიარება</string>

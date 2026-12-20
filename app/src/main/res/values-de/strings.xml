@@ -249,7 +249,7 @@
     <string name="audio_mix_game">SPIEL</string>
     <string name="audio_mix_balanced">AUSGEWOGEN</string>
     <string name="audio_mix_voice">STIMME+</string>
-    <string name="hdr_video_label">10-BIT-HDR (HLG)</string>
+    <string name="hdr_video_label">10-BIT-FARBE</string>
     <string name="recordings_browser_title">Letzte Aufnahmen</string>
     <string name="btn_play">ABSPIELEN</string>
     <string name="btn_share">TEILEN</string>

@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ເກມ</string>
     <string name="audio_mix_balanced">ສົມດຸນ</string>
     <string name="audio_mix_voice">ສຽງ+</string>
-    <string name="hdr_video_label">HDR 10-ບິດ (HLG)</string>
+    <string name="hdr_video_label">ສີ 10-ບິດ</string>
     <string name="recordings_browser_title">ການບັນທຶກຫຼ້າສຸດ</string>
     <string name="btn_play">ຫຼິ້ນ</string>
     <string name="btn_share">ແບ່ງປັນ</string>

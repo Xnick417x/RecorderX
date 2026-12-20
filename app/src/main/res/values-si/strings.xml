@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ක්‍රීඩා</string>
     <string name="audio_mix_balanced">සමතුලිත</string>
     <string name="audio_mix_voice">හඬ+</string>
-    <string name="hdr_video_label">10-bit HDR (HLG)</string>
+    <string name="hdr_video_label">10-bit වර්ණ</string>
     <string name="recordings_browser_title">මෑත පටිගත කිරීම්</string>
     <string name="btn_play">ධාවනය</string>
     <string name="btn_share">බෙදාගන්න</string>

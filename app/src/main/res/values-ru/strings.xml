@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ИГРА</string>
     <string name="audio_mix_balanced">БАЛАНС</string>
     <string name="audio_mix_voice">ГОЛОС+</string>
-    <string name="hdr_video_label">10-БИТНЫЙ HDR (HLG)</string>
+    <string name="hdr_video_label">10-БИТНЫЙ ЦВЕТ</string>
     <string name="recordings_browser_title">Недавние записи</string>
     <string name="btn_play">СМОТРЕТЬ</string>
     <string name="btn_share">ПОДЕЛИТЬСЯ</string>

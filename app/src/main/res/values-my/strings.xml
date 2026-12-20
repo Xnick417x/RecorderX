@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ဂိမ်း</string>
     <string name="audio_mix_balanced">မျှတ</string>
     <string name="audio_mix_voice">အသံ+</string>
-    <string name="hdr_video_label">10-BIT HDR (HLG)</string>
+    <string name="hdr_video_label">10-BIT အရောင်</string>
     <string name="recordings_browser_title">လတ်တလော ရိုက်ကူးမှုများ</string>
     <string name="btn_play">ဖွင့်မည်</string>
     <string name="btn_share">မျှဝေမည်</string>

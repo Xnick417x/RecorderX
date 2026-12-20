@@ -249,7 +249,7 @@
     <string name="audio_mix_game">ഗെയിം</string>
     <string name="audio_mix_balanced">സന്തുലിതം</string>
     <string name="audio_mix_voice">വോയ്സ്+</string>
-    <string name="hdr_video_label">10-ബിറ്റ് HDR (HLG)</string>
+    <string name="hdr_video_label">10-ബിറ്റ് നിറം</string>
     <string name="recordings_browser_title">സമീപകാല റെക്കോർഡിംഗുകൾ</string>
     <string name="btn_play">പ്ലേ</string>
     <string name="btn_share">പങ്കിടുക</string>

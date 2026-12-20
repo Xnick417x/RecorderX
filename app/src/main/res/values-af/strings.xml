@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">BEGIN OPNAME</string>
     <string name="stop_recording">STOP OPNAME</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">STELSELKONFIGURASIE</string>
     
     <string name="guide_title">GIDS</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (Versoenbaar), H.265 (Doeltreffend), AV1 (Volgende-gen gehalte).\n\n• ORIËNTASIE: Sluit video aan Outo, Portret of Landskap beeldverhoudings.\n\n• RESOLUSIE: OORSPRONKLIK gebruik skermgrootte; 4K/2K/FHD stel presiese pikselafmetings.\n\n• RAAMTEMPO: 24-60 (Standaard), 90-120 (Ultraglad vir speletjies).\n\n• BISTEMPO: Hoër Mbps beteken skerper besonderhede, maar groter lêergroottes.\n\n• BISTEMPOMODUS: VBR spaar spasie; CBR handhaaf konstante hoë gehalte.\n\n• OUDIOBRON: Stilte, Mikrofoon, Stelsel Intern, of MENG (Stelsel+Mik).\n\n• OUDIOGEHALTE: Pas monstertempo en bistempo aan vir klankhelderheid.</string>
+    <string name="guide_understood">VERSTAAN</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">TAAL</string>
     <string name="btn_view_source">BRON</string>
     <string name="btn_guide">GIDS</string>
     <string name="btn_open_recordings">MAAK JONGSTE\nOPNAME OOP</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Gevorderde instellings word outomaties gestoor.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE HIER</string>
@@ -142,17 +142,17 @@
     <string name="accessibility_desc">Word slegs gebruik om inheemse stelselskermkiekies tydens skermopnamesessies te aktiveer sonder om die video-opname te onderbreek.</string>
     <string name="widget_quick_record_title">Vinnige opname</string>
     <string name="widget_control_center_title">Beheersentrum</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">OPN</string>
+    <string name="widget_btn_stop">STAAK</string>
     <string name="widget_btn_last">LAASTE</string>
     <string name="widget_btn_app">TOEP</string>
     <string name="widget_btn_bubble">BORREL</string>
     <string name="widget_btn_cam">KAM</string>
-    <string name="widget_btn_portrait">PORT</string>
-    <string name="widget_btn_landscape">LAND</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
+    <string name="widget_btn_portrait">REGOP</string>
+    <string name="widget_btn_landscape">DWARS</string>
+    <string name="widget_btn_audio_sys">STEL</string>
+    <string name="widget_btn_audio_mix">STEL+MIK</string>
+    <string name="widget_btn_audio_mic">MIK</string>
     <string name="widget_btn_audio_off">AF</string>
     <string name="toast_audio_sys">Oudio: Stelsel (SYS)</string>
     <string name="toast_audio_sys_mic">Oudio: Stelsel + Mikrofoon (SYS+MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">SLUIT</string>
+    <string name="btn_lang_short">TAAL</string>
+    <string name="codec_av1_sw">AV1 Sagtew.</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">AF</string>
+    <string name="countdown_3s">3 sek</string>
+    <string name="countdown_5s">5 sek</string>
+    <string name="dialog_accessibility_disclosure_title">Toeganklikheidsdiens-openbaarmaking</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX gebruik Android se Toeganklikheidsdiens-API uitsluitlik om inheemse stelselskermkiekies te neem wanneer jy op die Skermkiekie-knoppie in die drywende kontroles tik, sonder om jou opname te onderbreek.\n\nScreen RecorderX lees, versamel, berg of versend GEEN skerminhoud, toetsaanslae of persoonlike data nie, en werk heeltemal vanlyn met geen internettoegang nie.\n\nTik AANVAAR om Android-toeganklikheidsinstellings oop te maak en Screen RecorderX te aktiveer, of WEIER om te kanselleer.</string>
+    <string name="btn_accept">AANVAAR</string>
+    <string name="btn_decline">WEIER</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>SIGBAAR</item>
+        <item>VERSTEEK</item>
+        <item>SPOOK</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>VOL</item>
+        <item>TOEP</item>
+        <item>GEBIED</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SAGTEWARE)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

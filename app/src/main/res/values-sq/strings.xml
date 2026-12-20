@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">Fillo Regjistrimin</string>
     <string name="stop_recording">Ndal Regjistrimin</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">KONFIGURIMI I SISTEMIT</string>
     
     <string name="guide_title">Udhëzuesi</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEKU: H.264 (I pajtueshëm), H.265 (Efikas), AV1 (Cilësi e gjeneratës së re).\n\n• ORIENTIMI: Blloko videon në raportin Automatik, Vertikal ose Horizontal.\n\n• REZOLUCIONI: NATIV përdor madhësinë e ekranit; 4K/2K/FHD vendosin dimensione të sakta në pikselë.\n\n• KORNIZA PËR SEKONDË: 24-60 (Standard), 90-120 (Shumë e rrjedhshme për lojëra).\n\n• SHPEJTËSIA E BIT-EVE: Më shumë Mbps do të thotë detaje më të mprehta por skedarë më të mëdhenj.\n\n• MËNYRA E BIT-EVE: VBR kursen hapësirë; CBR ruan cilësi të lartë të vazhdueshme.\n\n• BURIMI AUDIO: Heshtje, Mikrofon, Sistemi i Brendshëm ose PËRZIER (Sist+Mik).\n\n• CILËSIA AUDIO: Rregullo shpejtësinë e mostrimit dhe bit-eve për pastërti audio.</string>
+    <string name="guide_understood">E KUPTOVA</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">GJUHA</string>
     <string name="btn_view_source">Burimi</string>
     <string name="btn_guide">Udhëzuesi</string>
     <string name="btn_open_recordings">Hap Regjistrimin\ne Fundit</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Cilësimet e avancuara ruhen automatikisht.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">Rrëshqitni KËTU</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">Përdoret vetëm për të aktivizuar pamjet origjinale të ekranit të sistemit gjatë seancave të regjistrimit të ekranit pa ndërprerë regjistrimin e videos.</string>
     <string name="widget_quick_record_title">Regjistrim i Shpejtë</string>
     <string name="widget_control_center_title">Qendra e Kontrollit</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">REGJ</string>
+    <string name="widget_btn_stop">NDAL</string>
     <string name="widget_btn_last">FUNDIT</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">APL</string>
     <string name="widget_btn_bubble">FLLUSKË</string>
     <string name="widget_btn_cam">KAM</string>
-    <string name="widget_btn_portrait">PORT</string>
+    <string name="widget_btn_portrait">VERT</string>
     <string name="widget_btn_landscape">PEIZ</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">SIST</string>
+    <string name="widget_btn_audio_mix">SIST+MIK</string>
+    <string name="widget_btn_audio_mic">MIK</string>
+    <string name="widget_btn_audio_off">FIKUR</string>
     <string name="toast_audio_sys">Audio: Sistemi (SYS)</string>
     <string name="toast_audio_sys_mic">Audio: Sistemi + Mikrofoni (SYS+MIC)</string>
     <string name="toast_audio_mic">Audio: Mikrofoni (MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">MBYLL</string>
+    <string name="btn_lang_short">GJUHA</string>
+    <string name="codec_av1_sw">AV1 SOFT</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">FIKUR</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Njoftim për Shërbimin e Aksesueshmërisë</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX përdor API-në e Shërbimit të Aksesueshmërisë së Android vetëm për të bërë pamje native të ekranit të sistemit kur prekni butonin e Pamjes së Ekranit në kontrollet lundruese, pa ndërprerë regjistrimin.\n\nScreen RecorderX NUK lexon, nuk mbledh, nuk ruan dhe nuk transmeton përmbajtjen e ekranit, shtypjet e tastierës ose të dhënat personale, dhe punon plotësisht jashtë linje pa asnjë qasje në internet.\n\nPrekni PRANO për të hapur Cilësimet e Aksesueshmërisë së Android dhe për të aktivizuar Screen RecorderX, ose REFUZO për të anuluar.</string>
+    <string name="btn_accept">PRANO</string>
+    <string name="btn_decline">REFUZO</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>DUKSHËM</item>
+        <item>FSHIH</item>
+        <item>FANTAZMË</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>PLOTË</item>
+        <item>APL</item>
+        <item>ZONË</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOFTUER)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

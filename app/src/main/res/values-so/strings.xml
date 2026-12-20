@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">BILAAB DUUBISTA</string>
     <string name="stop_recording">JOOJI DUUBISTA</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">HABAYNTA NIDAAMKA</string>
     
     <string name="guide_title">HADAFLA</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• CODEC: H.264 (La jaanqaada), H.265 (Waxtar leh), AV1 (Tayada jiilka cusub).\n\n• JIHADA: Ku xir muuqaalka qaabka Tooska ah (Auto), Taagan ama Jiifa.\n\n• TAYADA SHAASHADDA: ASAL waxay isticmaashaa cabbirka shaashadda; 4K/2K/FHD waxay dejiyaan cabbirro sax ah.\n\n• XAWLIGA FRAMES: 24-60 (Caadi), 90-120 (Aad u siman ciyaaraha).\n\n• BITRATE: Mbps sare wuxuu keenaa faahfaahin cad laakiin faylka wuu weynaadaa.\n\n• HABKA BITRATE: VBR wuxuu badbaadiyaa meel; CBR wuxuu ilaaliyaa tayo sare oo joogto ah.\n\n• XUNDHULKA AUDIO: Aamusnaan, Makarafoon, Nidaamka Gudaha ama ISKU-DAR (Nid+Mik).\n\n• TAYADA AUDIO: Hagaaji heerka muunadda iyo bitrate-ka si codku u cadaado.</string>
+    <string name="guide_understood">WAAN FAHMAY</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">LUUQADDA</string>
     <string name="btn_view_source">XUNDHULKA</string>
     <string name="btn_guide">HADAFLA</string>
     <string name="btn_open_recordings">FUR DUUBISTII\nUGU DAMBEYSAY</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Dejinta horumarsan si toos ah ayaa loo kaydiyaa.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">HALKAN KU DHACO</string>
@@ -118,10 +118,10 @@
     <string name="notification_paused_title">Screen RecorderX waa la hakiyay</string>
     <string name="notification_action_pause">Haki Duubista</string>
     <string name="notification_action_resume">Sii wad Duubista</string>
-    <string name="notification_action_show">Show</string>
-    <string name="notification_action_hide">Hide</string>
+    <string name="notification_action_show">Muuji</string>
+    <string name="notification_action_hide">Qari</string>
     <string name="notification_action_bubble">Xumbo</string>
-    <string name="notification_action_off">Off</string>
+    <string name="notification_action_off">Demin</string>
     <string name="notification_overloaded_title">Qalabka wuu culus yahay</string>
     <string name="notification_overloaded_text">Duubistii way fashilantay. Taabo si aad ugu bilowdo habayn sugan.</string>
     <string name="qs_record_screen">Duub Shaashadda</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">Waxa kaliya oo loo isticmaalaa in lagu qaado sawirada shaashadda inta lagu jiro duubista iyada oo aan la joojin fiidiyowga.</string>
     <string name="widget_quick_record_title">Duubis Degdeg ah</string>
     <string name="widget_control_center_title">Xarunta Xakamaynta</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">DUUB</string>
+    <string name="widget_btn_stop">JOOJI</string>
     <string name="widget_btn_last">DAMBE</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">BARN.</string>
     <string name="widget_btn_bubble">XUMBO</string>
     <string name="widget_btn_cam">KAM</string>
     <string name="widget_btn_portrait">TOOS</string>
     <string name="widget_btn_landscape">JIIFA</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">NIDAAM</string>
+    <string name="widget_btn_audio_mix">NID+MIK</string>
+    <string name="widget_btn_audio_mic">MIK</string>
+    <string name="widget_btn_audio_off">DEMIN</string>
     <string name="toast_audio_sys">Codka: Nidaamka (SYS)</string>
     <string name="toast_audio_sys_mic">Codka: Nidaamka + Makarafoonka (SYS+MIC)</string>
     <string name="toast_audio_mic">Codka: Makarafoonka (MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">XIR</string>
+    <string name="btn_lang_short">AF</string>
+    <string name="codec_av1_sw">AV1 BARN</string>
+    <string name="option_dyn">ISBED</string>
+    <string name="countdown_off">DEMIN</string>
+    <string name="countdown_3s">3IL</string>
+    <string name="countdown_5s">5IL</string>
+    <string name="dialog_accessibility_disclosure_title">Shaacinta Adeegga Helitaanka</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX wuxuu u adeegsadaa API-ga Adeegga Helitaanka ee Android oo keliya inuu qaado sawirka shaashadda ee nidaamka marka aad taabato badhanka Sawirka Shaashadda ee kontoroolka sabbaynaya, iyadoon la joojin duubista.\n\nScreen RecorderX MA akhriyo, ma ururiyo, ma kaydiyo, mana gudbiyo waxa ku jira shaashadda, riixitaanka furaha ama xogta shakhsiga ah, wuxuuna u shaqeeyaa si buuxda oo offline ah iyadoon lahayn wax internet ah.\n\nTaabo OGOLOW si aad u furto Dejinta Helitaanka ee Android oo aad u daarato Screen RecorderX, ama DIID si aad u joojiso.</string>
+    <string name="btn_accept">OGOLOW</string>
+    <string name="btn_decline">DIID</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ISBED</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>MUUQDA</item>
+        <item>QARI</item>
+        <item>RUUX</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>BUUXA</item>
+        <item>BARN.</item>
+        <item>AAGA</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (BARNAAMIJ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ISBED</item>
+    </string-array>
 </resources>

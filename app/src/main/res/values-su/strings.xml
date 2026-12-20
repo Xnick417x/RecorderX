@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">NGAWULAHAN NGARAKAM</string>
     <string name="stop_recording">EUREUN NGARAKAM</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">KONFIGURASI SISTEM</string>
     
     <string name="guide_title">TUDUHNA</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (Kompatibel), H.265 (Éfisién), AV1 (Kualitas generasi anyar).\n\n• ORIENTASI: Konci rasio vidéo ka Otomatis, Nangtung, atawa Ngagolér.\n\n• RESOLUSI: ASLI maké ukuran layar; 4K/2K/FHD netepkeun ukuran piksel nu pasti.\n\n• LAJU FRAME: 24-60 (Standar), 90-120 (Lemes pisan pikeun kaulinan).\n\n• LAJU BIT: Mbps leuwih luhur hartina detil leuwih seukeut tapi ukuran file leuwih gedé.\n\n• MODE BITRATE: VBR ngahémat tempat; CBR ngajaga kualitas luhur nu tetep.\n\n• SUMBER AUDIO: Jempling, Mikropon, Internal Sistem, atawa CAMPUR (Sis+Mik).\n\n• KUALITAS AUDIO: Atur laju sampel jeung bitrate pikeun kajelasan sora.</string>
+    <string name="guide_understood">NGARTOS</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">BASA</string>
     <string name="btn_view_source">SUMBER</string>
     <string name="btn_guide">TUDUHNA</string>
     <string name="btn_open_recordings">BUKA RAKAMAN\nPANUNGTUNG</string>
@@ -18,7 +18,7 @@
     <string name="header_audio_subsystem">SUBSISTEM AUDIO</string>
 
     <string name="resolution_label">RESOLUSI</string>
-    <string name="bitrate_label">BITRATE</string>
+    <string name="bitrate_label">LAJU BIT</string>
     <string name="fps_label">LAJU FRAME (FPS)</string>
     <string name="video_codec_label">KODEK VIDEO</string>
     <string name="bitrate_mode_label">MODE BITRATE</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Setélan canggih disimpen sacara otomatis.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE IEUH</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">TOMBOL SETÉLAN DINA GELEMBUNG</string>
     <string name="saved_in_path_format">Disimpen di: %1$s</string>
     <string name="btn_change_location">ROBAH</string>
-    <string name="btn_reset">RESET</string>
+    <string name="btn_reset">BALIKKEUN</string>
     <string name="channel_floating_controls">Kontrol Ngambang</string>
     <string name="notification_idle_title">Kontrol Screen RecorderX siap</string>
     <string name="notification_saved_text_format">Ketok pikeun ningali rékaman anjeun di %1$s</string>
@@ -235,8 +235,8 @@
     <string name="toast_crop_overlay_permission">Pasihan idin Témbongkeun di Luhureun Aplikasi Séjén pikeun milih aréa rékaman</string>
     <string name="header_appearance">TAMPILAN</string>
     <string name="theme_amoled">AMOLED</string>
-    <string name="theme_frost">FROST</string>
-    <string name="theme_slate">SLATE</string>
+    <string name="theme_frost">IBUN</string>
+    <string name="theme_slate">SABAK</string>
     <string name="accent_color_label">WARNA AKSÉN</string>
     <string name="header_capture_controls">RÉKAMAN &amp; KONTROL</string>
     <string name="header_storage_naming">PANYIMPENAN &amp; NGARANAN</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">TUTUP</string>
+    <string name="btn_lang_short">BASA</string>
+    <string name="codec_av1_sw">AV1 PRG</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">PAEUM</string>
+    <string name="countdown_3s">3DTK</string>
+    <string name="countdown_5s">5DTK</string>
+    <string name="dialog_accessibility_disclosure_title">Béwara Layanan Aksésibilitas</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX maké API Layanan Aksésibilitas Android ngan ukur pikeun nyokot gambar layar sistem asli nalika anjeun ngetok tombol Gambar Layar dina kontrol ngambang, tanpa ngeureunkeun rékaman anjeun.\n\nScreen RecorderX TEU maca, teu ngumpulkeun, teu nyimpen, atawa teu ngirimkeun eusi layar, ketikan, atawa data pribadi, sarta jalan sapinuhna offline tanpa aksés internét.\n\nKetok TARIMA pikeun muka Setélan Aksésibilitas Android jeung ngaktipkeun Screen RecorderX, atawa TOLAK pikeun ngabatalkeun.</string>
+    <string name="btn_accept">TARIMA</string>
+    <string name="btn_decline">TOLAK</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>KATON</item>
+        <item>SUMPUT</item>
+        <item>JURIG</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>PINUH</item>
+        <item>APL</item>
+        <item>WILAYAH</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (PARANTI LUNAK)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

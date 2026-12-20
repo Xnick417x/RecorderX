@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ZAPOČNI SNIMANJE</string>
     <string name="stop_recording">ZAUSTAVI SNIMANJE</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">POSTAVKE SUSTAVA</string>
     
     <string name="guide_title">VODIČ</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (kompatibilan), H.265 (učinkovit), AV1 (kvaliteta nove generacije).\n\n• ORIJENTACIJA: Zaključajte omjer videozapisa na Automatski, Okomito ili Vodoravno.\n\n• REZOLUCIJA: IZVORNO koristi veličinu zaslona; 4K/2K/FHD postavljaju točne dimenzije u pikselima.\n\n• BROJ SLIČICA: 24-60 (standardno), 90-120 (iznimno glatko za igranje).\n\n• BRZINA PRIJENOSA: Viši Mbps znači oštrije detalje, ali veće datoteke.\n\n• NAČIN PRIJENOSA: VBR štedi prostor; CBR održava stalnu visoku kvalitetu.\n\n• IZVOR ZVUKA: Tišina, mikrofon, unutarnji zvuk sustava ili MIKS (Sustav+Mik).\n\n• KVALITETA ZVUKA: Prilagodite frekvenciju uzorkovanja i brzinu prijenosa za čišći zvuk.</string>
+    <string name="guide_understood">RAZUMIJEM</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">JEZIK</string>
     <string name="btn_view_source">IZVOR</string>
     <string name="btn_guide">VODIČ</string>
     <string name="btn_open_recordings">OTVORI POSLJEDNJU\nSNIMKU</string>
@@ -18,7 +18,7 @@
     <string name="header_audio_subsystem">AUDIO PODSUSTAV</string>
 
     <string name="resolution_label">REZOLUCIJA</string>
-    <string name="bitrate_label">BITRATE</string>
+    <string name="bitrate_label">BRZINA PRIJENOSA</string>
     <string name="fps_label">FREKVENCIJA SLIKA (FPS)</string>
     <string name="video_codec_label">CODEC VIDEO</string>
     <string name="bitrate_mode_label">NAČIN BITRATEA</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Napredne postavke automatski se spremaju.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">PRELAZITE OVDJE</string>
@@ -142,8 +142,8 @@
     <string name="accessibility_desc">Koristi se isključivo za pokretanje snimaka zaslona izvornog sustava tijekom sesija snimanja zaslona bez prekidanja video snimanja.</string>
     <string name="widget_quick_record_title">Brzo snimanje</string>
     <string name="widget_control_center_title">Kontrolni centar</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">SNIM</string>
+    <string name="widget_btn_stop">STANI</string>
     <string name="widget_btn_last">ZADNJI</string>
     <string name="widget_btn_app">APL</string>
     <string name="widget_btn_bubble">MJEHUR</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ZATVORI</string>
+    <string name="btn_lang_short">JEZIK</string>
+    <string name="codec_av1_sw">AV1 SOF</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">ISKLJ</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Obavijest o usluzi pristupačnosti</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX koristi API Androidove usluge pristupačnosti (Accessibility Service) isključivo za snimanje sustavskih snimki zaslona kada dodirnete gumb Snimka zaslona u plutajućim kontrolama, bez prekidanja snimanja videozapisa.\n\nScreen RecorderX NE čita, ne prikuplja, ne pohranjuje niti šalje sadržaj zaslona, pritiske tipki ili osobne podatke te radi potpuno izvan mreže bez ikakvog pristupa internetu.\n\nDodirnite PRIHVATI za otvaranje Android postavki pristupačnosti i uključivanje aplikacije Screen RecorderX, ili ODBIJ za odustajanje.</string>
+    <string name="btn_accept">PRIHVATI</string>
+    <string name="btn_decline">ODBIJ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>VIDLJIV</item>
+        <item>SAKRIJ</item>
+        <item>DUH</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>PUNI</item>
+        <item>APL</item>
+        <item>ZONA</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOFTVER)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

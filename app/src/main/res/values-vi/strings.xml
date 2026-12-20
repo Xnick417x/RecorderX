@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">BẮT ĐẦU GHI</string>
     <string name="stop_recording">DỪNG GHI</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">CẤU HÌNH HỆ THỐNG</string>
     
     <string name="guide_title">HƯỚNG DẪN</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• CODEC: H.264 (Tương thích), H.265 (Hiệu quả), AV1 (Chất lượng thế hệ mới).\n\n• HƯỚNG MÀN HÌNH: Khóa video theo tỷ lệ Tự động, Dọc hoặc Ngang.\n\n• ĐỘ PHÂN GIẢI: GỐC dùng kích thước màn hình; 4K/2K/FHD đặt kích thước điểm ảnh chính xác.\n\n• TỐC ĐỘ KHUNG HÌNH: 24-60 (Tiêu chuẩn), 90-120 (Siêu mượt cho chơi game).\n\n• TỐC ĐỘ BÍT: Mbps cao hơn cho hình ảnh sắc nét hơn nhưng tệp lớn hơn.\n\n• CHẾ ĐỘ BITRATE: VBR tiết kiệm dung lượng; CBR duy trì chất lượng cao ổn định.\n\n• NGUỒN ÂM THANH: Tắt tiếng, Micrô, Âm thanh hệ thống hoặc KẾT HỢP (HT+Mic).\n\n• CHẤT LƯỢNG ÂM THANH: Điều chỉnh tần số lấy mẫu và tốc độ bít cho độ trung thực của âm thanh.</string>
+    <string name="guide_understood">ĐÃ HIỂU</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">NGÔN NGỮ</string>
     <string name="btn_view_source">MÃ NGUỒN</string>
     <string name="btn_guide">HƯỚNG DẪN</string>
     <string name="btn_open_recordings">MỞ BẢN GHI\nGẦN NHẤT</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Các cài đặt nâng cao được lưu tự động.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">Vuốt TẠI ĐÂY</string>
@@ -147,12 +147,12 @@
     <string name="widget_btn_last">GẦN ĐÂY</string>
     <string name="widget_btn_app">ỨNG DỤNG</string>
     <string name="widget_btn_bubble">BÓNG NỔI</string>
-    <string name="widget_btn_cam">CAM</string>
+    <string name="widget_btn_cam">M.ẢNH</string>
     <string name="widget_btn_portrait">DỌC</string>
     <string name="widget_btn_landscape">NGANG</string>
     <string name="widget_btn_audio_sys">HỆ THỐNG</string>
     <string name="widget_btn_audio_mix">HT+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
+    <string name="widget_btn_audio_mic">MICRÔ</string>
     <string name="widget_btn_audio_off">TẮT</string>
     <string name="toast_audio_sys">Âm thanh: Hệ thống (SYS)</string>
     <string name="toast_audio_sys_mic">Âm thanh: Hệ thống + Mic (SYS+MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ĐÓNG</string>
+    <string name="btn_lang_short">NGÔN</string>
+    <string name="codec_av1_sw">AV1 PM</string>
+    <string name="option_dyn">ĐỘNG</string>
+    <string name="countdown_off">TẮT</string>
+    <string name="countdown_3s">3G</string>
+    <string name="countdown_5s">5G</string>
+    <string name="dialog_accessibility_disclosure_title">Thông báo về Dịch vụ hỗ trợ tiếp cận</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX chỉ sử dụng API Dịch vụ hỗ trợ tiếp cận của Android để chụp ảnh màn hình hệ thống khi bạn nhấn nút Chụp ảnh màn hình trên thanh điều khiển nổi mà không làm gián đoạn quá trình ghi.\n\nScreen RecorderX KHÔNG đọc, thu thập, lưu trữ hoặc truyền tải nội dung màn hình, thao tác bàn phím hay dữ liệu cá nhân và hoạt động hoàn toàn ngoại tuyến mà không cần kết nối internet.\n\nNhấn CHẤP NHẬN để mở Cài đặt hỗ trợ tiếp cận của Android và bật Screen RecorderX, hoặc TỪ CHỐI để hủy.</string>
+    <string name="btn_accept">CHẤP NHẬN</string>
+    <string name="btn_decline">TỪ CHỐI</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ĐỘNG</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>HIỆN</item>
+        <item>ẨN</item>
+        <item>MỜ</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>TOÀN</item>
+        <item>ỨNG DỤNG</item>
+        <item>VÙNG</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (PHẦN MỀM)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ĐỘNG</item>
+    </string-array>
 </resources>

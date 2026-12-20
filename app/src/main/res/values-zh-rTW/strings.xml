@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">開始錄影</string>
     <string name="stop_recording">停止錄影</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">系統設定</string>
     
     <string name="guide_title">指南</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• 編碼格式：H.264（相容性佳）、H.265（高效壓縮）、AV1（新一代高畫質）。\n\n• 螢幕方向：將影片鎖定為自動、直向或橫向比例。\n\n• 解析度：原生採用螢幕尺寸；4K/2K/FHD 設定精確像素規格。\n\n• 幀率：24-60（標準流暢）、90-120（遊戲超順滑）。\n\n• 位元率：Mbps 越高畫面細節越清晰，但檔案體積也越大。\n\n• 碼率模式：VBR 節省儲存空間；CBR 維持恆定高畫質。\n\n• 音訊來源：靜音、麥克風、系統內錄或混合（系統+麥）。\n\n• 音質設定：調整取樣率與位元率以獲得更佳音質保真度。</string>
+    <string name="guide_understood">瞭解了</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">語言</string>
     <string name="btn_view_source">源碼</string>
     <string name="btn_guide">指南</string>
     <string name="btn_open_recordings">打開最近\n錄影</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">進階設定會自動儲存。</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">在這裡滑動</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">已儲存自訂擷取區域</string>
     <string name="toast_crop_overlay_permission">請授予「顯示在其他應用程式上層」權限以選取擷取區域</string>
     <string name="header_appearance">外觀</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">純黑屏</string>
     <string name="theme_frost">冰霜</string>
     <string name="theme_slate">岩灰</string>
     <string name="accent_color_label">強調色</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">關閉</string>
+    <string name="btn_lang_short">語言</string>
+    <string name="codec_av1_sw">AV1 軟編</string>
+    <string name="option_dyn">動態</string>
+    <string name="countdown_off">關閉</string>
+    <string name="countdown_3s">3秒</string>
+    <string name="countdown_5s">5秒</string>
+    <string name="dialog_accessibility_disclosure_title">無障礙服務說明</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX 僅使用 Android 無障礙服務 API，在您點選懸浮控制列中的「截圖」按鈕時觸發系統原生截圖，而不會中斷目前的錄製。\n\nScreen RecorderX 不會讀取、收集、儲存或傳輸螢幕內容、按鍵輸入或任何個人資料，完全離線運作且無網路存取權限。\n\n點選「同意」開啟 Android 無障礙設定並啟用 Screen RecorderX，或點選「拒絕」取消。</string>
+    <string name="btn_accept">同意</string>
+    <string name="btn_decline">拒絕</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>動態</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>顯示</item>
+        <item>隱藏</item>
+        <item>幽靈</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>全螢幕</item>
+        <item>應用</item>
+        <item>區域</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (軟體編碼)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>動態</item>
+    </string-array>
 </resources>

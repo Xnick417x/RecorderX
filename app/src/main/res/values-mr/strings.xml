@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">रेकॉर्डिंग सुरू करा</string>
     <string name="stop_recording">रेकॉर्डिंग थांबवा</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">सिस्टम कॉन्फिगरेशन</string>
     
     <string name="guide_title">मार्गदर्शिका</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• कोडेक: H.264 (सुसंगत), H.265 (कार्यक्षम), AV1 (पुढील पिढीची गुणवत्ता).\n\n• दिशा: व्हिडिओचे गुणोत्तर ऑटो, उभे किंवा आडवे यावर लॉक करा.\n\n• रेजोल्यूशन: मूळ हा पर्याय स्क्रीनचा आकार वापरतो; 4K/2K/FHD अचूक पिक्सेल आकार ठरवतात.\n\n• फ्रेम दर: 24-60 (सामान्य), 90-120 (गेमिंगसाठी अत्यंत स्मूथ).\n\n• बिटरेट: अधिक Mbps म्हणजे अधिक स्पष्ट तपशील, पण फाइलचा आकार मोठा होतो.\n\n• बिटरेट मोड: VBR जागा वाचवतो; CBR सातत्यपूर्ण उच्च गुणवत्ता राखतो.\n\n• ऑडिओ स्रोत: शांत, मायक्रोफोन, सिस्टम अंतर्गत आवाज किंवा MIX (सिस्टम+माइक).\n\n• ऑडिओ गुणवत्ता: अधिक स्पष्ट आवाजासाठी सॅम्पल दर आणि बिटरेट समायोजित करा.</string>
+    <string name="guide_understood">समजले</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">भाषा</string>
     <string name="btn_view_source">स्रोत</string>
     <string name="btn_guide">मार्गदर्शिका</string>
     <string name="btn_open_recordings">शेवटचे रेकॉर्डिंग\nउघडा</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">प्रगत सेटिंग्ज आपोआप जतन होतात.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">येथे स्वाइप करा\n[</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">व्हिडिओ कॅप्चरमध्ये व्यत्यय न आणता स्क्रीन रेकॉर्डिंग सत्रादरम्यान मूळ सिस्टम स्क्रीनशॉट ट्रिगर करण्यासाठी पूर्णपणे वापरले जाते.</string>
     <string name="widget_quick_record_title">जलद रेकॉर्ड</string>
     <string name="widget_control_center_title">नियंत्रण केंद्र</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">रेक</string>
+    <string name="widget_btn_stop">थांबा</string>
     <string name="widget_btn_last">शेवटचे</string>
     <string name="widget_btn_app">अ‍ॅप</string>
     <string name="widget_btn_bubble">बबल</string>
     <string name="widget_btn_cam">कॅम</string>
     <string name="widget_btn_portrait">पोर्ट</string>
     <string name="widget_btn_landscape">लँड</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">सिस्टम</string>
+    <string name="widget_btn_audio_mix">सिस+माइक</string>
+    <string name="widget_btn_audio_mic">माइक</string>
+    <string name="widget_btn_audio_off">बंद</string>
     <string name="toast_audio_sys">ऑडिओ: सिस्टम (SYS)</string>
     <string name="toast_audio_sys_mic">ऑडिओ: सिस्टम + माइक (SYS+MIC)</string>
     <string name="toast_audio_mic">ऑडिओ: मायक्रोफोन (MIC)</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">सानुकूल कॅप्चर क्षेत्र सेव्ह केले</string>
     <string name="toast_crop_overlay_permission">कॅप्चर क्षेत्र निवडण्यासाठी इतर ॲप्सवर प्रदर्शित करा परवानगी द्या</string>
     <string name="header_appearance">स्वरूप</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">एमोलेड</string>
     <string name="theme_frost">फ्रॉस्ट</string>
     <string name="theme_slate">स्लेट</string>
     <string name="accent_color_label">ॲक्सेंट रंग</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">बंद करा</string>
+    <string name="btn_lang_short">भाषा</string>
+    <string name="codec_av1_sw">AV1 सॉफ्ट</string>
+    <string name="option_dyn">स्वयं</string>
+    <string name="countdown_off">बंद</string>
+    <string name="countdown_3s">3से</string>
+    <string name="countdown_5s">5से</string>
+    <string name="dialog_accessibility_disclosure_title">अ‍ॅक्सेसिबिलिटी सेवा प्रकटीकरण</string>
+    <string name="dialog_accessibility_disclosure_message">फ्लोटिंग कंट्रोल्समधील स्क्रीनशॉट बटण टॅप केल्यावर तुमचे रेकॉर्डिंग खंडित न करता मूळ सिस्टम स्क्रीनशॉट घेण्यासाठीच Screen RecorderX अँड्रॉइडचे अ‍ॅक्सेसिबिलिटी सेवा API वापरते.\n\nScreen RecorderX स्क्रीनवरील मजकूर, कीस्ट्रोक किंवा वैयक्तिक डेटा वाचत, संकलित करत, संग्रहित करत किंवा पाठवत नाही आणि कोणत्याही इंटरनेट प्रवेशाशिवाय पूर्णपणे ऑफलाइन कार्य करते.\n\nअँड्रॉइड अ‍ॅक्सेसिबिलिटी सेटिंग्ज उघडण्यासाठी आणि Screen RecorderX सक्षम करण्यासाठी स्वीकारा वर टॅप करा किंवा रद्द करण्यासाठी नाकारा वर टॅप करा.</string>
+    <string name="btn_accept">स्वीकारा</string>
+    <string name="btn_decline">नाकारा</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>स्वयं</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>दृश्य</item>
+        <item>लपवा</item>
+        <item>धूसर</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>पूर्ण</item>
+        <item>अ‍ॅप</item>
+        <item>भाग</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (सॉफ्टवेअर)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>स्वयं</item>
+    </string-array>
 </resources>

@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">སྒྲ་ཕབ་འགོ་བརྩམས།</string>
     <string name="stop_recording">སྒྲ་ཕབ་མཚམས་འཇོག</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">མ་ལག་སྒྲིག་འགོད།</string>
     
     <string name="guide_title">ལམ་སྟོན།</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• ཨང་སྒྲིག: H.264 (མཐུན་འགྱུར་ཆེ་བ།), H.265 (ནུས་ཆེ།), AV1 (མི་རབས་གསར་པའི་སྤུས་ཚད།)།\n\n• ཁ་ཕྱོགས: བརྙན་འཕྲིན་རང་འགུལ་དང་གཞུང་འཁོར། ཕྲེད་འཁོར་བཅས་སུ་བསྡམ་ཐུབ།\n\n• གསལ་ཚད: རྩ་བའི་ཐོག་ནས་བརྙན་ཤེལ་ཆེ་ཆུང་ངོ་མ་སྤྱོད་ཅིང་། 4K/2K/FHD ཡིས་པིག་སེལ་ཆེ་ཆུང་ངེས་གཏན་བཟོ།\n\n• རྭ་ཚད: 24-60 (ཚད་ལྡན།), 90-120 (རྩེད་མོར་འཇམ་མཉེན་ཆེ་བ།)།\n\n• བེ་ཁྱོན: Mbps མཐོ་བ་ནི་གསལ་ཆ་མཐོ་ཡང་ཡིག་ཆའི་ཤོང་ཚད་ཆེ་རུ་འགྲོ།\n\n• བེ་ཁྱོན་ཐབས་ལམ: VBR ཡིས་གསོག་ཚད་གྲོན་ཆུང་བྱེད། CBR ཡིས་སྤུས་ཚད་མཐོ་པོ་རྒྱུན་འཁྱོངས་བྱེད།\n\n• སྒྲ་ཁུངས: ཁ་བརྒྱབ་པ། མིག མ་ལག་ནང་ཁུལ། ཡང་ན་མཉམ་བསྲེས་ (མ་ལག+མིག)།\n\n• སྒྲའི་སྤུས་ཚད: སྒྲ་གསལ་བའི་ཆེད་དཔེ་ཚད་དང་བེ་ཁྱོན་སྙོམ་སྒྲིག་བྱེད།</string>
+    <string name="guide_understood">ཧ་གོ་སོང་།</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">སྐད་ཡིག</string>
     <string name="btn_view_source">ཁུངས།</string>
     <string name="btn_guide">ལམ་སྟོན།</string>
     <string name="btn_open_recordings">རྗེས་མའི་སྒྲ་ཕབ།\nཁེར་འབྱེད།</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">མཐོ་རིམ་སྒྲིག་འགོད་རང་འགུལ་གྱིས་ཉར་ཚགས་བྱེད།</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">འདིར་གཡུག་རོགས།</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">རང་མོས་འཛིན་ལེན་ས་ཁོངས་ཉར་ཟིན།</string>
     <string name="toast_crop_overlay_permission">འཛིན་ལེན་ས་ཁོངས་འདེམས་པར་མཉེན་ཆས་གཞན་གྱི་སྟེང་དུ་སྟོན་པའི་ཆོག་མཆན་སྤྲོད་རོགས།</string>
     <string name="header_appearance">ཕྱི་ཚུལ།</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">ཨ་མོ་ལེཌ།</string>
     <string name="theme_frost">ཁ་བ།</string>
     <string name="theme_slate">རྡོ་གཡམ།</string>
     <string name="accent_color_label">གཙོ་བོའི་ཚོས་གཞི།</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ཁ་རྒྱག</string>
+    <string name="btn_lang_short">སྐད་ཡིག</string>
+    <string name="codec_av1_sw">AV1 མཉེན</string>
+    <string name="option_dyn">འགྱུར</string>
+    <string name="countdown_off">ཁ་བརྒྱབ</string>
+    <string name="countdown_3s">3སྐར</string>
+    <string name="countdown_5s">5སྐར</string>
+    <string name="dialog_accessibility_disclosure_title">སྟབས་བདེའི་ཞབས་ཞུའི་གསལ་བཤད།</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX ཡིས་Android ཡི་སྟབས་བདེའི་ཞབས་ཞུའི་API དེ་འཕྱོ་བའི་ཚོད་འཛིན་ནང་གི་བརྙན་པར་མཐེབ་མནན་སྐབས་བརྙན་ཕབ་མ་བཅད་པར་མ་ལག་རང་གི་བརྙན་པར་ལེན་པ་ཁོ་ནའི་ཆེད་དུ་སྤྱོད།\n\nScreen RecorderX ཡིས་བརྙན་ཤེལ་ནང་དོན་དང་མཐེབ་མནན། སྒེར་གྱི་གཞི་གྲངས་གང་ཡང་ཀློག་པ་དང་བསྡུ་ལེན། ཉར་ཚགས། བརྒྱུད་གཏོང་བཅས་མི་བྱེད་ལ། དྲ་རྒྱ་མེད་པར་ཆ་ཚང་དྲ་མེད་ངང་ལས་ཀ་བྱེད།\n\nAndroid སྟབས་བདེའི་སྒྲིག་འགོད་ཁ་ཕྱེ་ནས་Screen RecorderX ནུས་ལྡན་བཟོ་བར་ངོས་ལེན་ལ་མནན་པའམ། ཕྱིར་འཐེན་བྱེད་པར་དང་ལེན་མི་བྱེད་ལ་མནན།</string>
+    <string name="btn_accept">ངོས་ལེན</string>
+    <string name="btn_decline">དང་ལེན་མི་བྱེད</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>འགྱུར</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>མངོན་པ།</item>
+        <item>སྦས་པ།</item>
+        <item>གྲིབ་གཟུགས།</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>ཆ་ཚང་།</item>
+        <item>མཉེན་ཆས།</item>
+        <item>ཁུལ་ཁོངས།</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (མཉེན་ཆས)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>འགྱུར</item>
+    </string-array>
 </resources>

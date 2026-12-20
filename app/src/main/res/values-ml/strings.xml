@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">റെക്കോർഡിംഗ് ആരംഭിക്കുക</string>
     <string name="stop_recording">റെക്കോർഡിംഗ് നിർത്തുക</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">സിസ്റ്റം കോൺഫിഗറേഷൻ</string>
     
     <string name="guide_title">മാർഗ്ഗനിർദ്ദേശം</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• കോഡെക്: H.264 (അനുയോജ്യം), H.265 (കാര്യക്ഷമം), AV1 (പുതുതലമുറ ഗുണനിലവാരം).\n\n• ദിശ: വീഡിയോയുടെ അനുപാതം ഓട്ടോ, പോർട്രെയ്റ്റ് അല്ലെങ്കിൽ ലാൻഡ്‌സ്കേപ്പ് ആയി ലോക്ക് ചെയ്യുക.\n\n• റെസല്യൂഷൻ: യഥാർത്ഥം സ്ക്രീൻ വലുപ്പം ഉപയോഗിക്കുന്നു; 4K/2K/FHD കൃത്യമായ പിക്സൽ അളവ് നിശ്ചയിക്കുന്നു.\n\n• ഫ്രെയിം നിരക്ക്: 24-60 (സാധാരണം), 90-120 (ഗെയിമിംഗിന് അതിമൃദുവായത്).\n\n• ബിറ്റ്റേറ്റ്: ഉയർന്ന Mbps കൂടുതൽ വ്യക്തത നൽകുന്നു, എന്നാൽ ഫയൽ വലുപ്പം കൂടും.\n\n• ബിറ്റ്റേറ്റ് മോഡ്: VBR സ്ഥലം ലാഭിക്കുന്നു; CBR സ്ഥിരമായ ഉയർന്ന ഗുണനിലവാരം നിലനിർത്തുന്നു.\n\n• ഓഡിയോ ഉറവിടം: നിശ്ശബ്ദം, മൈക്രോഫോൺ, സിസ്റ്റം ആന്തരികം അല്ലെങ്കിൽ MIX (സിസ്റ്റം+മൈക്ക്).\n\n• ഓഡിയോ ഗുണനിലവാരം: മികച്ച ശബ്ദവ്യക്തതയ്ക്കായി സാമ്പിൾ നിരക്കും ബിറ്റ്റേറ്റും ക്രമീകരിക്കുക.</string>
+    <string name="guide_understood">മനസ്സിലായി</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ഭാഷ</string>
     <string name="btn_view_source">ഉറവിടം</string>
     <string name="btn_guide">മാർഗ്ഗനിർദ്ദേശം</string>
     <string name="btn_open_recordings">അവസാന റെക്കോർഡിംഗ്\nതുറക്കുക</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">വിപുലമായ ക്രമീകരണങ്ങൾ സ്വയമേവ സംരക്ഷിക്കപ്പെടുന്നു.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ഇവിടെ സ്വൈപ്പ് ചെയ്യുക</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">വീഡിയോ ക്യാപ്‌ചർ തടസ്സപ്പെടുത്താതെ സ്‌ക്രീൻ റെക്കോർഡിംഗ് സെഷനുകളിൽ നേറ്റീവ് സിസ്റ്റം സ്‌ക്രീൻഷോട്ടുകൾ ട്രിഗർ ചെയ്യാൻ മാത്രം ഉപയോഗിക്കുന്നു.</string>
     <string name="widget_quick_record_title">ദ്രുത റെക്കോർഡ്</string>
     <string name="widget_control_center_title">നിയന്ത്രണ കേന്ദ്രം</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">റെക്ക്</string>
+    <string name="widget_btn_stop">നിർത്തു</string>
     <string name="widget_btn_last">അവസാനം</string>
     <string name="widget_btn_app">ആപ്പ്</string>
     <string name="widget_btn_bubble">ബബിൾ</string>
     <string name="widget_btn_cam">ക്യാം</string>
     <string name="widget_btn_portrait">പോർട്ട്</string>
     <string name="widget_btn_landscape">ലാൻഡ്</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">സിസ്</string>
+    <string name="widget_btn_audio_mix">സിസ്+മൈക്ക്</string>
+    <string name="widget_btn_audio_mic">മൈക്ക്</string>
+    <string name="widget_btn_audio_off">ഓഫ്</string>
     <string name="toast_audio_sys">ഓഡിയോ: സിസ്റ്റം (SYS)</string>
     <string name="toast_audio_sys_mic">ഓഡിയോ: സിസ്റ്റം + മൈക്ക് (SYS+MIC)</string>
     <string name="toast_audio_mic">ഓഡിയോ: മൈക്രോഫോൺ (MIC)</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">ഇഷ്ടാനുസൃത ക്യാപ്ചർ ഏരിയ സംരക്ഷിച്ചു</string>
     <string name="toast_crop_overlay_permission">ക്യാപ്ചർ ഏരിയ തിരഞ്ഞെടുക്കാൻ മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ പ്രദർശിപ്പിക്കുക എന്ന അനുമതി നൽകുക</string>
     <string name="header_appearance">രൂപഭാവം</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">അമോലെഡ്</string>
     <string name="theme_frost">ഫ്രോസ്റ്റ്</string>
     <string name="theme_slate">സ്ലേറ്റ്</string>
     <string name="accent_color_label">ആക്സന്റ് നിറം</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">അടയ്ക്കുക</string>
+    <string name="btn_lang_short">ഭാഷ</string>
+    <string name="codec_av1_sw">AV1 സോഫ്റ്റ്</string>
+    <string name="option_dyn">സ്വയം</string>
+    <string name="countdown_off">ഓഫ്</string>
+    <string name="countdown_3s">3സെ</string>
+    <string name="countdown_5s">5സെ</string>
+    <string name="dialog_accessibility_disclosure_title">ആക്സസിബിലിറ്റി സേവന വെളിപ്പെടുത്തൽ</string>
+    <string name="dialog_accessibility_disclosure_message">ഫ്ലോട്ടിംഗ് കൺട്രോളുകളിലെ സ്ക്രീൻഷോട്ട് ബട്ടൺ ടാപ്പ് ചെയ്യുമ്പോൾ നിങ്ങളുടെ റെക്കോർഡിംഗ് തടസ്സപ്പെടുത്താതെ നേറ്റീവ് സിസ്റ്റം സ്ക്രീൻഷോട്ടുകൾ എടുക്കുന്നതിന് മാത്രമാണ് Screen RecorderX ആൻഡ്രോയിഡിന്റെ ആക്സസിബിലിറ്റി സേവന API ഉപയോഗിക്കുന്നത്.\n\nScreen RecorderX സ്ക്രീൻ ഉള്ളടക്കം, കീസ്ട്രോക്കുകൾ, അല്ലെങ്കിൽ വ്യക്തിഗത വിവരങ്ങൾ ഒന്നും വായിക്കുകയോ ശേഖരിക്കുകയോ സൂക്ഷിക്കുകയോ കൈമാറുകയോ ചെയ്യുന്നില്ല; ഇന്റർനെറ്റ് ആക്സസ് ഇല്ലാതെ പൂർണ്ണമായും ഓഫ്‌ലൈനായി പ്രവർത്തിക്കുന്നു.\n\nആൻഡ്രോയിഡ് ആക്സസിബിലിറ്റി ക്രമീകരണങ്ങൾ തുറന്ന് Screen RecorderX പ്രവർത്തനക്ഷമമാക്കാൻ സമ്മതിക്കുക ടാപ്പ് ചെയ്യുക, അല്ലെങ്കിൽ റദ്ദാക്കാൻ നിരസിക്കുക ടാപ്പ് ചെയ്യുക.</string>
+    <string name="btn_accept">സമ്മതിക്കുക</string>
+    <string name="btn_decline">നിരസിക്കുക</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>സ്വയം</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>ദൃശ്യം</item>
+        <item>മറയ്ക്കുക</item>
+        <item>മങ്ങിയത്</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>പൂർണ്ണം</item>
+        <item>ആപ്പ്</item>
+        <item>ഭാഗം</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (സോഫ്റ്റ്‌വെയർ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>സ്വയം</item>
+    </string-array>
 </resources>

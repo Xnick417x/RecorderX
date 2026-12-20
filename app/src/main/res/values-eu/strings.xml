@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">HASI GRABAKETA</string>
     <string name="stop_recording">GELDITU GRABAKETA</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">SISTEMAREN KONFIGURAZIOA</string>
     
     <string name="guide_title">GIDA</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEKA: H.264 (bateragarria), H.265 (eraginkorra), AV1 (belaunaldi berriko kalitatea).\n\n• ORIENTAZIOA: Blokeatu bideoaren aspektu-erlazioa Auto, Bertikala edo Horizontala moduan.\n\n• BEREIZMENA: JATORRIZKOA aukerak pantailaren tamaina erabiltzen du; 4K/2K/FHD aukerek pixel-neurri zehatzak ezartzen dituzte.\n\n• FOTOGRAMA-TASA: 24-60 (estandarra), 90-120 (oso leuna jokoetarako).\n\n• BIT-TASA: Mbps altuagoak xehetasun zorrotzagoak dakartza, baina fitxategi handiagoak.\n\n• BIT-TASA MODUA: VBR aukerak lekua aurrezten du; CBR aukerak kalitate altu konstantea mantentzen du.\n\n• AUDIO-ITURRIA: Isiltasuna, Mikrofonoa, Sistemaren barne-audioa edo NAHASKETA (Sis+Mik).\n\n• AUDIO-KALITATEA: Doitu laginketa-maiztasuna eta bit-tasa audio-fidelitate hobea lortzeko.</string>
+    <string name="guide_understood">ULERTUTA</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">HIZKUNTZA</string>
     <string name="btn_view_source">ITURRIA</string>
     <string name="btn_guide">GIDA</string>
     <string name="btn_open_recordings">IREKI AZKEN\nGRABAKETA</string>
@@ -31,7 +31,7 @@
     <string name="save_location_label">GRABAZIO KOKAPENA</string>
 
     <string-array name="resolution_options">
-        <item>NATIVE</item>
+        <item>JATORRIZKOA</item>
         <item>4K</item>
         <item>2K</item>
         <item>FHD</item>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Ezarpen aurreratuak automatikoki gordetzen dira.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">PASA HEMEN</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">Pantaila grabatzeko saioetan jatorrizko sistemaren pantaila-argazkiak abiarazteko soilik erabiltzen da bideo-harrapaketa eten gabe.</string>
     <string name="widget_quick_record_title">Grabaketa azkarra</string>
     <string name="widget_control_center_title">Kontrol-zentroa</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">GRAB</string>
+    <string name="widget_btn_stop">GELDI</string>
     <string name="widget_btn_last">AZKENA</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">APL</string>
     <string name="widget_btn_bubble">BURBUILA</string>
     <string name="widget_btn_cam">KAM</string>
     <string name="widget_btn_portrait">BERT</string>
     <string name="widget_btn_landscape">HORIZ</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">SIS</string>
+    <string name="widget_btn_audio_mix">SIS+MIK</string>
+    <string name="widget_btn_audio_mic">MIK</string>
+    <string name="widget_btn_audio_off">ISIL</string>
     <string name="toast_audio_sys">Audioa: Sistema (SYS)</string>
     <string name="toast_audio_sys_mic">Audioa: Sistema + Mikrofonoa (SYS+MIC)</string>
     <string name="toast_audio_mic">Audioa: Mikrofonoa (MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ITXI</string>
+    <string name="btn_lang_short">HIZK</string>
+    <string name="codec_av1_sw">AV1 SOF</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">EZ</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Irisgarritasun-zerbitzuaren oharra</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX aplikazioak Android-en Irisgarritasun-zerbitzuaren APIa soilik erabiltzen du sistemaren pantaila-argazkiak egiteko kontrol flotatzaileetako Pantaila-argazkia botoia sakatzean, bideo-grabazioa eten gabe.\n\nScreen RecorderX aplikazioak EZ du pantailako edukirik, tekla-sakadurarik edo datu pertsonalik irakurtzen, biltzen, gordetzen edo transmititzen, eta guztiz lineaz kanpo funtzionatzen du, Interneteko sarbiderik gabe.\n\nSakatu ONARTU Android-en Irisgarritasun-ezarpenak irekitzeko eta Screen RecorderX gaitzeko, edo UKATU bertan behera uzteko.</string>
+    <string name="btn_accept">ONARTU</string>
+    <string name="btn_decline">UKATU</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>IKUSGAI</item>
+        <item>EZKUTU</item>
+        <item>MAMU</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>OSOA</item>
+        <item>APL</item>
+        <item>EREMU</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOFTWAREA)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

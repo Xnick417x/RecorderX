@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಿ</string>
     <string name="stop_recording">ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">ಸಿಸ್ಟಮ್ ವಿನ್ಯಾಸ</string>
     
     <string name="guide_title">ಮಾರ್ಗದರ್ಶಿ</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• ಕೋಡೆಕ್: H.264 (ಹೆಚ್ಚು ಹೊಂದಾಣಿಕೆ), H.265 (ದಕ್ಷ ಸಂಕುಚನ), AV1 (ಮುಂದಿನ ಪೀಳಿಗೆಯ ಗುಣಮಟ್ಟ).\n\n• ದಿಕ್ಕು: ವೀಡಿಯೊ ಅನುಪಾತವನ್ನು ಸ್ವಯಂ, ಲಂಬ ಅಥವಾ ಅಡ್ಡ ದಿಕ್ಕಿಗೆ ಲಾಕ್ ಮಾಡಿ.\n\n• ರೆಸಲ್ಯೂಶನ್: ಮೂಲವು ಪರದೆಯ ಗಾತ್ರವನ್ನು ಬಳಸುತ್ತದೆ; 4K/2K/FHD ನಿಖರ ಪಿಕ್ಸೆಲ್ ಗಾತ್ರವನ್ನು ನಿಗದಿಪಡಿಸುತ್ತದೆ.\n\n• ಫ್ರೇಮ್ ದರ: 24-60 (ಸಾಮಾನ್ಯ), 90-120 (ಗೇಮಿಂಗ್‌ಗೆ ಅತ್ಯಂತ ಮೃದು).\n\n• ಬಿಟ್‌ರೇಟ್: ಹೆಚ್ಚಿನ Mbps ಸ್ಪಷ್ಟ ವಿವರಗಳನ್ನು ನೀಡುತ್ತದೆ ಆದರೆ ಫೈಲ್ ಗಾತ್ರ ದೊಡ್ಡದಾಗುತ್ತದೆ.\n\n• ಬಿಟ್‌ರೇಟ್ ಮೋಡ್: VBR ಸಂಗ್ರಹಣೆಯನ್ನು ಉಳಿಸುತ್ತದೆ; CBR ನಿರಂತರ ಉನ್ನತ ಗುಣಮಟ್ಟವನ್ನು ಕಾಪಾಡುತ್ತದೆ.\n\n• ಆಡಿಯೊ ಮೂಲ: ಮೌನ, ಮೈಕ್ರೊಫೋನ್, ಸಿಸ್ಟಮ್ ಆಂತರಿಕ ಅಥವಾ ಮಿಕ್ಸ್ (ಸಿಸ್ಟಮ್+ಮೈಕ್).\n\n• ಆಡಿಯೊ ಗುಣಮಟ್ಟ: ಸ್ಪಷ್ಟ ಧ್ವನಿಗಾಗಿ ಸ್ಯಾಂಪಲ್ ದರ ಮತ್ತು ಬಿಟ್‌ರೇಟ್ ಅನ್ನು ಹೊಂದಿಸಿ.</string>
+    <string name="guide_understood">ಅರ್ಥವಾಯಿತು</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ಭಾಷೆ</string>
     <string name="btn_view_source">ಮೂಲ</string>
     <string name="btn_guide">ಮಾರ್ಗದರ್ಶಿ</string>
     <string name="btn_open_recordings">ಕೊನೆಯ ರೆಕಾರ್ಡಿಂಗ್\nతెರೆಯಿರಿ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">ಸುಧಾರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉಳಿಸಲ್ಪಡುತ್ತವೆ.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ಇಲ್ಲಿ ಸ್ವೈಪ್ ಮಾಡಿ</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">ವೀಡಿಯೊ ಸೆರೆಹಿಡಿಯುವಿಕೆಯನ್ನು ಅಡ್ಡಿಪಡಿಸದೆಯೇ ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ ಸೆಷನ್‌ಗಳಲ್ಲಿ ಸ್ಥಳೀಯ ಸಿಸ್ಟಮ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳನ್ನು ಪ್ರಚೋದಿಸಲು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ.</string>
     <string name="widget_quick_record_title">ತ್ವರಿತ ರೆಕಾರ್ಡ್</string>
     <string name="widget_control_center_title">ನಿಯಂತ್ರಣ ಕೇಂದ್ರ</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">ರೆಕಾರ್ಡ್</string>
+    <string name="widget_btn_stop">ನಿಲ್ಲಿಸು</string>
     <string name="widget_btn_last">ಕೊನೆಯ</string>
     <string name="widget_btn_app">ಆ್ಯಪ್</string>
     <string name="widget_btn_bubble">ಬಬಲ್</string>
     <string name="widget_btn_cam">ಕ್ಯಾಮ್</string>
     <string name="widget_btn_portrait">ಪೋರ್ಟ್</string>
     <string name="widget_btn_landscape">ಲ್ಯಾಂಡ್</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">ಸಿಸ್ಟಮ್</string>
+    <string name="widget_btn_audio_mix">ಸಿಸ್+ಮೈಕ್</string>
+    <string name="widget_btn_audio_mic">ಮೈಕ್</string>
+    <string name="widget_btn_audio_off">ಆಫ್</string>
     <string name="toast_audio_sys">ಆಡಿಯೊ: ಸಿಸ್ಟಮ್ (SYS)</string>
     <string name="toast_audio_sys_mic">ಆಡಿಯೊ: ಸಿಸ್ಟಮ್ + ಮೈಕ್ (SYS+MIC)</string>
     <string name="toast_audio_mic">ಆಡಿಯೊ: ಮೈಕ್ರೊಫೋನ್ (MIC)</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">ಕಸ್ಟಮ್ ಕ್ಯಾಪ್ಚರ್ ಪ್ರದೇಶವನ್ನು ಉಳಿಸಲಾಗಿದೆ</string>
     <string name="toast_crop_overlay_permission">ಕ್ಯಾಪ್ಚರ್ ಪ್ರದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಲು ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳ ಮೇಲೆ ಪ್ರದರ್ಶಿಸಿ ಅನುಮತಿಯನ್ನು ನೀಡಿ</string>
     <string name="header_appearance">ಗೋಚರತೆ</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">ಅಮೋಲೆಡ್</string>
     <string name="theme_frost">ಹಿಮ</string>
     <string name="theme_slate">ಸ್ಲೇಟ್</string>
     <string name="accent_color_label">ಆಕ್ಸೆಂಟ್ ಬಣ್ಣ</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ಮುಚ್ಚಿ</string>
+    <string name="btn_lang_short">ಭಾಷೆ</string>
+    <string name="codec_av1_sw">AV1 ಸಾಫ್ಟ್</string>
+    <string name="option_dyn">ಡೈನ</string>
+    <string name="countdown_off">ಆಫ್</string>
+    <string name="countdown_3s">3ಸೆ</string>
+    <string name="countdown_5s">5ಸೆ</string>
+    <string name="dialog_accessibility_disclosure_title">ಪ್ರವೇಶಿಸುವಿಕೆ ಸೇವೆ ಪ್ರಕಟಣೆ</string>
+    <string name="dialog_accessibility_disclosure_message">ಫ್ಲೋಟಿಂಗ್ ನಿಯಂತ್ರಣಗಳಲ್ಲಿನ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಬಟನ್ ಅನ್ನು ನೀವು ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ, ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್‌ಗೆ ಅಡ್ಡಿಯಾಗದಂತೆ ಸಿಸ್ಟಮ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆಯಲು ಮಾತ್ರ Screen RecorderX Android ಪ್ರವೇಶಿಸುವಿಕೆ ಸೇವೆ API ಅನ್ನು ಬಳಸುತ್ತದೆ.\n\nScreen RecorderX ಪರದೆಯ ವಿಷಯ, ಕೀಸ್ಟ್ರೋಕ್‌ಗಳು ಅಥವಾ ವೈಯಕ್ತಿಕ ಡೇಟಾವನ್ನು ಓದುವುದಿಲ್ಲ, ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ, ಉಳಿಸುವುದಿಲ್ಲ ಅಥವಾ ರವಾನಿಸುವುದಿಲ್ಲ, ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಪ್ರವೇಶವಿಲ್ಲದೆ ಸಂಪೂರ್ಣವಾಗಿ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.\n\nAndroid ಪ್ರವೇಶಿಸುವಿಕೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಲು ಮತ್ತು Screen RecorderX ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ಒಪ್ಪಿಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ, ಅಥವಾ ರದ್ದುಗೊಳಿಸಲು ನಿರಾಕರಿಸು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="btn_accept">ಒಪ್ಪಿಗೆ</string>
+    <string name="btn_decline">ನಿರಾಕರಿಸು</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ಡೈನ</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>ತೋರಿಸು</item>
+        <item>ಮರೆಮಾಡು</item>
+        <item>ಮಸುಕು</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>ಪೂರ್ಣ</item>
+        <item>ಆ್ಯಪ್</item>
+        <item>ಪ್ರದೇಶ</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ಸಾಫ್ಟ್‌ವೇರ್)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ಡೈನ</item>
+    </string-array>
 </resources>

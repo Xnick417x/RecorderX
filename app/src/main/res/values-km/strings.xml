@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ចាប់ផ្តើមថត</string>
     <string name="stop_recording">បញ្ឈប់ការថត</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">ការកំណត់ប្រព័ន្ធ</string>
     
     <string name="guide_title">មគ្គុទ្ទេសក៍</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• កូដិក៖ H.264 (ឆបគ្នាច្រើន) H.265 (សន្សំសំចៃ) AV1 (គុណភាពជំនាន់ថ្មី)។\n\n• ទិសដៅអេក្រង់៖ ចាក់សោសមាមាត្រវីដេអូទៅ ស្វ័យប្រវត្តិ បញ្ឈរ ឬ ផ្ដេក។\n\n• កម្រិតច្បាស់៖ ដើម ប្រើទំហំអេក្រង់ផ្ទាល់; 4K/2K/FHD កំណត់ទំហំភីកសែលជាក់លាក់។\n\n• ល្បឿនហ្វ្រែម៖ 24-60 (ស្តង់ដារ) 90-120 (រលូនខ្លាំងសម្រាប់ហ្គេម)។\n\n• ប៊ីត្រែត៖ Mbps កាន់តែខ្ពស់ រូបភាពកាន់តែច្បាស់ ប៉ុន្តែទំហំឯកសារកាន់តែធំ។\n\n• ម៉ូដប៊ីត្រែត៖ VBR សន្សំទំហំផ្ទុក; CBR រក្សាគុណភាពខ្ពស់ថេរជានិច្ច។\n\n• ប្រភពសំឡេង៖ ស្ងាត់ ម៉ៃក្រូហ្វូន សំឡេងផ្ទៃក្នុងប្រព័ន្ធ ឬ លាយ (ប្រព័ន្ធ+ម៉ៃ)។\n\n• គុណភាពសំឡេង៖ កែសម្រួលអត្រាសំណាក និងប៊ីត្រែតសម្រាប់សំឡេងច្បាស់ល្អ។</string>
+    <string name="guide_understood">យល់ហើយ</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ភាសា</string>
     <string name="btn_view_source">ប្រភព</string>
     <string name="btn_guide">មគ្គុទ្ទេសក៍</string>
     <string name="btn_open_recordings">បើកការថត\nចុងក្រោយ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">ការកំណត់កម្រិតខ្ពស់ត្រូវបានរក្សាទុកដោយស្វ័យប្រវត្តិ។</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">អូសនៅទីនេះ</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">បានរក្សាទុកតំបន់ថតផ្ទាល់ខ្លួនហើយ</string>
     <string name="toast_crop_overlay_permission">សូមផ្តល់សិទ្ធិ បង្ហាញលើកម្មវិធីផ្សេងទៀត ដើម្បីជ្រើសរើសតំបន់ថត</string>
     <string name="header_appearance">រូបរាង</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">អាម៉ូលែត</string>
     <string name="theme_frost">ទឹកកក</string>
     <string name="theme_slate">ថ្មខៀវ</string>
     <string name="accent_color_label">ពណ៌សង្កត់</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">បិទ</string>
+    <string name="btn_lang_short">ភាសា</string>
+    <string name="codec_av1_sw">AV1 សូហ្វ</string>
+    <string name="option_dyn">ស្វ័យ</string>
+    <string name="countdown_off">បិទ</string>
+    <string name="countdown_3s">3វិ</string>
+    <string name="countdown_5s">5វិ</string>
+    <string name="dialog_accessibility_disclosure_title">ការបង្ហាញអំពីសេវាកម្មភាពងាយស្រួល</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX ប្រើប្រាស់ Android Accessibility Service API តែមួយគត់ដើម្បីថតរូបអេក្រង់ប្រព័ន្ធនៅពេលអ្នកចុចប៊ូតុងថតអេក្រង់ក្នុងផ្ទាំងបញ្ជាអណ្ដែត ដោយមិនរំខានដល់ការថតវីដេអូរបស់អ្នកឡើយ។\n\nScreen RecorderX មិនអាន ប្រមូល រក្សាទុក ឬបញ្ជូនមាតិកាអេក្រង់ ការចុចក្ដារចុច ឬទិន្នន័យផ្ទាល់ខ្លួនឡើយ ហើយដំណើរការក្រៅបណ្ដាញទាំងស្រុងដោយគ្មានការភ្ជាប់អ៊ីនធឺណិត។\n\nចុច យល់ព្រម ដើម្បីបើកការកំណត់ភាពងាយស្រួល Android ហើយបើក Screen RecorderX ឬចុច បដិសេធ ដើម្បីបោះបង់។</string>
+    <string name="btn_accept">យល់ព្រម</string>
+    <string name="btn_decline">បដិសេធ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ស្វ័យ</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>បង្ហាញ</item>
+        <item>លាក់</item>
+        <item>ថ្លា</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>ពេញ</item>
+        <item>កម្មវិធី</item>
+        <item>តំបន់</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (សូហ្វវែរ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ស្វ័យ</item>
+    </string-array>
 </resources>

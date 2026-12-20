@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">QALA UKUREKHODA</string>
     <string name="stop_recording">DUMISA UKUREKHODA</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">UKULUNGISWA KWESISTIMU</string>
     
     <string name="guide_title">UMHLAHLANDLELA</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• IKHODEKHI: H.264 (Evumelanayo), H.265 (Eyongayo), AV1 (Ikhwalithi yesizukulwane esisha).\n\n• ISIMO SOKUBONA: Khiya ividiyo ku-Othomathikhi, Ukuma, noma Ukulala.\n\n• ISIPHETHO: EMVELO isebenzisa usayizi wesikrini; 4K/2K/FHD zibeka osayizi abaqondile bamaphikseli.\n\n• IZINGA LE-FRAME: 24-60 (Elijwayelekile), 90-120 (Elibushelelezi kakhulu emidlalweni).\n\n• ISIPHETHO SEBIT: I-Mbps ephezulu isho imininingwane ecacile kodwa ifayela elikhulu.\n\n• IMODE YEBITRATE: I-VBR yonga isikhala; i-CBR igcina ikhwalithi ephezulu engaguquki.\n\n• UMTHOMBO WOMSINDO: Thula, Imakrofoni, Umsindo Wesistimu, noma INGXUBE (Sisi+Mik).\n\n• IKHWALITHI YOMSINDO: Lungisa isilinganiso sesampula ne-bitrate ukuze umsindo ucace.</string>
+    <string name="guide_understood">KUZWAKALA</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ULIMI</string>
     <string name="btn_view_source">UMTHOMBO</string>
     <string name="btn_guide">UMHLAHLANDLELA</string>
     <string name="btn_open_recordings">VULA UKUREKHODA\nKOKUGCINA</string>
@@ -31,7 +31,7 @@
     <string name="save_location_label">INDAWO YOKUREKHODA</string>
 
     <string-array name="resolution_options">
-        <item>NATIVE</item>
+        <item>EMVELO</item>
         <item>4K</item>
         <item>2K</item>
         <item>FHD</item>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Izilungiselelo ezithuthukisiwe zigcinwa ngokuzenzakalelayo.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWAYIPHA LAPHA</string>
@@ -118,10 +118,10 @@
     <string name="notification_paused_title">I-Screen RecorderX imisiwe</string>
     <string name="notification_action_pause">Misa Ukurekhoda</string>
     <string name="notification_action_resume">Qhubeka Nokurekhoda</string>
-    <string name="notification_action_show">Show</string>
-    <string name="notification_action_hide">Hide</string>
+    <string name="notification_action_show">Bonisa</string>
+    <string name="notification_action_hide">Fihla</string>
     <string name="notification_action_bubble">Ibhamuza</string>
-    <string name="notification_action_off">Off</string>
+    <string name="notification_action_off">Valiwe</string>
     <string name="notification_overloaded_title">I-Hardware igcwele kakhulu</string>
     <string name="notification_overloaded_text">Ukurekhoda kuhlulekile. Thinta ukuze uqale kabusha ngezilungiselelo eziphephile.</string>
     <string name="qs_record_screen">Rekhoda Isikrini</string>
@@ -142,17 +142,17 @@
     <string name="accessibility_desc">Isetshenziselwa kuphela ukuthwebula izithombe-skrini zesistimu yomdabu ngesikhathi samaseshini wokurekhoda isikrini ngaphandle kokuphazamisa ividiyo.</string>
     <string name="widget_quick_record_title">Ukurekhoda Okusheshayo</string>
     <string name="widget_control_center_title">Isikhungo Sokulawula</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">QOPHA</string>
+    <string name="widget_btn_stop">MISA</string>
     <string name="widget_btn_last">OKUGCINA</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">HLELO</string>
     <string name="widget_btn_bubble">IBHAMUZA</string>
     <string name="widget_btn_cam">IKHAM</string>
     <string name="widget_btn_portrait">BUDE</string>
     <string name="widget_btn_landscape">VUNDL</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
+    <string name="widget_btn_audio_sys">SISI</string>
+    <string name="widget_btn_audio_mix">SISI+MIK</string>
+    <string name="widget_btn_audio_mic">MIK</string>
     <string name="widget_btn_audio_off">VALIWE</string>
     <string name="toast_audio_sys">Umsindo: Isistimu (SYS)</string>
     <string name="toast_audio_sys_mic">Umsindo: Isistimu + Imakrofoni (SYS+MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">VALA</string>
+    <string name="btn_lang_short">ULIMI</string>
+    <string name="codec_av1_sw">AV1 SOF</string>
+    <string name="option_dyn">GUQU</string>
+    <string name="countdown_off">VALA</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Isaziso Sesevisi Yokufinyeleleka</string>
+    <string name="dialog_accessibility_disclosure_message">I-Screen RecorderX isebenzisa i-Android Accessibility Service API kuphela ukuthatha isithombe-skrini sesistimu uma ucindezela inkinobho yesithombe-skrini kuzilawuli ezintantayo, ngaphandle kokuphazamisa ukuqopha kwakho.\n\nI-Screen RecorderX AYIFUNDI, ayiqoqi, ayigcini, futhi ayithumeli okuqukethwe kwesikrini, ukucindezelwa kwezinkinobho, noma idatha yomuntu siqu, futhi isebenza ngokuphelele ngaphandle kwe-inthanethi.\n\nCindezela u-YAMUKELA ukuze uvule Izilungiselelo Zokufinyeleleka ze-Android bese uvumela i-Screen RecorderX, noma u-YENQABA ukuze ukhansele.</string>
+    <string name="btn_accept">YAMUKELA</string>
+    <string name="btn_decline">YENQABA</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>GUQU</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>VELA</item>
+        <item>FIHLA</item>
+        <item>ISIPOKI</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>GCWELE</item>
+        <item>UHLELO</item>
+        <item>INDAWO</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ISOFTHIWE)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>GUQU</item>
+    </string-array>
 </resources>

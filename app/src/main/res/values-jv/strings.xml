@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">MULAI NGRERAM</string>
     <string name="stop_recording">LERENI NGRERAM</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">SETELAN SISTEM</string>
     
     <string name="guide_title">PANDUAN</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (Kompatibel), H.265 (Efisien), AV1 (Kualitas generasi anyar).\n\n• ORIENTASI: Kunci rasio video menyang Otomatis, Tegak, utawa Turu.\n\n• RESOLUSI: ASLI nganggo ukuran layar; 4K/2K/FHD nemtokake ukuran piksel sing pas.\n\n• KADAR BINGKAI: 24-60 (Standar), 90-120 (Alus banget kanggo dolanan).\n\n• KACEPETAN BIT: Mbps sing luwih dhuwur ngasilake gambar luwih cetha nanging ukuran berkas luwih gedhe.\n\n• MODE BITRATE: VBR ngirit papan panyimpenan; CBR njaga kualitas dhuwur kanthi ajeg.\n\n• SUMBER AUDIO: Meneng, Mikropon, Audio Internal Sistem, utawa CAMPUR (Sis+Mik).\n\n• KUALITAS AUDIO: Atur laju sampel lan kacepetan bit supaya swara luwih bening.</string>
+    <string name="guide_understood">NGERTI</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">BASA</string>
     <string name="btn_view_source">SUMBER</string>
     <string name="btn_guide">PANDUAN</string>
     <string name="btn_open_recordings">BUKA REKAMAN\nPUNGKASAN</string>
@@ -18,7 +18,7 @@
     <string name="header_audio_subsystem">SUBSISTEM AUDIO</string>
 
     <string name="resolution_label">RESOLUSI</string>
-    <string name="bitrate_label">BITRATE</string>
+    <string name="bitrate_label">KACEPETAN BIT</string>
     <string name="fps_label">KADAR BINGKAI (FPS)</string>
     <string name="video_codec_label">KODEK VIDEO</string>
     <string name="bitrate_mode_label">MODE BITRATE</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Setelan lanjutan disimpen kanthi otomatis.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE kene</string>
@@ -246,7 +246,7 @@
     <string name="notif_recovered_text">Rekaman sadurunge dibalekake otomatis ing %1$s</string>
     <string name="notif_low_memory_saved_title">Rekaman Disimpen Otomatis (Memori Kurang)</string>
     <string name="audio_mix_balance_label">KESEIMBANGAN CAMPURAN AUDIO</string>
-    <string name="audio_mix_game">GAME</string>
+    <string name="audio_mix_game">DOLANAN</string>
     <string name="audio_mix_balanced">SEIMBANG</string>
     <string name="audio_mix_voice">SWARA+</string>
     <string name="hdr_video_label">WARNA 10-BIT</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">TUTUP</string>
+    <string name="btn_lang_short">BASA</string>
+    <string name="codec_av1_sw">AV1 PL</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">MATI</string>
+    <string name="countdown_3s">3D</string>
+    <string name="countdown_5s">5D</string>
+    <string name="dialog_accessibility_disclosure_title">Katrangan Layanan Aksesibilitas</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX mung nganggo API Layanan Aksesibilitas Android kanggo njupuk gambar layar sistem nalika sampeyan nutul tombol Gambar Layar ing kontrol ngambang, tanpa ngganggu rekaman sampeyan.\n\nScreen RecorderX ORA maca, nglumpukake, nyimpen, utawa ngirim isi layar, ketikan, utawa data pribadi, lan bisa digunakake kanthi offline tanpa akses internet babar pisan.\n\nTutul TAMPA kanggo mbukak Setelan Aksesibilitas Android lan ngaktifake Screen RecorderX, utawa TOLAK kanggo mbatalake.</string>
+    <string name="btn_accept">TAMPA</string>
+    <string name="btn_decline">TOLAK</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>KATON</item>
+        <item>DELIK</item>
+        <item>SAMAR</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>KEBAK</item>
+        <item>APL</item>
+        <item>BAGIAN</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (PIRANTI LUNAK)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

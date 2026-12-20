@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">เริ่มบันทึก</string>
     <string name="stop_recording">หยุดบันทึก</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">ການຕັ້ງຄ່າລະບົບ</string>
     
     <string name="guide_title">ຄູ່ມື</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• ໂຄເດັກ: H.264 (ເຂົ້າກັນໄດ້ດີ), H.265 (ປະຢັດພື້ນທີ່), AV1 (ຄຸນນະພາບລຸ້ນໃໝ່).\n\n• ທິດທາງໜ້າຈໍ: ລັອກອັດຕາສ່ວນວິດີໂອເປັນ ອັດຕະໂນມັດ, ແນວຕັ້ງ ຫຼື ແນວນອນ.\n\n• ຄວາມລະອຽດ: ດັ້ງເດີມ ໃຊ້ຂະໜາດໜ້າຈໍຈິງ; 4K/2K/FHD ກຳນົດຂະໜາດພິກເຊວແນ່ນອນ.\n\n• ອັດຕາເຟຣມ: 24-60 (ມາດຕະຖານ), 90-120 (ລື່ນໄຫຼສຸດສຳລັບເກມ).\n\n• ບິດເລດ: Mbps ສູງຂຶ້ນໃຫ້ລາຍລະອຽດຄົມຊັດຂຶ້ນ ແຕ່ຂະໜາດໄຟລ໌ຈະໃຫຍ່ຂຶ້ນ.\n\n• ໂໝດບິດເລດ: VBR ຊ່ວຍປະຢັດພື້ນທີ່; CBR ຮັກສາຄຸນນະພາບສູງຄົງທີ່.\n\n• ແຫຼ່ງສຽງ: ປິດສຽງ, ໄມໂຄຣໂຟນ, ສຽງພາຍໃນລະບົບ ຫຼື ປະສົມ (ລະບົບ+ໄມ).\n\n• ຄຸນນະພາບສຽງ: ປັບອັດຕາແຊມເປິ້ນ ແລະ ບິດເລດ ເພື່ອສຽງທີ່ຄົມຊັດ.</string>
+    <string name="guide_understood">ເຂົ້າໃຈແລ້ວ</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ພາສາ</string>
     <string name="btn_view_source">ແຫຼ່ງຂໍ້ມູນ</string>
     <string name="btn_guide">ຄູ່ມື</string>
     <string name="btn_open_recordings">ເປີດວິດີໂອ\nຫຼ້າສຸດ</string>
@@ -31,7 +31,7 @@
     <string name="save_location_label">ບ່ອນບັນທຶກວິດີໂອ</string>
 
     <string-array name="resolution_options">
-        <item>ດັ້ງเดิม</item>
+        <item>ດັ້ງເດີມ</item>
         <item>4K</item>
         <item>2K</item>
         <item>FHD</item>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">ການຕັ້ງຄ່າຂັ້ນສູງຈະຖືກບັນທຶກໂດຍອັດຕະໂນມັດ.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ປັດທີ່ນີ້</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">ບັນທຶກພື້ນທີ່ຈັບພາບກຳນົດເອງແລ້ວ</string>
     <string name="toast_crop_overlay_permission">ກະລຸນາໃຫ້ສິດສະແດງທັບແອັບອື່ນເພື່ອເລືອກພື້ນທີ່ຈັບພາບ</string>
     <string name="header_appearance">ຮູບລັກສະນະ</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">ອາໂມເລດ</string>
     <string name="theme_frost">ນ້ຳກ້ອນ</string>
     <string name="theme_slate">ຫີນຊະນວນ</string>
     <string name="accent_color_label">ສີເນັ້ນ</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ປິດ</string>
+    <string name="btn_lang_short">ພາສາ</string>
+    <string name="codec_av1_sw">AV1 ຊອບແວ</string>
+    <string name="option_dyn">ໄດນາ</string>
+    <string name="countdown_off">ປິດ</string>
+    <string name="countdown_3s">3ວິ</string>
+    <string name="countdown_5s">5ວິ</string>
+    <string name="dialog_accessibility_disclosure_title">ການເປີດເຜີຍບໍລິການຊ່ວຍເຂົ້າເຖິງ</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX ໃຊ້ API ບໍລິການຊ່ວຍເຂົ້າເຖິງຂອງ Android ສະເພາະເພື່ອຖ່າຍພາບໜ້າຈໍລະບົບເມື່ອທ່ານແຕະປຸ່ມຖ່າຍພາບໜ້າຈໍໃນປຸ່ມຄວບຄຸມລອຍ ໂດຍບໍ່ລົບກວນການບັນທຶກວິດີໂອຂອງທ່ານ.\n\nScreen RecorderX ບໍ່ອ່ານ, ເກັບກຳ, ບັນທຶກ ຫຼື ສົ່ງຂໍ້ມູນໜ້າຈໍ, ການກົດແປ້ນພິມ ຫຼື ຂໍ້ມູນສ່ວນຕົວໃດໆ ແລະ ເຮັດວຽກແບບອອບໄລນ໌ທັງໝົດໂດຍບໍ່ມີການເຊື່ອມຕໍ່ອິນເຕີເນັດ.\n\nແຕະ ຍອມຮັບ ເພື່ອເປີດການຕັ້ງຄ່າຊ່ວຍເຂົ້າເຖິງຂອງ Android ແລະ ເປີດໃຊ້ Screen RecorderX ຫຼື ແຕະ ປະຕິເສດ ເພື່ອຍົກເລີກ.</string>
+    <string name="btn_accept">ຍອມຮັບ</string>
+    <string name="btn_decline">ປະຕິເສດ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ໄດນາ</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>ສະແດງ</item>
+        <item>ເຊື່ອງ</item>
+        <item>ຈາງ</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>ເຕັມ</item>
+        <item>ແອັບ</item>
+        <item>ພື້ນທີ່</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ຊອບແວ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ໄດນາ</item>
+    </string-array>
 </resources>

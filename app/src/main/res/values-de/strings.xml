@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">AUFNAHME STARTEN</string>
     <string name="stop_recording">AUFNAHME STOPPEN</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">SYSTEMKONFIGURATION</string>
     
     <string name="guide_title">ANLEITUNG</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• CODEC: H.264 (Kompatibel), H.265 (Effizient), AV1 (Qualität der nächsten Generation).\n\n• AUSRICHTUNG: Video auf Auto, Hochformat oder Querformat festlegen.\n\n• AUFLÖSUNG: NATIV nutzt die Bildschirmgröße; 4K/2K/FHD legen exakte Pixelmaße fest.\n\n• BILDFREQUENZ: 24-60 (Standard), 90-120 (Ultraflüssig für Spiele).\n\n• BITRATE: Höhere Mbps bedeuten schärfere Details, aber größere Dateien.\n\n• BITRATENMODUS: VBR spart Speicherplatz; CBR hält konstant hohe Qualität.\n\n• AUDIOQUELLE: Stumm, Mikrofon, Interner Systemton oder MIX (Sys+Mikro).\n\n• AUDIOQUALITÄT: Abtastrate und Bitrate für höchste Klangtreue anpassen.</string>
+    <string name="guide_understood">VERSTANDEN</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">SPRACHE</string>
     <string name="btn_view_source">QUELLCODE</string>
     <string name="btn_guide">ANLEITUNG</string>
     <string name="btn_open_recordings">LETZTE\nAUFNAHME</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Erweiterte Einstellungen werden automatisch gespeichert.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">HIER WISCHEN</string>
@@ -142,19 +142,19 @@
     <string name="accessibility_desc">Wird ausschließlich zum Auslösen nativer System-Screenshots während Bildschirmaufzeichnungssitzungen verwendet, ohne die Videoaufnahme zu unterbrechen.</string>
     <string name="widget_quick_record_title">Schnellaufnahme</string>
     <string name="widget_control_center_title">Kontrollzentrum</string>
-    <string name="widget_btn_rec">REC</string>
+    <string name="widget_btn_rec">AUFN</string>
     <string name="widget_btn_stop">STOPP</string>
     <string name="widget_btn_last">LETZTE</string>
     <string name="widget_btn_app">APP</string>
     <string name="widget_btn_bubble">BLASE</string>
-    <string name="widget_btn_cam">CAM</string>
+    <string name="widget_btn_cam">KAM</string>
     <string name="widget_btn_portrait">HOCH</string>
     <string name="widget_btn_landscape">QUER</string>
-    <string name="widget_btn_audio_sys">SYS</string>
+    <string name="widget_btn_audio_sys">SYST</string>
     <string name="widget_btn_audio_mix">SYS+MIK</string>
     <string name="widget_btn_audio_mic">MIK</string>
     <string name="widget_btn_audio_off">AUS</string>
-    <string name="toast_audio_sys">Audio: System (SYS)</string>
+    <string name="toast_audio_sys">Audio: System (SYSTEM)</string>
     <string name="toast_audio_sys_mic">Audio: System + Mikrofon (SYS+MIK)</string>
     <string name="toast_audio_mic">Audio: Mikrofon (MIK)</string>
     <string name="toast_orientation_portrait">Ausrichtung: Hochformat</string>
@@ -193,7 +193,7 @@
     <string name="whats_new_amoled_title">Echtes AMOLED-Design &amp; eigener Speicherordner</string>
     <string name="whats_new_amoled_desc">Tiefschwarze AMOLED-Oberfläche mit dynamischen Akzentfarben, kompakter 40dp-Blase und Anzeige des benutzerdefinierten Speicherorts in der Kopfzeile.</string>
     <string name="toast_no_browser">Keine Browser-App gefunden</string>
-    <string name="header_extras_subsystem">TOOLS &amp; OVERLAYS</string>
+    <string name="header_extras_subsystem">WERKZEUGE &amp; OVERLAYS</string>
     <string name="shizuku_label">SHIZUKU-INTEGRATION</string>
     <string name="shizuku_btn_connect">VERBINDEN</string>
     <string name="shizuku_btn_connected">NEU ERTEILEN</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">SCHLIESSEN</string>
+    <string name="btn_lang_short">SPR.</string>
+    <string name="codec_av1_sw">AV1 SOFT</string>
+    <string name="option_dyn">DYN</string>
+    <string name="countdown_off">AUS</string>
+    <string name="countdown_3s">3 Sek</string>
+    <string name="countdown_5s">5 Sek</string>
+    <string name="dialog_accessibility_disclosure_title">Hinweis zum Bedienungshilfen-Dienst</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX nutzt die Android-API für Bedienungshilfen ausschließlich, um native System-Screenshots auszulösen, wenn du in den schwebenden Steuerelementen auf die Screenshot-Schaltfläche tippst, ohne die Aufnahme zu unterbrechen.\n\nScreen RecorderX liest, sammelt, speichert oder überträgt KEINE Bildschirminhalte, Tastatureingaben oder persönlichen Daten und arbeitet vollständig offline ohne Internetzugriff.\n\nTippe auf AKZEPTIEREN, um die Android-Bedienungshilfen zu öffnen und Screen RecorderX zu aktivieren, oder auf ABLEHNEN zum Abbrechen.</string>
+    <string name="btn_accept">AKZEPTIEREN</string>
+    <string name="btn_decline">ABLEHNEN</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DYN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>SICHTBAR</item>
+        <item>AUSBLENDEN</item>
+        <item>GEIST</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>VOLL</item>
+        <item>APP</item>
+        <item>BEREICH</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOFTWARE)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DYN</item>
+    </string-array>
 </resources>

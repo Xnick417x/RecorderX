@@ -1,1 +1,1 @@
-Screen RecorderX is an application designed for high-fidelity screen capture.
+Crash-safe Rust screen recorder — 4K, 120 FPS, custom area, AMOLED/Frost/Slate.

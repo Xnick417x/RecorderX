@@ -114,7 +114,7 @@
     <string name="notification_saved_title">Registrazione salvata</string>
     <string name="notification_saved_text">Tocca per visualizzare la registrazione in /Movies/RecorderX</string>
     <string name="notification_action_delete">Elimina</string>
-    <string name="notification_active_title">Il registratoreX è attivo</string>
+    <string name="notification_active_title">Screen RecorderX è attivo</string>
     <string name="notification_paused_title">Screen RecorderX è in pausa</string>
     <string name="notification_action_pause">Pausa registrazione</string>
     <string name="notification_action_resume">Riprendi la registrazione</string>

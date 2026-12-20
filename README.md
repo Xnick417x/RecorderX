@@ -75,16 +75,17 @@ https://github.com/user-attachments/assets/924a5939-d5fe-4549-a741-d51d3577d021
 
 1. Clone: `git clone https://github.com/Xnick417x/RecorderX.git`
 2. Environment: JDK 21, Rust toolchain (`aarch64-linux-android` + `armv7-linux-androideabi` targets), Android SDK + NDK.
-3. SDK: `minSdk 29` (Android 10), `compileSdk` & `targetSdk 34` (Android 14).
+3. SDK: `minSdk 29` (Android 10), `compileSdk` & `targetSdk 35` (Android 15), 16 KB ELF page-aligned `arm64-v8a`.
 4. Build native engine:
    ```sh
    cargo test --manifest-path native/Cargo.toml
    CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$NDK_BIN/aarch64-linux-android29-clang" \
+   CARGO_TARGET_AARCH64_LINUX_ANDROID_RUSTFLAGS="-C link-arg=-Wl,-z,max-page-size=16384" \
      cargo build --release --manifest-path native/Cargo.toml --target aarch64-linux-android
    CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER="$NDK_BIN/armv7a-linux-androideabi29-clang" \
      cargo build --release --manifest-path native/Cargo.toml --target armv7-linux-androideabi
    ```
-5. Build APK: Copy `librecorderx_engine.so` into `app/src/main/jniLibs/{arm64-v8a,armeabi-v7a}/` and run `./gradlew assembleDebug` (or `./gradlew assembleRelease` with signing env vars; `dependenciesInfo` disabled for clean, reproducible APKs).
+5. Build APK / AAB: Copy `librecorderx_engine.so` into `app/src/main/jniLibs/{arm64-v8a,armeabi-v7a}/` and run `./gradlew assembleDebug` (or `./gradlew assembleRelease bundleRelease` with signing env vars; `dependenciesInfo` disabled for clean, reproducible builds).
 
 ## DirectAudio / Low-Latency AAudio (MMAP) Disclaimer
 

@@ -114,8 +114,8 @@
     <string name="notification_saved_title">Sazga alyndy</string>
     <string name="notification_saved_text">Movsazgylaryňyzy / Filmler / RecorderX-da görmek üçin basyň</string>
     <string name="notification_action_delete">Öçür</string>
-    <string name="notification_active_title">Diktofon işjeňdir</string>
-    <string name="notification_paused_title">Diktofon duruzyldy</string>
+    <string name="notification_active_title">Screen RecorderX işjeňdir</string>
+    <string name="notification_paused_title">Screen RecorderX duruzyldy</string>
     <string name="notification_action_pause">Ordingazga almagy duruzyň</string>
     <string name="notification_action_resume">Ordingazga almagy dowam etdiriň</string>
     <string name="notification_action_show">Görkez</string>

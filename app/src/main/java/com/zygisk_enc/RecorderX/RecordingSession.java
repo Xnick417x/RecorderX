@@ -305,7 +305,7 @@ public class RecordingSession {
                 Log.d(TAG, "Creating VirtualDisplay (" + vdWidth + "x" + vdHeight
                         + " -> " + activeWidth + "x" + activeHeight + "@" + activeFps + "fps)");
                 virtualDisplay = mediaProjection.createVirtualDisplay(
-                        "RecorderX",
+                        "Screen RecorderX",
                         vdWidth,
                         vdHeight,
                         density,

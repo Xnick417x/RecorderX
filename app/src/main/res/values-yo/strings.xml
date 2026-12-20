@@ -68,7 +68,7 @@
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE NIBI</string>
-    <string name="title_recorder">Agbohunsile</string>
+    <string name="title_recorder">Screen RecorderX</string>
     <string name="saved_in_path">Fipamọ sinu: /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (Ọpọlọpọ ni ibamu pẹlu awọn ẹrọ orin miiran), H.265 (Imudara ti o ga julọ), tabi AV1 (ti o ga julọ ti iran-tẹle).</string>
     <string name="guide_orientation_desc">Titiipa awọn ipin abala fidio ti o gbasilẹ si Aifọwọyi, Aworan (inaro), tabi Ilẹ-ilẹ (petele).</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">Eto Aiyipada</string>
     <string name="naming_template_helper">Tẹ ìpele ìpele ti o fẹ ninu apoti awoṣe lati sọ awọn akọle fidio ti o fipamọ di ti ara ẹni.\n Ṣafikun ibi ipamọ {timestamp} lati rii daju pe gbogbo faili ti ṣeto ni ọkọọkan nipasẹ ọjọ.</string>
     <string name="onboarding_swipe_title">🎨 Ra si Recolor</string>
-    <string name="onboarding_swipe_description">Ra osi tabi sọtun nibikibi lori agbegbe akọle Agbohunsile lati yiyi laarin awọn awọ asẹnti akori ẹlẹwa 12!</string>
+    <string name="onboarding_swipe_description">Ra osi tabi sọtun nibikibi lori agbegbe akọle Screen RecorderX lati yiyi laarin awọn awọ asẹnti akori ẹlẹwa 12!</string>
     <string name="btn_got_it">Ṣe o ri</string>
     <string name="camera_front">Iwaju</string>
     <string name="camera_back">Pada</string>

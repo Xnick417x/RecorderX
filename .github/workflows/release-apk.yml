@@ -1,10 +1,10 @@
-name: Release APK
+name: Release APK & AAB
 
 on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Release tag matching v<versionName> (e.g. v3.2.2a)'
+        description: 'Release tag matching v<versionName> (e.g. v3.2.3)'
         required: true
         type: string
       publish:
@@ -110,14 +110,20 @@ jobs:
           cargo test --manifest-path native/Cargo.toml
           NDK_BIN="${ANDROID_NDK_LATEST_HOME}/toolchains/llvm/prebuilt/linux-x86_64/bin"
           CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="${NDK_BIN}/aarch64-linux-android29-clang" \
+          CARGO_TARGET_AARCH64_LINUX_ANDROID_RUSTFLAGS="-C link-arg=-Wl,-z,max-page-size=16384" \
             cargo build --release --manifest-path native/Cargo.toml --target aarch64-linux-android
           CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER="${NDK_BIN}/armv7a-linux-androideabi29-clang" \
             cargo build --release --manifest-path native/Cargo.toml --target armv7-linux-androideabi
           mkdir -p app/src/main/jniLibs/arm64-v8a app/src/main/jniLibs/armeabi-v7a
           cp native/target/aarch64-linux-android/release/librecorderx_engine.so app/src/main/jniLibs/arm64-v8a/
           cp native/target/armv7-linux-androideabi/release/librecorderx_engine.so app/src/main/jniLibs/armeabi-v7a/
+          python3 -c 'import subprocess, sys
+          out = subprocess.check_output(["readelf", "-lW", "app/src/main/jniLibs/arm64-v8a/librecorderx_engine.so"], text=True)
+          loads = [l.split()[-1] for l in out.splitlines() if l.strip().startswith("LOAD")]
+          assert loads and all(int(a, 16) >= 16384 and int(a, 16) % 16384 == 0 for a in loads), f"Bad ELF LOAD alignment: {loads}"
+          print("Verified 16 KB ELF alignment OK:", loads)'
 
-      - name: Build signed unified release APK
+      - name: Build signed unified release APK & Play AAB
         env:
           KEYSTORE_FILE: ${{ runner.temp }}/recorderx-release.jks
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
@@ -127,27 +133,35 @@ jobs:
         run: |
           rm -f gradle/gradle-daemon-jvm.properties
           chmod +x gradlew
-          ./gradlew assembleRelease --stacktrace
+          ./gradlew assembleRelease bundleRelease --stacktrace
           APK_SRC="app/build/outputs/apk/release/app-release.apk"
+          AAB_SRC="app/build/outputs/bundle/release/app-release.aab"
           test -f "${APK_SRC}"
+          test -f "${AAB_SRC}"
           APKSIGNER=$(find "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/build-tools" -name apksigner | sort -V | tail -n 1)
           "${APKSIGNER}" verify --print-certs "${APK_SRC}"
+          jarsigner -verify "${AAB_SRC}"
           mkdir -p release-out
           cp "${APK_SRC}" "release-out/Screen-RecorderX-${INPUT_TAG}.apk"
+          cp "${AAB_SRC}" "release-out/Screen-RecorderX-${INPUT_TAG}.aab"
           (cd release-out && sha256sum "Screen-RecorderX-${INPUT_TAG}.apk" > SHA256SUMS.txt)
+          (cd release-out && sha256sum "Screen-RecorderX-${INPUT_TAG}.aab" > SHA256SUMS-AAB.txt)
           cat release-out/SHA256SUMS.txt
+          cat release-out/SHA256SUMS-AAB.txt
 
       - name: Clean up temp keystore
         if: always()
         run: rm -f "${RUNNER_TEMP}/recorderx-release.jks"
 
-      - name: Upload release artifact
+      - name: Upload release artifacts (APK + Google Play AAB)
         uses: actions/upload-artifact@v4
         with:
           name: release-${{ inputs.tag }}
           path: |
             release-out/Screen-RecorderX-${{ inputs.tag }}.apk
+            release-out/Screen-RecorderX-${{ inputs.tag }}.aab
             release-out/SHA256SUMS.txt
+            release-out/SHA256SUMS-AAB.txt
           retention-days: 14
 
       - name: Publish GitHub Release

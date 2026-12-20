@@ -94,7 +94,7 @@
     <string name="lang_system_default">የስርዓት ነባሪ</string>
     <string name="naming_template_helper">የተቀመጡ የቪዲዮ አርዕስቶችዎን ለግል ለማበጀት በአብነት ሳጥን ውስጥ የመረጡትን ቅድመ ቅጥያ ይተይቡ።\nእያንዳንዱ ፋይል በቅደም ተከተል በቀን መደራጀቱን ለማረጋገጥ {timestamp} ቦታ ያዡን ጨምሩ።\nልክ ያልሆኑ ቁምፊዎች በራስ ሰር ተወግደዋል፣ ባዶ ከሆነ ንፁህ የጊዜ ማህተም ይደርሳሉ።\nቅርጸት: yyyyMMdd_HHmms (ለምሳሌ ያህል)።</string>
     <string name="onboarding_swipe_title">🎨 ቀለም ለመቀየር ያንሸራትቱ</string>
-    <string name="onboarding_swipe_description">በ12 የሚያማምሩ የገጽታ ማድመቂያ ቀለሞች መካከል ለመሽከርከር ከሪከርክስ አርእስት በላይ ወደ ግራ ወይም ቀኝ ያንሸራትቱ።</string>
+    <string name="onboarding_swipe_description">በ12 የሚያማምሩ የገጽታ ማድመቂያ ቀለሞች መካከል ለመሽከርከር ከScreen RecorderX አርእስት በላይ ወደ ግራ ወይም ቀኝ ያንሸራትቱ።</string>
     <string name="btn_got_it">ገባኝ</string>
     <string name="camera_front">ፊት ለፊት</string>
     <string name="camera_back">ተመለስ</string>

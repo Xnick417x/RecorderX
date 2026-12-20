@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">यहां स्वाइप करें</string>
     <string name="title_recorder">रिकॉर्डर</string>
-    <string name="saved_in_path">इसमें सहेजा गया: /मूवीज़/रिकॉर्डरएक्स</string>
+    <string name="saved_in_path">इसमें सहेजा गया: /मूवीज़/Screen RecorderX</string>
     <string name="guide_codec_desc">H.264 (अन्य खिलाड़ियों के साथ सबसे अधिक संगत), H.265 (अत्यधिक कुशल संपीड़न), या AV1 (अगली पीढ़ी की उच्च गुणवत्ता)।</string>
     <string name="guide_orientation_desc">रिकॉर्ड किए गए वीडियो पहलू अनुपात को ऑटो, पोर्ट्रेट (ऊर्ध्वाधर), या लैंडस्केप (क्षैतिज) पर लॉक करें।</string>
     <string name="guide_resolution_desc">NATIVE आपकी स्क्रीन के सटीक रिज़ॉल्यूशन को कैप्चर करता है। मानक आयामों पर 4K, 2K, FHD, HD और SD लॉक कैप्चर।</string>
@@ -83,7 +83,7 @@
     <string name="dialog_auto_orientation_button_timer">मैं समझता हूं (%d)</string>
     <string name="dialog_auto_orientation_button">मैं समझता हूं</string>
     <string name="dialog_overlay_permission_title">ओवरले अनुमति आवश्यक है</string>
-    <string name="dialog_overlay_permission_message">फ्लोटिंग कंट्रोलर बबल को प्रदर्शित करने के लिए, रिकॉर्डरएक्स को अन्य ऐप्स पर प्रदर्शित करने की अनुमति की आवश्यकता होती है। कृपया इसे अगली स्क्रीन पर प्रदान करें।</string>
+    <string name="dialog_overlay_permission_message">फ्लोटिंग कंट्रोलर बबल को प्रदर्शित करने के लिए, Screen RecorderX को अन्य ऐप्स पर प्रदर्शित करने की अनुमति की आवश्यकता होती है। कृपया इसे अगली स्क्रीन पर प्रदान करें।</string>
     <string name="btn_grant">अनुदान</string>
     <string name="btn_cancel">रद्द करें</string>
     <string name="dialog_av1_software_title">⚠AV1 सॉफ़्टवेयर एन्कोडिंग</string>
@@ -94,7 +94,7 @@
     <string name="lang_system_default">सिस्टम डिफ़ॉल्ट</string>
     <string name="naming_template_helper">अपने सहेजे गए वीडियो शीर्षकों को वैयक्तिकृत करने के लिए टेम्पलेट बॉक्स में अपना पसंदीदा उपसर्ग टाइप करें।\nयह सुनिश्चित करने के लिए {timestamp} प्लेसहोल्डर जोड़ें कि प्रत्येक फ़ाइल दिनांक के अनुसार क्रमिक रूप से व्यवस्थित है।\nअमान्य वर्ण स्वचालित रूप से हटा दिए जाते हैं, खाली होने पर एक साफ टाइमस्टैम्प पर डिफ़ॉल्ट होता है।\nप्रारूप: yyyyMMdd_HHmmss (उदाहरण के लिए) 20260712_143000).</string>
     <string name="onboarding_swipe_title">🎨रंग बदलने के लिए स्वाइप करें</string>
-    <string name="onboarding_swipe_description">12 भव्य थीम उच्चारण रंगों के बीच चक्र करने के लिए रिकॉर्डरएक्स शीर्षक क्षेत्र पर कहीं भी बाएं या दाएं स्वाइप करें!</string>
+    <string name="onboarding_swipe_description">12 भव्य थीम उच्चारण रंगों के बीच चक्र करने के लिए Screen RecorderX शीर्षक क्षेत्र पर कहीं भी बाएं या दाएं स्वाइप करें!</string>
     <string name="btn_got_it">समझ गया</string>
     <string name="camera_front">सामने</string>
     <string name="camera_back">वापस</string>
@@ -114,8 +114,8 @@
     <string name="notification_saved_title">रिकॉर्डिंग सहेजी गई</string>
     <string name="notification_saved_text">/Movies/RecorderX में अपनी रिकॉर्डिंग देखने के लिए टैप करें</string>
     <string name="notification_action_delete">हटाएँ</string>
-    <string name="notification_active_title">रिकॉर्डरएक्स सक्रिय है</string>
-    <string name="notification_paused_title">रिकॉर्डरएक्स रोक दिया गया है</string>
+    <string name="notification_active_title">Screen RecorderX सक्रिय है</string>
+    <string name="notification_paused_title">Screen RecorderX रोक दिया गया है</string>
     <string name="notification_action_pause">रिकॉर्डिंग रोकें</string>
     <string name="notification_action_resume">रिकॉर्डिंग फिर से शुरू करें</string>
     <string name="notification_action_show">दिखाओ</string>
@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">स्क्रीन कैप्चर अनुमति अस्वीकृत</string>
     <string name="toast_start_recorder_failed">रिकॉर्डर प्रारंभ करने में विफल</string>
     <string name="toast_copied_timestamp">{timestamp} को क्लिपबोर्ड पर कॉपी किया गया</string>
-    <string name="toast_accessibility_permission_mic">कृपया माइक को नियंत्रित करने के लिए रिकॉर्डरएक्स के लिए एक्सेसिबिलिटी अनुमति सक्षम करें</string>
-    <string name="toast_camera_permission_required">कृपया रिकॉर्डरएक्स में कैमरे की अनुमति दें</string>
-    <string name="toast_accessibility_permission_screenshot">कृपया स्क्रीनशॉट लेने के लिए रिकॉर्डरएक्स के लिए एक्सेसिबिलिटी अनुमति सक्षम करें</string>
+    <string name="toast_accessibility_permission_mic">कृपया माइक को नियंत्रित करने के लिए Screen RecorderX के लिए एक्सेसिबिलिटी अनुमति सक्षम करें</string>
+    <string name="toast_camera_permission_required">कृपया Screen RecorderX में कैमरे की अनुमति दें</string>
+    <string name="toast_accessibility_permission_screenshot">कृपया स्क्रीनशॉट लेने के लिए Screen RecorderX के लिए एक्सेसिबिलिटी अनुमति सक्षम करें</string>
     <string name="toast_recording_deleted">रिकॉर्डिंग हटा दी गई</string>
     <string name="toast_hardware_av1_not_found">हार्डवेयर AV1 नहीं मिला. सॉफ़्टवेयर AV1 मोड में रिकॉर्डिंग…</string>
     <string name="toast_codec_fallback">%1$s में कोई हार्डवेयर एनकोडर नहीं है, इसके बजाय %2$s में रिकॉर्डिंग की जा रही है।</string>

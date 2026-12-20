@@ -114,8 +114,8 @@
     <string name="notification_saved_title">ರೆಕಾರ್ಡಿಂಗ್ ಉಳಿಸಲಾಗಿದೆ</string>
     <string name="notification_saved_text">/Movies/RecorderX ನಲ್ಲಿ ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್ ವೀಕ್ಷಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
     <string name="notification_action_delete">ಅಳಿಸಿ</string>
-    <string name="notification_active_title">ರೆಕಾರ್ಡರ್ಎಕ್ಸ್ ಸಕ್ರಿಯವಾಗಿದೆ</string>
-    <string name="notification_paused_title">ರೆಕಾರ್ಡರ್ಎಕ್ಸ್ ಅನ್ನು ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="notification_active_title">Screen RecorderX ಸಕ್ರಿಯವಾಗಿದೆ</string>
+    <string name="notification_paused_title">Screen RecorderX ಅನ್ನು ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ</string>
     <string name="notification_action_pause">ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ವಿರಾಮಗೊಳಿಸಿ</string>
     <string name="notification_action_resume">ರೆಕಾರ್ಡಿಂಗ್ ಪುನರಾರಂಭಿಸಿ</string>
     <string name="notification_action_show">ತೋರಿಸು</string>
@@ -138,7 +138,7 @@
     <string name="toast_hardware_av1_not_found">ಹಾರ್ಡ್‌ವೇರ್ AV1 ಕಂಡುಬಂದಿಲ್ಲ. ಸಾಫ್ಟ್‌ವೇರ್ AV1 ಮೋಡ್‌ನಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
     <string name="toast_codec_fallback">%1$s ಇಲ್ಲಿ ಯಾವುದೇ ಹಾರ್ಡ್‌ವೇರ್ ಎನ್‌ಕೋಡರ್ ಅನ್ನು ಹೊಂದಿಲ್ಲ, ಬದಲಿಗೆ %2$s ನಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ.</string>
     <string name="toast_hardware_overloaded">ಹಾರ್ಡ್‌ವೇರ್ ಓವರ್‌ಲೋಡ್ ಆಗಿದೆ. ಸ್ವಯಂ ಡೌನ್‌ಗ್ರೇಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
-    <string name="toast_screenshot_saved">ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು ಪಿಕ್ಚರ್ಸ್/ರೆಕಾರ್ಡರ್ಎಕ್ಸ್‌ಗೆ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="toast_screenshot_saved">ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು ಪಿಕ್ಚರ್ಸ್/Screen RecorderX‌ಗೆ ಉಳಿಸಲಾಗಿದೆ</string>
     <string name="accessibility_desc">ವೀಡಿಯೊ ಸೆರೆಹಿಡಿಯುವಿಕೆಯನ್ನು ಅಡ್ಡಿಪಡಿಸದೆಯೇ ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ ಸೆಷನ್‌ಗಳಲ್ಲಿ ಸ್ಥಳೀಯ ಸಿಸ್ಟಮ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳನ್ನು ಪ್ರಚೋದಿಸಲು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ.</string>
     <string name="widget_quick_record_title">ತ್ವರಿತ ರೆಕಾರ್ಡ್</string>
     <string name="widget_control_center_title">ನಿಯಂತ್ರಣ ಕೇಂದ್ರ</string>

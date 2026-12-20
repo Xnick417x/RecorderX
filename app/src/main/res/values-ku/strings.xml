@@ -131,9 +131,9 @@
     <string name="toast_screen_capture_denied">Destûra girtina ekranê hate redkirin</string>
     <string name="toast_start_recorder_failed">Destpêkirina tomarkirinê biserneket</string>
     <string name="toast_copied_timestamp">{timestamp} li klîpboardê hate kopîkirin</string>
-    <string name="toast_accessibility_permission_mic">Ji kerema xwe destûra gihîştinê ji bo kontrolkirina mîkrofonê çalak bike</string>
+    <string name="toast_accessibility_permission_mic">Ji kerema xwe destûra gihîştinê ji bo Screen RecorderX ji bo kontrolkirina mîkrofonê çalak bike</string>
     <string name="toast_camera_permission_required">Ji kerema xwe destûra kamerayê li Screen RecorderX bide</string>
-    <string name="toast_accessibility_permission_screenshot">Ji kerema xwe destûra gihîştinê ji bo kişandina dîmenan çalak bike</string>
+    <string name="toast_accessibility_permission_screenshot">Ji kerema xwe destûra gihîştinê ji bo Screen RecorderX ji bo kişandina dîmenan çalak bike</string>
     <string name="toast_recording_deleted">Tomar hate jêbirin</string>
     <string name="toast_hardware_av1_not_found">Hardware AV1 nehate dîtin. Di moda Software AV1 de tê tomarkirin…</string>
     <string name="toast_codec_fallback">Li vir kodkera hardware ya %1$s tune ye, li şûna wê di %2$s de tê tomarkirin.</string>

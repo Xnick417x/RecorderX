@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace "com.zygisk_enc.RecorderX"
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         applicationId "com.zygisk_enc.RecorderX.xnick"
         minSdk 29
-        targetSdk 34
+        targetSdk 35
         versionCode 15
         versionName "3.2.3"
 
@@ -53,6 +53,20 @@ android {
     dependenciesInfo {
         includeInBundle = false
         includeInApk = false
+    }
+
+    // Keep native .so uncompressed and 16 KB ZIP-aligned in APK and AAB.
+    packaging {
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
+
+    // Keep all 80 locales bundled in AAB so the in-app language picker works.
+    bundle {
+        language {
+            enableSplit = false
+        }
     }
 
     testOptions {

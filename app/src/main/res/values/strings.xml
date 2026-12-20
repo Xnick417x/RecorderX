@@ -330,4 +330,8 @@
     <string name="about_btn_github" tools:ignore="MissingTranslation">GITHUB</string>
     <string name="about_btn_kofi" tools:ignore="MissingTranslation">KO-FI</string>
     <string name="about_btn_close" tools:ignore="MissingTranslation">CLOSE</string>
+    <string name="dialog_accessibility_disclosure_title" tools:ignore="MissingTranslation">Accessibility Service Disclosure</string>
+    <string name="dialog_accessibility_disclosure_message" tools:ignore="MissingTranslation">Screen RecorderX uses Android\'s Accessibility Service API solely to trigger native system screenshots when you tap the Screenshot button in the floating controls, without interrupting your recording.\n\nScreen RecorderX does NOT read, collect, store, or transmit screen content, keystrokes, or personal data, and works completely offline with zero internet access.\n\nTap ACCEPT to open Android Accessibility Settings and enable Screen RecorderX, or DECLINE to cancel.</string>
+    <string name="btn_accept" tools:ignore="MissingTranslation">ACCEPT</string>
+    <string name="btn_decline" tools:ignore="MissingTranslation">DECLINE</string>
 </resources>

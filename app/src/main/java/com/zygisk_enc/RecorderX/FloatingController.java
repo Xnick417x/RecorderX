@@ -269,26 +269,9 @@ public class FloatingController {
             });
             
             btnMic = createMenuButton(new MicIconDrawable(service.isMicMuted()), v -> {
-                RecorderAccessibilityService accessService = RecorderAccessibilityService.getInstance();
-                if (accessService != null) {
-                    // Accessibility service active — toggle mic normally
-                    boolean nextMuted = !service.isMicMuted();
-                    service.setMicMuted(nextMuted);
-                    ((ImageView) v).setImageDrawable(new MicIconDrawable(nextMuted));
-                } else {
-                    // Accessibility service not enabled — guide user to enable it
-                    android.widget.Toast.makeText(context,
-                            R.string.toast_accessibility_permission_mic,
-                            android.widget.Toast.LENGTH_SHORT).show();
-                    try {
-                        android.content.Intent intent = new android.content.Intent(
-                                android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS);
-                        intent.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);
-                        context.startActivity(intent);
-                    } catch (Exception e) {
-                        android.util.Log.e("FloatingController", "Could not open accessibility settings", e);
-                    }
-                }
+                boolean nextMuted = !service.isMicMuted();
+                service.setMicMuted(nextMuted);
+                ((ImageView) v).setImageDrawable(new MicIconDrawable(nextMuted));
             });
             
             ImageView btnBrush = createMenuButton(new BrushController.BrushIconDrawable(), v -> {

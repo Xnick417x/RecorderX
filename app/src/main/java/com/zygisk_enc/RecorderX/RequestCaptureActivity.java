@@ -2,21 +2,37 @@ package com.zygisk_enc.RecorderX;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.Dialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.graphics.Color;
+import android.graphics.Typeface;
+import android.graphics.drawable.ColorDrawable;
+import android.graphics.drawable.GradientDrawable;
 import android.media.projection.MediaProjectionManager;
 import android.os.Build;
 import android.os.Bundle;
+import android.provider.Settings;
+import android.util.TypedValue;
+import android.view.Gravity;
+import android.view.View;
+import android.view.Window;
+import android.view.WindowManager;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
 import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.content.ContextCompat;
+import java.util.Locale;
 
 // Transparent bridge launching MediaProjection and runtime permission prompts
 public class RequestCaptureActivity extends Activity {
     public static final String ACTION_REQUEST_CAMERA = "com.zygisk_enc.RecorderX.ACTION_REQUEST_CAMERA";
+    public static final String ACTION_ACCESSIBILITY_DISCLOSURE = "com.zygisk_enc.RecorderX.ACTION_ACCESSIBILITY_DISCLOSURE";
     private static final int REQUEST_CODE = 2000;
     private static final int REQUEST_CODE_CAMERA = 2001;
     private static final int REQUEST_CODE_NOTIF = 2002;
@@ -68,6 +84,10 @@ public class RequestCaptureActivity extends Activity {
         } else if (getIntent() != null) {
             overrideResolution = getIntent().getIntExtra(RecorderService.EXTRA_OVERRIDE_RESOLUTION, -1);
         }
+        if (ACTION_ACCESSIBILITY_DISCLOSURE.equals(action)) {
+            showAccessibilityDisclosureDialog();
+            return;
+        }
         if (ACTION_REQUEST_CAMERA.equals(action)) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
                 if (!permissionChecker.hasPermission(this, Manifest.permission.CAMERA)) {
@@ -94,6 +114,112 @@ public class RequestCaptureActivity extends Activity {
             return;
         }
         launchProjectionIntent();
+    }
+
+    private void showAccessibilityDisclosureDialog() {
+        int accent = GlassStyleHelper.getActiveAccentColor(this);
+        int pad = GlassStyleHelper.dpToPx(this, 18f);
+        Dialog dlg = new Dialog(this);
+        dlg.requestWindowFeature(Window.FEATURE_NO_TITLE);
+
+        LinearLayout card = new LinearLayout(this);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setPadding(pad, pad, pad, pad);
+        card.setBackground(GlassStyleHelper.createThemedOverlayDrawable(this, 20f, accent));
+
+        TextView tvTitle = new TextView(this);
+        tvTitle.setText(getString(R.string.dialog_accessibility_disclosure_title).toUpperCase(Locale.ROOT));
+        tvTitle.setTextColor(accent);
+        tvTitle.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f);
+        tvTitle.setTypeface(Typeface.MONOSPACE, Typeface.BOLD);
+        tvTitle.setLetterSpacing(0.08f);
+        LinearLayout.LayoutParams tlp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        tlp.bottomMargin = GlassStyleHelper.dpToPx(this, 12f);
+        card.addView(tvTitle, tlp);
+
+        ScrollView scroll = new ScrollView(this);
+        TextView body = new TextView(this);
+        body.setText(R.string.dialog_accessibility_disclosure_message);
+        body.setTextColor(0xFFE2E8F0);
+        body.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f);
+        body.setLineSpacing(GlassStyleHelper.dpToPx(this, 3f), 1.0f);
+        scroll.addView(body);
+        LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        slp.bottomMargin = GlassStyleHelper.dpToPx(this, 16f);
+        card.addView(scroll, slp);
+
+        LinearLayout btnRow = new LinearLayout(this);
+        btnRow.setOrientation(LinearLayout.HORIZONTAL);
+
+        TextView btnDecline = createDisclosureButton(getString(R.string.btn_decline), accent, false, v -> {
+            dlg.dismiss();
+            finish();
+        });
+        LinearLayout.LayoutParams dlp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
+        dlp.rightMargin = GlassStyleHelper.dpToPx(this, 8f);
+        btnRow.addView(btnDecline, dlp);
+
+        TextView btnAccept = createDisclosureButton(getString(R.string.btn_accept), accent, true, v -> {
+            dlg.dismiss();
+            try {
+                Intent intent = new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS);
+                intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                startActivity(intent);
+            } catch (Exception ignored) {}
+            finish();
+        });
+        btnRow.addView(btnAccept, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        card.addView(btnRow);
+
+        dlg.setContentView(card);
+        dlg.setOnDismissListener(d -> {
+            if (!isFinishing()) {
+                finish();
+            }
+        });
+        Window win = dlg.getWindow();
+        if (win != null) {
+            win.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+            win.setDimAmount(0.68f);
+            if (GlassStyleHelper.isFrostFlavor(this) && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                win.addFlags(WindowManager.LayoutParams.FLAG_BLUR_BEHIND);
+                WindowManager.LayoutParams attrs = win.getAttributes();
+                attrs.setBlurBehindRadius(GlassStyleHelper.dpToPx(this, 16f));
+                win.setAttributes(attrs);
+            }
+            int maxW = Math.min(
+                    Math.round(getResources().getDisplayMetrics().widthPixels * 0.90f),
+                    GlassStyleHelper.dpToPx(this, 420f));
+            win.setLayout(maxW, WindowManager.LayoutParams.WRAP_CONTENT);
+        }
+        dlg.show();
+    }
+
+    private TextView createDisclosureButton(String label, int accent, boolean primary, View.OnClickListener onClick) {
+        TextView btn = new TextView(this);
+        btn.setText(label.toUpperCase(Locale.ROOT));
+        btn.setGravity(Gravity.CENTER);
+        btn.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f);
+        btn.setTypeface(Typeface.DEFAULT_BOLD);
+        int hPad = GlassStyleHelper.dpToPx(this, 16f);
+        int vPad = GlassStyleHelper.dpToPx(this, 11f);
+        btn.setPadding(hPad, vPad, hPad, vPad);
+        GradientDrawable bg = new GradientDrawable();
+        bg.setCornerRadius(GlassStyleHelper.dpToPx(this, 12f));
+        if (primary) {
+            bg.setColor(accent);
+            double lum = (0.299 * Color.red(accent) + 0.587 * Color.green(accent) + 0.114 * Color.blue(accent)) / 255.0;
+            btn.setTextColor(lum > 0.52 ? 0xFF06090F : Color.WHITE);
+        } else {
+            bg.setColor(GlassStyleHelper.withAlpha(accent, 22));
+            bg.setStroke(Math.max(1, GlassStyleHelper.dpToPx(this, 1.1f)), GlassStyleHelper.withAlpha(accent, 150));
+            btn.setTextColor(Color.WHITE);
+        }
+        btn.setBackground(bg);
+        btn.setOnClickListener(onClick);
+        return btn;
     }
 
     private void launchProjectionIntent() {

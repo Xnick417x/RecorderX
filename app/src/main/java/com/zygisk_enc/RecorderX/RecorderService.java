@@ -880,13 +880,15 @@ public class RecorderService extends Service {
                 if (onCompleted != null) onCompleted.run();
             } else {
                 mainHandler.post(() -> {
-                    android.widget.Toast.makeText(getApplicationContext(), R.string.toast_accessibility_permission_screenshot, android.widget.Toast.LENGTH_LONG).show();
                     try {
-                        Intent intent = new Intent(android.provider.Settings.ACTION_ACCESSIBILITY_SETTINGS);
-                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                        Intent intent = new Intent(this, RequestCaptureActivity.class);
+                        intent.setAction(RequestCaptureActivity.ACTION_ACCESSIBILITY_DISCLOSURE);
+                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                                | Intent.FLAG_ACTIVITY_NO_USER_ACTION
+                                | Intent.FLAG_ACTIVITY_NO_ANIMATION);
                         startActivity(intent);
                     } catch (Exception e) {
-                        Log.e(TAG, "Could not launch accessibility settings", e);
+                        Log.e(TAG, "Could not launch accessibility disclosure", e);
                     }
                 });
                 if (onCompleted != null) onCompleted.run();

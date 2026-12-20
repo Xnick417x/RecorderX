@@ -101,6 +101,12 @@ Low-latency AAudio streams use Android's **MMAP NOIRQ** fast path, which sends a
 - **Or switch audio modes in your emulator** — use **PulseAudio** or set DirectAudio performance mode to **Normal (`PERF=0`)** if you need to start/stop recordings mid-game.
 - *(If you already started recording mid-game, briefly toggling Bluetooth/headphones or nudging DirectAudio's live buffer/`PERF` setting forces the stream to reopen onto the capturable path.)*
 
+## Support
+
+Screen RecorderX is 100% free, open-source, and ad-free with zero tracking. If it has helped you, please consider supporting ongoing development on Ko-fi — it means the world and thank you for your support!
+
+<a href="https://ko-fi.com/xnick417x"><img src="https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" height="40" alt="Support on Ko-fi"></a>
+
 ## Upstream & Credits
 
 Built on upstream [**snap24/RecorderX**](https://github.com/snap24/RecorderX), originally created and maintained by **Chinmai H B (snap24)**.

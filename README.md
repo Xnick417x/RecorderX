@@ -75,7 +75,7 @@ https://github.com/user-attachments/assets/924a5939-d5fe-4549-a741-d51d3577d021
 
 1. Clone: `git clone https://github.com/Xnick417x/RecorderX.git`
 2. Environment: JDK 21, Rust toolchain (`aarch64-linux-android` + `armv7-linux-androideabi` targets), Android SDK + NDK.
-3. SDK: `minSdk 29` (Android 10), `compileSdk` & `targetSdk 35` (Android 15), 16 KB ELF page-aligned `arm64-v8a`.
+3. SDK: `minSdk 29` (Android 10), `compileSdk` & `targetSdk 36` (Android 16), 16 KB ELF page-aligned `arm64-v8a`.
 4. Build native engine:
    ```sh
    cargo test --manifest-path native/Cargo.toml

@@ -114,9 +114,10 @@ jobs:
             cargo build --release --manifest-path native/Cargo.toml --target aarch64-linux-android
           CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER="${NDK_BIN}/armv7a-linux-androideabi29-clang" \
             cargo build --release --manifest-path native/Cargo.toml --target armv7-linux-androideabi
-          mkdir -p app/src/main/jniLibs/arm64-v8a app/src/main/jniLibs/armeabi-v7a
+          mkdir -p app/src/main/jniLibs/arm64-v8a app/src/main/jniLibs/armeabi-v7a release-out
           cp native/target/aarch64-linux-android/release/librecorderx_engine.so app/src/main/jniLibs/arm64-v8a/
           cp native/target/armv7-linux-androideabi/release/librecorderx_engine.so app/src/main/jniLibs/armeabi-v7a/
+          (cd app/src/main/jniLibs && zip -r "../../../../release-out/native-debug-symbols-${{ inputs.tag }}.zip" arm64-v8a armeabi-v7a)
           python3 -c 'import subprocess, sys
           out = subprocess.check_output(["readelf", "-lW", "app/src/main/jniLibs/arm64-v8a/librecorderx_engine.so"], text=True)
           loads = [l.split()[-1] for l in out.splitlines() if l.strip().startswith("LOAD")]
@@ -141,9 +142,13 @@ jobs:
           APKSIGNER=$(find "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/build-tools" -name apksigner | sort -V | tail -n 1)
           "${APKSIGNER}" verify --print-certs "${APK_SRC}"
           jarsigner -verify "${AAB_SRC}"
+          unzip -l "${AAB_SRC}" | grep -i "debugsymbols" || echo "Note: standalone native-debug-symbols zip exported in release-out"
           mkdir -p release-out
           cp "${APK_SRC}" "release-out/Screen-RecorderX-${INPUT_TAG}.apk"
           cp "${AAB_SRC}" "release-out/Screen-RecorderX-${INPUT_TAG}.aab"
+          if [ -f "app/build/outputs/mapping/release/mapping.txt" ]; then
+            cp "app/build/outputs/mapping/release/mapping.txt" "release-out/mapping-${INPUT_TAG}.txt"
+          fi
           (cd release-out && sha256sum "Screen-RecorderX-${INPUT_TAG}.apk" > SHA256SUMS.txt)
           (cd release-out && sha256sum "Screen-RecorderX-${INPUT_TAG}.aab" > SHA256SUMS-AAB.txt)
           cat release-out/SHA256SUMS.txt
@@ -153,7 +158,7 @@ jobs:
         if: always()
         run: rm -f "${RUNNER_TEMP}/recorderx-release.jks"
 
-      - name: Upload release artifacts (APK + Google Play AAB)
+      - name: Upload release artifacts (APK + Google Play AAB & symbols)
         uses: actions/upload-artifact@v4
         with:
           name: release-${{ inputs.tag }}
@@ -162,6 +167,8 @@ jobs:
             release-out/Screen-RecorderX-${{ inputs.tag }}.aab
             release-out/SHA256SUMS.txt
             release-out/SHA256SUMS-AAB.txt
+            release-out/native-debug-symbols-${{ inputs.tag }}.zip
+            release-out/mapping-${{ inputs.tag }}.txt
           retention-days: 14
 
       - name: Publish GitHub Release

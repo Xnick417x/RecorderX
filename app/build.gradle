@@ -4,13 +4,17 @@ plugins {
 
 android {
     namespace "com.zygisk_enc.RecorderX"
-    compileSdk 35
+    compileSdk 36
+    def envNdk = System.getenv("ANDROID_NDK_LATEST_HOME") ?: System.getenv("ANDROID_NDK_HOME")
+    if (envNdk) {
+        ndkPath envNdk
+    }
 
     defaultConfig {
         applicationId "com.zygisk_enc.RecorderX.xnick"
         minSdk 29
-        targetSdk 35
-        versionCode 16
+        targetSdk 36
+        versionCode 17
         versionName "3.2.3"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -36,6 +40,9 @@ android {
         release {
             minifyEnabled true
             proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+            ndk {
+                debugSymbolLevel "FULL"
+            }
             if (System.getenv("KEYSTORE_FILE")) {
                 signingConfig signingConfigs.release
             }

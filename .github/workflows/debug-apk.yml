@@ -62,6 +62,8 @@ jobs:
           mkdir -p app/src/main/jniLibs/arm64-v8a app/src/main/jniLibs/armeabi-v7a
           cp native/target/aarch64-linux-android/release/librecorderx_engine.so app/src/main/jniLibs/arm64-v8a/
           cp native/target/armv7-linux-androideabi/release/librecorderx_engine.so app/src/main/jniLibs/armeabi-v7a/
+          "${NDK_BIN}/llvm-strip" --strip-unneeded app/src/main/jniLibs/arm64-v8a/librecorderx_engine.so
+          "${NDK_BIN}/llvm-strip" --strip-unneeded app/src/main/jniLibs/armeabi-v7a/librecorderx_engine.so
           python3 -c 'import subprocess, sys
           out = subprocess.check_output(["readelf", "-lW", "app/src/main/jniLibs/arm64-v8a/librecorderx_engine.so"], text=True)
           loads = [l.split()[-1] for l in out.splitlines() if l.strip().startswith("LOAD")]

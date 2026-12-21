@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">БИЧЛЭГ ЭХЛҮҮЛЭХ</string>
     <string name="stop_recording">БИЧЛЭГ ЗОГСООХ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">СИСТЕМИЙН ТОХИРГОО</string>
     
     <string name="guide_title">ЗААВАР</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• КОДЕК: H.264 (нийцтэй), H.265 (үр ашигтай), AV1 (шинэ үеийн чанар).\n\n• БАЙРЛАЛ: видеоны харьцааг авто, босоо эсвэл хэвтээ байрлалд түгжинэ.\n\n• НЯГТРАЛ: АНХНЫ нь дэлгэцийн хэмжээг ашиглана; 4K/2K/FHD нь яг пикселийн хэмжээг тогтооно.\n\n• КАДРЫН ХУРД: 24-60 (стандарт), 90-120 (тоглоомд хэт жигд).\n\n• БИТРЕЙТ: өндөр Mbps нь илүү тод нарийвчлал өгөх боловч файлын хэмжээг томруулна.\n\n• БИТРЕЙТ РЕЖИМ: VBR нь зай хэмнэнэ; CBR нь тогтмол өндөр чанарыг хадгална.\n\n• АУДИО ЭХ СУРВАЛЖ: чимээгүй, микрофон, системийн дотоод дуу эсвэл MIX (систем+мик).\n\n• АУДИО ЧАНАР: дууны цэвэр байдлын тулд түүвэрлэлтийн давтамж болон битрейтийг тохируулна.</string>
+    <string name="guide_understood">ОЙЛГОЛОО</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ХЭЛ</string>
     <string name="btn_view_source">ЭХ СУРВАЛЖ</string>
     <string name="btn_guide">ЗААВАР</string>
     <string name="btn_open_recordings">СҮҮЛИЙН БИЧЛЭГ\nНЭЭХ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Нарийвчилсан тохиргоонууд автоматаар хадгалагдана.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ЭНД ШУУД АВНА УУ</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">Тусгай бичих бүс хадгалагдлаа</string>
     <string name="toast_crop_overlay_permission">Бичих бүсийг сонгохын тулд бусад апп дээр харуулах зөвшөөрөл олгоно уу</string>
     <string name="header_appearance">ГАДНА ТӨРХ</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">АМОЛЕД</string>
     <string name="theme_frost">ЦАН</string>
     <string name="theme_slate">ЗАНАР</string>
     <string name="accent_color_label">ОНЦЛОХ ӨНГӨ</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ХААХ</string>
+    <string name="btn_lang_short">ХЭЛ</string>
+    <string name="codec_av1_sw">AV1 ПХ</string>
+    <string name="option_dyn">ДИН</string>
+    <string name="countdown_off">ХААХ</string>
+    <string name="countdown_3s">3С</string>
+    <string name="countdown_5s">5С</string>
+    <string name="dialog_accessibility_disclosure_title">Хандалтын үйлчилгээний мэдэгдэл</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX нь хөвөгч удирдлага дээрх дэлгэцийн агшин товчийг дарахад бичлэгийг тасалдуулахгүйгээр системийн дэлгэцийн агшин авах зорилгоор л Android-ийн хандалтын үйлчилгээний API-г ашигладаг.\n\nScreen RecorderX нь дэлгэцийн агуулга, товчлуурын даралт болон хувийн мэдээллийг уншдаггүй, цуглуулдаггүй, хадгалдаггүй, дамжуулдаггүй бөгөөд интернет холболтгүйгээр бүрэн офлайн ажилладаг.\n\nAndroid-ийн хандалтын тохиргоог нээж Screen RecorderX-ийг идэвхжүүлэхийн тулд ЗӨВШӨӨРӨХ, эсвэл цуцлахын тулд ТАТГАЛЗАХ дээр дарна уу.</string>
+    <string name="btn_accept">ЗӨВШӨӨРӨХ</string>
+    <string name="btn_decline">ТАТГАЛЗАХ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ДИН</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>ИЛ</item>
+        <item>НУУХ</item>
+        <item>СҮҮДЭР</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>БҮТЭН</item>
+        <item>АПП</item>
+        <item>ХЭСЭГ</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ПРОГРАММ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ДИН</item>
+    </string-array>
 </resources>

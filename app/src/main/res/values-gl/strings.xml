@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">INICIAR GRAVACIÓN</string>
     <string name="stop_recording">PARAR GRAVACIÓN</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">CONFIGURACIÓN DO SISTEMA</string>
     
     <string name="guide_title">GUÍA</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• CÓDEC: H.264 (compatible), H.265 (eficiente), AV1 (calidade de nova xeración).\n\n• ORIENTACIÓN: Bloquea a relación de aspecto do vídeo en Automática, Vertical ou Horizontal.\n\n• RESOLUCIÓN: NATIVA usa o tamaño da pantalla; 4K/2K/FHD establecen dimensións exactas en píxeles.\n\n• FOTOGRAMAS: 24-60 (estándar), 90-120 (ultra fluído para xogos).\n\n• TAXA DE BITS: Máis Mbps significa detalles máis nítidos, pero ficheiros máis grandes.\n\n• MODO DE BITS: VBR aforra espazo; CBR mantén unha calidade alta constante.\n\n• FONTE DE AUDIO: Silencio, Micrófono, Audio interno do sistema ou MISTURA (Sis+Mic).\n\n• CALIDADE DE AUDIO: Axusta a frecuencia de mostraxe e a taxa de bits para maior fidelidade sonora.</string>
+    <string name="guide_understood">ENTENDIDO</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">IDIOMA</string>
     <string name="btn_view_source">FONTE</string>
     <string name="btn_guide">GUÍA</string>
     <string name="btn_open_recordings">ABRIR ÚLTIMA\nGRAVACIÓN</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Os axustes avanzados gárdanse automaticamente.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">PASAR AQUÍ</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">Úsase unicamente para activar capturas de pantalla do sistema nativo durante as sesións de gravación de pantalla sen interromper a captura de vídeo.</string>
     <string name="widget_quick_record_title">Gravación rápida</string>
     <string name="widget_control_center_title">Centro de control</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">GRAV</string>
+    <string name="widget_btn_stop">PARAR</string>
     <string name="widget_btn_last">ÚLTIMA</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">APLI</string>
     <string name="widget_btn_bubble">BURBULLA</string>
     <string name="widget_btn_cam">CÁM</string>
     <string name="widget_btn_portrait">VERT</string>
     <string name="widget_btn_landscape">HORIZ</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
+    <string name="widget_btn_audio_sys">SIS</string>
+    <string name="widget_btn_audio_mix">SIS+MIC</string>
     <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_off">SIL</string>
     <string name="toast_audio_sys">Audio: Sistema (SYS)</string>
     <string name="toast_audio_sys_mic">Audio: Sistema + Micrófono (SYS+MIC)</string>
     <string name="toast_audio_mic">Audio: Micrófono (MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">PECHAR</string>
+    <string name="btn_lang_short">LING</string>
+    <string name="codec_av1_sw">AV1 SOF</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">NON</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Aviso do servizo de accesibilidade</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX utiliza a API do servizo de accesibilidade de Android unicamente para realizar capturas de pantalla do sistema cando tocas o botón Captura nos controis flotantes, sen interromper a gravación.\n\nScreen RecorderX NON le, recompila, almacena nin transmite contido da pantalla, pulsacións de teclas nin datos persoais, e funciona completamente sen conexión e sen acceso a Internet.\n\nToca ACEPTAR para abrir os axustes de accesibilidade de Android e activar Screen RecorderX, ou REXEITAR para cancelar.</string>
+    <string name="btn_accept">ACEPTAR</string>
+    <string name="btn_decline">REXEITAR</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>VISIBLE</item>
+        <item>OCULTAR</item>
+        <item>FANTASMA</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>TOTAL</item>
+        <item>APLI</item>
+        <item>ÁREA</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOFTWARE)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

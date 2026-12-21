@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">BẸ̀RẸ̀ GBÍGBÀ</string>
     <string name="stop_recording">DADURO GBÍGBÀ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">ÈTÒ ÈRỌ</string>
     
     <string name="guide_title">ITỌ́SỌ́NÀ</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KÓDẸ́Ẹ̀KÌ: H.264 (Bá gbogbo mu), H.265 (Tó ṣe pàtàkì), AV1 (Dídára ìgbàlódé).\n\n• ÌDÚRÓ: Tì fídíò mọ́ ìwọ̀n Aládàáṣe, Ìnáàró, tàbí Ìpẹ̀tẹ́lẹ̀.\n\n• ÌPÍNLẸ̀: ÀBÍNIBÍ lo ìwọ̀n ojú ìbòjú; 4K/2K/FHD ṣètò ìwọ̀n píkísẹ́lì gan-an.\n\n• ÌYÁRA FÚRÉMÙ: 24-60 (Déédéé), 90-120 (Dídán jù lọ fún eré).\n\n• ÌYÁRA BÍÌTÌ: Mbps gíga túmọ̀ sí àwòrán tó mọ́ kedere ṣùgbọ́n fáìlì tó tóbi jù.\n\n• ÀYÈ BITRATE: VBR fi àyè pamọ́; CBR pa dídára gíga mọ́ déédéé.\n\n• ORÍSUN OHÙN: Ìdákẹ́jẹ́ẹ́, Makirofóònù, Ohùn Èrọ inú, tàbí ÀDÀPỌ̀ (Sís+Mík).\n\n• DÍDÁRA OHÙN: Ṣàtúnṣe ìwọ̀n àpẹẹrẹ àti ìyára bíìtì fún ohùn tó mọ́.</string>
+    <string name="guide_understood">Ó YÉ MI</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ÈDÈ</string>
     <string name="btn_view_source">ORÍSÙN</string>
     <string name="btn_guide">ITỌ́SỌ́NÀ</string>
     <string name="btn_open_recordings">BÍ O CÍ GBÍGBÀ\nBẸ̀RẸ̀ KẸ̀YÀN</string>
@@ -18,7 +18,7 @@
     <string name="header_audio_subsystem">AABO AUDIO SUB-SYSTEM</string>
 
     <string name="resolution_label">IPINLE</string>
-    <string name="bitrate_label">BITRATE</string>
+    <string name="bitrate_label">ÌYÁRA BÍÌTÌ</string>
     <string name="fps_label">IYARA APAPO (FPS)</string>
     <string name="video_codec_label">KODEKI FIDIO</string>
     <string name="bitrate_mode_label">AYE BITRATE</string>
@@ -31,7 +31,7 @@
     <string name="save_location_label">IBI TÍTỌ́JÚ GBÍGBÀ</string>
 
     <string-array name="resolution_options">
-        <item>NATIVE</item>
+        <item>ÀBÍNIBÍ</item>
         <item>4K</item>
         <item>2K</item>
         <item>FHD</item>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Àwọn ètò àfikún máa ń fi ara wọn pamọ́ fúnra wọn.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE NIBI</string>
@@ -119,9 +119,9 @@
     <string name="notification_action_pause">Da Gbigbasilẹ duro</string>
     <string name="notification_action_resume">Tẹsiwaju Gbigbasilẹ</string>
     <string name="notification_action_show">Fihan</string>
-    <string name="notification_action_hide">Hide</string>
+    <string name="notification_action_hide">Pamọ́</string>
     <string name="notification_action_bubble">O ti nkuta</string>
-    <string name="notification_action_off">Off</string>
+    <string name="notification_action_off">Pa</string>
     <string name="notification_overloaded_title">Hardware ti pọ ju</string>
     <string name="notification_overloaded_text">Gbigbasilẹ kuna. Tẹ ni kia kia lati bẹrẹ pẹlu awọn eto ailewu.</string>
     <string name="qs_record_screen">Gba iboju silẹ</string>
@@ -142,17 +142,17 @@
     <string name="accessibility_desc">Ti a lo nikan lati ya awọn sikirinifoto eto abinibi lakoko awọn akoko gbigbasilẹ iboju laisi idilọwọ gbigba fidio.</string>
     <string name="widget_quick_record_title">Gbigbasilẹ Ni kiakia</string>
     <string name="widget_control_center_title">Gbọngan Iṣakoso</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">GBÀ</string>
+    <string name="widget_btn_stop">DÁWỌ́</string>
     <string name="widget_btn_last">IKẸYIN</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">ÁÀPÙ</string>
     <string name="widget_btn_bubble">NKUTA</string>
     <string name="widget_btn_cam">KAM</string>
     <string name="widget_btn_portrait">INARO</string>
     <string name="widget_btn_landscape">PETELE</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
+    <string name="widget_btn_audio_sys">SÍS</string>
+    <string name="widget_btn_audio_mix">SÍS+MÍK</string>
+    <string name="widget_btn_audio_mic">MÍK</string>
     <string name="widget_btn_audio_off">PA</string>
     <string name="toast_audio_sys">Ohun: Eto (SYS)</string>
     <string name="toast_audio_sys_mic">Ohun: Eto + Maiki (SYS+MIC)</string>
@@ -235,8 +235,8 @@
     <string name="toast_crop_overlay_permission">Fún ní àṣẹ Fihàn Lórí Àwọn Ohun Èlò Mìíràn láti yan agbègbè ìgbàsílẹ̀</string>
     <string name="header_appearance">ÌRÍSÍ</string>
     <string name="theme_amoled">AMOLED</string>
-    <string name="theme_frost">FROST</string>
-    <string name="theme_slate">SLATE</string>
+    <string name="theme_frost">YÌNYÍN</string>
+    <string name="theme_slate">PÁTÁKÓ</string>
     <string name="accent_color_label">ÀWỌ̀ ÀFÍKÚN</string>
     <string name="header_capture_controls">ÌGBÀSÍLẸ̀ ÀTI ÌDARÍ</string>
     <string name="header_storage_naming">ÌPAMỌ́ ÀTI ÌSỌLÓRÚKỌ</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">TÌÍ</string>
+    <string name="btn_lang_short">ÈDÈ</string>
+    <string name="codec_av1_sw">AV1 ÈTÒ</string>
+    <string name="option_dyn">YÍYÍ</string>
+    <string name="countdown_off">PA</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Ìkéde Iṣẹ́ Ìrànwọ́ Ìwọ̀lé</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX lo API Iṣẹ́ Ìrànwọ́ Ìwọ̀lé Android nìkan láti ya àwòrán ojú ìbòjú èrọ nígbà tí o bá tẹ bọ́tìnì Àwòrán ojú ìbòjú nínú ìṣàkóso tí ń lóòfò, láì dá ìgbàsílẹ̀ rẹ dúró.\n\nScreen RecorderX KÒ ka, kó jọ, fi pamọ́, tàbí fi àkóónú ojú ìbòjú, ìtẹ̀wé, tàbí dátà àdáni ránṣẹ́, ó sì ń ṣiṣẹ́ láì lo íńtánẹ́ẹ̀tì rárá.\n\nTẹ GBÀ láti ṣí Ètò Ìrànwọ́ Ìwọ̀lé Android kí o sì tan Screen RecorderX, tàbí KỌ̀ láti fagilé.</string>
+    <string name="btn_accept">GBÀ</string>
+    <string name="btn_decline">KỌ̀</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>YÍYÍ</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>HÀN</item>
+        <item>PAMỌ́</item>
+        <item>ÒJÌJÌ</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>GBOGBO</item>
+        <item>ÁÀPÙ</item>
+        <item>AGBÈGBÈ</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ÈTÒ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>YÍYÍ</item>
+    </string-array>
 </resources>

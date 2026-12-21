@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">يتم حفظ الإعدادات المتقدمة تلقائياً.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">اسحب هنا</string>
@@ -150,10 +150,10 @@
     <string name="widget_btn_cam">كام</string>
     <string name="widget_btn_portrait">عمودي</string>
     <string name="widget_btn_landscape">أفقي</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">النظام</string>
+    <string name="widget_btn_audio_mix">نظام+ميك</string>
+    <string name="widget_btn_audio_mic">ميك</string>
+    <string name="widget_btn_audio_off">إيقاف</string>
     <string name="toast_audio_sys">الصوت: النظام (SYS)</string>
     <string name="toast_audio_sys_mic">الصوت: النظام + الميكروفون (SYS+MIC)</string>
     <string name="toast_audio_mic">الصوت: الميكروفون (MIC)</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">تم حفظ منطقة الالتقاط المخصصة</string>
     <string name="toast_crop_overlay_permission">امنح إذن الظهور فوق التطبيقات الأخرى لتحديد منطقة الالتقاط</string>
     <string name="header_appearance">المظهر</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">أموليد</string>
     <string name="theme_frost">صقيع</string>
     <string name="theme_slate">أردواز</string>
     <string name="accent_color_label">لون التمييز</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">إغلاق</string>
+    <string name="btn_lang_short">لغة</string>
+    <string name="codec_av1_sw">AV1 برمجي</string>
+    <string name="option_dyn">تلقائي</string>
+    <string name="countdown_off">إيقاف</string>
+    <string name="countdown_3s">3ث</string>
+    <string name="countdown_5s">5ث</string>
+    <string name="dialog_accessibility_disclosure_title">الإفصاح عن خدمة إمكانية الوصول</string>
+    <string name="dialog_accessibility_disclosure_message">يستخدم Screen RecorderX واجهة برمجة تطبيقات خدمة إمكانية الوصول في Android فقط لالتقاط لقطات شاشة أصلية للنظام عند النقر على زر لقطة الشاشة في عناصر التحكم العائمة، دون مقاطعة التسجيل.\n\nلا يقوم Screen RecorderX بقراءة أو جمع أو تخزين أو نقل محتوى الشاشة أو ضغطات المفاتيح أو البيانات الشخصية، ويعمل بالكامل دون اتصال بالإنترنت وبلا أي وصول للشبكة.\n\nانقر على قبول لفتح إعدادات إمكانية الوصول في Android وتفعيل Screen RecorderX، أو رفض للإلغاء.</string>
+    <string name="btn_accept">قبول</string>
+    <string name="btn_decline">رفض</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>تلقائي</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>مرئي</item>
+        <item>إخفاء</item>
+        <item>شبح</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>كامل</item>
+        <item>تطبيق</item>
+        <item>منطقة</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (برمجي)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>تلقائي</item>
+    </string-array>
 </resources>

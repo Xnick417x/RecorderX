@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">НАЧАТЬ ЗАПИСЬ</string>
     <string name="stop_recording">ОСТАНОВИТЬ ЗАПИСЬ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">НАСТРОЙКИ СИСТЕМЫ</string>
     
     <string name="guide_title">ИНСТРУКЦИЯ</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• КОДЕК: H.264 (совместимый), H.265 (эффективный), AV1 (качество нового поколения).\n\n• ОРИЕНТАЦИЯ: Фиксация соотношения сторон видео — Авто, Портрет или Альбом.\n\n• РАЗРЕШЕНИЕ: НАТИВНОЕ использует размер экрана; 4K/2K/FHD задают точные размеры в пикселях.\n\n• ЧАСТОТА КАДРОВ: 24-60 (стандарт), 90-120 (максимальная плавность для игр).\n\n• БИТРЕЙТ: Больше Mbps — чётче детали, но больше размер файла.\n\n• РЕЖИМ БИТРЕЙТА: VBR экономит место; CBR сохраняет стабильно высокое качество.\n\n• ИСТОЧНИК ЗВУКА: Без звука, Микрофон, Внутренний звук системы или МИКС (Сист+Микр).\n\n• КАЧЕСТВО ЗВУКА: Настройте частоту дискретизации и битрейт для чистоты звучания.</string>
+    <string name="guide_understood">ПОНЯТНО</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ЯЗЫК</string>
     <string name="btn_view_source">ИСХОДНЫЙ КОД</string>
     <string name="btn_guide">ИНСТРУКЦИЯ</string>
     <string name="btn_open_recordings">ПОСЛЕДНЯЯ\nЗАПИСЬ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Расширенные настройки сохраняются автоматически.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ПРОЛИСТАЙТЕ ЗДЕСЬ</string>
@@ -142,7 +142,7 @@
     <string name="accessibility_desc">Используется исключительно для создания собственных снимков экрана системы во время сеансов записи экрана без прерывания захвата видео.</string>
     <string name="widget_quick_record_title">Быстрая запись</string>
     <string name="widget_control_center_title">Пункт управления</string>
-    <string name="widget_btn_rec">REC</string>
+    <string name="widget_btn_rec">ЗАП</string>
     <string name="widget_btn_stop">СТОП</string>
     <string name="widget_btn_last">ПОСЛЕДН</string>
     <string name="widget_btn_app">ПРИЛ</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">Выбранная область захвата сохранена</string>
     <string name="toast_crop_overlay_permission">Предоставьте разрешение «Поверх других окон» для выбора области захвата</string>
     <string name="header_appearance">ОФОРМЛЕНИЕ</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">АМОЛЕД</string>
     <string name="theme_frost">ИНЕЙ</string>
     <string name="theme_slate">СЛАНЕЦ</string>
     <string name="accent_color_label">ЦВЕТ АКЦЕНТА</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ЗАКРЫТЬ</string>
+    <string name="btn_lang_short">ЯЗЫК</string>
+    <string name="codec_av1_sw">AV1 ПРОГ</string>
+    <string name="option_dyn">ДИН</string>
+    <string name="countdown_off">ВЫКЛ</string>
+    <string name="countdown_3s">3С</string>
+    <string name="countdown_5s">5С</string>
+    <string name="dialog_accessibility_disclosure_title">Уведомление о службе специальных возможностей</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX использует API службы специальных возможностей Android исключительно для создания системных снимков экрана при нажатии кнопки «Скриншот» на плавающей панели, не прерывая запись.\n\nScreen RecorderX НЕ считывает, не собирает, не хранит и не передаёт содержимое экрана, нажатия клавиш или личные данные и работает полностью автономно без доступа к интернету.\n\nНажмите ПРИНЯТЬ, чтобы открыть настройки специальных возможностей Android и включить Screen RecorderX, или ОТКЛОНИТЬ для отмены.</string>
+    <string name="btn_accept">ПРИНЯТЬ</string>
+    <string name="btn_decline">ОТКЛОНИТЬ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ДИН</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>ВИДИМ</item>
+        <item>СКРЫТЬ</item>
+        <item>ПРИЗРАК</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>ВЕСЬ</item>
+        <item>ПРИЛ.</item>
+        <item>ОБЛАСТЬ</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ПРОГРАММНЫЙ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ДИН</item>
+    </string-array>
 </resources>

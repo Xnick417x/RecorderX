@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">START OPTAGELSE</string>
     <string name="stop_recording">STOP OPTAGELSE</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">SYSTEMKONFIGURATION</string>
     
     <string name="guide_title">VEJLEDNING</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• CODEC: H.264 (Kompatibel), H.265 (Effektiv), AV1 (Næste generations kvalitet).\n\n• RETNING: Lås videoens billedformat til Auto, Stående eller Liggende.\n\n• OPLØSNING: NATIV bruger skærmens størrelse; 4K/2K/FHD angiver nøjagtige pixeldimensioner.\n\n• BILLEDHASTIGHED: 24-60 (Standard), 90-120 (Ultraflydende til spil).\n\n• BITHASTIGHED: Højere Mbps giver skarpere detaljer, men større filer.\n\n• BITRATETILSTAND: VBR sparer plads; CBR bevarer konstant høj kvalitet.\n\n• LYDKILDE: Lydløs, Mikrofon, Intern systemlyd eller MIKS (Sys+Mik).\n\n• LYDKVALITET: Juster samplingsfrekvens og bithastighed for bedre lydkvalitet.</string>
+    <string name="guide_understood">FORSTÅET</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">SPROG</string>
     <string name="btn_view_source">KILDE</string>
     <string name="btn_guide">VEJLEDNING</string>
     <string name="btn_open_recordings">ÅBN SENESTE\nOPTAGELSE</string>
@@ -18,7 +18,7 @@
     <string name="header_audio_subsystem">LYD-UNDERSYSTEM</string>
 
     <string name="resolution_label">OPLØSNING</string>
-    <string name="bitrate_label">BITRATE</string>
+    <string name="bitrate_label">BITHASTIGHED</string>
     <string name="fps_label">BILLEDHASTIGHED (FPS)</string>
     <string name="video_codec_label">VIDEOKODEK</string>
     <string name="bitrate_mode_label">BITRATE-TILSTAND</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Avancerede indstillinger gemmes automatisk.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE HER</string>
@@ -142,7 +142,7 @@
     <string name="accessibility_desc">Bruges udelukkende til at udløse native system screenshots under skærmoptagelsessessioner uden at afbryde videooptagelsen.</string>
     <string name="widget_quick_record_title">Hurtig optagelse</string>
     <string name="widget_control_center_title">Kontrolcenter</string>
-    <string name="widget_btn_rec">REC</string>
+    <string name="widget_btn_rec">OPTAG</string>
     <string name="widget_btn_stop">STOP</string>
     <string name="widget_btn_last">SENESTE</string>
     <string name="widget_btn_app">APP</string>
@@ -150,7 +150,7 @@
     <string name="widget_btn_cam">KAM</string>
     <string name="widget_btn_portrait">STÅ</string>
     <string name="widget_btn_landscape">LIG</string>
-    <string name="widget_btn_audio_sys">SYS</string>
+    <string name="widget_btn_audio_sys">SYST</string>
     <string name="widget_btn_audio_mix">SYS+MIK</string>
     <string name="widget_btn_audio_mic">MIK</string>
     <string name="widget_btn_audio_off">FRA</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">LUK</string>
+    <string name="btn_lang_short">SPROG</string>
+    <string name="codec_av1_sw">AV1 SOFT</string>
+    <string name="option_dyn">DYN</string>
+    <string name="countdown_off">FRA</string>
+    <string name="countdown_3s">3 sek</string>
+    <string name="countdown_5s">5 sek</string>
+    <string name="dialog_accessibility_disclosure_title">Oplysning om tilgængelighedstjeneste</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX bruger Androids tilgængelighedstjeneste-API udelukkende til at udløse indbyggede systemskærmbilleder, når du trykker på knappen Skærmbillede i de flydende knapper, uden at afbryde din optagelse.\n\nScreen RecorderX læser, indsamler, gemmer eller overfører IKKE skærmindhold, tastetryk eller personlige data og fungerer helt offline uden internetadgang.\n\nTryk på ACCEPTER for at åbne Androids tilgængelighedsindstillinger og aktivere Screen RecorderX, eller AFVIS for at annullere.</string>
+    <string name="btn_accept">ACCEPTER</string>
+    <string name="btn_decline">AFVIS</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DYN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>SYNLIG</item>
+        <item>SKJUL</item>
+        <item>SPØGELSE</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>FULD</item>
+        <item>APP</item>
+        <item>OMRÅDE</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOFTWARE)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DYN</item>
+    </string-array>
 </resources>

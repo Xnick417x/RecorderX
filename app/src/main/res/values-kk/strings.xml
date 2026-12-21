@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ЖАЗУДЫ БАСТАУ</string>
     <string name="stop_recording">ЖАЗУДЫ ТОҚТАТУ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">ЖҮЙЕ БАПТАУЛАРЫ</string>
     
     <string name="guide_title">НҰСҚАУЛЫҚ</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• КОДЕК: H.264 (Үйлесімді), H.265 (Тиімді), AV1 (Жаңа буын сапасы).\n\n• БАҒЫТЫ: Бейне пропорциясын Авто, Тік немесе Көлденең күйіне бекітіңіз.\n\n• АЖЫРАТЫМДЫЛЫҚ: ТҮПНҰСҚА экран өлшемін пайдаланады; 4K/2K/FHD нақты пиксель өлшемін орнатады.\n\n• КАДР ЖИІЛІГІ: 24-60 (Стандартты), 90-120 (Ойындар үшін өте бірқалыпты).\n\n• БИТРЕЙТ: Жоғары Mbps нақтырақ бөлшектерді береді, бірақ файл өлшемін үлкейтеді.\n\n• БИТРЕЙТ РЕЖИМІ: VBR орын үнемдейді; CBR тұрақты жоғары сапаны сақтайды.\n\n• ДЫБЫС КӨЗІ: Үнсіз, Микрофон, Ішкі жүйе дыбысы немесе МИКС (Жүйе+Микр).\n\n• ДЫБЫС САПАСЫ: Таза дыбыс үшін дискреттеу жиілігі мен битрейтті реттеңіз.</string>
+    <string name="guide_understood">ТҮСІНІКТІ</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ТІЛ</string>
     <string name="btn_view_source">КӨЗІ</string>
     <string name="btn_guide">НҰСҚАУЛЫҚ</string>
     <string name="btn_open_recordings">СОҢҒЫ ЖАЗБАНЫ\nАШУ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Қосымша баптаулар автоматты түрде сақталады.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ОСЫ ЖЕРДЕ СҮРІҢІЗ</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">Арнаулы жазу аймағы сақталды</string>
     <string name="toast_crop_overlay_permission">Жазу аймағын таңдау үшін Басқа қолданбалардың үстінен көрсету рұқсатын беріңіз</string>
     <string name="header_appearance">СЫРТҚЫ ТҮРІ</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">АМОЛЕД</string>
     <string name="theme_frost">ҚЫРАУ</string>
     <string name="theme_slate">ТАҚТАТАС</string>
     <string name="accent_color_label">АКЦЕНТ ТҮСІ</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ЖАБУ</string>
+    <string name="btn_lang_short">ТІЛ</string>
+    <string name="codec_av1_sw">AV1 БҚ</string>
+    <string name="option_dyn">ДИН</string>
+    <string name="countdown_off">ӨШІК</string>
+    <string name="countdown_3s">3С</string>
+    <string name="countdown_5s">5С</string>
+    <string name="dialog_accessibility_disclosure_title">Арнайы мүмкіндіктер қызметі туралы ескерту</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX Android жүйесінің Арнайы мүмкіндіктер қызметі API интерфейсін тек қалқымалы басқару элементтеріндегі Скриншот түймесін басқанда бейнежазбаны үзбей жүйелік скриншот түсіру үшін ғана пайдаланады.\n\nScreen RecorderX экран мазмұнын, перне басуларын немесе жеке деректерді оқымайды, жинамайды, сақтамайды және жібермейді, сондай-ақ интернетке қосылусыз толығымен офлайн режимде жұмыс істейді.\n\nAndroid арнайы мүмкіндіктер баптауларын ашып, Screen RecorderX қызметін қосу үшін ҚАБЫЛДАУ түймесін, ал бас тарту үшін БАС ТАРТУ түймесін түртіңіз.</string>
+    <string name="btn_accept">ҚАБЫЛДАУ</string>
+    <string name="btn_decline">БАС ТАРТУ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ДИН</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>КӨРІНУ</item>
+        <item>ЖАСЫРУ</item>
+        <item>ЕЛЕС</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>ТОЛЫҚ</item>
+        <item>ҚОЛД.</item>
+        <item>АЙМАҚ</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (БАҒДАРЛАМАЛЫҚ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ДИН</item>
+    </string-array>
 </resources>

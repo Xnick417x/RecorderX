@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">መቅረጽ ጀምር</string>
     <string name="stop_recording">መቅረጽ አቁም</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">የስርዓት ውቅር</string>
     
     <string name="guide_title">መመሪያ</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• ኮዴክ፦ H.264 (ተኳሃኝ)፣ H.265 (ቀልጣፋ)፣ AV1 (ቀጣይ-ትውልድ ጥራት)።\n\n• አቅጣጫ፦ ቪዲዮን ወደ ራስ-ሰር፣ ቁመት ወይም አግድም ምጥጥን ይቆልፉ።\n\n• ጥራት፦ ኦሪጅናል የስክሪን መጠንን ይጠቀማል፤ 4K/2K/FHD ትክክለኛ የፒክሰል መጠኖችን ያዘጋጃሉ።\n\n• የፍሬም ፍጥነት፦ 24-60 (መደበኛ)፣ 90-120 (ለጨዋታ እጅግ ለስላሳ)።\n\n• ቢትሬት፦ ከፍ ያለ Mbps የበለጠ ጥራት ያለው ዝርዝር ነገር ግን ትልቅ የፋይል መጠን ማለት ነው።\n\n• የቢትሬት ሁነታ፦ VBR ቦታ ይቆጥባል፤ CBR ቋሚ ከፍተኛ ጥራትን ይጠብቃል።\n\n• የድምጽ ምንጭ፦ ጸጥታ፣ ማይክሮፎን፣ የስርዓት ውስጣዊ ወይም ድብልቅ (ስርዓት+ማይክ)።\n\n• የድምጽ ጥራት፦ ለድምጽ ጥራት የናሙና ፍጥነትን እና ቢትሬትን ያስተካክሉ።</string>
+    <string name="guide_understood">ገባኝ</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ቋንቋ</string>
     <string name="btn_view_source">ምንጭ</string>
     <string name="btn_guide">መመሪያ</string>
     <string name="btn_open_recordings">የመጨረሻውን ቅጂ\nክፈት</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">የላቁ ቅንብሮች በራስ-ሰር ይቀመጣሉ።</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">እዚህ ያንሸራትቱ</string>
@@ -106,7 +106,7 @@
     <string name="camera_size_medium">መካከለኛ</string>
     <string name="camera_size_large">ትልቅ</string>
     <string name="camera_pos_locked">ተቆልፏል</string>
-    <string name="camera_pos_move">Move</string>
+    <string name="camera_pos_move">አንቀሳቅስ</string>
     <string name="toast_facecam_locked">የFacecam አቀማመጥ ተቆልፏል</string>
     <string name="toast_facecam_movable">Facecam ተንቀሳቃሽ</string>
     <string name="channel_recorder_service">የመቅረጫ አገልግሎት</string>
@@ -118,10 +118,10 @@
     <string name="notification_paused_title">Screen RecorderX ቆሟል</string>
     <string name="notification_action_pause">መቅረጽ አቁም</string>
     <string name="notification_action_resume">መቅረጽ ቀጥል</string>
-    <string name="notification_action_show">Show</string>
-    <string name="notification_action_hide">Hide</string>
+    <string name="notification_action_show">አሳይ</string>
+    <string name="notification_action_hide">ደብቅ</string>
     <string name="notification_action_bubble">አረፋ</string>
-    <string name="notification_action_off">Off</string>
+    <string name="notification_action_off">አጥፋ</string>
     <string name="notification_overloaded_title">ሃርድዌር ተጨናንቋል</string>
     <string name="notification_overloaded_text">መቅረጽ አልተሳካም። በአስተማማኝ ቅንብሮች እንደገና ለማስጀመር መታ ያድርጉ።</string>
     <string name="qs_record_screen">ማያ ገጽ ቅረጽ</string>
@@ -142,17 +142,17 @@
     <string name="accessibility_desc">የቪዲዮ ቀረጻውን ሳያቋርጡ በስክሪን ቀረጻ ክፍለ-ጊዜዎች ውስጥ ቤተኛ የስርዓት ቅጽበታዊ ገጽ እይታዎችን ለማንሳት ብቻ ጥቅም ላይ ይውላል።</string>
     <string name="widget_quick_record_title">ፈጣን ቅጂ</string>
     <string name="widget_control_center_title">የቁጥጥር ማዕከል</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">ቅረጽ</string>
+    <string name="widget_btn_stop">አቁም</string>
     <string name="widget_btn_last">የመጨረሻ</string>
     <string name="widget_btn_app">መተግበሪያ</string>
     <string name="widget_btn_bubble">አረፋ</string>
     <string name="widget_btn_cam">ካሜራ</string>
     <string name="widget_btn_portrait">ቁመት</string>
     <string name="widget_btn_landscape">አግድም</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
+    <string name="widget_btn_audio_sys">ስርዓት</string>
+    <string name="widget_btn_audio_mix">ስርዓት+ማይክ</string>
+    <string name="widget_btn_audio_mic">ማይክ</string>
     <string name="widget_btn_audio_off">ጠፍቷል</string>
     <string name="toast_audio_sys">ኦዲዮ፦ ሥርዓት (SYS)</string>
     <string name="toast_audio_sys_mic">ኦዲዮ፦ ሥርዓት + ማይክሮፎን (SYS+MIC)</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">ብጁ የቀረጻ ቦታ ተቀምጧል</string>
     <string name="toast_crop_overlay_permission">የቀረጻ ቦታ ለመምረጥ በሌሎች መተግበሪያዎች ላይ የማሳየት ፈቃድ ይስጡ</string>
     <string name="header_appearance">መልክ</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">አሞሌድ</string>
     <string name="theme_frost">ውርጭ</string>
     <string name="theme_slate">ስሌት</string>
     <string name="accent_color_label">የድምቀት ቀለም</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ዝጋ</string>
+    <string name="btn_lang_short">ቋንቋ</string>
+    <string name="codec_av1_sw">AV1 ሶፍት</string>
+    <string name="option_dyn">ተለዋ</string>
+    <string name="countdown_off">ጠፍቷል</string>
+    <string name="countdown_3s">3ሰ</string>
+    <string name="countdown_5s">5ሰ</string>
+    <string name="dialog_accessibility_disclosure_title">የተደራሽነት አገልግሎት ማሳወቂያ</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX የአንድሮይድን የተደራሽነት አገልግሎት API የሚጠቀመው ቀረጻዎን ሳያቋርጥ በተንሳፋፊ መቆጣጠሪያዎች ውስጥ የስክሪን ፎቶ ቁልፍን ሲነኩ ዋናውን የስርዓት ስክሪን ፎቶ ለማንሳት ብቻ ነው።\n\nScreen RecorderX የስክሪን ይዘትን፣ የቁልፍ ጭነቶችን ወይም የግል ውሂብን አያነብም፣ አይሰበስብም፣ አያከማችም ወይም አያስተላልፍም፤ እንዲሁም ያለ ምንም የኢንተርኔት ግንኙነት ሙሉ በሙሉ ከመስመር ውጭ ይሰራል።\n\nየአንድሮይድ የተደራሽነት ቅንብሮችን ለመክፈት እና Screen RecorderXን ለማንቃት ተቀበል የሚለውን ይንኩ፣ ወይም ለመሰረዝ አልቀበልም የሚለውን ይንኩ።</string>
+    <string name="btn_accept">ተቀበል</string>
+    <string name="btn_decline">አልቀበልም</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ተለዋ</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>የሚታይ</item>
+        <item>ደብቅ</item>
+        <item>መንፈስ</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>ሙሉ</item>
+        <item>መተግበሪያ</item>
+        <item>ክልል</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ሶፍትዌር)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ተለዋ</item>
+    </string-array>
 </resources>

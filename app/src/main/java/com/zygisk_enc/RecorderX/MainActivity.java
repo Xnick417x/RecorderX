@@ -218,10 +218,28 @@ public class MainActivity extends AppCompatActivity {
         rustUiView.setString(88, String.format(Locale.US, "%02d:%02d", mins, secs));
     }
 
+    private String safeArrayItem(String[] arr, int idx, String fallback) {
+        if (arr != null && idx >= 0 && idx < arr.length && arr[idx] != null && !arr[idx].isEmpty()) {
+            return arr[idx];
+        }
+        return fallback;
+    }
+
     private void populateStaticStrings() {
+        String[] captureModes = getResources().getStringArray(R.array.capture_mode_options);
+        String[] orientOpts = getResources().getStringArray(R.array.orientation_options);
+        String[] resOpts = getResources().getStringArray(R.array.resolution_options);
+        String[] fpsOpts = getResources().getStringArray(R.array.fps_options);
+        String[] brOpts = getResources().getStringArray(R.array.bitrate_options);
+        String[] brModeOpts = getResources().getStringArray(R.array.bitrate_mode_options);
+        String[] audioOpts = getResources().getStringArray(R.array.audio_options);
+        String[] audioQualOpts = getResources().getStringArray(R.array.audio_quality_options);
+        String[] bubbleRecModes = getResources().getStringArray(R.array.bubble_rec_mode_options);
+        String dynLabel = getString(R.string.option_dyn);
+
         rustUiView.setString(0, getString(R.string.header_brand_title));
         rustUiView.setString(2, getString(R.string.widget_btn_last));
-        rustUiView.setString(3, "LANG");
+        rustUiView.setString(3, getString(R.string.btn_lang_short));
         rustUiView.setString(4, getString(R.string.btn_guide));
         rustUiView.setString(5, getString(R.string.btn_view_source));
 
@@ -233,9 +251,9 @@ public class MainActivity extends AppCompatActivity {
 
         rustUiView.setString(11, getString(R.string.header_capture_controls));
         rustUiView.setString(12, getString(R.string.capture_mode_label));
-        rustUiView.setString(13, "FULL");
-        rustUiView.setString(14, "APP");
-        rustUiView.setString(15, "AREA");
+        rustUiView.setString(13, safeArrayItem(captureModes, 0, "FULL"));
+        rustUiView.setString(14, safeArrayItem(captureModes, 1, "APP"));
+        rustUiView.setString(15, safeArrayItem(captureModes, 2, "AREA"));
         rustUiView.setString(17, getString(R.string.crop_area_btn_select));
         rustUiView.setString(18, getString(R.string.floating_controls_label));
         rustUiView.setString(19, getString(R.string.bubble_gear_label));
@@ -245,47 +263,47 @@ public class MainActivity extends AppCompatActivity {
         rustUiView.setString(22, "H.264");
         rustUiView.setString(23, "H.265");
         rustUiView.setString(24, "AV1");
-        rustUiView.setString(25, "AV1 SW");
+        rustUiView.setString(25, getString(R.string.codec_av1_sw));
         rustUiView.setString(26, getString(R.string.orientation_label));
-        rustUiView.setString(27, "AUTO");
-        rustUiView.setString(28, "PORT");
-        rustUiView.setString(29, "LAND");
+        rustUiView.setString(27, safeArrayItem(orientOpts, 0, "AUTO"));
+        rustUiView.setString(28, safeArrayItem(orientOpts, 1, "PORT"));
+        rustUiView.setString(29, safeArrayItem(orientOpts, 2, "LAND"));
         rustUiView.setString(30, getString(R.string.resolution_label));
-        rustUiView.setString(31, "NATIVE");
-        rustUiView.setString(32, "4K");
-        rustUiView.setString(33, "2K");
-        rustUiView.setString(34, "FHD");
-        rustUiView.setString(35, "HD");
-        rustUiView.setString(36, "480");
+        rustUiView.setString(31, safeArrayItem(resOpts, 0, "NATIVE"));
+        rustUiView.setString(32, safeArrayItem(resOpts, 1, "4K"));
+        rustUiView.setString(33, safeArrayItem(resOpts, 2, "2K"));
+        rustUiView.setString(34, safeArrayItem(resOpts, 3, "FHD"));
+        rustUiView.setString(35, safeArrayItem(resOpts, 4, "HD"));
+        rustUiView.setString(36, safeArrayItem(resOpts, 5, "480"));
         rustUiView.setString(37, getString(R.string.fps_label));
-        rustUiView.setString(38, "24");
-        rustUiView.setString(39, "30");
-        rustUiView.setString(40, "60");
-        rustUiView.setString(41, "90");
-        rustUiView.setString(42, "120");
-        rustUiView.setString(43, "DYN");
+        rustUiView.setString(38, safeArrayItem(fpsOpts, 0, "24"));
+        rustUiView.setString(39, safeArrayItem(fpsOpts, 1, "30"));
+        rustUiView.setString(40, safeArrayItem(fpsOpts, 2, "60"));
+        rustUiView.setString(41, safeArrayItem(fpsOpts, 3, "90"));
+        rustUiView.setString(42, safeArrayItem(fpsOpts, 4, "120"));
+        rustUiView.setString(43, safeArrayItem(fpsOpts, 5, dynLabel));
         rustUiView.setString(44, getString(R.string.bitrate_label));
-        rustUiView.setString(45, "4M");
-        rustUiView.setString(46, "8M");
-        rustUiView.setString(47, "12M");
-        rustUiView.setString(48, "18M");
-        rustUiView.setString(49, "24M");
-        rustUiView.setString(50, "32M");
-        rustUiView.setString(51, "DYN");
+        rustUiView.setString(45, safeArrayItem(brOpts, 0, "4M"));
+        rustUiView.setString(46, safeArrayItem(brOpts, 1, "8M"));
+        rustUiView.setString(47, safeArrayItem(brOpts, 2, "12M"));
+        rustUiView.setString(48, safeArrayItem(brOpts, 3, "18M"));
+        rustUiView.setString(49, safeArrayItem(brOpts, 4, "24M"));
+        rustUiView.setString(50, safeArrayItem(brOpts, 5, "32M"));
+        rustUiView.setString(51, safeArrayItem(brOpts, 6, dynLabel));
         rustUiView.setString(52, getString(R.string.bitrate_mode_label));
-        rustUiView.setString(53, "VBR");
-        rustUiView.setString(54, "CBR");
+        rustUiView.setString(53, safeArrayItem(brModeOpts, 0, "VBR"));
+        rustUiView.setString(54, safeArrayItem(brModeOpts, 1, "CBR"));
 
         rustUiView.setString(55, getString(R.string.header_audio_subsystem));
         rustUiView.setString(56, getString(R.string.audio_source_label));
-        rustUiView.setString(57, "OFF");
-        rustUiView.setString(58, "MIC");
-        rustUiView.setString(59, "SYS");
-        rustUiView.setString(60, "SYS+MIC");
+        rustUiView.setString(57, safeArrayItem(audioOpts, 0, "OFF"));
+        rustUiView.setString(58, safeArrayItem(audioOpts, 1, "MIC"));
+        rustUiView.setString(59, safeArrayItem(audioOpts, 2, "SYS"));
+        rustUiView.setString(60, safeArrayItem(audioOpts, 3, "SYS+MIC"));
         rustUiView.setString(61, getString(R.string.audio_quality_label));
-        rustUiView.setString(62, "LOW");
-        rustUiView.setString(63, "HIGH");
-        rustUiView.setString(64, "EXTREME");
+        rustUiView.setString(62, safeArrayItem(audioQualOpts, 0, "LOW"));
+        rustUiView.setString(63, safeArrayItem(audioQualOpts, 1, "MID"));
+        rustUiView.setString(64, safeArrayItem(audioQualOpts, 2, "MAX"));
 
         rustUiView.setString(65, getString(R.string.header_storage_naming));
         rustUiView.setString(66, getString(R.string.naming_template_label));
@@ -300,9 +318,9 @@ public class MainActivity extends AppCompatActivity {
         rustUiView.setString(78, getString(R.string.facecam_customize_label));
         rustUiView.setString(80, getString(R.string.facecam_customize_btn));
         rustUiView.setString(81, getString(R.string.bubble_rec_mode_label));
-        rustUiView.setString(82, "VISIBLE");
-        rustUiView.setString(83, "HIDE");
-        rustUiView.setString(84, "GHOST");
+        rustUiView.setString(82, safeArrayItem(bubbleRecModes, 0, "VISIBLE"));
+        rustUiView.setString(83, safeArrayItem(bubbleRecModes, 1, "HIDE"));
+        rustUiView.setString(84, safeArrayItem(bubbleRecModes, 2, "GHOST"));
         rustUiView.setString(85, getString(R.string.stats_overlay_label));
 
         rustUiView.setString(86, getString(R.string.start_recording));
@@ -314,9 +332,9 @@ public class MainActivity extends AppCompatActivity {
         rustUiView.setString(93, getString(R.string.audio_mix_voice));
         rustUiView.setString(94, getString(R.string.hdr_video_label));
         rustUiView.setString(95, getString(R.string.countdown_label));
-        rustUiView.setString(96, "OFF");
-        rustUiView.setString(97, "3S");
-        rustUiView.setString(98, "5S");
+        rustUiView.setString(96, getString(R.string.countdown_off));
+        rustUiView.setString(97, getString(R.string.countdown_3s));
+        rustUiView.setString(98, getString(R.string.countdown_5s));
         rustUiView.setString(99, getString(R.string.stop_screen_off_label));
         rustUiView.setString(100, getString(R.string.btn_about));
         rustUiView.setString(101, getString(R.string.about_title));
@@ -371,16 +389,17 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private String buildLiveSpecText() {
-        String[] codecs = {"H.264", "H.265", "AV1", "AV1 SW"};
+        String[] codecs = {"H.264", "H.265", "AV1", getString(R.string.codec_av1_sw)};
+        String dynLabel = getString(R.string.option_dyn);
         int cIdx = Math.max(0, Math.min(3, settings.getCodec()));
         int[] dims = settings.getCaptureMode() == SettingsManager.CAPTURE_MODE_CUSTOM_AREA
                 ? settings.getCropAreaDimensions(16, 16)
                 : settings.getResolutionDimensions(settings.getResolution(), 2, 2);
         String fpsStr = settings.isDynamicFps()
-                ? ("DYN(" + settings.getDynamicMaxFps() + ")")
+                ? (dynLabel + "(" + settings.getDynamicMaxFps() + ")")
                 : String.valueOf(settings.getFpsValue());
         String brStr = settings.isDynamicBitrate()
-                ? "DYN"
+                ? dynLabel
                 : ((settings.getBitrateValue() / 1_000_000) + "M");
         String modeStr = settings.getBitrateMode() == 1 ? "CBR" : "VBR";
         return String.format(Locale.US, "%s • %d×%d • %s FPS • %s %s",

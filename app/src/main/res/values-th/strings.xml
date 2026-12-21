@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">เริ่มบันทึกหน้าจอ</string>
     <string name="stop_recording">หยุดบันทึกหน้าจอ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">การตั้งค่าระบบ</string>
     
     <string name="guide_title">คู่มือ</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• ตัวแปลงสัญญาณ: H.264 (เข้ากันได้สูง), H.265 (ประหยัดพื้นที่), AV1 (คุณภาพยุคใหม่)\n\n• ทิศทางหน้าจอ: ล็อกอัตราส่วนวิดีโอเป็นอัตโนมัติ แนวตั้ง หรือแนวนอน\n\n• ความละเอียด: ดั้งเดิมใช้ขนาดหน้าจอจริง; 4K/2K/FHD กำหนดขนาดพิกเซลที่แน่นอน\n\n• เฟรมเรต: 24-60 (มาตรฐาน), 90-120 (ลื่นไหลพิเศษสำหรับเล่นเกม)\n\n• บิตเรต: ค่า Mbps ที่สูงขึ้นให้รายละเอียดคมชัดขึ้น แต่ขนาดไฟล์จะใหญ่ขึ้น\n\n• โหมดบิตเรต: VBR ช่วยประหยัดพื้นที่; CBR รักษาคุณภาพสูงอย่างสม่ำเสมอ\n\n• แหล่งเสียง: ปิดเสียง, ไมโครโฟน, เสียงภายในระบบ หรือผสม (ระบบ+ไมค์)\n\n• คุณภาพเสียง: ปรับอัตราการสุ่มตัวอย่างและบิตเรตเพื่อความคมชัดของเสียง</string>
+    <string name="guide_understood">เข้าใจแล้ว</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ภาษา</string>
     <string name="btn_view_source">ซอร์สโค้ด</string>
     <string name="btn_guide">คู่มือ</string>
     <string name="btn_open_recordings">เปิดวิดีโอ\nล่าสุด</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">การตั้งค่าขั้นสูงจะถูกบันทึกโดยอัตโนมัติ</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ปัดที่นี่</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">บันทึกพื้นที่จับภาพที่กำหนดเองแล้ว</string>
     <string name="toast_crop_overlay_permission">ให้สิทธิ์แสดงทับแอปอื่นเพื่อเลือกพื้นที่จับภาพ</string>
     <string name="header_appearance">รูปลักษณ์</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">อะโมเลด</string>
     <string name="theme_frost">ฟรอสต์</string>
     <string name="theme_slate">สเลต</string>
     <string name="accent_color_label">สีเน้น</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ปิด</string>
+    <string name="btn_lang_short">ภาษา</string>
+    <string name="codec_av1_sw">AV1 ซอฟต์</string>
+    <string name="option_dyn">ไดน.</string>
+    <string name="countdown_off">ปิด</string>
+    <string name="countdown_3s">3 วิ</string>
+    <string name="countdown_5s">5 วิ</string>
+    <string name="dialog_accessibility_disclosure_title">การเปิดเผยข้อมูลบริการการเข้าถึง</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX ใช้ API บริการการเข้าถึงของ Android เพื่อสั่งจับภาพหน้าจอของระบบเมื่อคุณแตะปุ่มจับภาพหน้าจอในแผงควบคุมลอยเท่านั้น โดยไม่รบกวนการบันทึกของคุณ\n\nScreen RecorderX จะไม่อ่าน เก็บรวบรวม บันทึก หรือส่งต่อเนื้อหาบนหน้าจอ การกดแป้นพิมพ์ หรือข้อมูลส่วนบุคคลใดๆ และทำงานแบบออฟไลน์ทั้งหมดโดยไม่เชื่อมต่ออินเทอร์เน็ต\n\nแตะ ยอมรับ เพื่อเปิดการตั้งค่าการเข้าถึงของ Android และเปิดใช้งาน Screen RecorderX หรือแตะ ปฏิเสธ เพื่อยกเลิก</string>
+    <string name="btn_accept">ยอมรับ</string>
+    <string name="btn_decline">ปฏิเสธ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ไดน.</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>แสดง</item>
+        <item>ซ่อน</item>
+        <item>จาง</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>เต็มจอ</item>
+        <item>แอป</item>
+        <item>พื้นที่</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ซอฟต์แวร์)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ไดน.</item>
+    </string-array>
 </resources>

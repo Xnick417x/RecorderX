@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">စတင် အသံဖမ်းမည်</string>
     <string name="stop_recording">ရပ်တန့်မည်</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">စနစ် ပြင်ဆင်သတ်မှတ်ချက်</string>
     
     <string name="guide_title">လမ်းညွှန်</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• ကိုဒက်: H.264 (လိုက်ဖက်မှုကောင်း), H.265 (ထိရောက်မှုရှိ), AV1 (မျိုးဆက်သစ် အရည်အသွေး)။\n\n• မျက်နှာပြင် အနေအထား: ဗီဒီယိုအချိုးအစားကို အလိုအလျောက်၊ ဒေါင်လိုက် သို့မဟုတ် ပြင်ညီတွင် လော့ခ်ချပါ။\n\n• ပြတ်သားမှု: မူလ သည် ဖန်သားပြင်အရွယ်အစားကို သုံးသည်; 4K/2K/FHD သည် တိကျသော ပစ်ဆယ်အရွယ်အစားကို သတ်မှတ်သည်။\n\n• ဖရိန်နှုန်း: 24-60 (ပုံမှန်), 90-120 (ဂိမ်းကစားရန် အလွန်ချောမွေ့)။\n\n• ဘစ်နှုန်း: Mbps မြင့်လေ ပိုမိုကြည်လင်ပြတ်သားလေဖြစ်ပြီး ဖိုင်အရွယ်အစား ပိုကြီးမည်။\n\n• ဘစ်နှုန်း မုဒ်: VBR သည် နေရာချွေတာသည်; CBR သည် မြင့်မားသော အရည်အသွေးကို တသမတ်တည်း ထိန်းသိမ်းသည်။\n\n• အသံ ရင်းမြစ်: အသံတိတ်၊ မိုက်ခရိုဖုန်း၊ စနစ်အတွင်းအသံ သို့မဟုတ် MIX (စနစ်+မိုက်)။\n\n• အသံ အရည်အသွေး: ပိုမိုကြည်လင်သော အသံအတွက် နမူနာနှုန်းနှင့် ဘစ်နှုန်းကို ချိန်ညှိပါ။</string>
+    <string name="guide_understood">နားလည်ပါပြီ</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ဘာသာစကား</string>
     <string name="btn_view_source">ရင်းမြစ်</string>
     <string name="btn_guide">လမ်းညွှန်</string>
     <string name="btn_open_recordings">နောက်ဆုံးဖမ်းယူမှု\nဖွင့်မည်</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">အဆင့်မြင့် ဆက်တင်များကို အလိုအလျောက် သိမ်းဆည်းပါသည်။</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ဤနေရာတွင် ပွတ်ဆွဲပါ။</string>
@@ -234,9 +234,9 @@
     <string name="toast_crop_area_saved">စိတ်ကြိုက်ရိုက်ကူးမည့် ဧရိယာကို သိမ်းဆည်းပြီးပါပြီ</string>
     <string name="toast_crop_overlay_permission">ရိုက်ကူးမည့်ဧရိယာကို ရွေးချယ်ရန် အခြားအက်ပ်များအပေါ်တွင် ပြသခွင့် ပေးပါ</string>
     <string name="header_appearance">အသွင်အပြင်</string>
-    <string name="theme_amoled">AMOLED</string>
-    <string name="theme_frost">FROST</string>
-    <string name="theme_slate">SLATE</string>
+    <string name="theme_amoled">အမိုလက်</string>
+    <string name="theme_frost">နှင်းခဲ</string>
+    <string name="theme_slate">ကျောက်သင်ပုန်း</string>
     <string name="accent_color_label">အလှဆင်အရောင်</string>
     <string name="header_capture_controls">ရိုက်ကူးမှုနှင့် ထိန်းချုပ်မှုများ</string>
     <string name="header_storage_naming">သိုလှောင်မှုနှင့် အမည်ပေးခြင်း</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ပိတ်မည်</string>
+    <string name="btn_lang_short">ဘာသာ</string>
+    <string name="codec_av1_sw">AV1 ဆော့ဖ်</string>
+    <string name="option_dyn">အော်တို</string>
+    <string name="countdown_off">ပိတ်</string>
+    <string name="countdown_3s">3စ.</string>
+    <string name="countdown_5s">5စ.</string>
+    <string name="dialog_accessibility_disclosure_title">သုံးစွဲနိုင်မှု ဝန်ဆောင်မှု အသိပေးချက်</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX သည် ပေါ်လောပေါ် ထိန်းချုပ်ခလုတ်များရှိ ဖန်သားပြင်ဓာတ်ပုံ ခလုတ်ကို နှိပ်သည့်အခါ ဗီဒီယိုရိုက်ကူးမှုကို မနှောင့်ယှက်ဘဲ စနစ်၏ ဖန်သားပြင်ဓာတ်ပုံ ရိုက်ကူးရန်အတွက်သာ Android ၏ သုံးစွဲနိုင်မှု ဝန်ဆောင်မှု API ကို အသုံးပြုပါသည်။\n\nScreen RecorderX သည် ဖန်သားပြင်အကြောင်းအရာ၊ ကီးဘုတ်ရိုက်ချက်များ သို့မဟုတ် ကိုယ်ရေးကိုယ်တာဒေတာများကို ဖတ်ရှုခြင်း၊ စုဆောင်းခြင်း၊ သိမ်းဆည်းခြင်း သို့မဟုတ် ပေးပို့ခြင်း လုံးဝမပြုလုပ်ဘဲ အင်တာနက်မလိုဘဲ အော့ဖ်လိုင်းဖြင့် အပြည့်အဝ အလုပ်လုပ်ပါသည်။\n\nAndroid သုံးစွဲနိုင်မှု ဆက်တင်များကို ဖွင့်ပြီး Screen RecorderX ကို ဖွင့်ရန် လက်ခံမည် ကို နှိပ်ပါ သို့မဟုတ် ပယ်ဖျက်ရန် ငြင်းပယ်မည် ကို နှိပ်ပါ။</string>
+    <string name="btn_accept">လက်ခံမည်</string>
+    <string name="btn_decline">ငြင်းပယ်မည်</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>အော်တို</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>မြင်ရ</item>
+        <item>ဝှက်</item>
+        <item>မှိန်</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>အပြည့်</item>
+        <item>အက်ပ်</item>
+        <item>ဧရိယာ</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ဆော့ဖ်ဝဲ)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>အော်တို</item>
+    </string-array>
 </resources>

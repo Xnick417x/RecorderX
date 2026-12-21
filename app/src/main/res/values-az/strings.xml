@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">YAZILMANI BAŞLAT</string>
     <string name="stop_recording">YAZILMANI DAYANDIR</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">SİSTEM KONFİQURASİYASI</string>
     
     <string name="guide_title">TƏLİMAT</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (Uyğun), H.265 (Səmərəli), AV1 (Yeni nəsil keyfiyyət).\n\n• ORİYENTASİYA: Videonu Avto, Şaquli və ya Üfüqi tərəf nisbətinə kilidləyin.\n\n• HƏLLOLMA: NATİV ekran ölçüsündən istifadə edir; 4K/2K/FHD dəqiq piksel ölçüləri təyin edir.\n\n• KADR TEZLİYİ: 24-60 (Standart), 90-120 (Oyunlar üçün ultra axıcı).\n\n• BİTREYT: Daha yüksək Mbps daha kəskin təfərrüatlar, lakin daha böyük fayl ölçüsü deməkdir.\n\n• BİTREYT REJİMİ: VBR yerə qənaət edir; CBR sabit yüksək keyfiyyəti qoruyur.\n\n• SƏS MƏNBƏYİ: Səssiz, Mikrofon, Daxili Sistem və ya QARIŞIQ (Sis+Mik).\n\n• SƏS KEYFİYYƏTİ: Səs dəqiqliyi üçün nümunə tezliyini və bitreyti tənzimləyin.</string>
+    <string name="guide_understood">ANLADIM</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">DİL</string>
     <string name="btn_view_source">MƏNBƏ</string>
     <string name="btn_guide">TƏLİMAT</string>
     <string name="btn_open_recordings">SON YAZINI\nAÇ</string>
@@ -18,7 +18,7 @@
     <string name="header_audio_subsystem">AUDİO ALT SİSTEMİ</string>
 
     <string name="resolution_label">KEYFİYYƏT</string>
-    <string name="bitrate_label">BITRATE</string>
+    <string name="bitrate_label">BİTREYT</string>
     <string name="fps_label">KADR SÜRƏTİ (FPS)</string>
     <string name="video_codec_label">VİDEO KODEK</string>
     <string name="bitrate_mode_label">BITRATE REJİMİ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Qabaqcıl parametrlər avtomatik olaraq yadda saxlanılır.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">BURAYA ÇÜKÜRÜN</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">Video çəkilişini dayandırmadan ekran qeydi seansları zamanı yalnız yerli sistem ekran görüntülərini işə salmaq üçün istifadə olunur.</string>
     <string name="widget_quick_record_title">Sürətli Yazılma</string>
     <string name="widget_control_center_title">İdarəetmə Mərkəzi</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">YAZ</string>
+    <string name="widget_btn_stop">DAYAN</string>
     <string name="widget_btn_last">SON</string>
     <string name="widget_btn_app">TƏTBİQ</string>
     <string name="widget_btn_bubble">BALON</string>
     <string name="widget_btn_cam">KAM</string>
-    <string name="widget_btn_portrait">PORT</string>
+    <string name="widget_btn_portrait">ŞAQULİ</string>
     <string name="widget_btn_landscape">ALBOM</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">SİS</string>
+    <string name="widget_btn_audio_mix">SİS+MİK</string>
+    <string name="widget_btn_audio_mic">MİK</string>
+    <string name="widget_btn_audio_off">BAĞLI</string>
     <string name="toast_audio_sys">Audio: Sistem (SYS)</string>
     <string name="toast_audio_sys_mic">Audio: Sistem + Mikrofon (SYS+MIC)</string>
     <string name="toast_audio_mic">Audio: Mikrofon (MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">BAĞLA</string>
+    <string name="btn_lang_short">DİL</string>
+    <string name="codec_av1_sw">AV1 PT</string>
+    <string name="option_dyn">DİN</string>
+    <string name="countdown_off">BAĞLI</string>
+    <string name="countdown_3s">3 san</string>
+    <string name="countdown_5s">5 san</string>
+    <string name="dialog_accessibility_disclosure_title">Əlçatanlıq Xidməti Açıqlaması</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX Android-in Əlçatanlıq Xidməti API-sindən yalnız üzən idarəetmələrdə Ekran şəkli düyməsinə toxunduğunuzda yazını kəsmədən yerli sistem ekran şəkilləri çəkmək üçün istifadə edir.\n\nScreen RecorderX ekran məzmununu, düymə basışlarını və ya şəxsi məlumatları OXUMUR, toplamır, saxlamır və ya ötürmür və heç bir internet bağlantısı olmadan tamamilə oflayn işləyir.\n\nAndroid Əlçatanlıq Parametrlərini açmaq və Screen RecorderX-i aktivləşdirmək üçün QƏBUL ET düyməsinə toxunun, ya da ləğv etmək üçün RƏDD ET seçin.</string>
+    <string name="btn_accept">QƏBUL ET</string>
+    <string name="btn_decline">RƏDD ET</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DİN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>GÖRÜNƏN</item>
+        <item>GİZLƏ</item>
+        <item>KÖLGƏ</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>TAM</item>
+        <item>TƏTBİQ</item>
+        <item>SAHƏ</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (PROQRAM)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DİN</item>
+    </string-array>
 </resources>

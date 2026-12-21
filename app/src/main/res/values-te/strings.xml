@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">రికార్డింగ్ ప్రారంభించు</string>
     <string name="stop_recording">రికార్డింగ్ ఆపు</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">సిస్టమ్ కాన్ఫిగరేషన్</string>
     
     <string name="guide_title">గైడ్</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• కోడెక్: H.264 (అనుకూలమైనది), H.265 (సమర్థవంతమైనది), AV1 (తదుపరి తరం నాణ్యత).\n\n• స్క్రీన్ దిశ: వీడియోను ఆటో, పోర్ట్రెయిట్ లేదా ల్యాండ్‌స్కేప్ నిష్పత్తులకు లాక్ చేయండి.\n\n• రిజల్యూషన్: నేటివ్ స్క్రీన్ పరిమాణాన్ని ఉపయోగిస్తుంది; 4K/2K/FHD ఖచ్చితమైన పిక్సెల్ కొలతలను సెట్ చేస్తాయి.\n\n• ఫ్రేమ్ రేట్: 24-60 (సాధారణం), 90-120 (గేమింగ్ కోసం అత్యంత మృదువైనది).\n\n• బిట్‌రేట్: ఎక్కువ Mbps అంటే మరింత స్పష్టమైన వివరాలు, కానీ పెద్ద ఫైల్ పరిమాణం.\n\n• బిట్‌రేట్ మోడ్: VBR స్టోరేజ్‌ను ఆదా చేస్తుంది; CBR స్థిరమైన అధిక నాణ్యతను కొనసాగిస్తుంది.\n\n• ఆడియో మూలం: నిశ్శబ్దం, మైక్రోఫోన్, సిస్టమ్ అంతర్గత ఆడియో లేదా మిక్స్ (సిస్+మైక్).\n\n• ఆడియో నాణ్యత: స్వచ్ఛమైన ధ్వని కోసం శాంపిల్ రేట్ మరియు బిట్‌రేట్‌ను సర్దుబాటు చేయండి.</string>
+    <string name="guide_understood">అర్థమైంది</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">భాష</string>
     <string name="btn_view_source">మూలం</string>
     <string name="btn_guide">గైడ్</string>
     <string name="btn_open_recordings">చివరి రికార్డింగ్\nఓపెన్ చేయి</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">అధునాతన సెట్టింగ్‌లు స్వయంచాలకంగా సేవ్ చేయబడతాయి.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ఇక్కడ స్వైప్ చేయండి</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">వీడియో క్యాప్చర్‌కు అంతరాయం కలగకుండా స్క్రీన్ రికార్డింగ్ సెషన్‌ల సమయంలో స్థానిక సిస్టమ్ స్క్రీన్‌షాట్‌లను ట్రిగ్గర్ చేయడానికి మాత్రమే ఉపయోగించబడుతుంది.</string>
     <string name="widget_quick_record_title">త్వరిత రికార్డ్</string>
     <string name="widget_control_center_title">కంట్రోల్ సెంటర్</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">రికా</string>
+    <string name="widget_btn_stop">ఆపు</string>
     <string name="widget_btn_last">చివరిది</string>
     <string name="widget_btn_app">యాప్</string>
     <string name="widget_btn_bubble">బబుల్</string>
     <string name="widget_btn_cam">కెమెరా</string>
     <string name="widget_btn_portrait">పోర్ట్</string>
     <string name="widget_btn_landscape">ల్యాండ్</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">సిస్టమ్</string>
+    <string name="widget_btn_audio_mix">సిస్+మైక్</string>
+    <string name="widget_btn_audio_mic">మైక్</string>
+    <string name="widget_btn_audio_off">ఆఫ్</string>
     <string name="toast_audio_sys">ఆడియో: సిస్టమ్ (SYS)</string>
     <string name="toast_audio_sys_mic">ఆడియో: సిస్టమ్ + మైక్ (SYS+MIC)</string>
     <string name="toast_audio_mic">ఆడియో: మైక్రోఫోన్ (MIC)</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">అనుకూల రికార్డింగ్ ప్రాంతం సేవ్ చేయబడింది</string>
     <string name="toast_crop_overlay_permission">రికార్డింగ్ ప్రాంతాన్ని ఎంచుకోవడానికి ఇతర యాప్‌ల పైన ప్రదర్శించు అనుమతిని ఇవ్వండి</string>
     <string name="header_appearance">రూపం</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">అమోలెడ్</string>
     <string name="theme_frost">ఫ్రాస్ట్</string>
     <string name="theme_slate">స్లేట్</string>
     <string name="accent_color_label">యాక్సెంట్ రంగు</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">మూసివేయి</string>
+    <string name="btn_lang_short">భాష</string>
+    <string name="codec_av1_sw">AV1 సాఫ్ట్</string>
+    <string name="option_dyn">డైన్</string>
+    <string name="countdown_off">ఆఫ్</string>
+    <string name="countdown_3s">3సె</string>
+    <string name="countdown_5s">5సె</string>
+    <string name="dialog_accessibility_disclosure_title">యాక్సెసిబిలిటీ సేవా ప్రకటన</string>
+    <string name="dialog_accessibility_disclosure_message">మీ రికార్డింగ్‌కు అంతరాయం కలగకుండా ఫ్లోటింగ్ కంట్రోల్స్‌లోని స్క్రీన్‌షాట్ బటన్‌ను నొక్కినప్పుడు సహజ సిస్టమ్ స్క్రీన్‌షాట్‌లను తీయడానికి మాత్రమే Screen RecorderX Android యొక్క యాక్సెసిబిలిటీ సర్వీస్ APIని ఉపయోగిస్తుంది.\n\nScreen RecorderX స్క్రీన్ కంటెంట్, కీస్ట్రోక్‌లు లేదా వ్యక్తిగత డేటాను చదవదు, సేకరించదు, నిల్వ చేయదు లేదా ప్రసారం చేయదు మరియు ఇంటర్నెట్ యాక్సెస్ లేకుండా పూర్తిగా ఆఫ్‌లైన్‌లో పనిచేస్తుంది.\n\nAndroid యాక్సెసిబిలిటీ సెట్టింగ్‌లను తెరిచి Screen RecorderXని ప్రారంభించడానికి అంగీకరించు పై నొక్కండి, లేదా రద్దు చేయడానికి తిరస్కరించు పై నొక్కండి.</string>
+    <string name="btn_accept">అంగీకరించు</string>
+    <string name="btn_decline">తిరస్కరించు</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>డైన్</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>కనిపించు</item>
+        <item>దాచు</item>
+        <item>గోస్ట్</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>పూర్తి</item>
+        <item>యాప్</item>
+        <item>ప్రాంతం</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (సాఫ్ట్‌వేర్)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>డైన్</item>
+    </string-array>
 </resources>

@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">DEST PÊKIRINA TOMARKIRINÊ</string>
     <string name="stop_recording">WESTANDINA TOMARKIRINÊ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">MÎHENGÊN SÎSTEMÊ</string>
     
     <string name="guide_title">RÊBER</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (Lihevhatî), H.265 (Bikêr), AV1 (Kalîteya nifşê nû).\n\n• HÊL: Rêjeya vîdeoyê li Xweber, Stûnî an Asoyî kilît bike.\n\n• ÇARESERÎ: XWESER mezinahiya ekranê bi kar tîne; 4K/2K/FHD pîvanên pîkselê yên rast diyar dikin.\n\n• RÊJEYA ÇARÇOVEYÊ: 24-60 (Standard), 90-120 (Ji bo lîstikan pir nerm).\n\n• RÊJEYA BÎTAN: Mbps ya bilindtir hûrguliyên zelaltir dide lê mezinahiya pelê zêde dike.\n\n• MODA BÎTRATE: VBR cihê hilanînê diparêze; CBR kalîteya bilind a sabît diparêze.\n\n• ÇAVKANIYA DENGÊ: Bêdeng, Mîkrofon, Dengê Hundirê Sîstemê an TÊKEL (Sîs+Mîk).\n\n• KALÎTEYA DENGÊ: Ji bo dengê zelal rêjeya mînakê û bîtan eyar bike.</string>
+    <string name="guide_understood">MIN FÊM KIR</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ZIMAN</string>
     <string name="btn_view_source">ÇAVKANÎ</string>
     <string name="btn_guide">RÊBER</string>
     <string name="btn_open_recordings">VEKIRINA TOMARA\nDAWÎ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Mîhengên pêşkeftî bixweber têne tomarkirin.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">LI VIR BIKIN</string>
@@ -121,7 +121,7 @@
     <string name="notification_action_show">Nîşan bide</string>
     <string name="notification_action_hide">Veşêre</string>
     <string name="notification_action_bubble">Bûqik</string>
-    <string name="notification_action_off">Off</string>
+    <string name="notification_action_off">Girtî</string>
     <string name="notification_overloaded_title">Hardware zêde barkirî ye</string>
     <string name="notification_overloaded_text">Tomarkirin têk çû. Ji bo destpêkirina bi mîhengên ewle bitikîne.</string>
     <string name="qs_record_screen">Ekrana Tomar bike</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">Tenê ji bo kişandina dîmenên xwemalî yên pergalê di dema danişînên tomarkirina ekranê de bêyî qutkirina tomarkirina vîdyoyê tê bikar anîn.</string>
     <string name="widget_quick_record_title">Tomara Bilez</string>
     <string name="widget_control_center_title">Navenda Kontrolê</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">TOMAR</string>
+    <string name="widget_btn_stop">RAWESTE</string>
     <string name="widget_btn_last">DAWÎ</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">SEP</string>
     <string name="widget_btn_bubble">BÛQIK</string>
     <string name="widget_btn_cam">KAM</string>
-    <string name="widget_btn_portrait">PORT</string>
-    <string name="widget_btn_landscape">LAND</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_portrait">STÛNÎ</string>
+    <string name="widget_btn_landscape">ASOYÎ</string>
+    <string name="widget_btn_audio_sys">SÎS</string>
+    <string name="widget_btn_audio_mix">SÎS+MÎK</string>
+    <string name="widget_btn_audio_mic">MÎK</string>
+    <string name="widget_btn_audio_off">GIRTÎ</string>
     <string name="toast_audio_sys">Deng: Pergal (SYS)</string>
     <string name="toast_audio_sys_mic">Deng: Pergal + Mîkrofon (SYS+MIC)</string>
     <string name="toast_audio_mic">Deng: Mîkrofon (MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">BIGIRE</string>
+    <string name="btn_lang_short">ZIMAN</string>
+    <string name="codec_av1_sw">AV1 NERM</string>
+    <string name="option_dyn">DÎN</string>
+    <string name="countdown_off">GIRTÎ</string>
+    <string name="countdown_3s">3Ç</string>
+    <string name="countdown_5s">5Ç</string>
+    <string name="dialog_accessibility_disclosure_title">Daxuyaniya Karûbarê Gihîştinê</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX API ya Karûbarê Gihîştinê ya Android tenê ji bo girtina dîmenê ekranê ya sîstemê bi kar tîne dema ku hûn li bişkojka Dîmenê Ekranê ya di kontrolên avjen de bitikînin, bêyî ku tomarkirina we qut bibe.\n\nScreen RecorderX naveroka ekranê, tikandina bişkojkan an daneyên kesane naxwîne, kom nake, tomar nake û naşîne, û bi tevahî bêyî înternetê dixebite.\n\nLi PEJIRANDIN bitikînin da ku Mîhengên Gihîştinê yên Android vekin û Screen RecorderX çalak bikin, an li REDKIRIN bitikînin da ku betal bikin.</string>
+    <string name="btn_accept">PEJIRANDIN</string>
+    <string name="btn_decline">REDKIRIN</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DÎN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>DIYAR</item>
+        <item>VEŞÊRE</item>
+        <item>XEYAL</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>TEMAM</item>
+        <item>SEP</item>
+        <item>QAD</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (NERMALAV)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DÎN</item>
+    </string-array>
 </resources>

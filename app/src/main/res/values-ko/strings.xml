@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">녹화 시작</string>
     <string name="stop_recording">녹화 중지</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">시스템 설정</string>
     
     <string name="guide_title">가이드</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• 코덱: H.264(높은 호환성), H.265(고효율), AV1(차세대 고화질).\n\n• 화면 방향: 동영상 비율을 자동, 세로 또는 가로로 고정합니다.\n\n• 해상도: 원본은 화면 크기를 그대로 사용하며, 4K/2K/FHD는 정확한 픽셀 크기를 지정합니다.\n\n• 프레임 레이트: 24-60(표준), 90-120(게임용 초고주사율 부드러움).\n\n• 비트레이트: Mbps가 높을수록 화질이 선명해지지만 파일 크기가 커집니다.\n\n• 비트레이트 모드: VBR은 저장 공간을 절약하고, CBR은 일정한 고화질을 유지합니다.\n\n• 오디오 소스: 무음, 마이크, 시스템 내부 오디오 또는 믹스(시스템+마이크).\n\n• 오디오 품질: 선명한 음질을 위해 샘플레이트와 비트레이트를 조정합니다.</string>
+    <string name="guide_understood">확인</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">언어</string>
     <string name="btn_view_source">소스</string>
     <string name="btn_guide">가이드</string>
     <string name="btn_open_recordings">최근 녹화\n열기</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">고급 설정은 자동으로 저장됩니다.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">여기를 스와이프하세요</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">사용자 지정 캡처 영역이 저장되었습니다</string>
     <string name="toast_crop_overlay_permission">캡처 영역을 선택하려면 다른 앱 위에 표시 권한을 허용하세요</string>
     <string name="header_appearance">모양</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">아몰레드</string>
     <string name="theme_frost">프로스트</string>
     <string name="theme_slate">슬레이트</string>
     <string name="accent_color_label">강조 색상</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">닫기</string>
+    <string name="btn_lang_short">언어</string>
+    <string name="codec_av1_sw">AV1 소프트</string>
+    <string name="option_dyn">동적</string>
+    <string name="countdown_off">끄기</string>
+    <string name="countdown_3s">3초</string>
+    <string name="countdown_5s">5초</string>
+    <string name="dialog_accessibility_disclosure_title">접근성 서비스 안내</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX는 플로팅 컨트롤의 스크린샷 버튼을 탭할 때 녹화를 중단하지 않고 기본 시스템 스크린샷을 촬영하는 용도로만 Android 접근성 서비스 API를 사용합니다.\n\nScreen RecorderX는 화면 내용, 키 입력 또는 개인 데이터를 읽거나 수집, 저장, 전송하지 않으며 인터넷 연결 없이 완전히 오프라인으로 작동합니다.\n\n동의를 탭하여 Android 접근성 설정을 열고 Screen RecorderX를 활성화하거나, 거부를 탭하여 취소하세요.</string>
+    <string name="btn_accept">동의</string>
+    <string name="btn_decline">거부</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>동적</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>표시</item>
+        <item>숨김</item>
+        <item>투명</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>전체</item>
+        <item>앱</item>
+        <item>영역</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (소프트웨어)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>동적</item>
+    </string-array>
 </resources>

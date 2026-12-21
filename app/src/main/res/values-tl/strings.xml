@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">SIMULAN ANG PAG-RECORD</string>
     <string name="stop_recording">ITIGIL ANG PAG-RECORD</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">PAGSASAAYOS NG SISTEMA</string>
     
     <string name="guide_title">GABAY</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• CODEC: H.264 (Tugma sa lahat), H.265 (Matipid), AV1 (Makabagong kalidad).\n\n• ORYENTASYON: I-lock ang video sa Auto, Patayo, o Pahigang sukat.\n\n• RESOLUSYON: Ginagamit ng ASAL ang laki ng screen; itinatakda ng 4K/2K/FHD ang eksaktong sukat ng pixel.\n\n• FRAME RATE: 24-60 (Karaniwan), 90-120 (Napakakinis para sa paglalaro).\n\n• BILIS NG BIT: Ang mas mataas na Mbps ay nagbibigay ng mas malinaw na detalye ngunit mas malaking file.\n\n• MODO NG BILIS NG BIT: Nagtitipid ng espasyo ang VBR; pinapanatili ng CBR ang tuloy-tuloy na mataas na kalidad.\n\n• PINAGMULAN NG AUDIO: Tahimik, Mikropono, Panloob ng Sistema, o HALO (Sis+Mik).\n\n• KALIDAD NG AUDIO: Ayusin ang sample rate at bitrate para sa linaw ng tunog.</string>
+    <string name="guide_understood">NAINTINDIHAN</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">WIKA</string>
     <string name="btn_view_source">PINAGMULAN</string>
     <string name="btn_guide">GABAY</string>
     <string name="btn_open_recordings">BUKSAN ANG HULING\nRECORDING</string>
@@ -18,10 +18,10 @@
     <string name="header_audio_subsystem">SUB-SISTEMA NG AUDIO</string>
 
     <string name="resolution_label">RESOLUSYON</string>
-    <string name="bitrate_label">BITRATE</string>
+    <string name="bitrate_label">BILIS NG BIT</string>
     <string name="fps_label">FRAME RATE (FPS)</string>
     <string name="video_codec_label">CODEC NG VIDEO</string>
-    <string name="bitrate_mode_label">BITRATE MODE</string>
+    <string name="bitrate_mode_label">MODO NG BILIS NG BIT</string>
     <string name="orientation_label">ORYENTASYON</string>
 
     <string name="audio_source_label">PINAGMULAN NG AUDIO</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Awtomatikong sine-save ang mga advanced na setting.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE DITO</string>
@@ -141,19 +141,19 @@
     <string name="toast_screenshot_saved">Na-save ang screenshot sa Pictures/RecorderX</string>
     <string name="accessibility_desc">Ginagamit lamang upang ma-trigger ang mga screenshot ng native na system sa panahon ng mga session ng pag-record ng screen nang hindi nakakaabala sa pagkuha ng video.</string>
     <string name="widget_quick_record_title">Mabilisang Pag-record</string>
-    <string name="widget_control_center_title">Control Center</string>
+    <string name="widget_control_center_title">Sentro ng Kontrol</string>
     <string name="widget_btn_rec">I-RECORD</string>
     <string name="widget_btn_stop">ITIGIL</string>
     <string name="widget_btn_last">HULI</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">APLIK</string>
     <string name="widget_btn_bubble">BULA</string>
-    <string name="widget_btn_cam">CAM</string>
+    <string name="widget_btn_cam">KAM</string>
     <string name="widget_btn_portrait">PATAYO</string>
     <string name="widget_btn_landscape">PAHIGA</string>
     <string name="widget_btn_audio_sys">SISTEMA</string>
     <string name="widget_btn_audio_mix">SIS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_mic">MIK</string>
+    <string name="widget_btn_audio_off">PATAY</string>
     <string name="toast_audio_sys">Audio: Sistema (SYS)</string>
     <string name="toast_audio_sys_mic">Audio: Sistema + Mic (SYS+MIC)</string>
     <string name="toast_audio_mic">Audio: Mikropono (MIC)</string>
@@ -166,7 +166,7 @@
     <string name="toast_camera_armed">Kamera: BUKAS (Magsisimula kasabay ng pag-record)</string>
     <string name="whats_new_title">MGA BAGONG TAMPOK</string>
     <string name="whats_new_version">v3.2.3</string>
-    <string name="whats_new_glass_title">Liquid-Glass UI &amp; Custom Save Folder</string>
+    <string name="whats_new_glass_title">UI na Liquid-Glass at Pasadyang Folder</string>
     <string name="whats_new_glass_desc">Bagong frosted glass look na may Android 12+ blur sa app, dialogs, bubble at brush toolbar, mas maliit na 40dp bubble, at custom Recording Location sa itaas.</string>
     <string name="whats_new_engine_title">Dynamic FPS, Bitrate at Recording Fixes</string>
     <string name="whats_new_engine_desc">Dinagdagan ng DYN FPS (hanggang max Hz ng screen), DYN Bitrate (hanggang 48 Mbps) at 4M–32M; naayos ang audio-video sync, resolution scaling, at low-FPS drops.</string>
@@ -217,7 +217,7 @@
     <string name="facecam_shape_label">Hugis</string>
     <string name="facecam_lens_label">Lente ng Camera</string>
     <string name="facecam_size_label">Laki: %1$d dp</string>
-    <string name="facecam_opacity_label">Opacity: %1$d%%</string>
+    <string name="facecam_opacity_label">Opasidad: %1$d%%</string>
     <string name="facecam_border_label">Ipakita ang Border</string>
     <string name="facecam_lock_label">I-lock ang Posisyon</string>
     <string name="btn_done">TAPOS NA</string>
@@ -235,13 +235,13 @@
     <string name="toast_crop_overlay_permission">Magbigay ng pahintulot sa Display Over Other Apps upang pumili ng lugar ng pagkuha</string>
     <string name="header_appearance">ANYO</string>
     <string name="theme_amoled">AMOLED</string>
-    <string name="theme_frost">FROST</string>
-    <string name="theme_slate">SLATE</string>
+    <string name="theme_frost">YELO</string>
+    <string name="theme_slate">PISARA</string>
     <string name="accent_color_label">KULAY NG ACCENT</string>
     <string name="header_capture_controls">PAGKUHA AT MGA KONTROL</string>
     <string name="header_storage_naming">STORAGE AT PAGPANGALAN</string>
     <string name="btn_edit">I-EDIT</string>
-    <string name="rust_engine_badge">RUST NDK ENGINE</string>
+    <string name="rust_engine_badge">MAKINANG RUST NDK</string>
     <string name="notif_recovered_title">Nabawi ang Recording</string>
     <string name="notif_recovered_text">Awtomatikong nabawi ang nakaraang recording sa %1$s</string>
     <string name="notif_low_memory_saved_title">Awtomatikong Na-save ang Recording (Mababang Memory)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ISARA</string>
+    <string name="btn_lang_short">WIKA</string>
+    <string name="codec_av1_sw">AV1 SOP</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">PATAY</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Pahayag sa Serbisyo ng Accessibility</string>
+    <string name="dialog_accessibility_disclosure_message">Ginagamit lamang ng Screen RecorderX ang Accessibility Service API ng Android upang kumuha ng screenshot ng sistema kapag pinindot mo ang pindutang Screenshot sa lumulutang na kontrol, nang hindi naaabala ang iyong pag-record.\n\nHINDI binabasa, kinokolekta, iniimbak, o ipinapadala ng Screen RecorderX ang nilalaman ng screen, mga pinindot sa keyboard, o personal na data, at ganap itong gumagana nang offline nang walang koneksyon sa internet.\n\nPindutin ang TANGGAPIN upang buksan ang Mga Setting ng Accessibility ng Android at paganahin ang Screen RecorderX, o TANGGIHAN upang kanselahin.</string>
+    <string name="btn_accept">TANGGAPIN</string>
+    <string name="btn_decline">TANGGIHAN</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>KITA</item>
+        <item>TAGO</item>
+        <item>ANINO</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>BUO</item>
+        <item>APLIK</item>
+        <item>BAHAGI</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOPWER)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

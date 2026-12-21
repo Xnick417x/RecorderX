@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">START OPNOME</string>
     <string name="stop_recording">STOP OPNOME</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">SYSTEEMCONFIGURATIE</string>
     
     <string name="guide_title">HANDLEIDING</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• CODEC: H.264 (compatibel), H.265 (efficiënt), AV1 (kwaliteit van de volgende generatie).\n\n• ORIËNTATIE: Vergrendel de beeldverhouding op automatisch, staand of liggend.\n\n• RESOLUTIE: NATIEF gebruikt de schermgrootte; 4K/2K/FHD stellen exacte pixelafmetingen in.\n\n• FRAMERATE: 24-60 (standaard), 90-120 (ultravloeiend voor gamen).\n\n• BITSNELHEID: Hogere Mbps betekent scherpere details, maar grotere bestanden.\n\n• BITRATE-MODUS: VBR bespaart opslagruimte; CBR behoudt constant hoge kwaliteit.\n\n• AUDIOBRON: Stilte, microfoon, intern systeemgeluid of MIX (syst+mic).\n\n• AUDIOKWALITEIT: Pas samplefrequentie en bitsnelheid aan voor helderder geluid.</string>
+    <string name="guide_understood">BEGREPEN</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">TAAL</string>
     <string name="btn_view_source">BRONCODE</string>
     <string name="btn_guide">HANDLEIDING</string>
     <string name="btn_open_recordings">OPEN LAATSTE\nOPNAME</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Geavanceerde instellingen worden automatisch opgeslagen.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE HIER</string>
@@ -142,7 +142,7 @@
     <string name="accessibility_desc">Wordt uitsluitend gebruikt om native systeemscreenshots te activeren tijdens schermopnamesessies zonder de video-opname te onderbreken.</string>
     <string name="widget_quick_record_title">Snelle opname</string>
     <string name="widget_control_center_title">Bedieningspaneel</string>
-    <string name="widget_btn_rec">REC</string>
+    <string name="widget_btn_rec">OPN</string>
     <string name="widget_btn_stop">STOP</string>
     <string name="widget_btn_last">LAATSTE</string>
     <string name="widget_btn_app">APP</string>
@@ -150,8 +150,8 @@
     <string name="widget_btn_cam">CAM</string>
     <string name="widget_btn_portrait">STAAND</string>
     <string name="widget_btn_landscape">LIGGEND</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
+    <string name="widget_btn_audio_sys">SYST</string>
+    <string name="widget_btn_audio_mix">SYST+MIC</string>
     <string name="widget_btn_audio_mic">MIC</string>
     <string name="widget_btn_audio_off">UIT</string>
     <string name="toast_audio_sys">Audio: Systeem (SYS)</string>
@@ -235,7 +235,7 @@
     <string name="toast_crop_overlay_permission">Verleen toestemming om over andere apps weer te geven om een opnamegebied te kiezen</string>
     <string name="header_appearance">UITERLIJK</string>
     <string name="theme_amoled">AMOLED</string>
-    <string name="theme_frost">FROST</string>
+    <string name="theme_frost">VORST</string>
     <string name="theme_slate">LEISTEEN</string>
     <string name="accent_color_label">ACCENTKLEUR</string>
     <string name="header_capture_controls">OPNAME &amp; BEDIENING</string>
@@ -246,7 +246,7 @@
     <string name="notif_recovered_text">Vorige opname is automatisch hersteld in %1$s</string>
     <string name="notif_low_memory_saved_title">Opname automatisch opgeslagen (weinig geheugen)</string>
     <string name="audio_mix_balance_label">AUDIOMIXBALANS</string>
-    <string name="audio_mix_game">GAME</string>
+    <string name="audio_mix_game">SPEL</string>
     <string name="audio_mix_balanced">GEBALANCEERD</string>
     <string name="audio_mix_voice">STEM+</string>
     <string name="hdr_video_label">10-BIT KLEUR</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">SLUITEN</string>
+    <string name="btn_lang_short">TAAL</string>
+    <string name="codec_av1_sw">AV1 SW</string>
+    <string name="option_dyn">DYN</string>
+    <string name="countdown_off">UIT</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Verklaring toegankelijkheidsservice</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX gebruikt de Android-toegankelijkheidsservice-API uitsluitend om native systeemschermafbeeldingen te maken wanneer u op de knop Schermafbeelding in de zwevende bediening tikt, zonder uw opname te onderbreken.\n\nScreen RecorderX leest, verzamelt, bewaart of verzendt GEEN scherminhoud, toetsaanslagen of persoonlijke gegevens en werkt volledig offline zonder internettoegang.\n\nTik op ACCEPTEREN om de Android-toegankelijkheidsinstellingen te openen en Screen RecorderX in te schakelen, of op WEIGEREN om te annuleren.</string>
+    <string name="btn_accept">ACCEPTEREN</string>
+    <string name="btn_decline">WEIGEREN</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DYN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>ZICHTBAAR</item>
+        <item>VERBERG</item>
+        <item>SCHIM</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>VOLLEDIG</item>
+        <item>APP</item>
+        <item>GEBIED</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOFTWARE)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DYN</item>
+    </string-array>
 </resources>

@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">MULA MERAKAM</string>
     <string name="stop_recording">HENTIKAN RAKAMAN</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">KONFIGURASI SISTEM</string>
     
     <string name="guide_title">PANDUAN</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (Serasi), H.265 (Cekap), AV1 (Kualiti generasi baharu).\n\n• ORIENTASI: Kunci nisbah aspek video kepada Auto, Tegak atau Melentang.\n\n• RESOLUSI: ASAL menggunakan saiz skrin; 4K/2K/FHD menetapkan dimensi piksel tepat.\n\n• KADAR BINGKAI: 24-60 (Standard), 90-120 (Sangat lancar untuk permainan).\n\n• KADAR BIT: Mbps lebih tinggi memberi perincian lebih tajam tetapi saiz fail lebih besar.\n\n• MOD KADAR BIT: VBR menjimatkan ruang; CBR mengekalkan kualiti tinggi yang malar.\n\n• SUMBER AUDIO: Senyap, Mikrofon, Dalaman Sistem atau MIX (Sis+Mik).\n\n• KUALITI AUDIO: Laraskan kadar sampel dan kadar bit untuk ketulenan audio.</string>
+    <string name="guide_understood">FAHAM</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">BAHASA</string>
     <string name="btn_view_source">SUMBER</string>
     <string name="btn_guide">PANDUAN</string>
     <string name="btn_open_recordings">BUKA RAKAMAN\nTERAKHIR</string>
@@ -18,7 +18,7 @@
     <string name="header_audio_subsystem">SUBSISTEM AUDIO</string>
 
     <string name="resolution_label">RESOLUSI</string>
-    <string name="bitrate_label">BITRATE</string>
+    <string name="bitrate_label">KADAR BIT</string>
     <string name="fps_label">KADAR BINGKAI (FPS)</string>
     <string name="video_codec_label">KODEK VIDEO</string>
     <string name="bitrate_mode_label">MOD BITRATE</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Tetapan lanjutan disimpan secara automatik.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE SINI</string>
@@ -235,12 +235,12 @@
     <string name="toast_crop_overlay_permission">Berikan kebenaran Papar Di Atas Aplikasi Lain untuk memilih kawasan rakaman</string>
     <string name="header_appearance">PENAMPILAN</string>
     <string name="theme_amoled">AMOLED</string>
-    <string name="theme_frost">FROST</string>
-    <string name="theme_slate">SLATE</string>
+    <string name="theme_frost">BEKU</string>
+    <string name="theme_slate">BATU</string>
     <string name="accent_color_label">WARNA AKSEN</string>
     <string name="header_capture_controls">RAKAMAN &amp; KAWALAN</string>
     <string name="header_storage_naming">STORAN &amp; PENAMAAN</string>
-    <string name="btn_edit">EDIT</string>
+    <string name="btn_edit">SUNTING</string>
     <string name="rust_engine_badge">ENJIN RUST NDK</string>
     <string name="notif_recovered_title">Rakaman Dipulihkan</string>
     <string name="notif_recovered_text">Rakaman sebelumnya telah dipulihkan secara automatik dalam %1$s</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">TUTUP</string>
+    <string name="btn_lang_short">BHS</string>
+    <string name="codec_av1_sw">AV1 PER.</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">MATI</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Pendedahan Perkhidmatan Kebolehcapaian</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX menggunakan API Perkhidmatan Kebolehcapaian Android semata-mata untuk mencetuskan tangkapan skrin sistem asli apabila anda mengetik butang Tangkapan Skrin pada kawalan terapung, tanpa mengganggu rakaman anda.\n\nScreen RecorderX TIDAK membaca, mengumpul, menyimpan atau menghantar kandungan skrin, ketukan kekunci atau data peribadi, dan berfungsi sepenuhnya di luar talian tanpa akses internet.\n\nKetik TERIMA untuk membuka Tetapan Kebolehcapaian Android dan mendayakan Screen RecorderX, atau TOLAK untuk membatalkan.</string>
+    <string name="btn_accept">TERIMA</string>
+    <string name="btn_decline">TOLAK</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>JELAS</item>
+        <item>SOROK</item>
+        <item>SAMAR</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>PENUH</item>
+        <item>APL</item>
+        <item>KAWASAN</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (PERISIAN)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

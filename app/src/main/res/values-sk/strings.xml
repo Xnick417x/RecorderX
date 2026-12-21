@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">SPUSTIŤ NAHRÁVANIE</string>
     <string name="stop_recording">ZASTAVIŤ NAHRÁVANIE</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">KONFIGURÁCIA SYSTÉMU</string>
     
     <string name="guide_title">PRÍRUČKA</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (Kompatibilný), H.265 (Efektívny), AV1 (Kvalita novej generácie).\n\n• ORIENTÁCIA: Uzamknite pomer strán videa na Auto, Na výšku alebo Na šírku.\n\n• ROZLÍŠENIE: NATÍVNE použije veľkosť obrazovky; 4K/2K/FHD nastavia presné rozmery v pixeloch.\n\n• SNÍMKOVÁ FREKVENCIA: 24-60 (Štandard), 90-120 (Mimoriadne plynulé pre hry).\n\n• BITOVÝ TOK: Vyššie Mbps znamenajú ostrejšie detaily, ale väčšie súbory.\n\n• REŽIM BITOVÉHO TOKU: VBR šetrí miesto; CBR udržuje konštantne vysokú kvalitu.\n\n• ZDROJ ZVUKU: Ticho, Mikrofón, Interný systémový alebo MIX (Sys+Mik).\n\n• KVALITA ZVUKU: Upravte vzorkovaciu frekvenciu a bitový tok pre vernosť zvuku.</string>
+    <string name="guide_understood">ROZUMIEM</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">JAZYK</string>
     <string name="btn_view_source">ZDROJ</string>
     <string name="btn_guide">PRÍRUČKA</string>
     <string name="btn_open_recordings">OTVORIŤ POSLEDNÚ\nNAHRÁVKU</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Pokročilé nastavenia sa ukladajú automaticky.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ŤAHAJTE TU</string>
@@ -142,17 +142,17 @@
     <string name="accessibility_desc">Používa sa výlučne na spustenie snímok obrazovky natívneho systému počas relácií nahrávania obrazovky bez prerušenia snímania videa.</string>
     <string name="widget_quick_record_title">Rýchle nahrávanie</string>
     <string name="widget_control_center_title">Ovládacie centrum</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">ZÁZN</string>
+    <string name="widget_btn_stop">ZAST</string>
     <string name="widget_btn_last">POSL</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">APL</string>
     <string name="widget_btn_bubble">BUBLINA</string>
     <string name="widget_btn_cam">KAM</string>
-    <string name="widget_btn_portrait">PORT</string>
+    <string name="widget_btn_portrait">VÝŠKA</string>
     <string name="widget_btn_landscape">KRAJ</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
+    <string name="widget_btn_audio_sys">SYST</string>
+    <string name="widget_btn_audio_mix">SYST+MIK</string>
+    <string name="widget_btn_audio_mic">MIK</string>
     <string name="widget_btn_audio_off">VYP</string>
     <string name="toast_audio_sys">Zvuk: Systém (SYS)</string>
     <string name="toast_audio_sys_mic">Zvuk: Systém + Mikrofón (SYS+MIC)</string>
@@ -241,7 +241,7 @@
     <string name="header_capture_controls">ZACHYTÁVANIE A OVLÁDANIE</string>
     <string name="header_storage_naming">ÚLOŽISKO A POMENOVANIE</string>
     <string name="btn_edit">UPRAVIŤ</string>
-    <string name="rust_engine_badge">RUST NDK ENGINE</string>
+    <string name="rust_engine_badge">JADRO RUST NDK</string>
     <string name="notif_recovered_title">Nahrávka obnovená</string>
     <string name="notif_recovered_text">Predchádzajúca nahrávka bola automaticky obnovená v %1$s</string>
     <string name="notif_low_memory_saved_title">Nahrávka automaticky uložená (málo pamäte)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ZAVRIEŤ</string>
+    <string name="btn_lang_short">JAZYK</string>
+    <string name="codec_av1_sw">AV1 SOFT</string>
+    <string name="option_dyn">DYN</string>
+    <string name="countdown_off">VYP</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Oznámenie o službe prístupnosti</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX používa rozhranie API služby prístupnosti systému Android výlučne na vytváranie natívnych systémových snímok obrazovky po klepnutí na tlačidlo Snímka v plávajúcich ovládacích prvkoch bez prerušenia nahrávania.\n\nScreen RecorderX NEČÍTA, nezhromažďuje, neukladá ani neprenáša obsah obrazovky, stlačenia klávesov ani osobné údaje a funguje úplne offline bez akéhokoľvek prístupu na internet.\n\nKlepnutím na PRIJAŤ otvoríte nastavenia prístupnosti systému Android a povolíte Screen RecorderX, alebo klepnutím na ODMIETNUŤ akciu zrušíte.</string>
+    <string name="btn_accept">PRIJAŤ</string>
+    <string name="btn_decline">ODMIETNUŤ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DYN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>ZOBRAZIŤ</item>
+        <item>SKRYŤ</item>
+        <item>DUCH</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>CELÁ</item>
+        <item>APL</item>
+        <item>OBLASŤ</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (SOFTVÉR)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DYN</item>
+    </string-array>
 </resources>

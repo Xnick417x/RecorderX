@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">PRADĖTI ĮRAŠYMĄ</string>
     <string name="stop_recording">SUSTABDYTI ĮRAŠYMĄ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">SISTEMOS KONFIGŪRACIJA</string>
     
     <string name="guide_title">GIRODYS</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEKAS: H.264 (suderinamas), H.265 (efektyvus), AV1 (naujos kartos kokybė).\n\n• ORIENTACIJA: užrakinkite vaizdo formatą į automatinį, vertikalų arba horizontalų.\n\n• RAIŠKA: ORIGINALI naudoja ekrano dydį; 4K/2K/FHD nustato tikslius pikselių matmenis.\n\n• KADRŲ DAŽNIS: 24–60 (standartinis), 90–120 (itin sklandus žaidimams).\n\n• BITŲ PERDAVIMO SPARTA: didesnis Mbps reiškia ryškesnes detales, bet didesnius failus.\n\n• SPARTOS REŽIMAS: VBR taupo vietą; CBR palaiko pastovią aukštą kokybę.\n\n• GARSO ŠALTINIS: tyla, mikrofonas, vidinis sistemos garsas arba MIX (sistema + mikrofonas).\n\n• GARSO KOKYBĖ: reguliuokite diskretizavimo dažnį ir bitų spartą geresniam garsui.</string>
+    <string name="guide_understood">SUPRATAU</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">KALBA</string>
     <string name="btn_view_source">ŠALTINIS</string>
     <string name="btn_guide">GIRODYS</string>
     <string name="btn_open_recordings">ATIDARYTI PASKUTINĮ\nĮRAŠĄ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Išplėstiniai nustatymai išsaugomi automatiškai.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">BRAUKITE ČIA</string>
@@ -142,17 +142,17 @@
     <string name="accessibility_desc">Naudojama tik norint suaktyvinti savosios sistemos ekrano kopijas ekrano įrašymo seansų metu, nepertraukiant vaizdo įrašymo.</string>
     <string name="widget_quick_record_title">Greitas įrašymas</string>
     <string name="widget_control_center_title">Valdymo centras</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">ĮRAŠ</string>
+    <string name="widget_btn_stop">STAB</string>
     <string name="widget_btn_last">PASK</string>
-    <string name="widget_btn_app">APP</string>
+    <string name="widget_btn_app">PROGR</string>
     <string name="widget_btn_bubble">BURBULAS</string>
     <string name="widget_btn_cam">KAM</string>
-    <string name="widget_btn_portrait">PORT</string>
+    <string name="widget_btn_portrait">STAČ</string>
     <string name="widget_btn_landscape">GUL</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
+    <string name="widget_btn_audio_sys">SIST</string>
+    <string name="widget_btn_audio_mix">SIST+MIK</string>
+    <string name="widget_btn_audio_mic">MIK</string>
     <string name="widget_btn_audio_off">IŠJ</string>
     <string name="toast_audio_sys">Garsas: Sistema (SYS)</string>
     <string name="toast_audio_sys_mic">Garsas: Sistema + Mikrofonas (SYS+MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">UŽDARYTI</string>
+    <string name="btn_lang_short">KALBA</string>
+    <string name="codec_av1_sw">AV1 PĮ</string>
+    <string name="option_dyn">DIN</string>
+    <string name="countdown_off">IŠJ</string>
+    <string name="countdown_3s">3S</string>
+    <string name="countdown_5s">5S</string>
+    <string name="dialog_accessibility_disclosure_title">Prieinamumo paslaugos pranešimas</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX naudoja „Android“ prieinamumo paslaugos API tik tam, kad paleistų savąsias sistemos ekrano kopijas, kai paliečiate ekrano kopijos mygtuką slankiuosiuose valdikliuose, nepertraukdama įrašymo.\n\nScreen RecorderX neskaito, nerenka, nesaugo ir neperduoda ekrano turinio, klavišų paspaudimų ar asmens duomenų bei veikia visiškai neprisijungus, be jokios interneto prieigos.\n\nPalieskite SUTINKU, kad atidarytumėte „Android“ prieinamumo nustatymus ir įjungtumėte Screen RecorderX, arba ATMETU, kad atšauktumėte.</string>
+    <string name="btn_accept">SUTINKU</string>
+    <string name="btn_decline">ATMETU</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DIN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>MATOMAS</item>
+        <item>SLĖPTI</item>
+        <item>ŠMĖKLA</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>VISAS</item>
+        <item>PROGR.</item>
+        <item>SRITIS</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (PROGRAMINIS)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DIN</item>
+    </string-array>
 </resources>

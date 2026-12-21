@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">KAYDI BAŞLAT</string>
     <string name="stop_recording">KAYDI DURDUR</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">SİSTEM YAPILANDIRMASI</string>
     
     <string name="guide_title">REHBER</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• KODEK: H.264 (Uyumlu), H.265 (Verimli), AV1 (Yeni nesil kalite).\n\n• YÖNLENDİRME: Videoyu Otomatik, Dikey veya Yatay en-boy oranına kilitleyin.\n\n• ÇÖZÜNÜRLÜK: YEREL, ekran boyutunu kullanır; 4K/2K/FHD kesin piksel boyutları belirler.\n\n• KARE HIZI: 24-60 (Standart), 90-120 (Oyunlar için ultra akıcı).\n\n• BİT HIZI: Daha yüksek Mbps, daha keskin ayrıntılar ancak daha büyük dosya boyutları demektir.\n\n• BİT HIZI MODU: VBR yerden tasarruf sağlar; CBR sabit yüksek kaliteyi korur.\n\n• SES KAYNAĞI: Sessiz, Mikrofon, Dahili Sistem veya KARIŞIM (Sis+Mik).\n\n• SES KALİTESİ: Ses netliği için örnekleme hızını ve bit hızını ayarlayın.</string>
+    <string name="guide_understood">ANLAŞILDI</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">DİL</string>
     <string name="btn_view_source">KAYNAK</string>
     <string name="btn_guide">REHBER</string>
     <string name="btn_open_recordings">SON KAYDI\nAÇ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Gelişmiş ayarlar otomatik olarak kaydedilir.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">BURAYA KAYDIRIN</string>
@@ -142,18 +142,18 @@
     <string name="accessibility_desc">Yalnızca ekran kayıt oturumları sırasında video yakalamayı kesintiye uğratmadan yerel sistem ekran görüntülerini tetiklemek için kullanılır.</string>
     <string name="widget_quick_record_title">Hızlı Kayıt</string>
     <string name="widget_control_center_title">Kontrol Merkezi</string>
-    <string name="widget_btn_rec">REC</string>
-    <string name="widget_btn_stop">STOP</string>
+    <string name="widget_btn_rec">KAYIT</string>
+    <string name="widget_btn_stop">DUR</string>
     <string name="widget_btn_last">SON</string>
     <string name="widget_btn_app">UYG</string>
     <string name="widget_btn_bubble">BALON</string>
     <string name="widget_btn_cam">KAM</string>
     <string name="widget_btn_portrait">DİKEY</string>
     <string name="widget_btn_landscape">YATAY</string>
-    <string name="widget_btn_audio_sys">SYS</string>
-    <string name="widget_btn_audio_mix">SYS+MIC</string>
-    <string name="widget_btn_audio_mic">MIC</string>
-    <string name="widget_btn_audio_off">OFF</string>
+    <string name="widget_btn_audio_sys">SİS</string>
+    <string name="widget_btn_audio_mix">SİS+MİK</string>
+    <string name="widget_btn_audio_mic">MİK</string>
+    <string name="widget_btn_audio_off">KAPALI</string>
     <string name="toast_audio_sys">Ses: Sistem (SYS)</string>
     <string name="toast_audio_sys_mic">Ses: Sistem + Mikrofon (SYS+MIC)</string>
     <string name="toast_audio_mic">Ses: Mikrofon (MIC)</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">KAPAT</string>
+    <string name="btn_lang_short">DİL</string>
+    <string name="codec_av1_sw">AV1 YAZ</string>
+    <string name="option_dyn">DİN</string>
+    <string name="countdown_off">KAPALI</string>
+    <string name="countdown_3s">3SN</string>
+    <string name="countdown_5s">5SN</string>
+    <string name="dialog_accessibility_disclosure_title">Erişilebilirlik Hizmeti Bildirimi</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX, kaydınızı kesintiye uğratmadan yalnızca yüzen kontrollerdeki Ekran Görüntüsü düğmesine dokunduğunuzda yerel sistem ekran görüntüsü almak için Android Erişilebilirlik Hizmeti API\'sini kullanır.\n\nScreen RecorderX ekran içeriğini, tuş vuruşlarını veya kişisel verileri OKUMAZ, toplamaz, saklamaz ya da iletmez ve internet erişimi olmadan tamamen çevrimdışı çalışır.\n\nAndroid Erişilebilirlik Ayarları\'nı açıp Screen RecorderX\'i etkinleştirmek için KABUL ET\'e veya iptal etmek için REDDET\'e dokunun.</string>
+    <string name="btn_accept">KABUL ET</string>
+    <string name="btn_decline">REDDET</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>DİN</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>GÖRÜNÜR</item>
+        <item>GİZLE</item>
+        <item>HAYALET</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>TAM</item>
+        <item>UYG</item>
+        <item>ALAN</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (YAZILIM)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>DİN</item>
+    </string-array>
 </resources>

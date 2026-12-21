@@ -3,13 +3,13 @@
     <string name="app_name">Screen RecorderX</string>
     <string name="start_recording">ЖАЗУНУ БАШТОО</string>
     <string name="stop_recording">ЖАЗУНУ ТОКТОТУУ</string>
-    <string name="settings_title">SYSTEM CONFIGURATION</string>
+    <string name="settings_title">СИСТЕМА ЖӨНДӨӨЛӨРҮ</string>
     
     <string name="guide_title">КӨРСӨТМӨ</string>
-    <string name="guide_message">• CODEC: H.264 (Compatible), H.265 (Efficient), AV1 (Next-Gen quality).\n\n• ORIENTATION: Lock video to Auto, Portrait, or Landscape aspect ratios.\n\n• RESOLUTION: NATIVE uses screen size; 4K/2K/FHD set exact pixel dimensions.\n\n• FRAME RATE: 24-60 (Standard), 90-120 (Ultra smooth for gaming).\n\n• BITRATE: Higher Mbps means sharper details but larger file sizes.\n\n• BITRATE MODE: VBR saves space; CBR maintains constant high quality.\n\n• AUDIO SOURCE: Silence, Microphone, System Internal, or MIX (Sys+Mic).\n\n• AUDIO QUALITY: Adjust sample rate and bitrate for audio fidelity.</string>
-    <string name="guide_understood">OK</string>
+    <string name="guide_message">• КОДЕК: H.264 (Шайкеш), H.265 (Натыйжалуу), AV1 (Жаңы муун сапаты).\n\n• БАГЫТЫ: Видеонун пропорциясын Авто, Тик же Туурасынан бекитиңиз.\n\n• АЧЫКТЫГЫ: ТҮПНУСКА экран өлчөмүн колдонот; 4K/2K/FHD так пиксел өлчөмүн белгилейт.\n\n• КАДР ЖЫШТЫГЫ: 24-60 (Стандарттуу), 90-120 (Оюндар үчүн өтө жылмакай).\n\n• БИТРЕЙТ: Жогору Mbps так деталдарды берет, бирок файлдын өлчөмүн чоңойтот.\n\n• БИТРЕЙТ РЕЖИМИ: VBR эстутумду үнөмдөйт; CBR туруктуу жогорку сапатты кармайт.\n\n• ҮН БУЛАГЫ: Үнсүз, Микрофон, Системанын ички үнү же МИКС (Сист+Микр).\n\n• ҮН САПАТЫ: Таза үн үчүн дискреттештирүү жыштыгын жана битрейтти тууралаңыз.</string>
+    <string name="guide_understood">ТҮШҮНДҮМ</string>
 
-    <string name="btn_language">LANGUAGE</string>
+    <string name="btn_language">ТИЛ</string>
     <string name="btn_view_source">БУЛАК</string>
     <string name="btn_guide">КӨРСӨТМӨ</string>
     <string name="btn_open_recordings">АКЫРКЫ ЖАЗУУНУ\nАЧУУ</string>
@@ -64,7 +64,7 @@
     </string-array>
 
     <string name="qs_label">Screen RecorderX</string>
-    <string name="info_text">Saved automatically.</string>
+    <string name="info_text">Кошумча жөндөөлөр автоматтык түрдө сакталат.</string>
 
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ЖЕРГЕ САПАР</string>
@@ -118,7 +118,7 @@
     <string name="notification_paused_title">Screen RecorderX тындырылды</string>
     <string name="notification_action_pause">Жаздырууну тындыруу</string>
     <string name="notification_action_resume">Жазууну улантуу</string>
-    <string name="notification_action_show">Show</string>
+    <string name="notification_action_show">Көрсөтүү</string>
     <string name="notification_action_hide">Жашыруу</string>
     <string name="notification_action_bubble">көбүк</string>
     <string name="notification_action_off">Өчүк</string>
@@ -234,7 +234,7 @@
     <string name="toast_crop_area_saved">Ыңгайлаштырылган жаздыруу аймагы сакталды</string>
     <string name="toast_crop_overlay_permission">Жаздыруу аймагын тандоо үчүн башка колдонмолордун үстүнөн көрсөтүү уруксатын бериңиз</string>
     <string name="header_appearance">СЫРТКЫ КӨРҮНҮШ</string>
-    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_amoled">АМОЛЕД</string>
     <string name="theme_frost">АЯЗ</string>
     <string name="theme_slate">СЛАНЕЦ</string>
     <string name="accent_color_label">АКЦЕНТ ТҮСҮ</string>
@@ -266,4 +266,47 @@
     <string name="about_btn_github">GITHUB</string>
     <string name="about_btn_kofi">KO-FI</string>
     <string name="about_btn_close">ЖАБУУ</string>
+    <string name="btn_lang_short">ТИЛ</string>
+    <string name="codec_av1_sw">AV1 ПК</string>
+    <string name="option_dyn">ДИН</string>
+    <string name="countdown_off">ӨЧҮК</string>
+    <string name="countdown_3s">3С</string>
+    <string name="countdown_5s">5С</string>
+    <string name="dialog_accessibility_disclosure_title">Атайын мүмкүнчүлүктөр кызматы жөнүндө эскертүү</string>
+    <string name="dialog_accessibility_disclosure_message">Screen RecorderX Android Атайын мүмкүнчүлүктөр кызматынын API интерфейсин калкыма башкаруу элементтериндеги Скриншот баскычын басканда жаздырууну үзбөстөн системалык скриншот тартуу үчүн гана колдонот.\n\nScreen RecorderX экран мазмунун, баскыч басууларын же жеке маалыматтарды окубайт, чогултпайт, сактабайт жана жөнөтпөйт, ошондой эле интернетсиз толугумен оффлайн иштейт.\n\nAndroid Атайын мүмкүнчүлүктөр жөндөөлөрүн ачып, Screen RecorderXти иштетүү үчүн КАБЫЛ АЛУУ баскычын, же жокко чыгаруу үчүн БАШ ТАРТУУ баскычын басыңыз.</string>
+    <string name="btn_accept">КАБЫЛ АЛУУ</string>
+    <string name="btn_decline">БАШ ТАРТУУ</string>
+    <string-array name="bitrate_options">
+        <item>4M</item>
+        <item>8M</item>
+        <item>12M</item>
+        <item>18M</item>
+        <item>24M</item>
+        <item>32M</item>
+        <item>ДИН</item>
+    </string-array>
+    <string-array name="bubble_rec_mode_options">
+        <item>КӨРҮНӨТ</item>
+        <item>ЖАШЫРУУ</item>
+        <item>ЭЛЕС</item>
+    </string-array>
+    <string-array name="capture_mode_options">
+        <item>ТОЛУК</item>
+        <item>ТИРК.</item>
+        <item>АЙМАК</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>H.264</item>
+        <item>H.265</item>
+        <item>AV1</item>
+        <item>AV1 (ПРОГРАММАЛЫК)</item>
+    </string-array>
+    <string-array name="fps_options">
+        <item>24</item>
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>ДИН</item>
+    </string-array>
 </resources>

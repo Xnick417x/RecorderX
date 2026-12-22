@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Saya Mengerti</string>
     <string name="dialog_overlay_permission_title">Izin Hamparan Diperlukan</string>
     <string name="dialog_overlay_permission_message">Untuk menampilkan gelembung pengontrol mengambang, Screen RecorderX memerlukan izin untuk menampilkannya di aplikasi lain. Silakan mengabulkannya di layar berikutnya.</string>
-    <string name="btn_grant">Hibah</string>
+    <string name="btn_grant">Izinkan</string>
     <string name="btn_cancel">Batalkan</string>
     <string name="dialog_av1_software_title">⚠ Pengkodean Perangkat Lunak AV1</string>
     <string name="dialog_av1_software_message">Encoding AV1 perangkat keras tidak didukung pada perangkat ini.\n\nPerekaman akan dilakukan menggunakan Perangkat Lunak AV1 (encoding CPU). Hal ini dapat menyebabkan peningkatan penggunaan CPU, konsumsi baterai yang lebih tinggi, dan potensi penurunan frame pada resolusi yang lebih tinggi.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Gesek ke kiri atau kanan di mana saja pada area judul Screen RecorderX untuk beralih di antara 12 warna aksen tema yang menawan!</string>
     <string name="btn_got_it">Mengerti</string>
     <string name="camera_front">Depan</string>
-    <string name="camera_back">Kembali</string>
+    <string name="camera_back">Belakang</string>
     <string name="toast_front_camera">Kamera Depan</string>
     <string name="toast_back_camera">Kamera Belakang</string>
     <string name="camera_shape_circle">Lingkaran</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Penyimpanan kosong tidak cukup untuk mulai merekam</string>
     <string name="notif_low_storage_saved_title">Rekaman Disimpan Otomatis (Penyimpanan Rendah)</string>
     <string name="notif_screen_off_saved_title">Rekaman Disimpan (Layar Mati)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Perekam Layar X</string>
+    <string name="naming_token_timestamp">stempel waktu</string>
     <string name="btn_about">TENTANG</string>
     <string name="about_title">TENTANG</string>
     <string name="about_body">Penulisan ulang Rust sumber terbuka yang tangguh dari perekam layar Android snap24/RecorderX, ditenagai mesin perekaman Rust NDK bawaan, muxer Fragmented MP4 (fMP4) Rust murni yang ringan dan tahan SIGKILL, perekaman 4K dan perekaman area, dengan UI Rust terpadu bertema AMOLED, Frost, dan Slate langsung dalam satu APK — tanpa telemetri, tanpa iklan, tanpa pelacakan.</string>

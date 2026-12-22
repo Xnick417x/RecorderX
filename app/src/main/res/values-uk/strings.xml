@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Я розумію</string>
     <string name="dialog_overlay_permission_title">Потрібен дозвіл на накладання</string>
     <string name="dialog_overlay_permission_message">Щоб відобразити плаваючу підказку контролера, Screen RecorderX потрібен дозвіл на відображення поверх інших програм. Надайте його на наступному екрані.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Дозволити</string>
     <string name="btn_cancel">Скасувати</string>
     <string name="dialog_av1_software_title">⚠ Програмне кодування AV1</string>
     <string name="dialog_av1_software_message">Апаратне кодування AV1 не підтримується на цьому пристрої.\n\nЗапис виконуватиметься за допомогою програмного забезпечення AV1 (кодування CPU). Це може призвести до збільшення використання ЦП, більшого споживання заряду батареї та можливого падіння кадрів на вищій роздільній здатності.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Проведіть пальцем ліворуч або праворуч будь-де над областю заголовка Screen RecorderX, щоб переключатися між 12 чудовими кольорами теми!</string>
     <string name="btn_got_it">Зрозуміло</string>
     <string name="camera_front">Фронт</string>
-    <string name="camera_back">Назад</string>
+    <string name="camera_back">Задня</string>
     <string name="toast_front_camera">Фронтальна камера</string>
     <string name="toast_back_camera">Задня камера</string>
     <string name="camera_shape_circle">Коло</string>
@@ -258,8 +258,9 @@
     <string name="toast_low_storage_start">Недостатньо вільного місця для початку запису</string>
     <string name="notif_low_storage_saved_title">Запис автозбережено (мало місця)</string>
     <string name="notif_screen_off_saved_title">Запис збережено (екран вимкнено)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
-    <string name="btn_about">ПРО ПРОГРАМУ</string>
+    <string name="header_brand_title">Запис екрана X</string>
+    <string name="naming_token_timestamp">дата й час</string>
+    <string name="btn_about">ІНФО</string>
     <string name="about_title">ПРО ПРОГРАМУ</string>
     <string name="about_body">Стійке переписане рішення з відкритим кодом на Rust для записувача екрана Android snap24/RecorderX, на базі нативного рушія запису Rust NDK, легкого, захищеного від SIGKILL мультиплексора Fragmented MP4 (fMP4) на чистому Rust, із захопленням 4K та області екрана, а також уніфікованим інтерфейсом Rust із темами AMOLED, Іній і Сланець у єдиному APK — без телеметрії, без реклами та без відстеження.</string>
     <string name="about_thanks">Щиро дякуємо за використання Screen RecorderX! Якщо додаток став вам у пригоді, підтримайте нас на Ko-fi. Це дуже важливо для нас, дякуємо за підтримку!</string>

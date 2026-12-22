@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE kene</string>
     <string name="title_recorder">REKAMAN</string>
-    <string name="saved_in_path">Disimpen ing: /Film/RecorderX</string>
+    <string name="saved_in_path">Disimpen ing: /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (Paling kompatibel karo pemain liyane), H.265 (Highly komprèsi efisien), utawa AV1 (Sabanjure-generasi kualitas dhuwur).</string>
     <string name="guide_orientation_desc">Kunci rasio aspek video sing direkam dadi Otomatis, Potret (vertikal), utawa Lanskap (horizontal).</string>
     <string name="guide_resolution_desc">NATIVE njupuk ing resolusi pas layar. Jupuk kunci 4K, 2K, FHD, HD, lan SD menyang ukuran standar.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Gesek ngiwa utawa nengen ing ngendi wae ing area judhul Screen RecorderX kanggo muter ing antarane 12 warna aksen tema sing apik banget!</string>
     <string name="btn_got_it">Wis</string>
     <string name="camera_front">Ngarep</string>
-    <string name="camera_back">Mbalik</string>
+    <string name="camera_back">Mburi</string>
     <string name="toast_front_camera">Kamera ngarep</string>
     <string name="toast_back_camera">Kamera mburi</string>
     <string name="camera_shape_circle">Lingkaran</string>
@@ -144,7 +144,7 @@
     <string name="widget_control_center_title">Pusat Kontrol</string>
     <string name="widget_btn_rec">REKAM</string>
     <string name="widget_btn_stop">LERENI</string>
-    <string name="widget_btn_last">PUNGKASAN</string>
+    <string name="widget_btn_last">AKHIR</string>
     <string name="widget_btn_app">APLIKASI</string>
     <string name="widget_btn_bubble">GELEMBUNG</string>
     <string name="widget_btn_cam">KAMERA</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Panyimpenan kosong ora cukup kanggo miwiti ngrekam</string>
     <string name="notif_low_storage_saved_title">Rekaman Disimpen Otomatis (Panyimpenan Kurang)</string>
     <string name="notif_screen_off_saved_title">Rekaman Disimpen (Layar Mati)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Perekam Layar X</string>
+    <string name="naming_token_timestamp">cap wektu</string>
     <string name="btn_about">BABAGAN</string>
     <string name="about_title">BABAGAN</string>
     <string name="about_body">Tulis ulang Rust open-source sing tangguh saka pangrekam layar Android snap24/RecorderX, didhukung dening mesin pangrekaman Rust NDK asli, muxer Fragmented MP4 (fMP4) murni Rust sing entheng lan tahan SIGKILL, pangrekaman 4K lan pangrekaman area, kanthi UI Rust terpadu mawa tema langsung AMOLED, Salju, lan Sabak ing siji APK — tanpa telemetri, tanpa iklan, tanpa pelacakan.</string>

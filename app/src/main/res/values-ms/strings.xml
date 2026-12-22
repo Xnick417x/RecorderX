@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Saya Faham</string>
     <string name="dialog_overlay_permission_title">Kebenaran Tindanan Diperlukan</string>
     <string name="dialog_overlay_permission_message">Untuk memaparkan gelembung pengawal terapung, Screen RecorderX memerlukan kebenaran untuk dipaparkan pada apl lain. Sila berikan pada skrin seterusnya.</string>
-    <string name="btn_grant">Geran</string>
+    <string name="btn_grant">Benarkan</string>
     <string name="btn_cancel">Batal</string>
     <string name="dialog_av1_software_title">⚠ Pengekodan Perisian AV1</string>
     <string name="dialog_av1_software_message">Pengekodan AV1 perkakasan tidak disokong pada peranti ini.\n\nRakaman akan dilakukan menggunakan Perisian AV1 (pengekodan CPU). Ini boleh menyebabkan peningkatan penggunaan CPU, penggunaan bateri yang lebih tinggi dan kemungkinan bingkai jatuh pada resolusi yang lebih tinggi.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Leret ke kiri atau kanan di mana-mana di atas kawasan tajuk Screen RecorderX untuk berkitar antara 12 warna aksen tema yang cantik!</string>
     <string name="btn_got_it">Faham</string>
     <string name="camera_front">Depan</string>
-    <string name="camera_back">belakang</string>
+    <string name="camera_back">Belakang</string>
     <string name="toast_front_camera">Kamera Depan</string>
     <string name="toast_back_camera">Kamera Belakang</string>
     <string name="camera_shape_circle">Bulatan</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Storan bebas tidak mencukupi untuk memulakan rakaman</string>
     <string name="notif_low_storage_saved_title">Rakaman Disimpan Automatik (Storan Rendah)</string>
     <string name="notif_screen_off_saved_title">Rakaman Disimpan (Skrin Padam)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Perakam Skrin X</string>
+    <string name="naming_token_timestamp">cap masa</string>
     <string name="btn_about">PERIHAL</string>
     <string name="about_title">PERIHAL</string>
     <string name="about_body">Penulisan semula Rust sumber terbuka yang berdaya tahan bagi perakam skrin Android snap24/RecorderX, dikuasakan oleh enjin rakaman Rust NDK asli, pemultipleks Fragmented MP4 (fMP4) Rust tulen yang ringan dan kalis SIGKILL, rakaman 4K serta rakaman kawasan, dengan UI Rust bersepadu bersama tema AMOLED, Frost, dan Slate secara langsung dalam satu APK — sifar telemetri, sifar iklan, sifar penjejakan.</string>

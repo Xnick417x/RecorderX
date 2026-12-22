@@ -15,6 +15,7 @@ import android.os.Bundle;
 import android.os.SystemClock;
 import android.text.Layout;
 import android.text.StaticLayout;
+import android.text.TextDirectionHeuristics;
 import android.text.TextPaint;
 import android.text.TextUtils;
 import android.view.KeyEvent;
@@ -55,6 +56,8 @@ public class RustUiView extends View {
     private final Typeface tfMonoBold = Typeface.create(Typeface.MONOSPACE, Typeface.BOLD);
 
     private ActionListener actionListener;
+    private float leftInsetPx = 0f;
+    private float rightInsetPx = 0f;
     private float topInsetPx = 0f;
     private float bottomInsetPx = 0f;
     private long lastFrameMs = 0L;
@@ -76,8 +79,10 @@ public class RustUiView extends View {
         this.actionListener = listener;
     }
 
-    public void setInsets(float topPx, float bottomPx) {
-        if (topInsetPx != topPx || bottomInsetPx != bottomPx) {
+    public void setInsets(float leftPx, float topPx, float rightPx, float bottomPx) {
+        if (leftInsetPx != leftPx || rightInsetPx != rightPx || topInsetPx != topPx || bottomInsetPx != bottomPx) {
+            leftInsetPx = leftPx;
+            rightInsetPx = rightPx;
             topInsetPx = topPx;
             bottomInsetPx = bottomPx;
             updateViewport();
@@ -135,8 +140,13 @@ public class RustUiView extends View {
         updateViewport();
     }
 
+    // Width left between side bars and cutouts in landscape
+    private int contentWidth() {
+        return Math.round(getWidth() - leftInsetPx - rightInsetPx);
+    }
+
     private void updateViewport() {
-        int w = getWidth();
+        int w = contentWidth();
         int h = getHeight();
         if (w > 0 && h > 0) {
             float density = getResources().getDisplayMetrics().density;
@@ -146,7 +156,7 @@ public class RustUiView extends View {
     }
 
     private void updateAboutMetrics() {
-        int w = getWidth();
+        int w = contentWidth();
         if (w <= 0 || !bridge.isReady()) {
             return;
         }
@@ -206,7 +216,7 @@ public class RustUiView extends View {
             default:
                 return true;
         }
-        int[] acts = bridge.onTouch(mapped, event.getX(), event.getY(), event.getEventTime());
+        int[] acts = bridge.onTouch(mapped, event.getX() - leftInsetPx, event.getY(), event.getEventTime());
         if (acts != null && actionListener != null) {
             for (int i = 0; i + 1 < acts.length; i += 2) {
                 actionListener.onUiAction(acts[i], acts[i + 1]);
@@ -242,7 +252,10 @@ public class RustUiView extends View {
 
         boolean needsNext = (res & RustUiBridge.DRAW_FLAG_NEEDS_NEXT_FRAME) != 0;
         int byteLen = res & RustUiBridge.DRAW_LEN_MASK;
+        canvas.save();
+        canvas.translate(leftInsetPx, 0f);
         executeDrawCommands(canvas, byteLen);
+        canvas.restore();
 
         if (needsNext) {
             postInvalidateOnAnimation();
@@ -452,10 +465,45 @@ public class RustUiView extends View {
             textPaint.setTextAlign(Paint.Align.LEFT);
         }
 
+        // Shrink long translations up to 30% before cutting them off
+        float textW = maxW > 0f ? textPaint.measureText(text) : 0f;
+        if (maxW > 0f && textW * 0.7f > maxW * 0.99f && align != RustUiBridge.ALIGN_CENTER && text.indexOf(' ') > 0) {
+            drawTwoLineText(canvas, text, x, y, maxW, sizePx, align);
+            return;
+        }
+        if (maxW > 0f && textW > maxW) {
+            float fitted = sizePx * Math.max(0.7f, maxW / textW * 0.99f);
+            textPaint.setTextSize(fitted);
+            // Some fonts do not scale evenly, so measure again and trim further
+            while (textPaint.measureText(text) > maxW && fitted > sizePx * 0.65f) {
+                fitted *= 0.98f;
+                textPaint.setTextSize(fitted);
+            }
+        }
         CharSequence ellipsized = maxW > 0f
                 ? TextUtils.ellipsize(text, textPaint, maxW, TextUtils.TruncateAt.END)
                 : text;
         canvas.drawText(ellipsized, 0, ellipsized.length(), x, y, textPaint);
+    }
+
+    // Fit long row labels on two smaller lines centred on the original line
+    private void drawTwoLineText(
+            Canvas canvas, String text, float x, float y, float maxW, float sizePx, int align) {
+        boolean right = align == RustUiBridge.ALIGN_RIGHT;
+        textPaint.setTextSize(sizePx * 0.8f);
+        textPaint.setTextAlign(Paint.Align.LEFT);
+        StaticLayout layout = StaticLayout.Builder
+                .obtain(text, 0, text.length(), textPaint, Math.max(1, Math.round(maxW)))
+                .setAlignment(Layout.Alignment.ALIGN_NORMAL)
+                .setTextDirection(right ? TextDirectionHeuristics.RTL : TextDirectionHeuristics.LTR)
+                .setIncludePad(false)
+                .setMaxLines(2)
+                .setEllipsize(TextUtils.TruncateAt.END)
+                .build();
+        canvas.save();
+        canvas.translate(right ? x - maxW : x, y - sizePx * 0.35f - layout.getHeight() * 0.5f);
+        layout.draw(canvas);
+        canvas.restore();
     }
 
     private void drawWrappedText(
@@ -582,8 +630,9 @@ public class RustUiView extends View {
         }
 
         @Override
-        protected int getVirtualViewAt(float x, float y) {
+        protected int getVirtualViewAt(float viewX, float y) {
             refreshNodes();
+            float x = viewX - leftInsetPx;
             for (int i = cachedNodes.length - 5; i >= 0; i -= 5) {
                 int l = cachedNodes[i + 1];
                 int t = cachedNodes[i + 2];
@@ -617,6 +666,7 @@ public class RustUiView extends View {
                     break;
                 }
             }
+            bounds.offset(Math.round(leftInsetPx), 0);
             node.setBoundsInParent(bounds);
         }
 

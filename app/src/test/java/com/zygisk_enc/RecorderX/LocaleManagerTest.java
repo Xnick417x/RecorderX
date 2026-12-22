@@ -15,6 +15,7 @@ import java.util.Locale;
 import java.util.Set;
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNotEquals;
 import static org.junit.Assert.assertNotSame;
 import static org.junit.Assert.assertSame;
 import static org.junit.Assert.assertTrue;
@@ -55,6 +56,17 @@ public class LocaleManagerTest {
         Set<String> seenCodes = new HashSet<>();
         for (LocaleManager.LanguageItem item : items) {
             assertTrue("Duplicate code: " + item.code, seenCodes.add(item.code));
+        }
+    }
+
+    @Test
+    public void everyPickerLanguageLoadsItsOwnStrings() {
+        for (LocaleManager.LanguageItem item : LocaleManager.getSupportedLanguages()) {
+            if ("sys".equals(item.code) || "en".equals(item.code)) continue;
+            context.getSharedPreferences("ui_prefs", Context.MODE_PRIVATE).edit()
+                    .putString(LocaleManager.PREF_SELECTED_LANG, item.code).commit();
+            String title = LocaleManager.updateResources(context).getString(R.string.header_brand_title);
+            assertNotEquals("Falls back to English: " + item.code, "Screen RecorderX", title);
         }
     }
 

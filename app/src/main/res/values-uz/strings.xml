@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 ta ajoyib mavzu aksan ranglari o‘rtasida aylanish uchun Screen RecorderX sarlavhasi maydonining istalgan joyida chap yoki o‘ngga suring!</string>
     <string name="btn_got_it">Tushundim</string>
     <string name="camera_front">Old</string>
-    <string name="camera_back">Orqaga</string>
+    <string name="camera_back">Orqa</string>
     <string name="toast_front_camera">Old kamera</string>
     <string name="toast_back_camera">Orqa kamera</string>
     <string name="camera_shape_circle">Doira</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Yozishni boshlash uchun boʻsh joy yetarli emas</string>
     <string name="notif_low_storage_saved_title">Yozuv avtomatik saqlandi (joy kam)</string>
     <string name="notif_screen_off_saved_title">Yozuv saqlandi (ekran oʻchdi)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Ekran yozuvchisi X</string>
+    <string name="naming_token_timestamp">vaqt belgisi</string>
     <string name="btn_about">HAQIDA</string>
     <string name="about_title">ILOVA HAQIDA</string>
     <string name="about_body">Android ekran yozuvchisi snap24/RecorderX ning Rust tilida qayta yozilgan mustahkam, ochiq kodli talqini: mahalliy Rust NDK yozish dvigateli, SIGKILL dan himoyalangan yengil sof Rust Fragmented MP4 (fMP4) mukseri, 4K va hududni yozish imkoniyati hamda bitta APK ichida jonli AMOLED, Qirov va Shifer mavzulariga ega yagona Rust interfeysi — telemetriyasiz, reklamasiz, kuzatuvsiz.</string>

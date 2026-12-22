@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Ես հասկանում եմ</string>
     <string name="dialog_overlay_permission_title">Պահանջվում է ծածկույթի թույլտվություն</string>
     <string name="dialog_overlay_permission_message">Լողացող կարգավորիչի պղպջակը ցուցադրելու համար Screen RecorderX-ին անհրաժեշտ է այլ հավելվածների վրա ցուցադրելու թույլտվություն: Խնդրում ենք տրամադրել այն հաջորդ էկրանին:</string>
-    <string name="btn_grant">Դրամաշնորհ</string>
+    <string name="btn_grant">Թույլատրել</string>
     <string name="btn_cancel">Չեղարկել</string>
     <string name="dialog_av1_software_title">⚠ AV1 Ծրագրային կոդավորում</string>
     <string name="dialog_av1_software_message">Սարքավորումների AV1 կոդավորումը չի աջակցվում այս սարքում:\n\nՁայնագրումը կկատարվի AV1 ծրագրաշարի միջոցով (CPU կոդավորում): Սա կարող է հանգեցնել պրոցեսորի օգտագործման ավելացման, մարտկոցի սպառման և ավելի բարձր լուծաչափերի դեպքում շրջանակի պոտենցիալ անկման:</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Սահեցրեք ձախ կամ աջ Screen RecorderX վերնագրի տարածքի վրա ցանկացած վայրում՝ թեմայի շեշտադրման 12 շքեղ գույների միջև:</string>
     <string name="btn_got_it">Հասկացա</string>
     <string name="camera_front">Ճակատ</string>
-    <string name="camera_back">Ետ</string>
+    <string name="camera_back">Հետևի</string>
     <string name="toast_front_camera">Առջևի տեսախցիկ</string>
     <string name="toast_back_camera">Հետևի տեսախցիկ</string>
     <string name="camera_shape_circle">Շրջանակ</string>
@@ -155,10 +155,10 @@
     <string name="widget_btn_audio_mic">ՄԻԿ</string>
     <string name="widget_btn_audio_off">ԱՆՋ</string>
     <string name="toast_audio_sys">Աուդիո: Համակարգ (SYS)</string>
-    <string name="toast_audio_sys_mic">Աուդիո: Համակարգ + Խոਸափող (SYS+MIC)</string>
-    <string name="toast_audio_mic">Աուդիո: Խոਸափող (MIC)</string>
+    <string name="toast_audio_sys_mic">Աուդիո: Համակարգ + Խոսափող (SYS+MIC)</string>
+    <string name="toast_audio_mic">Աուդիո: Խոսափող (MIC)</string>
     <string name="toast_orientation_portrait">Ուղղվածություն: Դիմանկար</string>
-    <string name="toast_orientation_landscape">Ուղղվածություն: Լանդշաফտ</string>
+    <string name="toast_orientation_landscape">Ուղղվածություն: Լանդշաֆտ</string>
     <string name="toast_bubble_on">Լողացող պղպջակ: ՄԻԱՑՎԱԾ</string>
     <string name="toast_bubble_off">Լողացող պղպջակ: ԱՆՋԱՏՎԱԾ</string>
     <string name="toast_camera_on">Տեսախցիկի շերտ: ՄԻԱՑՎԱԾ</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Ձայնագրումը սկսելու համար ազատ տեղը բավարար չէ</string>
     <string name="notif_low_storage_saved_title">Ձայնագրությունն ավտոմատ պահպանվեց (քիչ տեղ)</string>
     <string name="notif_screen_off_saved_title">Ձայնագրությունը պահպանվեց (էկրանն անջատվել է)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Էկրանի ձայնագրիչ X</string>
+    <string name="naming_token_timestamp">ժամանակի դրոշմ</string>
     <string name="btn_about">ՄԱՍԻՆ</string>
     <string name="about_title">ՀԱՎԵԼՎԱԾԻ ՄԱՍԻՆ</string>
     <string name="about_body">Android-ի համար նախատեսված snap24/RecorderX էկրանի ձայնագրիչի հուսալի, բաց կոդով Rust վերագրում՝ սնուցվող Rust NDK բնիկ ձայնագրման շարժիչով, թեթև և SIGKILL-ակայուն մաքուր Rust Fragmented MP4 (fMP4) մուքսերով, 4K և տիրույթի ձայնագրմամբ, ինչպես նաև միասնական Rust միջերեսով՝ կենդանի AMOLED, Եղյամ և Գրաֆիտ թեմաներով մեկ APK-ում — զրո տելեմետրիա, զրո գովազդ, զրո հետևում։</string>

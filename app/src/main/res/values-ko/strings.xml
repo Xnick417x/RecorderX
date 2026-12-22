@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">나는 이해한다</string>
     <string name="dialog_overlay_permission_title">오버레이 권한이 필요합니다</string>
     <string name="dialog_overlay_permission_message">플로팅 컨트롤러 버블을 표시하려면 Screen RecorderX에 다른 앱 위에 표시할 수 있는 권한이 필요합니다. 다음 화면에서 승인해 주세요.</string>
-    <string name="btn_grant">그랜트</string>
+    <string name="btn_grant">허용</string>
     <string name="btn_cancel">취소</string>
     <string name="dialog_av1_software_title">⚠ AV1 소프트웨어 인코딩</string>
     <string name="dialog_av1_software_message">이 장치에서는 하드웨어 AV1 인코딩이 지원되지 않습니다.\n\n녹화는 소프트웨어 AV1(CPU 인코딩)을 사용하여 수행됩니다. 이로 인해 CPU 사용량이 증가하고 배터리 소모가 증가하며 더 높은 해상도에서 잠재적인 프레임 저하가 발생할 수 있습니다.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Screen RecorderX 제목 영역 어디에서나 왼쪽이나 오른쪽으로 스와이프하면 12가지 멋진 테마 강조 색상이 순환됩니다!</string>
     <string name="btn_got_it">알았어</string>
     <string name="camera_front">전면</string>
-    <string name="camera_back">뒤로</string>
+    <string name="camera_back">후면</string>
     <string name="toast_front_camera">전면 카메라</string>
     <string name="toast_back_camera">후면 카메라</string>
     <string name="camera_shape_circle">서클</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">녹화를 시작할 여유 저장 공간이 부족합니다</string>
     <string name="notif_low_storage_saved_title">녹화 자동 저장됨 (저장 공간 부족)</string>
     <string name="notif_screen_off_saved_title">녹화 저장됨 (화면 꺼짐)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">화면 녹화 X</string>
+    <string name="naming_token_timestamp">날짜시간</string>
     <string name="btn_about">정보</string>
     <string name="about_title">정보</string>
     <string name="about_body">네이티브 Rust NDK 녹화 엔진, 가볍고 SIGKILL에도 안전한 순수 Rust 기반 조각화 MP4(fMP4) 먹서, 4K 캡처 및 영역 캡처를 탑재하고, 단일 APK 내에서 실시간 AMOLED, Frost, Slate 테마를 갖춘 통합 Rust UI를 제공하는 안정적인 오픈소스 Rust 재작성 Android 화면 녹화 앱 snap24/RecorderX입니다. 텔레메트리, 광고, 추적은 전혀 없습니다.</string>

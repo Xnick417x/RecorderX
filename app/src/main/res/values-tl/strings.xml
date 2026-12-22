@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Mag-swipe pakaliwa o pakanan saanman sa lugar ng pamagat ng Screen RecorderX upang umikot sa pagitan ng 12 napakarilag na kulay ng accent ng tema!</string>
     <string name="btn_got_it">Nakuha ko</string>
     <string name="camera_front">harap</string>
-    <string name="camera_back">Bumalik</string>
+    <string name="camera_back">Likod</string>
     <string name="toast_front_camera">Harapang Kamera</string>
     <string name="toast_back_camera">Camera sa likod</string>
     <string name="camera_shape_circle">Bilog</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Hindi sapat ang libreng storage upang simulan ang pag-record</string>
     <string name="notif_low_storage_saved_title">Awtomatikong Na-save ang Recording (Mababang Storage)</string>
     <string name="notif_screen_off_saved_title">Na-save ang Recording (Naka-off ang Screen)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Recorder ng Screen X</string>
+    <string name="naming_token_timestamp">petsa at oras</string>
     <string name="btn_about">TUNGKOL</string>
     <string name="about_title">TUNGKOL</string>
     <string name="about_body">Isang matatag at open-source na Rust rewrite ng Android screen recorder na snap24/RecorderX, na pinapagana ng katutubong Rust NDK recording engine, isang magaan at SIGKILL-proof na purong-Rust Fragmented MP4 (fMP4) muxer, 4K capture at area capture, na may pinag-isang Rust UI na may mga live na temang AMOLED, Frost, at Slate sa iisang APK — walang telemetry, walang ad, walang tracking.</string>

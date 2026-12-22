@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Potiahnite prstom doľava alebo doprava kdekoľvek cez oblasť názvu Screen RecorderX a prepínajte medzi 12 nádhernými farbami motívu!</string>
     <string name="btn_got_it">Dobre</string>
     <string name="camera_front">Predné</string>
-    <string name="camera_back">Späť</string>
+    <string name="camera_back">Zadné</string>
     <string name="toast_front_camera">Predná kamera</string>
     <string name="toast_back_camera">Zadná kamera</string>
     <string name="camera_shape_circle">Kruh</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nedostatok voľného miesta na spustenie nahrávania</string>
     <string name="notif_low_storage_saved_title">Nahrávka automaticky uložená (málo miesta)</string>
     <string name="notif_screen_off_saved_title">Nahrávka uložená (obrazovka vypnutá)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Záznam obrazovky X</string>
+    <string name="naming_token_timestamp">časová pečiatka</string>
     <string name="btn_about">O APLIKÁCII</string>
     <string name="about_title">O APLIKÁCII</string>
     <string name="about_body">Odolný open-source prepis nahrávača obrazovky Android snap24/RecorderX v jazyku Rust, poháňaný natívnym nahrávacím enginom Rust NDK, ľahkým čistým Rust Fragmented MP4 (fMP4) muxerom odolným voči SIGKILL, zachytávaním v 4K a zachytávaním oblasti, s jednotným Rust rozhraním so živými témami AMOLED, Mráz a Bridlica v jedinom APK — nulová telemetria, žiadne reklamy, žiadne sledovanie.</string>

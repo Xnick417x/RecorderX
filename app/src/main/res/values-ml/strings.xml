@@ -11,7 +11,7 @@
 
     <string name="btn_language">ഭാഷ</string>
     <string name="btn_view_source">ഉറവിടം</string>
-    <string name="btn_guide">മാർഗ്ഗനിർദ്ദേശം</string>
+    <string name="btn_guide">ഗൈഡ്</string>
     <string name="btn_open_recordings">അവസാന റെക്കോർഡിംഗ്\nതുറക്കുക</string>
     <string name="floating_controls_label">ഫ്ലോട്ടിംഗ് കൺട്രോളുകൾ</string>
     <string name="header_video_subsystem">വീഡിയോ സബ്സിസ്റ്റം</string>
@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ഞാൻ മനസ്സിലാക്കുന്നു</string>
     <string name="dialog_overlay_permission_title">ഓവർലേ അനുമതി ആവശ്യമാണ്</string>
     <string name="dialog_overlay_permission_message">ഫ്ലോട്ടിംഗ് കൺട്രോളർ ബബിൾ പ്രദർശിപ്പിക്കാൻ, മറ്റ് ആപ്പുകളിൽ പ്രദർശിപ്പിക്കാൻ Screen RecorderX-ന് അനുമതി ആവശ്യമാണ്. ദയവായി അത് അടുത്ത സ്ക്രീനിൽ അനുവദിക്കുക.</string>
-    <string name="btn_grant">ഗ്രാൻ്റ്</string>
+    <string name="btn_grant">അനുവദിക്കുക</string>
     <string name="btn_cancel">റദ്ദാക്കുക</string>
     <string name="dialog_av1_software_title">⚠ AV1 സോഫ്റ്റ്‌വെയർ എൻകോഡിംഗ്</string>
     <string name="dialog_av1_software_message">ഈ ഉപകരണത്തിൽ ഹാർഡ്‌വെയർ AV1 എൻകോഡിംഗ് പിന്തുണയ്‌ക്കുന്നില്ല.\n\nസോഫ്റ്റ്‌വെയർ AV1 (സിപിയു എൻകോഡിംഗ്) ഉപയോഗിച്ച് റെക്കോർഡിംഗ് നിർവഹിക്കും. ഇത് വർദ്ധിച്ച സിപിയു ഉപയോഗം, ഉയർന്ന ബാറ്ററി ഉപഭോഗം, ഉയർന്ന റെസല്യൂഷനിൽ ഫ്രെയിം ഡ്രോപ്പ് എന്നിവയ്ക്ക് കാരണമായേക്കാം.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 അതിമനോഹരമായ തീം ആക്സൻ്റ് നിറങ്ങൾക്കിടയിൽ സൈക്കിൾ ചെയ്യാൻ Screen RecorderX ടൈറ്റിൽ ഏരിയയിൽ എവിടെയും ഇടത്തോട്ടോ വലത്തോട്ടോ സ്വൈപ്പ് ചെയ്യുക!</string>
     <string name="btn_got_it">മനസ്സിലായി</string>
     <string name="camera_front">ഫ്രണ്ട്</string>
-    <string name="camera_back">തിരികെ</string>
+    <string name="camera_back">പിൻഭാഗം</string>
     <string name="toast_front_camera">മുൻ ക്യാമറ</string>
     <string name="toast_back_camera">പിൻ ക്യാമറ</string>
     <string name="camera_shape_circle">വൃത്തം</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">ബബിളിലെ ക്രമീകരണ ബട്ടൺ</string>
     <string name="saved_in_path_format">സംരക്ഷിച്ചത്: %1$s</string>
     <string name="btn_change_location">മാറ്റുക</string>
-    <string name="btn_reset">പുനഃസജ്ജമാക്കുക</string>
+    <string name="btn_reset">റീസെറ്റ്</string>
     <string name="channel_floating_controls">ഫ്ലോട്ടിംഗ് നിയന്ത്രണങ്ങൾ</string>
     <string name="notification_idle_title">Screen RecorderX നിയന്ത്രണങ്ങൾ തയ്യാറാണ്</string>
     <string name="notification_saved_text_format">%1$s-ൽ നിങ്ങളുടെ റെക്കോർഡിംഗ് കാണാൻ ടാപ്പ് ചെയ്യുക</string>
@@ -212,7 +212,7 @@
     <string name="camera_shape_portrait">3:4</string>
     <string name="camera_shape_landscape">4:3</string>
     <string name="facecam_customize_label">ഫേസ്ക്യാം ശൈലി</string>
-    <string name="facecam_customize_btn">ഇഷ്ടാനുസൃതമാക്കുക</string>
+    <string name="facecam_customize_btn">മാറ്റുക</string>
     <string name="facecam_dialog_title">ഫേസ്ക്യാം ഇഷ്ടാനുസൃതമാക്കുക</string>
     <string name="facecam_shape_label">ആകൃതി</string>
     <string name="facecam_lens_label">ക്യാമറ ലെൻസ്</string>
@@ -226,7 +226,7 @@
     <string name="stats_overlay_label">തത്സമയ FPS / CPU / GPU ഓവർലേ</string>
     <string name="toast_stats_overlay_permission">സ്ഥിതിവിവരക്കണക്ക് ഓവർലേ കാണിക്കാൻ മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ പ്രദർശിപ്പിക്കുക എന്ന അനുമതി നൽകുക</string>
     <string name="capture_mode_label">ക്യാപ്ചർ മോഡ്</string>
-    <string name="crop_area_btn_select">ഏരിയ തിരഞ്ഞെടുക്കുക</string>
+    <string name="crop_area_btn_select">ഏരിയ</string>
     <string name="crop_btn_save">ഏരിയ സംരക്ഷിക്കുക</string>
     <string name="crop_live_handle">ഏരിയ നീക്കുക</string>
     <string name="crop_live_handle_locked">ഏരിയ ലോക്ക് ചെയ്തു</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">റെക്കോർഡിംഗ് ആരംഭിക്കാൻ ആവശ്യത്തിന് സ്റ്റോറേജ് സ്ഥലമില്ല</string>
     <string name="notif_low_storage_saved_title">റെക്കോർഡിംഗ് സ്വയമേവ സംരക്ഷിച്ചു (കുറഞ്ഞ സ്റ്റോറേജ്)</string>
     <string name="notif_screen_off_saved_title">റെക്കോർഡിംഗ് സംരക്ഷിച്ചു (സ്ക്രീൻ ഓഫ്)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">സ്ക്രീൻ റെക്കോർഡ് X</string>
+    <string name="naming_token_timestamp">ടൈംസ്റ്റാമ്പ്</string>
     <string name="btn_about">വിവരണം</string>
     <string name="about_title">ആപ്പിനെക്കുറിച്ച്</string>
     <string name="about_body">ഒരു നേറ്റീവ് Rust NDK റെക്കോർഡിംഗ് എഞ്ചിൻ, ഭാരം കുറഞ്ഞതും SIGKILL-പ്രതിരോധശേഷിയുള്ളതുമായ പ്യുവർ-Rust ഫ്രാഗ്മെന്റഡ് MP4 (fMP4) മക്സർ, 4K ക്യാപ്ചർ, ഏരിയ ക്യാപ്ചർ എന്നിവയോടൊപ്പം ഒരൊറ്റ APK-യിൽ തത്സമയ AMOLED, ഫ്രോസ്റ്റ്, സ്ലേറ്റ് തീമുകളുള്ള ഏകീകൃത Rust UI-യും അടങ്ങുന്ന Android സ്ക്രീൻ റെക്കോർഡറായ snap24/RecorderX-ന്റെ കരുത്തുറ്റതും ഓപ്പൺ സോഴ്സുമായ Rust പുനർനിർമ്മാണം — ടെലിമെട്രിയില്ല, പരസ്യങ്ങളില്ല, ട്രാക്കിംഗില്ല.</string>

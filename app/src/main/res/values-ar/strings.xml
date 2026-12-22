@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">أنا أفهم</string>
     <string name="dialog_overlay_permission_title">مطلوب إذن تراكب</string>
     <string name="dialog_overlay_permission_message">لعرض فقاعة وحدة التحكم العائمة، يحتاج Screen RecorderX إلى إذن للعرض فوق التطبيقات الأخرى. يرجى منحها على الشاشة التالية.</string>
-    <string name="btn_grant">جرانت</string>
+    <string name="btn_grant">منح الإذن</string>
     <string name="btn_cancel">إلغاء</string>
     <string name="dialog_av1_software_title">⚠ ترميز البرامج AV1</string>
     <string name="dialog_av1_software_message">ترميز الأجهزة AV1 غير معتمد على هذا الجهاز.\n\nسيتم إجراء التسجيل باستخدام برنامج AV1 (ترميز وحدة المعالجة المركزية). قد يتسبب هذا في زيادة استخدام وحدة المعالجة المركزية (CPU)، وزيادة استهلاك البطارية، وانخفاض الإطار المحتمل عند الدقة الأعلى.</string>
@@ -96,8 +96,8 @@
     <string name="onboarding_swipe_title">🎨 اسحب لإعادة التلوين</string>
     <string name="onboarding_swipe_description">اسحب لليسار أو لليمين في أي مكان فوق منطقة عنوان Screen RecorderX للتنقل بين 12 لونًا رائعًا للموضوع!</string>
     <string name="btn_got_it">حصلت عليه</string>
-    <string name="camera_front">الجبهة</string>
-    <string name="camera_back">العودة</string>
+    <string name="camera_front">الأمامية</string>
+    <string name="camera_back">الخلفية</string>
     <string name="toast_front_camera">الكاميرا الأمامية</string>
     <string name="toast_back_camera">الكاميرا الخلفية</string>
     <string name="camera_shape_circle">دائرة</string>
@@ -138,7 +138,7 @@
     <string name="toast_hardware_av1_not_found">لم يتم العثور على جهاز AV1. التسجيل في وضع برنامج AV1...</string>
     <string name="toast_codec_fallback">لا يحتوي %1$s على أداة تشفير للأجهزة هنا، ويتم التسجيل في %2$s بدلاً من ذلك.</string>
     <string name="toast_hardware_overloaded">الأجهزة مثقلة. التخفيض التلقائي…</string>
-    <string name="toast_screenshot_saved">تم حفظ لقطة الشاشة في الصور/RecorderX</string>
+    <string name="toast_screenshot_saved">تم حفظ لقطة الشاشة في Pictures/RecorderX</string>
     <string name="accessibility_desc">يُستخدم فقط لتشغيل لقطات شاشة النظام الأصلية أثناء جلسات تسجيل الشاشة دون مقاطعة التقاط الفيديو.</string>
     <string name="widget_quick_record_title">تسجيل سريع</string>
     <string name="widget_control_center_title">مركز التحكم</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">لا توجد مساحة تخزين حرة كافية لبدء التسجيل</string>
     <string name="notif_low_storage_saved_title">تم حفظ التسجيل تلقائياً (انخفاض التخزين)</string>
     <string name="notif_screen_off_saved_title">تم حفظ التسجيل (إيقاف الشاشة)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">مسجل الشاشة X</string>
+    <string name="naming_token_timestamp">الطابع الزمني</string>
     <string name="btn_about">حول</string>
     <string name="about_title">حول التطبيق</string>
     <string name="about_body">إعادة كتابة مرنة ومفتوحة المصدر بلغة Rust لمسجل شاشة Android ‏snap24/RecorderX، مدعومة بمحرك تسجيل أصلي بـ Rust NDK، ومُضَمِّم Fragmented MP4 (fMP4) خفيف الوزن ومقاوم لـ SIGKILL بلغة Rust الخالصة، مع التقاط بدقة 4K والتقاط المنطقة، وواجهة Rust موحدة بسمات AMOLED والصقيع والأردواز الحية في حزمة APK واحدة — دون أي قياس عن بُعد، ودون إعلانات، ودون تتبع.</string>

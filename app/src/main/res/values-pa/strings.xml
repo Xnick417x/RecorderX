@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ਮੈਂ ਸਮਝਦਾ ਹਾਂ</string>
     <string name="dialog_overlay_permission_title">ਓਵਰਲੇਅ ਅਨੁਮਤੀ ਦੀ ਲੋੜ ਹੈ</string>
     <string name="dialog_overlay_permission_message">ਫਲੋਟਿੰਗ ਕੰਟਰੋਲਰ ਬਬਲ ਨੂੰ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਨ ਲਈ, Screen RecorderX ਨੂੰ ਹੋਰ ਐਪਾਂ \'ਤੇ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਨ ਲਈ ਇਜਾਜ਼ਤ ਦੀ ਲੋੜ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਅਗਲੀ ਸਕ੍ਰੀਨ \'ਤੇ ਦਿਓ।</string>
-    <string name="btn_grant">ਗ੍ਰਾਂਟ</string>
+    <string name="btn_grant">ਇਜਾਜ਼ਤ ਦਿਓ</string>
     <string name="btn_cancel">ਰੱਦ ਕਰੋ</string>
     <string name="dialog_av1_software_title">⚠ AV1 ਸੌਫਟਵੇਅਰ ਏਨਕੋਡਿੰਗ</string>
     <string name="dialog_av1_software_message">ਇਸ ਡਿਵਾਈਸ \'ਤੇ ਹਾਰਡਵੇਅਰ AV1 ਏਨਕੋਡਿੰਗ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ।\n\nਰਿਕਾਰਡਿੰਗ ਸੌਫਟਵੇਅਰ AV1 (CPU ਏਨਕੋਡਿੰਗ) ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕੀਤੀ ਜਾਵੇਗੀ। ਇਹ ਵੱਧ CPU ਵਰਤੋਂ, ਉੱਚ ਬੈਟਰੀ ਦੀ ਖਪਤ, ਅਤੇ ਉੱਚ ਰੈਜ਼ੋਲਿਊਸ਼ਨ \'ਤੇ ਸੰਭਾਵੀ ਫ੍ਰੇਮ ਡ੍ਰੌਪ ਦਾ ਕਾਰਨ ਬਣ ਸਕਦਾ ਹੈ।</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 ਸ਼ਾਨਦਾਰ ਥੀਮ ਐਕਸੈਂਟ ਰੰਗਾਂ ਦੇ ਵਿਚਕਾਰ ਚੱਕਰ ਲਗਾਉਣ ਲਈ Screen RecorderX ਸਿਰਲੇਖ ਖੇਤਰ ਵਿੱਚ ਕਿਤੇ ਵੀ ਖੱਬੇ ਜਾਂ ਸੱਜੇ ਸਵਾਈਪ ਕਰੋ!</string>
     <string name="btn_got_it">ਸਮਝ ਲਿਆ</string>
     <string name="camera_front">ਸਾਹਮਣੇ</string>
-    <string name="camera_back">ਵਾਪਸ</string>
+    <string name="camera_back">ਪਿੱਛੇ</string>
     <string name="toast_front_camera">ਫਰੰਟ ਕੈਮਰਾ</string>
     <string name="toast_back_camera">ਪਿਛਲਾ ਕੈਮਰਾ</string>
     <string name="camera_shape_circle">ਚੱਕਰ</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ਰਿਕਾਰਡਿੰਗ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਲੋੜੀਂਦੀ ਖਾਲੀ ਸਟੋਰੇਜ ਨਹੀਂ ਹੈ</string>
     <string name="notif_low_storage_saved_title">ਰਿਕਾਰਡਿੰਗ ਆਪਣੇ-ਆਪ ਸੇਵ ਹੋਈ (ਘੱਟ ਸਟੋਰੇਜ)</string>
     <string name="notif_screen_off_saved_title">ਰਿਕਾਰਡਿੰਗ ਸੇਵ ਹੋਈ (ਸਕ੍ਰੀਨ ਬੰਦ)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ਸਕ੍ਰੀਨ ਰਿਕਾਰਡਰ X</string>
+    <string name="naming_token_timestamp">ਟਾਈਮਸਟੈਂਪ</string>
     <string name="btn_about">ਬਾਰੇ</string>
     <string name="about_title">ਬਾਰੇ</string>
     <string name="about_body">Android ਸਕ੍ਰੀਨ ਰਿਕਾਰਡਰ snap24/RecorderX ਦਾ ਇੱਕ ਭਰੋਸੇਮੰਦ, ਓਪਨ-ਸੋਰਸ Rust ਪੁਨਰ-ਲੇਖਣ, ਜੋ ਨੇਟਿਵ Rust NDK ਰਿਕਾਰਡਿੰਗ ਇੰਜਣ, ਇੱਕ ਹਲਕੇ ਅਤੇ SIGKILL-ਸੁਰੱਖਿਅਤ ਸ਼ੁੱਧ Rust Fragmented MP4 (fMP4) ਮਕਸਰ, 4K ਕੈਪਚਰ ਅਤੇ ਖੇਤਰ ਕੈਪਚਰ ਦੁਆਰਾ ਸੰਚਾਲਿਤ ਹੈ, ਅਤੇ ਇੱਕੋ APK ਵਿੱਚ ਲਾਈਵ AMOLED, ਫ੍ਰੌਸਟ, ਅਤੇ ਸਲੇਟ ਥੀਮਾਂ ਦੇ ਨਾਲ ਇੱਕ ਏਕੀਕ੍ਰਿਤ Rust UI ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ — ਜ਼ੀਰੋ ਟੈਲੀਮੈਟਰੀ, ਜ਼ੀਰੋ ਵਿਗਿਆਪਨ, ਜ਼ੀਰੋ ਟਰੈਕਿੰਗ।</string>

@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">နားလည်ပါတယ်။</string>
     <string name="dialog_overlay_permission_title">ထပ်ဆင့်ခွင့်ပြုချက် လိုအပ်ပါသည်။</string>
     <string name="dialog_overlay_permission_message">Floating Controller bubble ကိုပြသရန် Screen RecorderX သည် အခြားအက်ပ်များပေါ်တွင်ပြသရန် ခွင့်ပြုချက်လိုအပ်သည်။ ကျေးဇူးပြု၍ နောက်မျက်နှာပြင်တွင် ၎င်းကိုခွင့်ပြုပါ။</string>
-    <string name="btn_grant">ပြုသည်။</string>
+    <string name="btn_grant">ခွင့်ပြုရန်</string>
     <string name="btn_cancel">မလုပ်တော့</string>
     <string name="dialog_av1_software_title">⚠ AV1 ဆော့ဖ်ဝဲလ် ကုဒ်လုပ်ခြင်း။</string>
     <string name="dialog_av1_software_message">ဟာ့ဒ်ဝဲ AV1 ကုဒ်နံပါတ်ကို ဤစက်ပစ္စည်းတွင် ပံ့ပိုးမထားပါ။\n\nဆော့ဝဲလ် AV1 (CPU ကုဒ်သွင်းခြင်း) ကို အသုံးပြု၍ အသံဖမ်းခြင်းကို လုပ်ဆောင်ပါမည်။ ၎င်းသည် CPU အသုံးပြုမှု တိုးလာခြင်း၊ ဘက်ထရီ သုံးစွဲမှု မြင့်မားခြင်းနှင့် ပိုမိုမြင့်မားသော ရုပ်ထွက်များတွင် ဖြစ်နိုင်ခြေရှိသော ဖရိန်များ ကျဆင်းသွားခြင်းတို့ကို ဖြစ်စေနိုင်သည်။</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Screen RecorderX ခေါင်းစဉ်ဧရိယာပေါ်မှ ဘယ် သို့မဟုတ် ညာသို့ ပွတ်ဆွဲပြီး လှပသော အပြင်အဆင် လေယူလေသိမ်းအရောင် 12 ခုကြားတွင် လည်ပတ်ပါ။</string>
     <string name="btn_got_it">ရပြီ။</string>
     <string name="camera_front">ရှေ့</string>
-    <string name="camera_back">ကျော</string>
+    <string name="camera_back">နောက်</string>
     <string name="toast_front_camera">ရှေ့ကင်မရာ</string>
     <string name="toast_back_camera">နောက်ကင်မရာ</string>
     <string name="camera_shape_circle">စက်ဝိုင်း</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">ရေပေါ်ဘောလုံးရှိ ဆက်တင်ခလုတ်</string>
     <string name="saved_in_path_format">သိမ်းဆည်းထားရာ- %1$s</string>
     <string name="btn_change_location">ပြောင်းမည်</string>
-    <string name="btn_reset">ပြန်လည်သတ်မှတ်</string>
+    <string name="btn_reset">မူလထား</string>
     <string name="channel_floating_controls">ရေပေါ်ထိန်းချုပ်ခလုတ်များ</string>
     <string name="notification_idle_title">Screen RecorderX ထိန်းချုပ်ခလုတ်များ အသင့်ဖြစ်ပါပြီ</string>
     <string name="notification_saved_text_format">%1$s တွင် သင်၏ရိုက်ကူးမှုကို ကြည့်ရှုရန် နှိပ်ပါ</string>
@@ -258,8 +258,9 @@
     <string name="toast_low_storage_start">စတင်ရိုက်ကူးရန် လွတ်နေသော သိုလှောင်မှုနေရာ မလုံလောက်ပါ</string>
     <string name="notif_low_storage_saved_title">ရိုက်ကူးမှုကို အလိုအလျောက် သိမ်းဆည်းပြီး (သိုလှောင်မှုနည်းပါး)</string>
     <string name="notif_screen_off_saved_title">ရိုက်ကူးမှုကို သိမ်းဆည်းပြီး (ဖန်သားပြင်ပိတ်)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
-    <string name="btn_about">အကြောင်းအရာ</string>
+    <string name="header_brand_title">မျက်နှာပြင် ရိုက်ကူးစက် X</string>
+    <string name="naming_token_timestamp">အချိန်တံဆိပ်</string>
+    <string name="btn_about">အကြောင်း</string>
     <string name="about_title">အကြောင်းအရာ</string>
     <string name="about_body">Android ဖန်သားပြင်ရိုက်ကူးသည့် snap24/RecorderX အက်ပ်ကို Rust ဖြင့် ခိုင်ခံ့စွာ အသစ်ပြန်လည်ရေးသားထားသော Open-Source အက်ပ်ဖြစ်ပြီး၊ မူလ Rust NDK ရိုက်ကူးရေးအင်ဂျင်၊ ပေါ့ပါးပြီး SIGKILL ဒဏ်ခံနိုင်သော Rust စစ်စစ် Fragmented MP4 (fMP4) muxer၊ 4K ရိုက်ကူးမှုနှင့် ဧရိယာရွေးချယ်ရိုက်ကူးမှုတို့အပြင် APK တစ်ခုတည်းတွင် AMOLED၊ Frost နှင့် Slate အပြင်အဆင်များပါဝင်သော ပေါင်းစည်း Rust UI တို့ဖြင့် ပံ့ပိုးထားသည် — ဒေတာကောက်ယူမှု လုံးဝမရှိ၊ ကြော်ငြာ လုံးဝမရှိ၊ ခြေရာခံမှု လုံးဝမရှိပါ။</string>
     <string name="about_thanks">Screen RecorderX ကို အသုံးပြုပေးသည့်အတွက် ကျေးဇူးအထူးတင်ရှိပါသည်။ ဤအက်ပ်သည် သင့်အတွက် အထောက်အကူဖြစ်စေခဲ့ပါက Ko-fi မှတစ်ဆင့် လှူဒါန်းပေးရန် စဉ်းစားပေးပါ။ သင်၏ ပံ့ပိုးမှုသည် ကျွန်ုပ်တို့အတွက် အလွန်တန်ဖိုးရှိပါသည်။</string>

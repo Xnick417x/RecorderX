@@ -14,8 +14,8 @@
     <string name="btn_guide">வழிகாட்டி</string>
     <string name="btn_open_recordings">கடைசிப் பதிவை\nதிற</string>
     <string name="floating_controls_label">மிதக்கும் பட்டன்கள்</string>
-    <string name="header_video_subsystem">வீடியோ உட்சርዓமைப்பு</string>
-    <string name="header_audio_subsystem">ஆடியோ உட்சርዓமைப்பு</string>
+    <string name="header_video_subsystem">வீடியோ துணை அமைப்பு</string>
+    <string name="header_audio_subsystem">ஆடியோ துணை அமைப்பு</string>
 
     <string name="resolution_label">தெளிவுத்திறன்</string>
     <string name="bitrate_label">பிட்ரேட்</string>
@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">எனக்கு புரிகிறது</string>
     <string name="dialog_overlay_permission_title">மேலடுக்கு அனுமதி தேவை</string>
     <string name="dialog_overlay_permission_message">மிதக்கும் கன்ட்ரோலர் குமிழியைக் காட்ட, Screen RecorderX க்கு மற்ற பயன்பாடுகளில் காட்ட அனுமதி தேவை. அடுத்த திரையில் அதை வழங்கவும்.</string>
-    <string name="btn_grant">மானியம்</string>
+    <string name="btn_grant">அனுமதி</string>
     <string name="btn_cancel">ரத்து செய்</string>
     <string name="dialog_av1_software_title">⚠ AV1 மென்பொருள் குறியாக்கம்</string>
     <string name="dialog_av1_software_message">வன்பொருள் AV1 குறியாக்கம் இந்தச் சாதனத்தில் ஆதரிக்கப்படவில்லை.\n\nசாப்ட்வேர் AV1 (CPU என்கோடிங்) பயன்படுத்தி ரெக்கார்டிங் செய்யப்படும். இது அதிகரித்த CPU பயன்பாடு, அதிக பேட்டரி நுகர்வு மற்றும் அதிக தெளிவுத்திறனில் சாத்தியமான சட்ட வீழ்ச்சியை ஏற்படுத்தலாம்.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 அழகான தீம் உச்சரிப்பு வண்ணங்களுக்கு இடையில் சுழற்சி செய்ய, Screen RecorderX தலைப்பு பகுதியில் எங்கும் இடது அல்லது வலதுபுறமாக ஸ்வைப் செய்யவும்!</string>
     <string name="btn_got_it">கிடைத்தது</string>
     <string name="camera_front">முன்</string>
-    <string name="camera_back">மீண்டும்</string>
+    <string name="camera_back">பின்</string>
     <string name="toast_front_camera">முன் கேமரா</string>
     <string name="toast_back_camera">பின் கேமரா</string>
     <string name="camera_shape_circle">வட்டம்</string>
@@ -138,7 +138,7 @@
     <string name="toast_hardware_av1_not_found">வன்பொருள் AV1 கிடைக்கவில்லை. மென்பொருள் AV1 பயன்முறையில் பதிவு செய்கிறது…</string>
     <string name="toast_codec_fallback">%1$s இல் வன்பொருள் குறியாக்கி இல்லை, அதற்குப் பதிலாக %2$s இல் பதிவுசெய்கிறது.</string>
     <string name="toast_hardware_overloaded">வன்பொருள் ஓவர்லோட். தானாக தரமிறக்கப்படுகிறது…</string>
-    <string name="toast_screenshot_saved">ஸ்கிரீன்ஷாட் படங்கள்/ரெக்கார்டர்எக்ஸில் சேமிக்கப்பட்டது</string>
+    <string name="toast_screenshot_saved">ஸ்கிரீன்ஷாட் Pictures/RecorderX இல் சேமிக்கப்பட்டது</string>
     <string name="accessibility_desc">ஸ்கிரீன் ரெக்கார்டிங் அமர்வுகளின் போது, வீடியோ பிடிப்புக்கு இடையூறு இல்லாமல், சொந்த கணினி ஸ்கிரீன் ஷாட்களைத் தூண்டுவதற்கு மட்டுமே பயன்படுத்தப்படுகிறது.</string>
     <string name="widget_quick_record_title">விரைவுப் பதிவு</string>
     <string name="widget_control_center_title">கட்டுப்பாட்டு மையம்</string>
@@ -226,7 +226,7 @@
     <string name="stats_overlay_label">நிகழ்நேர FPS / CPU / GPU மேலடுக்கு</string>
     <string name="toast_stats_overlay_permission">புள்ளிவிவர மேலடுக்கைக் காட்ட மற்ற செயலிகளுக்கு மேல் காட்டு அனுமதியை வழங்கவும்</string>
     <string name="capture_mode_label">பதிவு முறை</string>
-    <string name="crop_area_btn_select">பகுதியைத் தேர்ந்தெடு</string>
+    <string name="crop_area_btn_select">பகுதி தேர்வு</string>
     <string name="crop_btn_save">பகுதியைச் சேமி</string>
     <string name="crop_live_handle">பகுதியை நகர்த்து</string>
     <string name="crop_live_handle_locked">பகுதி பூட்டப்பட்டது</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">பதிவைத் தொடங்க போதுமான இலவச சேமிப்பகம் இல்லை</string>
     <string name="notif_low_storage_saved_title">பதிவு தானாகச் சேமிக்கப்பட்டது (குறைந்த சேமிப்பகம்)</string>
     <string name="notif_screen_off_saved_title">பதிவு சேமிக்கப்பட்டது (திரை அணைப்பு)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">திரை ரெக்கார்டர் X</string>
+    <string name="naming_token_timestamp">நேர முத்திரை</string>
     <string name="btn_about">பற்றி</string>
     <string name="about_title">பற்றி</string>
     <string name="about_body">Android திரைப் பதிவானான snap24/RecorderX-இன் வலிமையான, திறந்த மூல Rust மறுஉருவாக்கம்; உள்ளமைக்கப்பட்ட Rust NDK பதிவுப் பொறி, இலகுவான மற்றும் SIGKILL-தடுப்பு கொண்ட தூய-Rust Fragmented MP4 (fMP4) மக்ஸர், 4K பதிவு மற்றும் பகுதிப் பதிவு ஆகியவற்றுடன், ஒரே APK-இல் நேரடி AMOLED, Frost மற்றும் Slate தீம்களைக் கொண்ட ஒருங்கிணைந்த Rust இடைமுகம் — டெலிமெட்ரி இல்லை, விளம்பரங்கள் இல்லை, கண்காணிப்பு இல்லை.</string>

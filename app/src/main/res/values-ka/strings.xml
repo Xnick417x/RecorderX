@@ -11,7 +11,7 @@
 
     <string name="btn_language">ენა</string>
     <string name="btn_view_source">წყარო</string>
-    <string name="btn_guide">ინსტრუქცია</string>
+    <string name="btn_guide">გიდი</string>
     <string name="btn_open_recordings">ბოლო ჩანაწერის\nგახსნა</string>
     <string name="floating_controls_label">მცურავი ღილაკები</string>
     <string name="header_video_subsystem">ვიდეო ქვესისტემა</string>
@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">მესმის</string>
     <string name="dialog_overlay_permission_title">საჭიროა გადაფარვის ნებართვა</string>
     <string name="dialog_overlay_permission_message">მცურავი კონტროლერის ბუშტის საჩვენებლად, Screen RecorderX საჭიროებს ნებართვას სხვა აპებზე გამოსატანად. გთხოვთ, მიაწოდოთ ის შემდეგ ეკრანზე.</string>
-    <string name="btn_grant">გრანტი</string>
+    <string name="btn_grant">დაშვება</string>
     <string name="btn_cancel">გაუქმება</string>
     <string name="dialog_av1_software_title">⚠ AV1 პროგრამული კოდირება</string>
     <string name="dialog_av1_software_message">აპარატურის AV1 კოდირება არ არის მხარდაჭერილი ამ მოწყობილობაზე.\n\nჩაწერა განხორციელდება პროგრამული უზრუნველყოფის AV1 (CPU კოდირება) გამოყენებით. ამან შეიძლება გამოიწვიოს CPU-ს მოხმარების გაზრდა, ბატარეის უფრო მაღალი მოხმარება და კადრის პოტენციური ვარდნა მაღალ გარჩევადობაზე.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">გადაფურცლეთ მარცხნივ ან მარჯვნივ სადმე Screen RecorderX სათაურის არეზე, რომ გადაიტანოთ ციკლი 12 მშვენიერი თემის აქცენტის ფერს შორის!</string>
     <string name="btn_got_it">გავიგე</string>
     <string name="camera_front">წინა</string>
-    <string name="camera_back">უკან</string>
+    <string name="camera_back">უკანა</string>
     <string name="toast_front_camera">წინა კამერა</string>
     <string name="toast_back_camera">უკანა კამერა</string>
     <string name="camera_shape_circle">წრე</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ჩაწერის დასაწყებად არასაკმარისი თავისუფალი ადგილია</string>
     <string name="notif_low_storage_saved_title">ჩანაწერი ავტომატურად შეინახა (მცირე მეხსიერება)</string>
     <string name="notif_screen_off_saved_title">ჩანაწერი შენახულია (ეკრანი გამოირთო)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ეკრანის ჩამწერი X</string>
+    <string name="naming_token_timestamp">დროის ნიშნული</string>
     <string name="btn_about">შესახებ</string>
     <string name="about_title">შესახებ</string>
     <string name="about_body">Android ეკრანის ჩამწერი snap24/RecorderX-ის გამძლე, ღია კოდის Rust-ზე გადაწერილი ვერსია, რომელიც მუშაობს ადგილობრივ Rust NDK ჩაწერის ძრავაზე, მსუბუქ და SIGKILL-გამძლე სუფთა Rust Fragmented MP4 (fMP4) მუქსერზე, 4K და არის ჩაწერით, ერთიანი Rust ინტერფეისით ცოცხალი AMOLED, ყინვის და ფიქალის თემებით ერთ APK-ში — ტელემეტრიის, რეკლამების და თვალთვალის გარეშე.</string>

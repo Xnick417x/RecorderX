@@ -329,6 +329,7 @@
     <string name="notif_low_storage_saved_title">Recording Auto-Saved (Low Storage)</string>
     <string name="notif_screen_off_saved_title">Recording Saved (Screen Off)</string>
     <string name="header_brand_title">Screen RecorderX</string>
+    <string name="naming_token_timestamp">timestamp</string>
     <string name="btn_about">ABOUT</string>
     <string name="about_title">ABOUT</string>
     <string name="about_body">A resilient, open-source Rust rewrite of Android screen recorder snap24/RecorderX, powered by a native Rust NDK recording engine, a lightweight, SIGKILL-proof pure-Rust Fragmented MP4 (fMP4) muxer, 4K capture and area capture, with a unified Rust UI with live AMOLED, Frost, and Slate themes in a single APK — zero telemetry, zero ads, zero tracking.</string>

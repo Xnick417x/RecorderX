@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">Vuốt TẠI ĐÂY</string>
     <string name="title_recorder">MÁY GHI</string>
-    <string name="saved_in_path">Đã lưu trong: /Phim/RecorderX</string>
+    <string name="saved_in_path">Đã lưu trong: /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (Tương thích nhất với các đầu phát khác), H.265 (Nén hiệu quả cao) hoặc AV1 (Chất lượng cao thế hệ tiếp theo).</string>
     <string name="guide_orientation_desc">Khóa tỷ lệ khung hình của video đã ghi thành Tự động, Chân dung (dọc) hoặc Phong cảnh (ngang).</string>
     <string name="guide_resolution_desc">NATIVE chụp ở độ phân giải chính xác của màn hình của bạn. Chụp khóa 4K, 2K, FHD, HD và SD theo kích thước tiêu chuẩn.</string>
@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">tôi hiểu</string>
     <string name="dialog_overlay_permission_title">Yêu cầu quyền lớp phủ</string>
     <string name="dialog_overlay_permission_message">Để hiển thị bong bóng bộ điều khiển nổi, Screen RecorderX cần có quyền hiển thị trên các ứng dụng khác. Vui lòng cấp nó trên màn hình tiếp theo.</string>
-    <string name="btn_grant">Cấp</string>
+    <string name="btn_grant">Cấp quyền</string>
     <string name="btn_cancel">Hủy bỏ</string>
     <string name="dialog_av1_software_title">⚠ Mã hóa phần mềm AV1</string>
     <string name="dialog_av1_software_message">Mã hóa AV1 phần cứng không được hỗ trợ trên thiết bị này.\n\nViệc ghi sẽ được thực hiện bằng Phần mềm AV1 (mã hóa CPU). Điều này có thể khiến mức sử dụng CPU tăng lên, mức tiêu thụ pin cao hơn và khả năng giảm khung hình ở độ phân giải cao hơn.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Vuốt sang trái hoặc phải ở bất kỳ đâu trên khu vực tiêu đề Screen RecorderX để chuyển đổi giữa 12 màu nhấn chủ đề tuyệt đẹp!</string>
     <string name="btn_got_it">hiểu rồi</string>
     <string name="camera_front">phía trước</string>
-    <string name="camera_back">Quay lại</string>
+    <string name="camera_back">phía sau</string>
     <string name="toast_front_camera">Camera trước</string>
     <string name="toast_back_camera">Camera lùi</string>
     <string name="camera_shape_circle">vòng tròn</string>
@@ -112,7 +112,7 @@
     <string name="channel_recorder_service">Dịch vụ ghi âm</string>
     <string name="channel_recording_saved">Đã lưu bản ghi</string>
     <string name="notification_saved_title">Đã lưu bản ghi</string>
-    <string name="notification_saved_text">Nhấn để xem bản ghi của bạn trong /Phim/RecorderX</string>
+    <string name="notification_saved_text">Nhấn để xem bản ghi của bạn trong /Movies/RecorderX</string>
     <string name="notification_action_delete">Xóa</string>
     <string name="notification_active_title">Screen RecorderX đang hoạt động</string>
     <string name="notification_paused_title">Screen RecorderX bị tạm dừng</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Không đủ dung lượng trống để bắt đầu quay</string>
     <string name="notif_low_storage_saved_title">Đã tự lưu bản ghi (Dung lượng thấp)</string>
     <string name="notif_screen_off_saved_title">Đã lưu bản ghi (Tắt màn hình)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Trình quay màn hình X</string>
+    <string name="naming_token_timestamp">thời gian</string>
     <string name="btn_about">GIỚI THIỆU</string>
     <string name="about_title">GIỚI THIỆU</string>
     <string name="about_body">Bản viết lại bằng Rust mã nguồn mở, bền bỉ của trình ghi màn hình Android snap24/RecorderX, vận hành trên nhân ghi hình Rust NDK gốc, bộ ghép kênh Fragmented MP4 (fMP4) thuần Rust nhẹ nhàng chống SIGKILL, quay 4K và quay vùng tùy chọn, cùng giao diện Rust hợp nhất với các chủ đề AMOLED, Băng giá và Đá phiến trong một tệp APK duy nhất — không thu thập dữ liệu, không quảng cáo, không theo dõi.</string>

@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE NAN</string>
     <string name="title_recorder">RUBUTU</string>
-    <string name="saved_in_path">Ajiye a: /Fina-finai/RecorderX</string>
+    <string name="saved_in_path">Ajiye a: /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (Mafi dacewa tare da sauran \'yan wasa), H.265 (Matsi mai mahimmanci), ko AV1 (mai girma na gaba).</string>
     <string name="guide_orientation_desc">Makulle ma\'aunin yanayin bidiyo da aka yi rikodi zuwa Auto, Hoto (a tsaye), ko Tsarin ƙasa (a kwance).</string>
     <string name="guide_resolution_desc">Native yana ɗauka a ainihin ƙudurin allonku. 4K, 2K, FHD, HD, da kama kulle SD zuwa daidaitattun girma.</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Babu isasshen sararin ajiya don fara naɗi</string>
     <string name="notif_low_storage_saved_title">An Ajiye Naɗi Ta Atomatik (Ƙarancin Wurin Ajiya)</string>
     <string name="notif_screen_off_saved_title">An Ajiye Naɗi (An Kashe Allo)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Mai Rikodin Allo X</string>
+    <string name="naming_token_timestamp">tambarin lokaci</string>
     <string name="btn_about">GAME DA</string>
     <string name="about_title">GAME DA</string>
     <string name="about_body">Sake gina manhajar naɗar allo ta Android snap24/RecorderX mai juriya da buɗaɗɗen tushe cikin Rust, wanda ke amfani da injin naɗi na Rust NDK na asali, mai haɗa bidiyo na Fragmented MP4 (fMP4) marar nauyi da ba ya karyewa da SIGKILL a cikin Rust zalla, ɗaukar bidiyo na 4K da ɗaukar wuri na musamman, tare da haɗaɗɗiyar fuskar amfani ta Rust mai jigogin AMOLED, Kankara, da Toka a cikin APK guda ɗaya — babu tattara bayanai, babu talla, babu bibiya.</string>

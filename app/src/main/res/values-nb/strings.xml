@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Sveip til venstre eller høyre hvor som helst over Screen RecorderX-tittelområdet for å sykle mellom 12 nydelige temaaksentfarger!</string>
     <string name="btn_got_it">Skjønner det</string>
     <string name="camera_front">Foran</string>
-    <string name="camera_back">Tilbake</string>
+    <string name="camera_back">Bak</string>
     <string name="toast_front_camera">Frontkamera</string>
     <string name="toast_back_camera">Bakre kamera</string>
     <string name="camera_shape_circle">Sirkel</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Ikke nok ledig lagringsplass til å starte opptak</string>
     <string name="notif_low_storage_saved_title">Opptak automatisk lagret (lite lagringsplass)</string>
     <string name="notif_screen_off_saved_title">Opptak lagret (skjerm av)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Skjermopptaker X</string>
+    <string name="naming_token_timestamp">tidsstempel</string>
     <string name="btn_about">OM</string>
     <string name="about_title">OM</string>
     <string name="about_body">En robust, åpen kildekode-omskriving i Rust av Android-skjermopptakeren snap24/RecorderX, drevet av en innebygd Rust NDK-opptaksmotor, en lettvekts, SIGKILL-sikker ren Rust Fragmented MP4 (fMP4)-mukser, 4K-opptak og områdeopptak, med et enhetlig Rust-grensesnitt med levende AMOLED-, Frost- og Skifer-temaer i én enkelt APK — null telemetri, null reklame, null sporing.</string>

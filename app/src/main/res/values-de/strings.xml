@@ -11,7 +11,7 @@
 
     <string name="btn_language">SPRACHE</string>
     <string name="btn_view_source">QUELLCODE</string>
-    <string name="btn_guide">ANLEITUNG</string>
+    <string name="btn_guide">HILFE</string>
     <string name="btn_open_recordings">LETZTE\nAUFNAHME</string>
     <string name="floating_controls_label">SCHWEBENDE STEUERUNG</string>
     <string name="header_video_subsystem">VIDEO-SUBSYSTEM</string>
@@ -19,7 +19,7 @@
 
     <string name="resolution_label">AUFLÖSUNG</string>
     <string name="bitrate_label">BITRATE</string>
-    <string name="fps_label">BILDWRODERHOLRATE (FPS)</string>
+    <string name="fps_label">BILDWIEDERHOLRATE (FPS)</string>
     <string name="video_codec_label">VIDEO-CODEC</string>
     <string name="bitrate_mode_label">BITRATEN-MODUS</string>
     <string name="orientation_label">AUSRICHTUNG</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Wischen Sie irgendwo nach links oder rechts über den Screen RecorderX-Titelbereich, um zwischen 12 wunderschönen Themenakzentfarben zu wechseln!</string>
     <string name="btn_got_it">Verstanden</string>
     <string name="camera_front">Vorne</string>
-    <string name="camera_back">Zurück</string>
+    <string name="camera_back">Hinten</string>
     <string name="toast_front_camera">Frontkamera</string>
     <string name="toast_back_camera">Rückkamera</string>
     <string name="camera_shape_circle">Kreis</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">EINSTELLUNGEN-TASTE IN DER BLASE</string>
     <string name="saved_in_path_format">Gespeichert in: %1$s</string>
     <string name="btn_change_location">ÄNDERN</string>
-    <string name="btn_reset">ZURÜCKSETZEN</string>
+    <string name="btn_reset">RESET</string>
     <string name="channel_floating_controls">Schwebende Steuerung</string>
     <string name="notification_idle_title">Screen RecorderX-Steuerung bereit</string>
     <string name="notification_saved_text_format">Tippen, um die Aufnahme in %1$s anzusehen</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nicht genügend freier Speicherplatz zum Starten der Aufnahme</string>
     <string name="notif_low_storage_saved_title">Aufnahme automatisch gespeichert (Wenig Speicher)</string>
     <string name="notif_screen_off_saved_title">Aufnahme gespeichert (Bildschirm aus)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Bildschirmrekorder X</string>
+    <string name="naming_token_timestamp">Zeitstempel</string>
     <string name="btn_about">ÜBER</string>
     <string name="about_title">ÜBER</string>
     <string name="about_body">Eine robuste Open-Source-Neuentwicklung des Android-Bildschirmrekorders snap24/RecorderX in Rust – angetrieben von einer nativen Rust-NDK-Aufnahme-Engine, einem schlanken, SIGKILL-sicheren reinen Rust-fMP4-Muxer (Fragmented MP4), 4K- und Bereichsaufnahme sowie einer einheitlichen Rust-Oberfläche mit Live-Designs (AMOLED, Frost und Schiefer) in einer einzigen APK – null Telemetrie, null Werbung, null Tracking.</string>

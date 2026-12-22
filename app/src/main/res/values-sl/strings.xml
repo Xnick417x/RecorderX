@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Povlecite levo ali desno kjer koli nad območjem naslova Screen RecorderX, da preklapljate med 12 čudovitimi barvami poudarkov teme!</string>
     <string name="btn_got_it">Razumem</string>
     <string name="camera_front">Spredaj</string>
-    <string name="camera_back">Nazaj</string>
+    <string name="camera_back">Zadaj</string>
     <string name="toast_front_camera">Sprednja kamera</string>
     <string name="toast_back_camera">Zadnja kamera</string>
     <string name="camera_shape_circle">krog</string>
@@ -258,8 +258,9 @@
     <string name="toast_low_storage_start">Premalo prostega prostora za začetek snemanja</string>
     <string name="notif_low_storage_saved_title">Posnetek samodejno shranjen (malo prostora)</string>
     <string name="notif_screen_off_saved_title">Posnetek shranjen (zaslon izklopljen)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
-    <string name="btn_about">O APLIKACIJI</string>
+    <string name="header_brand_title">Snemalnik zaslona X</string>
+    <string name="naming_token_timestamp">časovni žig</string>
+    <string name="btn_about">INFO</string>
     <string name="about_title">O APLIKACIJI</string>
     <string name="about_body">Vzdržljiva odprtokodna predelava snemalnika zaslona Android snap24/RecorderX v jeziku Rust, ki jo poganja domorodni snemalni pogon Rust NDK, lahek čisti Rust Fragmented MP4 (fMP4) združevalnik, odporen na SIGKILL, zajem v 4K in zajem območja, z enotnim uporabniškim vmesnikom Rust ter živahnimi temami AMOLED, Mraz in Skrilavec v enem APK-ju — brez telemetrije, brez oglasov, brez sledenja.</string>
     <string name="about_thanks">Najlepša hvala za uporabo Screen RecorderX! Če vam je bil v pomoč, razmislite o donaciji na Ko-fi. To nam pomeni ogromno in hvala za vašo podporo.</string>

@@ -11,7 +11,7 @@
 
     <string name="btn_language">ЯЗЫК</string>
     <string name="btn_view_source">ИСХОДНЫЙ КОД</string>
-    <string name="btn_guide">ИНСТРУКЦИЯ</string>
+    <string name="btn_guide">ПОМОЩЬ</string>
     <string name="btn_open_recordings">ПОСЛЕДНЯЯ\nЗАПИСЬ</string>
     <string name="floating_controls_label">ПЛАВАЮЩИЕ КНОПКИ</string>
     <string name="header_video_subsystem">ПОДСИСТЕМА ВИДЕО</string>
@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Я понимаю</string>
     <string name="dialog_overlay_permission_title">Требуется разрешение на наложение</string>
     <string name="dialog_overlay_permission_message">Чтобы отобразить плавающий пузырь контроллера, Screen RecorderX необходимо разрешение на его отображение поверх других приложений. Пожалуйста, предоставьте его на следующем экране.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Разрешить</string>
     <string name="btn_cancel">Отмена</string>
     <string name="dialog_av1_software_title">⚠ Программное кодирование AV1</string>
     <string name="dialog_av1_software_message">Аппаратное кодирование AV1 не поддерживается на этом устройстве.\n\nЗапись будет выполняться с использованием программного обеспечения AV1 (кодирование ЦП). Это может привести к увеличению использования ЦП, увеличению расхода заряда батареи и потенциальному падению кадров при более высоких разрешениях.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Проведите пальцем влево или вправо в любом месте области заголовка Screen RecorderX, чтобы переключаться между 12 великолепными цветами акцента темы!</string>
     <string name="btn_got_it">понял</string>
     <string name="camera_front">Фронт</string>
-    <string name="camera_back">Назад</string>
+    <string name="camera_back">Задняя</string>
     <string name="toast_front_camera">Передняя камера</string>
     <string name="toast_back_camera">Задняя камера</string>
     <string name="camera_shape_circle">Круг</string>
@@ -258,8 +258,9 @@
     <string name="toast_low_storage_start">Недостаточно свободного места для начала записи</string>
     <string name="notif_low_storage_saved_title">Запись автосохранена (мало места)</string>
     <string name="notif_screen_off_saved_title">Запись сохранена (экран выключен)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
-    <string name="btn_about">О ПРОГРАММЕ</string>
+    <string name="header_brand_title">Запись экрана X</string>
+    <string name="naming_token_timestamp">дата и время</string>
+    <string name="btn_about">ИНФО</string>
     <string name="about_title">О ПРОГРАММЕ</string>
     <string name="about_body">Отказоустойчивая версия Android-рекордера экрана snap24/RecorderX с открытым исходным кодом, переписанная на Rust. Работает на нативном движке записи Rust NDK, использует лёгкий и устойчивый к SIGKILL мультиплексор Fragmented MP4 (fMP4) на чистом Rust, поддерживает запись в 4K и запись области, а также единый интерфейс на Rust с живыми темами AMOLED, Иней и Сланец в одном APK — без телеметрии, без рекламы и без отслеживания.</string>
     <string name="about_thanks">Большое спасибо за использование Screen RecorderX! Если приложение оказалось полезным, поддержите нас на Ko-fi. Для нас это очень важно — спасибо за поддержку!</string>

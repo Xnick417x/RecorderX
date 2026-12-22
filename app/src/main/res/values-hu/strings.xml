@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Csúsztassa az ujját balra vagy jobbra bárhol a Screen RecorderX címterületén, hogy váltson a 12 gyönyörű téma kiemelő szín között!</string>
     <string name="btn_got_it">Megvan</string>
     <string name="camera_front">Elöl</string>
-    <string name="camera_back">Vissza</string>
+    <string name="camera_back">Hátul</string>
     <string name="toast_front_camera">Elülső kamera</string>
     <string name="toast_back_camera">Hátsó kamera</string>
     <string name="camera_shape_circle">Kör</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">BEÁLLÍTÁSOK GOMB A BUBORÉKBAN</string>
     <string name="saved_in_path_format">Mentve ide: %1$s</string>
     <string name="btn_change_location">MÓDOSÍTÁS</string>
-    <string name="btn_reset">VISSZAÁLLÍTÁS</string>
+    <string name="btn_reset">ALAPÉRT.</string>
     <string name="channel_floating_controls">Lebegő vezérlők</string>
     <string name="notification_idle_title">A Screen RecorderX vezérlői készen állnak</string>
     <string name="notification_saved_text_format">Koppintson a felvétel megtekintéséhez itt: %1$s</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nincs elég szabad tárhely a felvétel elindításához</string>
     <string name="notif_low_storage_saved_title">Felvétel automatikusan mentve (kevés tárhely)</string>
     <string name="notif_screen_off_saved_title">Felvétel mentve (képernyő kikapcsolva)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Képernyőfelvevő X</string>
+    <string name="naming_token_timestamp">időbélyeg</string>
     <string name="btn_about">NÉVJEGY</string>
     <string name="about_title">NÉVJEGY</string>
     <string name="about_body">A snap24/RecorderX Android képernyőrögzítő strapabíró, nyílt forráskódú Rust újraírása, amelyet natív Rust NDK rögzítőmotor, pehelykönnyű, SIGKILL-álló tisztán Rust Fragmented MP4 (fMP4) muxer, 4K rögzítés és terület-rögzítés hajt, egységes Rust felhasználói felülettel és élő AMOLED, Fagy és Pala témákkal egyetlen APK-ban — nulla telemetria, nulla hirdetés, nulla nyomkövetés.</string>

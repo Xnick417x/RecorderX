@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ខ្ញុំយល់</string>
     <string name="dialog_overlay_permission_title">តម្រូវឱ្យមានការអនុញ្ញាតលើការលាប</string>
     <string name="dialog_overlay_permission_message">ដើម្បីបង្ហាញពពុះឧបករណ៍បញ្ជាអណ្តែតនោះ Screen RecorderX ត្រូវការការអនុញ្ញាតដើម្បីបង្ហាញលើកម្មវិធីផ្សេងទៀត។ សូមផ្តល់វានៅលើអេក្រង់បន្ទាប់។</string>
-    <string name="btn_grant">ជំនួយ</string>
+    <string name="btn_grant">អនុញ្ញាត</string>
     <string name="btn_cancel">បោះបង់</string>
     <string name="dialog_av1_software_title">⚠ ការអ៊ិនកូដកម្មវិធី AV1</string>
     <string name="dialog_av1_software_message">ការអ៊ិនកូដផ្នែករឹង AV1 មិនត្រូវបានគាំទ្រនៅលើឧបករណ៍នេះទេ។\n\nការថតនឹងត្រូវបានអនុវត្តដោយប្រើកម្មវិធី AV1 (ការអ៊ិនកូដ CPU) ។ វាអាចបណ្តាលឱ្យមានការកើនឡើងនៃការប្រើប្រាស់ស៊ីភីយូ ការប្រើប្រាស់ថ្មកាន់តែខ្ពស់ និងការធ្លាក់ចុះនៃស៊ុមដែលមានសក្តានុពលលើគុណភាពបង្ហាញខ្ពស់។</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">អូសទៅឆ្វេង ឬទៅស្តាំកន្លែងណាក៏បានលើផ្ទៃចំណងជើង Screen RecorderX ដើម្បីរង្វង់រវាងពណ៌សង្កត់សំឡេងប្រធានបទដ៏ស្រស់ស្អាតចំនួន 12!</string>
     <string name="btn_got_it">យល់ហើយ។</string>
     <string name="camera_front">ខាងមុខ</string>
-    <string name="camera_back">ត្រឡប់មកវិញ</string>
+    <string name="camera_back">ខាងក្រោយ</string>
     <string name="toast_front_camera">កាមេរ៉ាខាងមុខ</string>
     <string name="toast_back_camera">កាមេរ៉ាខាងក្រោយ</string>
     <string name="camera_shape_circle">រង្វង់</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ទំហំផ្ទុកទំនេរមិនគ្រប់គ្រាន់ដើម្បីចាប់ផ្តើមថតទេ</string>
     <string name="notif_low_storage_saved_title">បានរក្សាទុកការថតដោយស្វ័យប្រវត្តិ (ទំហំផ្ទុកទាប)</string>
     <string name="notif_screen_off_saved_title">បានរក្សាទុកការថត (បិទអេក្រង់)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">កម្មវិធីថតអេក្រង់ X</string>
+    <string name="naming_token_timestamp">ត្រាពេលវេលា</string>
     <string name="btn_about">អំពី</string>
     <string name="about_title">អំពីកម្មវិធី</string>
     <string name="about_body">កម្មវិធីថតអេក្រង់ Android snap24/RecorderX ដែលត្រូវបានសរសេរឡើងវិញដោយប្រើ Rust កូដបើកចំហដ៏រឹងមាំ ដំណើរការដោយម៉ាស៊ីនថត Rust NDK ដើម, កម្មវិធីបញ្ចូល Fragmented MP4 (fMP4) ជា Rust សុទ្ធដែលស្រាល និងធន់នឹង SIGKILL, ការថតកម្រិត 4K និងការថតតំបន់ ជាមួយចំណុចប្រទាក់ Rust រួមបញ្ចូលគ្នាដែលមានរចនាប័ទ្មផ្ទាល់ AMOLED, ទឹកកក និង ថ្មខៀវ នៅក្នុង APK តែមួយ — គ្មានតេឡេម៉ែត្រី គ្មានការផ្សាយពាណិជ្ជកម្ម គ្មានការតាមដាន។</string>

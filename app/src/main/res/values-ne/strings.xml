@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">मैले बुझें</string>
     <string name="dialog_overlay_permission_title">ओभरले अनुमति आवश्यक छ</string>
     <string name="dialog_overlay_permission_message">फ्लोटिंग कन्ट्रोलर बबल प्रदर्शन गर्न, Screen RecorderX लाई अन्य एपहरूमा प्रदर्शन गर्न अनुमति चाहिन्छ। कृपया यसलाई अर्को स्क्रिनमा दिनुहोस्।</string>
-    <string name="btn_grant">अनुदान</string>
+    <string name="btn_grant">अनुमति दिनुहोस्</string>
     <string name="btn_cancel">रद्द गर्नुहोस्</string>
     <string name="dialog_av1_software_title">⚠ AV1 सफ्टवेयर एन्कोडिङ</string>
     <string name="dialog_av1_software_message">हार्डवेयर AV1 इन्कोडिङ यस यन्त्रमा समर्थित छैन।\n\nरेकर्डिङ सफ्टवेयर AV1 (CPU एन्कोडिङ) को प्रयोग गरी गरिने छ। यसले CPU को बढि प्रयोग, उच्च ब्याट्री खपत, र उच्च रिजोल्युसनहरूमा सम्भावित फ्रेम ड्रप हुन सक्छ।</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">रेकर्डिङ सुरु गर्न पर्याप्त खाली भण्डारण छैन</string>
     <string name="notif_low_storage_saved_title">रेकर्डिङ स्वतः बचत गरियो (कम भण्डारण)</string>
     <string name="notif_screen_off_saved_title">रेकर्डिङ बचत गरियो (स्क्रिन बन्द)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">स्क्रिन रेकर्डर X</string>
+    <string name="naming_token_timestamp">टाइमस्ट्याम्प</string>
     <string name="btn_about">बारेमा</string>
     <string name="about_title">बारेमा</string>
     <string name="about_body">Android स्क्रिन रेकर्डर snap24/RecorderX को एक भरपर्दो, खुला-स्रोत Rust पुनर्लेखन, जुन नेटिभ Rust NDK रेकर्डिङ इन्जिन, हल्का र SIGKILL-सुरक्षित शुद्ध Rust Fragmented MP4 (fMP4) मक्सर, 4K रेकर्डिङ र क्षेत्र रेकर्डिङद्वारा संचालित छ, र एउटै APK मा प्रत्यक्ष AMOLED, फ्रस्ट, र स्लेट थिमहरू सहितको एकीकृत Rust UI प्रदान गर्दछ — शून्य टेलिमेट्री, शून्य विज्ञापन, शून्य ट्र्याकिङ।</string>

@@ -11,7 +11,7 @@
 
     <string name="btn_language">VALODA</string>
     <string name="btn_view_source">AVOTS</string>
-    <string name="btn_guide">ROKASGRĀMATA</string>
+    <string name="btn_guide">CEĻVEDIS</string>
     <string name="btn_open_recordings">ATVĒRT PĒDĒJO\nIERAKSTU</string>
     <string name="floating_controls_label">PELDOŠĀS POGAS</string>
     <string name="header_video_subsystem">VIDEO APUKŠSISTĒMA</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Velciet pa kreisi vai pa labi jebkurā vietā virs Screen RecorderX virsraksta apgabala, lai pārvietotos starp 12 krāšņām motīvu akcenta krāsām!</string>
     <string name="btn_got_it">Sapratu</string>
     <string name="camera_front">Priekšpuse</string>
-    <string name="camera_back">Atpakaļ</string>
+    <string name="camera_back">Aizmugure</string>
     <string name="toast_front_camera">Priekšējā kamera</string>
     <string name="toast_back_camera">Aizmugurējā kamera</string>
     <string name="camera_shape_circle">Aplis</string>
@@ -258,8 +258,9 @@
     <string name="toast_low_storage_start">Nepietiek brīvas vietas krātuvē, lai sāktu ierakstīšanu</string>
     <string name="notif_low_storage_saved_title">Ieraksts automātiski saglabāts (maz krātuves vietas)</string>
     <string name="notif_screen_off_saved_title">Ieraksts saglabāts (ekrāns izslēgts)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
-    <string name="btn_about">PAR LIETOTNI</string>
+    <string name="header_brand_title">Ekrāna ierakstītājs X</string>
+    <string name="naming_token_timestamp">laika zīmogs</string>
+    <string name="btn_about">INFO</string>
     <string name="about_title">PAR LIETOTNI</string>
     <string name="about_body">Izturīga, atvērtā pirmkoda Android ekrāna ierakstītāja snap24/RecorderX pārrakstīšana valodā Rust, ko darbina dabisks Rust NDK ierakstīšanas dzinējs, viegls, pret SIGKILL drošs tīras Rust valodas fragmentētā MP4 (fMP4) multipleksors, 4K tveršana un apgabala tveršana ar vienotu Rust saskarni un reāllaika AMOLED, Sarma un Slāneklis motīviem vienā APK — bez telemetrijas, bez reklāmām, bez izsekošanas.</string>
     <string name="about_thanks">Liels paldies par Screen RecorderX lietošanu! Ja lietotne jums ir palīdzējusi, lūdzu, apsveriet ziedojumu platformā Ko-fi. Mums tas nozīmē ļoti daudz, un paldies par jūsu atbalstu.</string>

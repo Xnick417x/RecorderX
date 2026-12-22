@@ -11,7 +11,7 @@
 
     <string name="btn_language">ТІЛ</string>
     <string name="btn_view_source">КӨЗІ</string>
-    <string name="btn_guide">НҰСҚАУЛЫҚ</string>
+    <string name="btn_guide">КӨМЕК</string>
     <string name="btn_open_recordings">СОҢҒЫ ЖАЗБАНЫ\nАШУ</string>
     <string name="floating_controls_label">КҮТПЕГЕН ТҮЙМЕЛЕР</string>
     <string name="header_video_subsystem">ВИДЕО ИШКІ ЖҮЙЕСІ</string>
@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Мен түсінемін</string>
     <string name="dialog_overlay_permission_title">Қабаттасу рұқсаты қажет</string>
     <string name="dialog_overlay_permission_message">Қалқымалы контроллердің көпіршігін көрсету үшін Screen RecorderX басқа қолданбалардың үстінен көрсетуге рұқсат қажет. Оны келесі экранда беріңіз.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Рұқсат беру</string>
     <string name="btn_cancel">Болдырмау</string>
     <string name="dialog_av1_software_title">⚠ AV1 бағдарламалық құралды кодтау</string>
     <string name="dialog_av1_software_message">Бұл құрылғыда аппараттық AV1 кодтауына қолдау көрсетілмейді.\n\nЖазу AV1 бағдарламалық құралының (CPU кодтауы) көмегімен орындалады. Бұл процессорды пайдаланудың жоғарылауына, батареяның көп тұтынылуына және жоғары ажыратымдылықтағы кадрдың төмендеуіне әкелуі мүмкін.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 тамаша тақырып екпіні түстері арасында айналу үшін Screen RecorderX тақырып аймағының кез келген жерінде солға немесе оңға сырғытыңыз!</string>
     <string name="btn_got_it">Түсіндім</string>
     <string name="camera_front">Алдыңғы</string>
-    <string name="camera_back">Артқа</string>
+    <string name="camera_back">Артқы</string>
     <string name="toast_front_camera">Алдыңғы камера</string>
     <string name="toast_back_camera">Артқы камера</string>
     <string name="camera_shape_circle">Шеңбер</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">КӨПІРШІКТЕГІ БАПТАУЛАР ТҮЙМЕСІ</string>
     <string name="saved_in_path_format">Сақталған орны: %1$s</string>
     <string name="btn_change_location">ӨЗГЕРТУ</string>
-    <string name="btn_reset">ҚАЛПЫНА КЕЛТІРУ</string>
+    <string name="btn_reset">БАСТАПҚЫ</string>
     <string name="channel_floating_controls">Қалқымалы басқару элементтері</string>
     <string name="notification_idle_title">Screen RecorderX басқару элементтері дайын</string>
     <string name="notification_saved_text_format">Жазбаңызды %1$s ішінде көру үшін түртіңіз</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Жазуды бастау үшін бос орын жеткіліксіз</string>
     <string name="notif_low_storage_saved_title">Жазба автоматты түрде сақталды (Орын аз)</string>
     <string name="notif_screen_off_saved_title">Жазба сақталды (Экран өшірулі)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Экран жазғыш X</string>
+    <string name="naming_token_timestamp">уақыт белгісі</string>
     <string name="btn_about">ТУРАЛЫ</string>
     <string name="about_title">ТУРАЛЫ</string>
     <string name="about_body">Android экран жазғышы snap24/RecorderX-тің сенімді, ашық бастапқы коды бар Rust тілінде қайта жазылған нұсқасы. Жергілікті Rust NDK жазу қозғалтқышымен, жеңіл әрі SIGKILL-ге төзімді таза Rust Fragmented MP4 (fMP4) муксерімен, 4K және аймақты жазумен, сондай-ақ бір APK ішіндегі жанды AMOLED, Қырау және Тақтатас тақырыптары бар бірыңғай Rust интерфейсімен жабдықталған — телеметриясыз, жарнамасыз, бақылаусыз.</string>

@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ma saan aru</string>
     <string name="dialog_overlay_permission_title">Ülekatte luba on nõutav</string>
     <string name="dialog_overlay_permission_message">Ujuva kontrolleri mulli kuvamiseks vajab Screen RecorderX luba kuvamiseks teiste rakenduste kohal. Palun andke see järgmisel ekraanil.</string>
-    <string name="btn_grant">Toetus</string>
+    <string name="btn_grant">Luba</string>
     <string name="btn_cancel">Tühista</string>
     <string name="dialog_av1_software_title">⚠ AV1 tarkvara kodeering</string>
     <string name="dialog_av1_software_message">See seade ei toeta riistvaralist AV1 kodeeringut.\n\nSalvestamine toimub tarkvara AV1 (CPU kodeering) abil. See võib põhjustada suuremat protsessori kasutust, suuremat aku tarbimist ja võimalikke kaadrite vähenemist suurema eraldusvõime korral.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Pühkige vasakule või paremale kõikjal üle Screen RecorderX pealkirja ala, et liikuda 12 suurepärase teemaaktsentvärvi vahel!</string>
     <string name="btn_got_it">Sain aru</string>
     <string name="camera_front">Esiosa</string>
-    <string name="camera_back">Tagasi</string>
+    <string name="camera_back">Tagaosa</string>
     <string name="toast_front_camera">Esikaamera</string>
     <string name="toast_back_camera">Tagakaamera</string>
     <string name="camera_shape_circle">Ring</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Salvestamise alustamiseks pole piisavalt vaba ruumi</string>
     <string name="notif_low_storage_saved_title">Salvestis salvestati automaatselt (vähe ruumi)</string>
     <string name="notif_screen_off_saved_title">Salvestis salvestati (ekraan väljas)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Ekraanisalvesti X</string>
+    <string name="naming_token_timestamp">ajatempel</string>
     <string name="btn_about">TEAVE</string>
     <string name="about_title">TEAVE</string>
     <string name="about_body">Vastupidav, avatud lähtekoodiga Rustis ümber kirjutatud Androidi ekraanisalvesti snap24/RecorderX, mida käitab natiivne Rust NDK salvestusmootor, kerge ja SIGKILL-kindel puhtas Rustis Fragmented MP4 (fMP4) mukser, 4K- ja alasalvestus ning ühtne Rust-kasutajaliides reaalajas AMOLED-, Härmatise- ja Kildateemadega ühesainsas APK-s — null telemeetriat, null reklaami, null jälgimist.</string>

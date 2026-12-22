@@ -11,7 +11,7 @@
 
     <string name="btn_language">ULIMI</string>
     <string name="btn_view_source">UMTHOMBO</string>
-    <string name="btn_guide">UMHLAHLANDLELA</string>
+    <string name="btn_guide">USIZO</string>
     <string name="btn_open_recordings">VULA UKUREKHODA\nKOKUGCINA</string>
     <string name="floating_controls_label">AMABHATHINI APHETHE</string>
     <string name="header_video_subsystem">SUB-SYSTEM YEVEDIO</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Swayiphela kwesokunxele noma kwesokudla noma yikuphi endaweni yesihloko se-Screen RecorderX ukuze ujikeleze phakathi kwemibala ye-accent yetimu engu-12 emihle!</string>
     <string name="btn_got_it">Ngiyitholile</string>
     <string name="camera_front">Ngaphambili</string>
-    <string name="camera_back">Emuva</string>
+    <string name="camera_back">Ngemuva</string>
     <string name="toast_front_camera">Ikhamera yangaphambili</string>
     <string name="toast_back_camera">Ikhamera Emuva</string>
     <string name="camera_shape_circle">Umbuthano</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">INKINOBHO YEZILUNGISELELO KUBHAMUZA</string>
     <string name="saved_in_path_format">Kulondolozwe ku: %1$s</string>
     <string name="btn_change_location">SHINTSHA</string>
-    <string name="btn_reset">SETHA KABUSHA</string>
+    <string name="btn_reset">SETHA</string>
     <string name="channel_floating_controls">Izilawuli Ezintantayo</string>
     <string name="notification_idle_title">Izilawuli ze-Screen RecorderX sezilungile</string>
     <string name="notification_saved_text_format">Thepha ukuze ubuke okurekhodiwe kwakho ku-%1$s</string>
@@ -212,7 +212,7 @@
     <string name="camera_shape_portrait">3:4</string>
     <string name="camera_shape_landscape">4:3</string>
     <string name="facecam_customize_label">ISITAYELA SE-FACECAM</string>
-    <string name="facecam_customize_btn">YENZA NGOKWEZIFISO</string>
+    <string name="facecam_customize_btn">HLELA</string>
     <string name="facecam_dialog_title">Yenza i-Facecam Ngokwezifiso</string>
     <string name="facecam_shape_label">Umumo</string>
     <string name="facecam_lens_label">Ilensi Yekhamera</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Isitori esikhululekile asanele ukuze kuqalwe ukurekhoda</string>
     <string name="notif_low_storage_saved_title">Okurekhodiwe Kulondolozwe Ngokuzenzakalelayo (Isitori Siphansi)</string>
     <string name="notif_screen_off_saved_title">Okurekhodiwe Kulondoloziwe (Isikrini Sicimile)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Isirekhodi Sesikrini X</string>
+    <string name="naming_token_timestamp">isitembu sesikhathi</string>
     <string name="btn_about">MAYELANA</string>
     <string name="about_title">MAYELANA</string>
     <string name="about_body">Uguquko oluqinile noluvulekile ngokwe-Rust lwesirekhoda sesikrini se-Android i-snap24/RecorderX, esiqhutshwa yinjini yokurekhoda yendabuko ye-Rust NDK, i-muxer ye-Fragmented MP4 (fMP4) ye-Rust engasindi futhi engaphazanyiswa yi-SIGKILL, ukuthwebula kwe-4K nokuthwebula kwendawo, ene-UI ehlangene ye-Rust enezindikimba ezibukhoma ze-AMOLED, iQhwa, neSilethi ku-APK eyodwa — akukho telemetry, akukho zikhangiso, akukho kulandelela.</string>

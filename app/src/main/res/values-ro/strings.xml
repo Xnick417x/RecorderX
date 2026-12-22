@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE AICI</string>
     <string name="title_recorder">ÎNREGISTRATOR</string>
-    <string name="saved_in_path">Salvat în: /Filme/RecorderX</string>
+    <string name="saved_in_path">Salvat în: /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (cel mai compatibil cu alte playere), H.265 (compresie foarte eficientă) sau AV1 (generația următoare de înaltă calitate).</string>
     <string name="guide_orientation_desc">Blocați raporturile de aspect ale videoclipurilor înregistrate la Auto, Portret (vertical) sau Peisaj (orizontal).</string>
     <string name="guide_resolution_desc">NATIVE capturi la rezoluția exactă a ecranului. Captură de blocare 4K, 2K, FHD, HD și SD la dimensiuni standard.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Glisați la stânga sau la dreapta oriunde peste zona de titlu al Screen RecorderX pentru a comuta între 12 culori de accent minunate ale temei!</string>
     <string name="btn_got_it">Am înțeles</string>
     <string name="camera_front">Față</string>
-    <string name="camera_back">Înapoi</string>
+    <string name="camera_back">Spate</string>
     <string name="toast_front_camera">Camera frontală</string>
     <string name="toast_back_camera">Camera din spate</string>
     <string name="camera_shape_circle">Cercul</string>
@@ -112,7 +112,7 @@
     <string name="channel_recorder_service">Serviciul de înregistrare</string>
     <string name="channel_recording_saved">Înregistrare salvată</string>
     <string name="notification_saved_title">Înregistrare salvată</string>
-    <string name="notification_saved_text">Atingeți pentru a vizualiza înregistrarea în /Filme/RecorderX</string>
+    <string name="notification_saved_text">Atingeți pentru a vizualiza înregistrarea în /Movies/RecorderX</string>
     <string name="notification_action_delete">Ștergeți</string>
     <string name="notification_active_title">Screen RecorderX este activ</string>
     <string name="notification_paused_title">Screen RecorderX este întrerupt</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Spațiu liber insuficient pentru a începe înregistrarea</string>
     <string name="notif_low_storage_saved_title">Înregistrare salvată automat (Spațiu redus)</string>
     <string name="notif_screen_off_saved_title">Înregistrare salvată (Ecran stins)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Înregistrare ecran X</string>
+    <string name="naming_token_timestamp">marcaj temporal</string>
     <string name="btn_about">DESPRE</string>
     <string name="about_title">DESPRE</string>
     <string name="about_body">O rescriere rezistentă, open-source în Rust a aplicației de înregistrare a ecranului Android snap24/RecorderX, propulsată de un motor nativ Rust NDK, un muxer Fragmented MP4 (fMP4) ușor și imun la SIGKILL în Rust pur, captură 4K și captură de zonă, cu o interfață unificată în Rust și teme live AMOLED, Brumă și Ardezie într-un singur APK — zero telemetrie, zero reclame, zero urmărire.</string>

@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">אני מבין</string>
     <string name="dialog_overlay_permission_title">נדרשת הרשאת שכבת-על</string>
     <string name="dialog_overlay_permission_message">כדי להציג את בועת הבקר הצפה, Screen RecorderX זקוק להרשאה להציג מעל אפליקציות אחרות. אנא הענק זאת במסך הבא.</string>
-    <string name="btn_grant">גרנט</string>
+    <string name="btn_grant">מתן הרשאה</string>
     <string name="btn_cancel">בטל</string>
     <string name="dialog_av1_software_title">⚠ קידוד תוכנה AV1</string>
     <string name="dialog_av1_software_message">קידוד AV1 של חומרה אינו נתמך במכשיר זה.\n\nההקלטה תתבצע באמצעות תוכנת AV1 (קידוד מעבד). זה עלול לגרום לשימוש מוגבר ב-CPU, לצריכת סוללה גבוהה יותר ולירידה אפשרית בפריים ברזולוציות גבוהות יותר.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">החלק שמאלה או ימינה לכל מקום מעל אזור הכותרת של Screen RecorderX כדי לעבור בין 12 צבעי הדגשה מדהימים של נושא!</string>
     <string name="btn_got_it">הבנתי</string>
     <string name="camera_front">חזית</string>
-    <string name="camera_back">חזרה</string>
+    <string name="camera_back">אחורית</string>
     <string name="toast_front_camera">מצלמה קדמית</string>
     <string name="toast_back_camera">מצלמה אחורית</string>
     <string name="camera_shape_circle">מעגל</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">אין מספיק שטח אחסון פנוי להתחלת הקלטה</string>
     <string name="notif_low_storage_saved_title">ההקלטה נשמרה אוטומטית (אחסון נמוך)</string>
     <string name="notif_screen_off_saved_title">ההקלטה נשמרה (המסך כובה)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">מקליט מסך X</string>
+    <string name="naming_token_timestamp">חותמת זמן</string>
     <string name="btn_about">אודות</string>
     <string name="about_title">אודות</string>
     <string name="about_body">שכתוב עמיד בקוד פתוח בשפת Rust של מקליט המסך ל-Android ‏snap24/RecorderX, המופעל על ידי מנוע הקלטה טבעי מבוסס Rust NDK, מרבב Fragmented MP4 (fMP4) קל משקל ב-Rust טהור העמיד בפני SIGKILL, לכידה ב-4K ולכידת אזור, עם ממשק Rust אחיד הכולל ערכות נושא חיות של AMOLED, כפור וצפחה ב-APK יחיד — ללא טלמטריה, ללא פרסומות וללא מעקב.</string>

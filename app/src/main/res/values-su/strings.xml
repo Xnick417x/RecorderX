@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Abdi ngartos</string>
     <string name="dialog_overlay_permission_title">Idin Overlay Diperlukeun</string>
     <string name="dialog_overlay_permission_message">Pikeun mintonkeun gelembung controller ngambang, Screen RecorderX perlu idin pikeun nembongkeun leuwih aktip séjén. Mangga nyanggakeun dina layar salajengna.</string>
-    <string name="btn_grant">Hibah</string>
+    <string name="btn_grant">Idinan</string>
     <string name="btn_cancel">Ngabolaykeun</string>
     <string name="dialog_av1_software_title">⚠ Encoding Parangkat Lunak AV1</string>
     <string name="dialog_av1_software_message">Encoding hardware AV1 henteu dirojong dina alat ieu.\n\nNgarékam bakal dilakukeun nganggo Software AV1 (encoding CPU). Ieu tiasa nyababkeun paningkatan pamakean CPU, pamakean batre langkung luhur, sareng kamungkinan pigura turun dina resolusi anu langkung luhur.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Gesek ka kenca atanapi ka katuhu dimana waé dina daérah judul Screen RecorderX pikeun ngurilingan antara 12 warna aksen téma anu saé!</string>
     <string name="btn_got_it">Gaduh</string>
     <string name="camera_front">Hareupeun</string>
-    <string name="camera_back">Balik deui</string>
+    <string name="camera_back">Tukang</string>
     <string name="toast_front_camera">Kaméra hareup</string>
     <string name="toast_back_camera">Kaméra tukang</string>
     <string name="camera_shape_circle">Bunderan</string>
@@ -144,7 +144,7 @@
     <string name="widget_control_center_title">Puseur Kontrol</string>
     <string name="widget_btn_rec">RÉKAM</string>
     <string name="widget_btn_stop">EUREUN</string>
-    <string name="widget_btn_last">PANUNGTUNG</string>
+    <string name="widget_btn_last">AHIR</string>
     <string name="widget_btn_app">APLIKASI</string>
     <string name="widget_btn_bubble">GELEMBUNG</string>
     <string name="widget_btn_cam">KAMÉRA</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Rohangan kosong teu cukup pikeun ngamimitian ngarékam</string>
     <string name="notif_low_storage_saved_title">Rékaman Disimpen Otomatis (Panyimpenan Lemah)</string>
     <string name="notif_screen_off_saved_title">Rékaman Disimpen (Layar Pareum)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Perekam Layar X</string>
+    <string name="naming_token_timestamp">cap waktu</string>
     <string name="btn_about">NGEUNAAN</string>
     <string name="about_title">NGEUNAAN</string>
     <string name="about_body">Tulis ulang Rust open-source anu tangguh tina parékam layar Android snap24/RecorderX, didayakeun ku mesin rékaman Rust NDK asli, muxer Fragmented MP4 (fMP4) Rust murni anu hampang tur tahan SIGKILL, rékaman 4K jeung rékaman aréa, kalawan antarmuka Rust ngahiji nu ngawengku téma AMOLED, Frost, jeung Slate langsung dina hiji APK — tanpa télémétri, tanpa iklan, tanpa palacakan.</string>

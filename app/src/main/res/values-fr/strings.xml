@@ -19,7 +19,7 @@
 
     <string name="resolution_label">RÉSOLUTION</string>
     <string name="bitrate_label">DÉBIT DE DONNÉES</string>
-    <string name="fps_label">IMAGES PAR SECONDES (FPS)</string>
+    <string name="fps_label">IMAGES PAR SECONDE (FPS)</string>
     <string name="video_codec_label">CODEC VIDÉO</string>
     <string name="bitrate_mode_label">MODE DÉBIT</string>
     <string name="orientation_label">ORIENTATION</string>
@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">GLISSEZ ICI</string>
     <string name="title_recorder">ENREGISTREUR</string>
-    <string name="saved_in_path">Enregistré dans : /Films/RecorderX</string>
+    <string name="saved_in_path">Enregistré dans : /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (le plus compatible avec d\'autres lecteurs), H.265 (compression hautement efficace) ou AV1 (haute qualité de nouvelle génération).</string>
     <string name="guide_orientation_desc">Verrouillez les formats d\'image vidéo enregistrés sur Auto, Portrait (vertical) ou Paysage (horizontal).</string>
     <string name="guide_resolution_desc">NATIVE capture à la résolution exacte de votre écran. Capture de verrouillage 4K, 2K, FHD, HD et SD aux dimensions standard.</string>
@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Je comprends</string>
     <string name="dialog_overlay_permission_title">Autorisation de superposition requise</string>
     <string name="dialog_overlay_permission_message">Pour afficher la bulle du contrôleur flottant, Screen RecorderX a besoin de l\'autorisation de s\'afficher sur d\'autres applications. Veuillez l\'accorder sur l\'écran suivant.</string>
-    <string name="btn_grant">Subvention</string>
+    <string name="btn_grant">Autoriser</string>
     <string name="btn_cancel">Annuler</string>
     <string name="dialog_av1_software_title">⚠ Encodage logiciel AV1</string>
     <string name="dialog_av1_software_message">L\'encodage matériel AV1 n\'est pas pris en charge sur cet appareil.\n\nL\'enregistrement sera effectué à l\'aide du logiciel AV1 (encodage CPU). Cela peut entraîner une utilisation accrue du processeur, une consommation de batterie plus élevée et des pertes d\'images potentielles sur des résolutions plus élevées.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Faites glisser votre doigt vers la gauche ou la droite n\'importe où sur la zone de titre Screen RecorderX pour parcourir entre 12 superbes couleurs d\'accent de thème !</string>
     <string name="btn_got_it">Je l\'ai compris</string>
     <string name="camera_front">Avant</string>
-    <string name="camera_back">Retour</string>
+    <string name="camera_back">Arrière</string>
     <string name="toast_front_camera">Caméra frontale</string>
     <string name="toast_back_camera">Caméra arrière</string>
     <string name="camera_shape_circle">Cercle</string>
@@ -112,7 +112,7 @@
     <string name="channel_recorder_service">Service d\'enregistreur</string>
     <string name="channel_recording_saved">Enregistrement sauvegardé</string>
     <string name="notification_saved_title">Enregistrement sauvegardé</string>
-    <string name="notification_saved_text">Appuyez pour afficher votre enregistrement dans /Films/RecorderX</string>
+    <string name="notification_saved_text">Appuyez pour afficher votre enregistrement dans /Movies/RecorderX</string>
     <string name="notification_action_delete">Supprimer</string>
     <string name="notification_active_title">Screen RecorderX est actif</string>
     <string name="notification_paused_title">Screen RecorderX est en pause</string>
@@ -226,7 +226,7 @@
     <string name="stats_overlay_label">SUPERPOSITION FPS / CPU / GPU EN TEMPS RÉEL</string>
     <string name="toast_stats_overlay_permission">Accordez l\'autorisation Afficher par-dessus d\'autres applications pour afficher les statistiques</string>
     <string name="capture_mode_label">MODE DE CAPTURE</string>
-    <string name="crop_area_btn_select">SÉLECTIONNER LA ZONE</string>
+    <string name="crop_area_btn_select">CHOISIR ZONE</string>
     <string name="crop_btn_save">ENREGISTRER LA ZONE</string>
     <string name="crop_live_handle">DÉPLACER LA ZONE</string>
     <string name="crop_live_handle_locked">ZONE VERROUILLÉE</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Espace de stockage libre insuffisant pour démarrer l\'enregistrement</string>
     <string name="notif_low_storage_saved_title">Enregistrement sauvegardé automatiquement (stockage faible)</string>
     <string name="notif_screen_off_saved_title">Enregistrement sauvegardé (écran éteint)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Enregistreur d’écran X</string>
+    <string name="naming_token_timestamp">horodatage</string>
     <string name="btn_about">À PROPOS</string>
     <string name="about_title">À PROPOS</string>
     <string name="about_body">Une réécriture Rust robuste et open source de l\'enregistreur d\'écran Android snap24/RecorderX, propulsée par un moteur d\'enregistrement natif Rust NDK, un multiplexeur Fragmented MP4 (fMP4) pur Rust léger et résistant à SIGKILL, la capture 4K et par zone, ainsi qu\'une interface Rust unifiée avec les thèmes en direct AMOLED, Givre et Ardoise dans un seul APK — zéro télémétrie, zéro publicité, zéro pistage.</string>

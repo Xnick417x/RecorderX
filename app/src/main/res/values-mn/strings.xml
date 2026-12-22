@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Би ойлгож байна</string>
     <string name="dialog_overlay_permission_title">Давхардсан зөвшөөрөл шаардлагатай</string>
     <string name="dialog_overlay_permission_message">Хөвөгч хянагчийн бөмбөлгийг харуулахын тулд Screen RecorderX-д бусад аппликешн дээр харуулах зөвшөөрөл шаардлагатай. Дараагийн дэлгэцэн дээр зөвшөөрнө үү.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Зөвшөөрөх</string>
     <string name="btn_cancel">Цуцлах</string>
     <string name="dialog_av1_software_title">⚠ AV1 програм хангамжийн кодчилол</string>
     <string name="dialog_av1_software_message">Техник хангамжийн AV1 кодчилолыг энэ төхөөрөмжид дэмждэггүй.\n\nБичлэгийг AV1 программ (CPU кодчилол) ашиглан гүйцэтгэнэ. Энэ нь CPU-ийн хэрэглээ нэмэгдэж, батерейны зарцуулалт ихсэж, өндөр нягтралтай үед фрэймийн уналт үүсч болзошгүй.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Screen RecorderX гарчгийн талбарыг зүүн эсвэл баруун тийш шударна уу, 12 гоёмсог загварын өргөлтийн өнгө хооронд эргэлдэнэ!</string>
     <string name="btn_got_it">Ойлголоо</string>
     <string name="camera_front">Урд</string>
-    <string name="camera_back">Буцах</string>
+    <string name="camera_back">Ард</string>
     <string name="toast_front_camera">Урд камер</string>
     <string name="toast_back_camera">Арын камер</string>
     <string name="camera_shape_circle">Тойрог</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Бичлэг эхлүүлэхэд хангалттай сул зай байхгүй байна</string>
     <string name="notif_low_storage_saved_title">Бичлэг автоматаар хадгалагдлаа (Зай бага)</string>
     <string name="notif_screen_off_saved_title">Бичлэг хадгалагдлаа (Дэлгэц унтарсан)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Дэлгэц бичигч X</string>
+    <string name="naming_token_timestamp">цагийн тэмдэг</string>
     <string name="btn_about">ТУХАЙ</string>
     <string name="about_title">ТУХАЙ</string>
     <string name="about_body">Уугуул Rust NDK бичлэгийн хөдөлгүүр, хөнгөн бөгөөд SIGKILL-д тэсвэртэй цэвэр Rust хэлний Fragmented MP4 (fMP4) муксер, 4K бичлэг болон бүсчлэн бичих чадвартай, мөн нэг APK дотор бодит цагийн AMOLED, Цан, Занар загварууд бүхий нэгдсэн Rust интерфэйстэй Android дэлгэц бичигч snap24/RecorderX-ийн найдвартай, нээлттэй эхийн Rust дахин бичилт — телеметр байхгүй, зар сурталчилгаа байхгүй, хяналт байхгүй.</string>

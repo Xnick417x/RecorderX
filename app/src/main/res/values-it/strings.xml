@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Capisco</string>
     <string name="dialog_overlay_permission_title">È richiesta l\'autorizzazione per la sovrapposizione</string>
     <string name="dialog_overlay_permission_message">Per visualizzare la bolla del controller mobile, Screen RecorderX necessita dell\'autorizzazione per la visualizzazione su altre app. Per favore, concedilo nella schermata successiva.</string>
-    <string name="btn_grant">Concedere</string>
+    <string name="btn_grant">Consenti</string>
     <string name="btn_cancel">Annulla</string>
     <string name="dialog_av1_software_title">⚠ Codifica software AV1</string>
     <string name="dialog_av1_software_message">La codifica hardware AV1 non è supportata su questo dispositivo.\n\nLa registrazione verrà eseguita utilizzando il software AV1 (codifica CPU). Ciò potrebbe causare un maggiore utilizzo della CPU, un maggiore consumo della batteria e potenziali cali di frame su risoluzioni più elevate.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Scorri verso sinistra o destra in qualsiasi punto dell\'area del titolo di Screen RecorderX per scorrere tra 12 splendidi colori di accento del tema!</string>
     <string name="btn_got_it">Capito</string>
     <string name="camera_front">Fronte</string>
-    <string name="camera_back">Indietro</string>
+    <string name="camera_back">Retro</string>
     <string name="toast_front_camera">Fotocamera frontale</string>
     <string name="toast_back_camera">Fotocamera posteriore</string>
     <string name="camera_shape_circle">Cerchio</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Spazio di archiviazione insufficiente per avviare la registrazione</string>
     <string name="notif_low_storage_saved_title">Registrazione salvata automaticamente (spazio insufficiente)</string>
     <string name="notif_screen_off_saved_title">Registrazione salvata (schermo spento)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Registra schermo X</string>
+    <string name="naming_token_timestamp">data e ora</string>
     <string name="btn_about">INFO</string>
     <string name="about_title">INFORMAZIONI</string>
     <string name="about_body">Una riscrittura open-source in Rust, resiliente e affidabile, del registratore schermo Android snap24/RecorderX, basata su un motore di registrazione nativo Rust NDK, un muxer Fragmented MP4 (fMP4) leggero in puro Rust resistente a SIGKILL, acquisizione 4K e acquisizione area, con un\'interfaccia Rust unificata dotata di temi live AMOLED, Ghiaccio e Ardesia in un unico APK — zero telemetria, zero pubblicità, zero tracciamento.</string>

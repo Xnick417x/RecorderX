@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Καταλαβαίνω</string>
     <string name="dialog_overlay_permission_title">Απαιτείται άδεια επικάλυψης</string>
     <string name="dialog_overlay_permission_message">Για να εμφανιστεί η αιωρούμενη φούσκα ελεγκτή, το Screen RecorderX χρειάζεται άδεια για προβολή σε άλλες εφαρμογές. Παρακαλώ χορηγήστε το στην επόμενη οθόνη.</string>
-    <string name="btn_grant">Επιχορήγηση</string>
+    <string name="btn_grant">Επιτρέψτε</string>
     <string name="btn_cancel">Ακύρωση</string>
     <string name="dialog_av1_software_title">⚠ Κωδικοποίηση λογισμικού AV1</string>
     <string name="dialog_av1_software_message">Η κωδικοποίηση AV1 υλικού δεν υποστηρίζεται σε αυτήν τη συσκευή.\n\nΗ εγγραφή θα πραγματοποιηθεί με χρήση λογισμικού AV1 (κωδικοποίηση CPU). Αυτό μπορεί να προκαλέσει αυξημένη χρήση της CPU, υψηλότερη κατανάλωση μπαταρίας και πιθανή πτώση καρέ σε υψηλότερες αναλύσεις.</string>
@@ -261,7 +261,8 @@
     <string name="toast_low_storage_start">Δεν υπάρχει αρκετός ελεύθερος χώρος για έναρξη της εγγραφής</string>
     <string name="notif_low_storage_saved_title">Αυτόματη αποθήκευση εγγραφής (Χαμηλός χώρος)</string>
     <string name="notif_screen_off_saved_title">Η εγγραφή αποθηκεύτηκε (Οθόνη ανενεργή)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Εγγραφή οθόνης X</string>
+    <string name="naming_token_timestamp">χρονοσήμανση</string>
     <string name="btn_about">ΣΧΕΤΙΚΑ</string>
     <string name="about_title">ΣΧΕΤΙΚΑ</string>
     <string name="about_body">Μια ανθεκτική, ανοιχτού κώδικα επανασυγγραφή σε Rust της εφαρμογής εγγραφής οθόνης Android snap24/RecorderX, με εγγενή μηχανή εγγραφής Rust NDK, έναν ελαφρύ, ανθεκτικό σε SIGKILL πολυπλέκτη Fragmented MP4 (fMP4) εξ ολοκλήρου σε Rust, καταγραφή 4K και περιοχής, και ενιαίο περιβάλλον Rust με ζωντανά θέματα AMOLED, Πάγος και Σχιστόλιθος σε ένα μόνο APK — μηδέν τηλεμετρία, μηδέν διαφημίσεις, μηδέν παρακολούθηση.</string>

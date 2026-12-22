@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">我明白</string>
     <string name="dialog_overlay_permission_title">需要疊加權限</string>
     <string name="dialog_overlay_permission_message">若要顯示浮動控制器氣泡，Screen RecorderX 需要在其他應用程式上顯示的權限。請在下一個畫面上授予它。</string>
-    <string name="btn_grant">格蘭特</string>
+    <string name="btn_grant">授權</string>
     <string name="btn_cancel">取消</string>
     <string name="dialog_av1_software_title">⚠ AV1 軟體編碼</string>
     <string name="dialog_av1_software_message">此設備不支援硬體 AV1 編碼。 \n\n將使用軟體 AV1（CPU 編碼）進行錄製。這可能會導致 CPU 使用率增加、電池消耗增加以及在高解析度下可能出現幀丟失。</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">在 Screen RecorderX 標題區域的任何位置向左或向右滑動即可在 12 種華麗的主題強調色之間循環！</string>
     <string name="btn_got_it">明白了</string>
     <string name="camera_front">正面</string>
-    <string name="camera_back">返回</string>
+    <string name="camera_back">背面</string>
     <string name="toast_front_camera">前置鏡頭</string>
     <string name="toast_back_camera">後置攝像頭</string>
     <string name="camera_shape_circle">圓</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">可用儲存空間不足，無法開始錄影</string>
     <string name="notif_low_storage_saved_title">錄影已自動儲存（儲存空間不足）</string>
     <string name="notif_screen_off_saved_title">錄影已儲存（螢幕已關閉）</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">螢幕錄影 X</string>
+    <string name="naming_token_timestamp">時間戳記</string>
     <string name="btn_about">關於</string>
     <string name="about_title">關於</string>
     <string name="about_body">這是 Android 螢幕錄影程式 snap24/RecorderX 的高穩定性開源 Rust 重寫版本，搭載原生 Rust NDK 錄影引擎、輕量且抗 SIGKILL 的純 Rust 分段 MP4 (fMP4) 封裝器、4K 錄影與區域擷取，並在單一 APK 內整合支援即時 AMOLED、冰霜與岩灰主題的統一 Rust 介面——零遙測、零廣告、零追蹤。</string>

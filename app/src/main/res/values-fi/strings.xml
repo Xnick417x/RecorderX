@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Pyyhkäise vasemmalle tai oikealle missä tahansa Screen RecorderX-otsikkoalueen päällä vaihtaaksesi 12 upean teeman korostusvärin välillä!</string>
     <string name="btn_got_it">Selvä</string>
     <string name="camera_front">Edessä</string>
-    <string name="camera_back">Takaisin</string>
+    <string name="camera_back">Takana</string>
     <string name="toast_front_camera">Etukamera</string>
     <string name="toast_back_camera">Takakamera</string>
     <string name="camera_shape_circle">Ympyrä</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Ei tarpeeksi vapaata tallennustilaa tallennuksen aloittamiseen</string>
     <string name="notif_low_storage_saved_title">Tallennus tallennettu automaattisesti (tila vähissä)</string>
     <string name="notif_screen_off_saved_title">Tallennus tallennettu (näyttö sammui)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Näytöntallennin X</string>
+    <string name="naming_token_timestamp">aikaleima</string>
     <string name="btn_about">TIETOJA</string>
     <string name="about_title">TIETOJA</string>
     <string name="about_body">Luotettava, avoimen lähdekoodin Rust-uudelleenkirjoitus Android-näytöntallentimesta snap24/RecorderX. Se sisältää natiivin Rust NDK -tallennusmoottorin, kevyen SIGKILL-kestävän puhtaasti Rustilla kirjoitetun Fragmented MP4 (fMP4) -muksaajan, 4K-tallennuksen ja aluetallennuksen sekä yhtenäisen Rust-käyttöliittymän reaaliaikaisilla AMOLED-, Huurre- ja Liuske-teemoilla yhdessä APK-paketissa — ei telemetriaa, ei mainoksia, ei seurantaa.</string>

@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ฉันเข้าใจ</string>
     <string name="dialog_overlay_permission_title">จำเป็นต้องได้รับอนุญาตซ้อนทับ</string>
     <string name="dialog_overlay_permission_message">หากต้องการแสดงฟองตัวควบคุมแบบลอย Screen RecorderX ต้องได้รับอนุญาตจึงจะแสดงเหนือแอปอื่นๆ โปรดอนุญาตในหน้าจอถัดไป</string>
-    <string name="btn_grant">แกรนท์</string>
+    <string name="btn_grant">อนุญาต</string>
     <string name="btn_cancel">ยกเลิก</string>
     <string name="dialog_av1_software_title">⚠ การเข้ารหัสซอฟต์แวร์ AV1</string>
     <string name="dialog_av1_software_message">อุปกรณ์นี้ไม่รองรับการเข้ารหัส AV1 ของฮาร์ดแวร์\n\nการบันทึกจะดำเนินการโดยใช้ซอฟต์แวร์ AV1 (การเข้ารหัส CPU) สิ่งนี้อาจทำให้การใช้งาน CPU เพิ่มขึ้น การใช้แบตเตอรี่ที่สูงขึ้น และเฟรมที่อาจเกิดขึ้นลดลงเมื่อมีความละเอียดสูงขึ้น</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">ปัดไปทางซ้ายหรือขวาที่ใดก็ได้เหนือพื้นที่ชื่อ Screen RecorderX เพื่อวนไปมาระหว่างสีเน้นธีมอันงดงาม 12 สี!</string>
     <string name="btn_got_it">เข้าใจแล้ว</string>
     <string name="camera_front">ด้านหน้า</string>
-    <string name="camera_back">กลับ</string>
+    <string name="camera_back">ด้านหลัง</string>
     <string name="toast_front_camera">กล้องหน้า</string>
     <string name="toast_back_camera">กล้องหลัง</string>
     <string name="camera_shape_circle">วงกลม</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">พื้นที่จัดเก็บว่างไม่เพียงพอที่จะเริ่มบันทึก</string>
     <string name="notif_low_storage_saved_title">บันทึกอัตโนมัติแล้ว (พื้นที่จัดเก็บเหลือน้อย)</string>
     <string name="notif_screen_off_saved_title">บันทึกวิดีโอแล้ว (หน้าจอดับ)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">บันทึกหน้าจอ X</string>
+    <string name="naming_token_timestamp">วันเวลา</string>
     <string name="btn_about">เกี่ยวกับ</string>
     <string name="about_title">เกี่ยวกับ</string>
     <string name="about_body">การเขียนโปรแกรมบันทึกหน้าจอ Android snap24/RecorderX ขึ้นใหม่ด้วย Rust ที่ทนทานและเป็นโอเพนซอร์ส ขับเคลื่อนด้วยเอ็นจินบันทึก Rust NDK เนทีฟ ตัวรวมไฟล์ Fragmented MP4 (fMP4) ด้วย Rust ล้วนที่เบาและทนต่อ SIGKILL การบันทึก 4K และการบันทึกเฉพาะพื้นที่ พร้อม UI Rust แบบรวมที่มีธีม AMOLED, ฟรอสต์ และสเลตแบบสดใน APK เดียว — ไร้การเก็บข้อมูล ไร้โฆษณา ไร้การติดตาม</string>

@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">わかりました</string>
     <string name="dialog_overlay_permission_title">オーバーレイ許可が必要です</string>
     <string name="dialog_overlay_permission_message">フローティング コントローラー バブルを表示するには、Screen RecorderX に他のアプリの上に表示する権限が必要です。次の画面で許可してください。</string>
-    <string name="btn_grant">グラント</string>
+    <string name="btn_grant">許可する</string>
     <string name="btn_cancel">キャンセル</string>
     <string name="dialog_av1_software_title">⚠ AV1 ソフトウェアエンコーディング</string>
     <string name="dialog_av1_software_message">ハードウェア AV1 エンコードはこのデバイスではサポートされていません。\n\n録画はソフトウェア AV1 (CPU エンコード) を使用して実行されます。これにより、CPU 使用率が増加し、バッテリー消費量が増加し、高解像度ではフレームが低下する可能性があります。</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Screen RecorderX タイトル領域上の任意の場所を左または右にスワイプして、12 個の豪華なテーマのアクセント カラーを切り替えます。</string>
     <string name="btn_got_it">わかりました</string>
     <string name="camera_front">フロント</string>
-    <string name="camera_back">戻る</string>
+    <string name="camera_back">リア</string>
     <string name="toast_front_camera">フロントカメラ</string>
     <string name="toast_back_camera">バックカメラ</string>
     <string name="camera_shape_circle">サークル</string>
@@ -258,8 +258,9 @@
     <string name="toast_low_storage_start">録画を開始するための空き容量が不足しています</string>
     <string name="notif_low_storage_saved_title">録画を自動保存しました (容量不足)</string>
     <string name="notif_screen_off_saved_title">録画を保存しました (画面オフ)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
-    <string name="btn_about">このアプリについて</string>
+    <string name="header_brand_title">画面録画 X</string>
+    <string name="naming_token_timestamp">日時</string>
+    <string name="btn_about">情報</string>
     <string name="about_title">アプリについて</string>
     <string name="about_body">Android スクリーンレコーダー snap24/RecorderX をオープンソースの Rust で堅牢に再構築したアプリです。ネイティブ Rust NDK 録画エンジン、軽量で SIGKILL に強い純粋 Rust 製 Fragmented MP4 (fMP4) マルチプレクサ、4K 録画・範囲録画を備え、ライブ AMOLED・フロスト・スレートテーマを備えた統合 Rust UI を単一 APK に収録。テレメトリ、広告、トラッキングは一切ありません。</string>
     <string name="about_thanks">Screen RecorderX をご利用いただきありがとうございます！お役に立ちましたら、Ko-fi でのご支援をご検討ください。皆様のサポートが大きな励みになります。</string>

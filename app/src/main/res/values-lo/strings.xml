@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ຂ້ອຍເຂົ້າໃຈ</string>
     <string name="dialog_overlay_permission_title">ຕ້ອງການການອະນຸຍາດການວາງຊ້ອນ</string>
     <string name="dialog_overlay_permission_message">ເພື່ອສະແດງຟອງຕົວຄວບຄຸມທີ່ລອຍຕົວ, Screen RecorderX ຕ້ອງການການອະນຸຍາດເພື່ອສະແດງເທິງແອັບອື່ນ. ກະລຸນາໃຫ້ມັນຢູ່ໃນຫນ້າຈໍຕໍ່ໄປ.</string>
-    <string name="btn_grant">ມອບໃຫ້</string>
+    <string name="btn_grant">ອະນຸຍາດ</string>
     <string name="btn_cancel">ຍົກເລີກ</string>
     <string name="dialog_av1_software_title">⚠ ການເຂົ້າລະຫັດຊອບແວ AV1</string>
     <string name="dialog_av1_software_message">ການເຂົ້າລະຫັດຮາດແວ AV1 ແມ່ນບໍ່ຮອງຮັບໃນອຸປະກອນນີ້.\n\nການບັນທຶກຈະດໍາເນີນການໂດຍໃຊ້ Software AV1 (ການເຂົ້າລະຫັດ CPU). ນີ້ອາດຈະເຮັດໃຫ້ການນໍາໃຊ້ CPU ເພີ່ມຂຶ້ນ, ການໃຊ້ຫມໍ້ໄຟທີ່ສູງຂຶ້ນ, ແລະການຫຼຸດລົງຂອງກອບທີ່ມີທ່າແຮງໃນຄວາມລະອຽດທີ່ສູງຂຶ້ນ.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">ປັດຊ້າຍ ຫຼືຂວາບ່ອນໃດກໍໄດ້ໃນພື້ນທີ່ຫົວຂໍ້ Screen RecorderX ເພື່ອວົງຮອບລະຫວ່າງ 12 ສີທີ່ເນັ້ນໃສ່ຫົວຂໍ້ທີ່ສວຍງາມ!</string>
     <string name="btn_got_it">ເຂົ້າໃຈແລ້ວ</string>
     <string name="camera_front">ດ້ານໜ້າ</string>
-    <string name="camera_back">ກັບຄືນໄປບ່ອນ</string>
+    <string name="camera_back">ດ້ານຫຼັງ</string>
     <string name="toast_front_camera">ກ້ອງໜ້າ</string>
     <string name="toast_back_camera">ກ້ອງຫຼັງ</string>
     <string name="camera_shape_circle">ວົງ</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ພື້ນທີ່ຈັດເກັບຂໍ້ມູນວ່າງບໍ່ພຽງພໍສຳລັບເລີ່ມການບັນທຶກ</string>
     <string name="notif_low_storage_saved_title">ບັນທຶກອັດຕະໂນມັດແລ້ວ (ພື້ນທີ່ຈັດເກັບຕ່ຳ)</string>
     <string name="notif_screen_off_saved_title">ບັນທຶກແລ້ວ (ໜ້າຈໍດັບ)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ຕົວບັນທຶກໜ້າຈໍ X</string>
+    <string name="naming_token_timestamp">ເວລາປະທັບ</string>
     <string name="btn_about">ກ່ຽວກັບ</string>
     <string name="about_title">ກ່ຽວກັບ</string>
     <string name="about_body">ການຂຽນໃໝ່ດ້ວຍ Rust ແບບໂອເພັນຊອສທີ່ທົນທານຂອງແອັບບັນທຶກໜ້າຈໍ Android snap24/RecorderX, ຂັບເຄື່ອນດ້ວຍເອນຈິນການບັນທຶກ Rust NDK ແບບເນທິບ, ມັກເຊີ Fragmented MP4 (fMP4) ທີ່ຂຽນດ້ວຍ Rust ລ້ວນທີ່ເບົາ ແລະ ປ້ອງກັນ SIGKILL, ການຈັບພາບ 4K ແລະ ການຈັບພາບພື້ນທີ່, ພ້ອມ UI Rust ແບບລວມສູນທີ່ມີທີມ AMOLED, Frost ແລະ Slate ແບບສົດໃນ APK ດຽວ — ບໍ່ມີການເກັບຂໍ້ມູນທາງໄກ, ບໍ່ມີໂຄສະນາ, ບໍ່ມີການຕິດຕາມ.</string>

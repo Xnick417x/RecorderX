@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">می فهمم</string>
     <string name="dialog_overlay_permission_title">مجوز پوشش مورد نیاز است</string>
     <string name="dialog_overlay_permission_message">برای نمایش حباب کنترلر شناور، Screen RecorderX برای نمایش روی برنامه های دیگر به مجوز نیاز دارد. لطفاً آن را در صفحه بعدی اعطا کنید.</string>
-    <string name="btn_grant">گرانت</string>
+    <string name="btn_grant">اجازه دادن</string>
     <string name="btn_cancel">لغو کنید</string>
     <string name="dialog_av1_software_title">⚠ رمزگذاری نرم افزار AV1</string>
     <string name="dialog_av1_software_message">رمزگذاری سخت‌افزار AV1 در این دستگاه پشتیبانی نمی‌شود.\n\nضبط با استفاده از نرم‌افزار AV1 (کدگذاری CPU) انجام می‌شود. این ممکن است باعث افزایش مصرف CPU، مصرف باتری بیشتر و افت احتمالی فریم در وضوح بالاتر شود.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">انگشت خود را به سمت چپ یا راست در هر جایی روی ناحیه عنوان Screen RecorderX بکشید تا بین 12 رنگ برجسته تم زیبا حرکت کنید!</string>
     <string name="btn_got_it">متوجه شدم</string>
     <string name="camera_front">جلو</string>
-    <string name="camera_back">برگشت</string>
+    <string name="camera_back">پشت</string>
     <string name="toast_front_camera">دوربین جلو</string>
     <string name="toast_back_camera">دوربین پشت</string>
     <string name="camera_shape_circle">دایره</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">فضای ذخیره آزاد کافی برای شروع ضبط وجود ندارد</string>
     <string name="notif_low_storage_saved_title">ضبط خودکار ذخیره شد (فضای کم)</string>
     <string name="notif_screen_off_saved_title">ضبط ذخیره شد (خاموشی صفحه)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ضبط صفحه X</string>
+    <string name="naming_token_timestamp">مهر زمانی</string>
     <string name="btn_about">درباره</string>
     <string name="about_title">درباره</string>
     <string name="about_body">بازنویسی مقاوم و متن‌باز ضبط‌کننده صفحه اندروید snap24/RecorderX به زبان Rust، با موتور ضبط بومی Rust NDK، ترکیب‌کننده سبک و مقاوم در برابر SIGKILL با فرمت Fragmented MP4 (fMP4) تماماً به زبان Rust، ضبط 4K و ضبط ناحیه، همراه با رابط کاربری یکپارچه Rust و پوسته‌های زنده AMOLED، یخ‌زده و سربی در یک فایل APK — بدون تله‌متری، بدون تبلیغات و بدون ردیابی.</string>

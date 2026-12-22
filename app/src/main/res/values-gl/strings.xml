@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">PASAR AQUÍ</string>
     <string name="title_recorder">GRAVADOR</string>
-    <string name="saved_in_path">Gardado en: /Películas/RecorderX</string>
+    <string name="saved_in_path">Gardado en: /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (máis compatible con outros reprodutores), H.265 (compresión de alta eficiencia) ou AV1 (alta calidade de próxima xeración).</string>
     <string name="guide_orientation_desc">Bloquee as relacións de aspecto do vídeo gravado en Automático, Retrato (vertical) ou Paisaxe (horizontal).</string>
     <string name="guide_resolution_desc">Capturas nativas coa resolución exacta da túa pantalla. Captura de bloqueo 4K, 2K, FHD, HD e SD ás dimensións estándar.</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Pase o dedo cara á esquerda ou á dereita en calquera lugar sobre a área do título de Screen RecorderX para alternar entre 12 fermosas cores de acento temático.</string>
     <string name="btn_got_it">Entendido</string>
     <string name="camera_front">Fronte</string>
-    <string name="camera_back">De volta</string>
+    <string name="camera_back">Traseira</string>
     <string name="toast_front_camera">Cámara frontal</string>
     <string name="toast_back_camera">Cámara traseira</string>
     <string name="camera_shape_circle">Círculo</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Non hai espazo libre abondo para iniciar a gravación</string>
     <string name="notif_low_storage_saved_title">Gravación gardada automaticamente (pouco espazo)</string>
     <string name="notif_screen_off_saved_title">Gravación gardada (pantalla apagada)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Gravador de pantalla X</string>
+    <string name="naming_token_timestamp">marca de tempo</string>
     <string name="btn_about">ACERCA DE</string>
     <string name="about_title">ACERCA DE</string>
     <string name="about_body">Unha reescritura en Rust resistente e de código aberto do gravador de pantalla para Android snap24/RecorderX, impulsada por un motor de gravación nativo en Rust NDK, un multiplexador Fragmented MP4 (fMP4) lixeiro en Rust puro e resistente a SIGKILL, captura 4K e por área, cunha interface unificada en Rust con temas en directo AMOLED, Xeada e Lousa nun só APK — sen telemetría, sen anuncios e sen rastrexo.</string>

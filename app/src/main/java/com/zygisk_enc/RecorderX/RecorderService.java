@@ -527,7 +527,9 @@ public class RecorderService extends Service {
             stopIdleServiceIfNoStandby();
         }
 
-        return START_NOT_STICKY;
+        // After a crash Android restarts us with no intent: onCreate recovers the video, then we stop
+        boolean sessionActive = isRecording || recordingSession != null || pendingStartRunnable != null;
+        return sessionActive ? START_STICKY : START_NOT_STICKY;
     }
 
     private void stopIdleServiceIfNoStandby() {

@@ -151,7 +151,7 @@
     <string name="widget_btn_portrait">縦向き</string>
     <string name="widget_btn_landscape">横向き</string>
     <string name="widget_btn_audio_sys">システム</string>
-    <string name="widget_btn_audio_mix">システム+マイク</string>
+    <string name="widget_btn_audio_mix">内部+マイク</string>
     <string name="widget_btn_audio_mic">マイク</string>
     <string name="widget_btn_audio_off">オフ</string>
     <string name="toast_audio_sys">音声: システム (SYS)</string>

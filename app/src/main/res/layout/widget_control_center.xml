@@ -10,17 +10,18 @@
     <LinearLayout
         android:id="@+id/widgetCardContainer"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         android:orientation="vertical"
         android:gravity="center"
         android:background="@drawable/bg_widget_container"
-        android:padding="2.5dp">
+        android:padding="4dp">
 
         <!-- Row 1: REC, LAST, APP -->
         <LinearLayout
             android:id="@+id/widgetRow1"
             android:layout_width="match_parent"
-            android:layout_height="46dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"
             android:orientation="horizontal"
             android:gravity="center">
 
@@ -30,16 +31,19 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:layout_margin="1dp"
+                android:layout_margin="1.5dp"
                 android:background="@drawable/bg_widget_btn"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="2dp">
+                android:paddingHorizontal="1dp"
+                android:paddingVertical="4dp">
 
                 <ImageView
                     android:id="@+id/widgetRecIcon"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
                     android:src="@drawable/ic_widget_record"
                     android:contentDescription="@string/widget_btn_rec" />
 
@@ -47,7 +51,7 @@
                     android:id="@+id/widgetRecLabel"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="1.5dp"
+                    android:layout_marginTop="2dp"
                     android:fontFamily="sans-serif-black"
                     android:gravity="center"
                     android:includeFontPadding="false"
@@ -64,16 +68,19 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:layout_margin="1dp"
+                android:layout_margin="1.5dp"
                 android:background="@drawable/bg_widget_btn"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="2dp">
+                android:paddingHorizontal="1dp"
+                android:paddingVertical="4dp">
 
                 <ImageView
                     android:id="@+id/widgetPlayLastIcon"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
                     android:src="@drawable/ic_widget_play"
                     android:contentDescription="@string/widget_btn_last" />
 
@@ -81,7 +88,7 @@
                     android:id="@+id/widgetPlayLastLabel"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="1.5dp"
+                    android:layout_marginTop="2dp"
                     android:fontFamily="sans-serif-black"
                     android:gravity="center"
                     android:includeFontPadding="false"
@@ -98,16 +105,19 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:layout_margin="1dp"
+                android:layout_margin="1.5dp"
                 android:background="@drawable/bg_widget_btn"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="2dp">
+                android:paddingHorizontal="1dp"
+                android:paddingVertical="4dp">
 
                 <ImageView
                     android:id="@+id/widgetOpenAppIcon"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
                     android:src="@drawable/ic_widget_app"
                     android:contentDescription="@string/widget_btn_app" />
 
@@ -115,7 +125,7 @@
                     android:id="@+id/widgetOpenAppLabel"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="1.5dp"
+                    android:layout_marginTop="2dp"
                     android:fontFamily="sans-serif-black"
                     android:gravity="center"
                     android:includeFontPadding="false"
@@ -131,8 +141,8 @@
         <LinearLayout
             android:id="@+id/widgetRow2"
             android:layout_width="match_parent"
-            android:layout_height="46dp"
-            android:layout_marginTop="2dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"
             android:orientation="horizontal"
             android:gravity="center">
 
@@ -142,16 +152,19 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:layout_margin="1dp"
+                android:layout_margin="1.5dp"
                 android:background="@drawable/bg_widget_btn"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="2dp">
+                android:paddingHorizontal="1dp"
+                android:paddingVertical="4dp">
 
                 <ImageView
                     android:id="@+id/widgetAudioIcon"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
                     android:src="@drawable/ic_widget_audio_sys"
                     android:contentDescription="@string/widget_btn_audio_sys" />
 
@@ -159,7 +172,7 @@
                     android:id="@+id/widgetAudioLabel"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="1.5dp"
+                    android:layout_marginTop="2dp"
                     android:fontFamily="sans-serif-black"
                     android:gravity="center"
                     android:includeFontPadding="false"
@@ -176,16 +189,19 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:layout_margin="1dp"
+                android:layout_margin="1.5dp"
                 android:background="@drawable/bg_widget_btn"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="2dp">
+                android:paddingHorizontal="1dp"
+                android:paddingVertical="4dp">
 
                 <ImageView
                     android:id="@+id/widgetCamIcon"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
                     android:src="@drawable/ic_widget_cam"
                     android:contentDescription="@string/widget_btn_cam" />
 
@@ -193,7 +209,7 @@
                     android:id="@+id/widgetCamLabel"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="1.5dp"
+                    android:layout_marginTop="2dp"
                     android:fontFamily="sans-serif-black"
                     android:gravity="center"
                     android:includeFontPadding="false"
@@ -210,16 +226,19 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:layout_margin="1dp"
+                android:layout_margin="1.5dp"
                 android:background="@drawable/bg_widget_btn"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="2dp">
+                android:paddingHorizontal="1dp"
+                android:paddingVertical="4dp">
 
                 <ImageView
                     android:id="@+id/widgetBubbleIcon"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
                     android:src="@drawable/ic_widget_bubble"
                     android:contentDescription="@string/widget_btn_bubble" />
 
@@ -227,7 +246,7 @@
                     android:id="@+id/widgetBubbleLabel"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="1.5dp"
+                    android:layout_marginTop="2dp"
                     android:fontFamily="sans-serif-black"
                     android:gravity="center"
                     android:includeFontPadding="false"
@@ -244,16 +263,19 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:layout_margin="1dp"
+                android:layout_margin="1.5dp"
                 android:background="@drawable/bg_widget_btn"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="2dp">
+                android:paddingHorizontal="1dp"
+                android:paddingVertical="4dp">
 
                 <ImageView
                     android:id="@+id/widgetOrientIcon"
-                    android:layout_width="22dp"
-                    android:layout_height="22dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
                     android:src="@drawable/ic_widget_portrait"
                     android:contentDescription="@string/widget_btn_portrait" />
 
@@ -261,7 +283,7 @@
                     android:id="@+id/widgetOrientLabel"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="1.5dp"
+                    android:layout_marginTop="2dp"
                     android:fontFamily="sans-serif-black"
                     android:gravity="center"
                     android:includeFontPadding="false"

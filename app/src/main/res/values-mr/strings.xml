@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">आय अंडरस्टँड</string>
     <string name="dialog_overlay_permission_title">आच्छादन परवानगी आवश्यक</string>
     <string name="dialog_overlay_permission_message">फ्लोटिंग कंट्रोलर बबल प्रदर्शित करण्यासाठी, इतर ॲप्सवर प्रदर्शित करण्यासाठी Screen RecorderX ला परवानगी आवश्यक आहे. कृपया पुढील स्क्रीनवर ते मंजूर करा.</string>
-    <string name="btn_grant">अनुदान</string>
+    <string name="btn_grant">परवानगी द्या</string>
     <string name="btn_cancel">रद्द करा</string>
     <string name="dialog_av1_software_title">⚠ AV1 सॉफ्टवेअर एन्कोडिंग</string>
     <string name="dialog_av1_software_message">या डिव्हाइसवर हार्डवेअर AV1 एन्कोडिंग समर्थित नाही.\n\nसॉफ्टवेअर AV1 (CPU एन्कोडिंग) वापरून रेकॉर्डिंग केले जाईल. यामुळे CPU वापर वाढू शकतो, बॅटरीचा जास्त वापर होऊ शकतो आणि उच्च रिझोल्यूशनवर संभाव्य फ्रेम कमी होऊ शकते.</string>

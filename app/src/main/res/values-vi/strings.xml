@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">tôi hiểu</string>
     <string name="dialog_overlay_permission_title">Yêu cầu quyền lớp phủ</string>
     <string name="dialog_overlay_permission_message">Để hiển thị bong bóng bộ điều khiển nổi, Screen RecorderX cần có quyền hiển thị trên các ứng dụng khác. Vui lòng cấp nó trên màn hình tiếp theo.</string>
-    <string name="btn_grant">Cấp</string>
+    <string name="btn_grant">Cấp quyền</string>
     <string name="btn_cancel">Hủy bỏ</string>
     <string name="dialog_av1_software_title">⚠ Mã hóa phần mềm AV1</string>
     <string name="dialog_av1_software_message">Mã hóa AV1 phần cứng không được hỗ trợ trên thiết bị này.\n\nViệc ghi sẽ được thực hiện bằng Phần mềm AV1 (mã hóa CPU). Điều này có thể khiến mức sử dụng CPU tăng lên, mức tiêu thụ pin cao hơn và khả năng giảm khung hình ở độ phân giải cao hơn.</string>

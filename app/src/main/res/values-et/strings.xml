@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ma saan aru</string>
     <string name="dialog_overlay_permission_title">Ülekatte luba on nõutav</string>
     <string name="dialog_overlay_permission_message">Ujuva kontrolleri mulli kuvamiseks vajab Screen RecorderX luba kuvamiseks teiste rakenduste kohal. Palun andke see järgmisel ekraanil.</string>
-    <string name="btn_grant">Toetus</string>
+    <string name="btn_grant">Luba</string>
     <string name="btn_cancel">Tühista</string>
     <string name="dialog_av1_software_title">⚠ AV1 tarkvara kodeering</string>
     <string name="dialog_av1_software_message">See seade ei toeta riistvaralist AV1 kodeeringut.\n\nSalvestamine toimub tarkvara AV1 (CPU kodeering) abil. See võib põhjustada suuremat protsessori kasutust, suuremat aku tarbimist ja võimalikke kaadrite vähenemist suurema eraldusvõime korral.</string>

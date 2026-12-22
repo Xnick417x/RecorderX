@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ገባኝ</string>
     <string name="dialog_overlay_permission_title">የተደራቢ ፍቃድ ያስፈልጋል</string>
     <string name="dialog_overlay_permission_message">ተንሳፋፊውን የመቆጣጠሪያ አረፋ ለማሳየት Screen RecorderX በሌሎች መተግበሪያዎች ላይ ለማሳየት ፍቃድ ያስፈልገዋል። እባክዎ በሚቀጥለው ስክሪን ላይ ይስጡት።</string>
-    <string name="btn_grant">ግራንት</string>
+    <string name="btn_grant">ፍቀድ</string>
     <string name="btn_cancel">ሰርዝ</string>
     <string name="dialog_av1_software_title">⚠ AV1 ሶፍትዌር ኢንኮዲንግ</string>
     <string name="dialog_av1_software_message">ሃርድዌር AV1 ኢንኮዲንግ በዚህ መሳሪያ ላይ አይደገፍም።\n\nቀረጻ የሚከናወነው በሶፍትዌር AV1 (ሲፒዩ ኢንኮዲንግ) በመጠቀም ነው። ይህ የሲፒዩ አጠቃቀምን ከፍ ሊያደርግ፣ የባትሪ ፍጆታን ከፍ ሊያደርግ እና ከፍ ባለ ጥራቶች ላይ ፍሬም እንዲወድቅ ሊያደርግ ይችላል።</string>

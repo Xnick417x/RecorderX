@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">నేను అర్థం చేసుకున్నాను</string>
     <string name="dialog_overlay_permission_title">అతివ్యాప్తి అనుమతి అవసరం</string>
     <string name="dialog_overlay_permission_message">ఫ్లోటింగ్ కంట్రోలర్ బబుల్‌ని ప్రదర్శించడానికి, ఇతర యాప్‌లలో ప్రదర్శించడానికి Screen RecorderXకి అనుమతి అవసరం. దయచేసి తదుపరి స్క్రీన్‌లో మంజూరు చేయండి.</string>
-    <string name="btn_grant">గ్రాంట్</string>
+    <string name="btn_grant">అనుమతించు</string>
     <string name="btn_cancel">రద్దు చేయి</string>
     <string name="dialog_av1_software_title">⚠ AV1 సాఫ్ట్‌వేర్ ఎన్‌కోడింగ్</string>
     <string name="dialog_av1_software_message">ఈ పరికరంలో హార్డ్‌వేర్ AV1 ఎన్‌కోడింగ్‌కు మద్దతు లేదు.\n\nసాఫ్ట్‌వేర్ AV1 (CPU ఎన్‌కోడింగ్) ఉపయోగించి రికార్డింగ్ చేయబడుతుంది. ఇది పెరిగిన CPU వినియోగం, అధిక బ్యాటరీ వినియోగం మరియు అధిక రిజల్యూషన్‌పై సంభావ్య ఫ్రేమ్ పడిపోవడానికి కారణం కావచ్చు.</string>

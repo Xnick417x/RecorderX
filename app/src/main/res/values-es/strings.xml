@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">yo entiendo</string>
     <string name="dialog_overlay_permission_title">Se requiere permiso de superposición</string>
     <string name="dialog_overlay_permission_message">Para mostrar la burbuja del controlador flotante, Screen RecorderX necesita permiso para mostrarse sobre otras aplicaciones. Por favor, concédelo en la siguiente pantalla.</string>
-    <string name="btn_grant">subvención</string>
+    <string name="btn_grant">Permitir</string>
     <string name="btn_cancel">Cancelar</string>
     <string name="dialog_av1_software_title">⚠ Codificación de software AV1</string>
     <string name="dialog_av1_software_message">La codificación AV1 por hardware no es compatible con este dispositivo.\n\nLa grabación se realizará utilizando el software AV1 (codificación de CPU). Esto puede provocar un mayor uso de la CPU, un mayor consumo de batería y posibles caídas de fotogramas en resoluciones más altas.</string>

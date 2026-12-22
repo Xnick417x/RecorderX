@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">میں سمجھتا ہوں۔</string>
     <string name="dialog_overlay_permission_title">اوورلے کی اجازت درکار ہے۔</string>
     <string name="dialog_overlay_permission_message">تیرتے کنٹرولر بلبلے کو ظاہر کرنے کے لیے، Screen RecorderX کو دیگر ایپس پر ڈسپلے کرنے کی اجازت درکار ہے۔ براہ کرم اسے اگلی اسکرین پر عطا کریں۔</string>
-    <string name="btn_grant">گرانٹ</string>
+    <string name="btn_grant">اجازت دیں</string>
     <string name="btn_cancel">منسوخ کریں۔</string>
     <string name="dialog_av1_software_title">⚠ AV1 سافٹ ویئر انکوڈنگ</string>
     <string name="dialog_av1_software_message">ہارڈ ویئر AV1 انکوڈنگ اس ڈیوائس پر تعاون یافتہ نہیں ہے۔\n\nریکارڈنگ سافٹ ویئر AV1 (CPU انکوڈنگ) کا استعمال کرتے ہوئے کی جائے گی۔ اس کی وجہ سے CPU کے استعمال میں اضافہ، بیٹری کی زیادہ کھپت، اور اعلی ریزولوشنز پر ممکنہ فریم ڈراپ ہو سکتا ہے۔</string>

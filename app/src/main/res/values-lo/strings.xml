@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ຂ້ອຍເຂົ້າໃຈ</string>
     <string name="dialog_overlay_permission_title">ຕ້ອງການການອະນຸຍາດການວາງຊ້ອນ</string>
     <string name="dialog_overlay_permission_message">ເພື່ອສະແດງຟອງຕົວຄວບຄຸມທີ່ລອຍຕົວ, Screen RecorderX ຕ້ອງການການອະນຸຍາດເພື່ອສະແດງເທິງແອັບອື່ນ. ກະລຸນາໃຫ້ມັນຢູ່ໃນຫນ້າຈໍຕໍ່ໄປ.</string>
-    <string name="btn_grant">ມອບໃຫ້</string>
+    <string name="btn_grant">ອະນຸຍາດ</string>
     <string name="btn_cancel">ຍົກເລີກ</string>
     <string name="dialog_av1_software_title">⚠ ການເຂົ້າລະຫັດຊອບແວ AV1</string>
     <string name="dialog_av1_software_message">ການເຂົ້າລະຫັດຮາດແວ AV1 ແມ່ນບໍ່ຮອງຮັບໃນອຸປະກອນນີ້.\n\nການບັນທຶກຈະດໍາເນີນການໂດຍໃຊ້ Software AV1 (ການເຂົ້າລະຫັດ CPU). ນີ້ອາດຈະເຮັດໃຫ້ການນໍາໃຊ້ CPU ເພີ່ມຂຶ້ນ, ການໃຊ້ຫມໍ້ໄຟທີ່ສູງຂຶ້ນ, ແລະການຫຼຸດລົງຂອງກອບທີ່ມີທ່າແຮງໃນຄວາມລະອຽດທີ່ສູງຂຶ້ນ.</string>

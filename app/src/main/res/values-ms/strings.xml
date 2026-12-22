@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Saya Faham</string>
     <string name="dialog_overlay_permission_title">Kebenaran Tindanan Diperlukan</string>
     <string name="dialog_overlay_permission_message">Untuk memaparkan gelembung pengawal terapung, Screen RecorderX memerlukan kebenaran untuk dipaparkan pada apl lain. Sila berikan pada skrin seterusnya.</string>
-    <string name="btn_grant">Geran</string>
+    <string name="btn_grant">Benarkan</string>
     <string name="btn_cancel">Batal</string>
     <string name="dialog_av1_software_title">⚠ Pengekodan Perisian AV1</string>
     <string name="dialog_av1_software_message">Pengekodan AV1 perkakasan tidak disokong pada peranti ini.\n\nRakaman akan dilakukan menggunakan Perisian AV1 (pengekodan CPU). Ini boleh menyebabkan peningkatan penggunaan CPU, penggunaan bateri yang lebih tinggi dan kemungkinan bingkai jatuh pada resolusi yang lebih tinggi.</string>

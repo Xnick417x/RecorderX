@@ -56,6 +56,8 @@ public class RustUiView extends View {
     private final Typeface tfMonoBold = Typeface.create(Typeface.MONOSPACE, Typeface.BOLD);
 
     private ActionListener actionListener;
+    private float leftInsetPx = 0f;
+    private float rightInsetPx = 0f;
     private float topInsetPx = 0f;
     private float bottomInsetPx = 0f;
     private long lastFrameMs = 0L;
@@ -77,8 +79,10 @@ public class RustUiView extends View {
         this.actionListener = listener;
     }
 
-    public void setInsets(float topPx, float bottomPx) {
-        if (topInsetPx != topPx || bottomInsetPx != bottomPx) {
+    public void setInsets(float leftPx, float topPx, float rightPx, float bottomPx) {
+        if (leftInsetPx != leftPx || rightInsetPx != rightPx || topInsetPx != topPx || bottomInsetPx != bottomPx) {
+            leftInsetPx = leftPx;
+            rightInsetPx = rightPx;
             topInsetPx = topPx;
             bottomInsetPx = bottomPx;
             updateViewport();
@@ -136,8 +140,13 @@ public class RustUiView extends View {
         updateViewport();
     }
 
+    // Width left between side bars and cutouts in landscape
+    private int contentWidth() {
+        return Math.round(getWidth() - leftInsetPx - rightInsetPx);
+    }
+
     private void updateViewport() {
-        int w = getWidth();
+        int w = contentWidth();
         int h = getHeight();
         if (w > 0 && h > 0) {
             float density = getResources().getDisplayMetrics().density;
@@ -147,7 +156,7 @@ public class RustUiView extends View {
     }
 
     private void updateAboutMetrics() {
-        int w = getWidth();
+        int w = contentWidth();
         if (w <= 0 || !bridge.isReady()) {
             return;
         }
@@ -207,7 +216,7 @@ public class RustUiView extends View {
             default:
                 return true;
         }
-        int[] acts = bridge.onTouch(mapped, event.getX(), event.getY(), event.getEventTime());
+        int[] acts = bridge.onTouch(mapped, event.getX() - leftInsetPx, event.getY(), event.getEventTime());
         if (acts != null && actionListener != null) {
             for (int i = 0; i + 1 < acts.length; i += 2) {
                 actionListener.onUiAction(acts[i], acts[i + 1]);
@@ -243,7 +252,10 @@ public class RustUiView extends View {
 
         boolean needsNext = (res & RustUiBridge.DRAW_FLAG_NEEDS_NEXT_FRAME) != 0;
         int byteLen = res & RustUiBridge.DRAW_LEN_MASK;
+        canvas.save();
+        canvas.translate(leftInsetPx, 0f);
         executeDrawCommands(canvas, byteLen);
+        canvas.restore();
 
         if (needsNext) {
             postInvalidateOnAnimation();
@@ -460,7 +472,13 @@ public class RustUiView extends View {
             return;
         }
         if (maxW > 0f && textW > maxW) {
-            textPaint.setTextSize(sizePx * Math.max(0.7f, maxW / textW * 0.99f));
+            float fitted = sizePx * Math.max(0.7f, maxW / textW * 0.99f);
+            textPaint.setTextSize(fitted);
+            // Some fonts do not scale evenly, so measure again and trim further
+            while (textPaint.measureText(text) > maxW && fitted > sizePx * 0.65f) {
+                fitted *= 0.98f;
+                textPaint.setTextSize(fitted);
+            }
         }
         CharSequence ellipsized = maxW > 0f
                 ? TextUtils.ellipsize(text, textPaint, maxW, TextUtils.TruncateAt.END)
@@ -612,8 +630,9 @@ public class RustUiView extends View {
         }
 
         @Override
-        protected int getVirtualViewAt(float x, float y) {
+        protected int getVirtualViewAt(float viewX, float y) {
             refreshNodes();
+            float x = viewX - leftInsetPx;
             for (int i = cachedNodes.length - 5; i >= 0; i -= 5) {
                 int l = cachedNodes[i + 1];
                 int t = cachedNodes[i + 2];
@@ -647,6 +666,7 @@ public class RustUiView extends View {
                     break;
                 }
             }
+            bounds.offset(Math.round(leftInsetPx), 0);
             node.setBoundsInParent(bounds);
         }
 

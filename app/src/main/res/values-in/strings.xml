@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Saya Mengerti</string>
     <string name="dialog_overlay_permission_title">Izin Hamparan Diperlukan</string>
     <string name="dialog_overlay_permission_message">Untuk menampilkan gelembung pengontrol mengambang, Screen RecorderX memerlukan izin untuk menampilkannya di aplikasi lain. Silakan mengabulkannya di layar berikutnya.</string>
-    <string name="btn_grant">Hibah</string>
+    <string name="btn_grant">Izinkan</string>
     <string name="btn_cancel">Batalkan</string>
     <string name="dialog_av1_software_title">⚠ Pengkodean Perangkat Lunak AV1</string>
     <string name="dialog_av1_software_message">Encoding AV1 perangkat keras tidak didukung pada perangkat ini.\n\nPerekaman akan dilakukan menggunakan Perangkat Lunak AV1 (encoding CPU). Hal ini dapat menyebabkan peningkatan penggunaan CPU, konsumsi baterai yang lebih tinggi, dan potensi penurunan frame pada resolusi yang lebih tinggi.</string>

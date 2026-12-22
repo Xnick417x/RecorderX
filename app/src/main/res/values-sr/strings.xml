@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Разумем</string>
     <string name="dialog_overlay_permission_title">Потребна је дозвола за преклапање</string>
     <string name="dialog_overlay_permission_message">Да би приказао плутајући балон контролера, Screen RecorderX-у је потребна дозвола за приказивање преко других апликација. Молимо да то одобрите на следећем екрану.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Дозволи</string>
     <string name="btn_cancel">Откажи</string>
     <string name="dialog_av1_software_title">⚠ АВ1 софтверско кодирање</string>
     <string name="dialog_av1_software_message">Хардверско АВ1 кодирање није подржано на овом уређају.\n\nСнимање ће се вршити помоћу софтвера АВ1 (ЦПУ кодирање). Ово може узроковати повећану употребу ЦПУ-а, већу потрошњу батерије и потенцијалне падове оквира на вишим резолуцијама.</string>

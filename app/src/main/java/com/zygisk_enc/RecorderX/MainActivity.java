@@ -135,7 +135,9 @@ public class MainActivity extends AppCompatActivity {
 
         ViewCompat.setOnApplyWindowInsetsListener(rustUiView, (v, insets) -> {
             Insets sys = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            rustUiView.setInsets(sys.top, sys.bottom);
+            Insets sides = insets.getInsets(
+                    WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
+            rustUiView.setInsets(sides.left, sys.top, sides.right, sys.bottom);
             return insets;
         });
 

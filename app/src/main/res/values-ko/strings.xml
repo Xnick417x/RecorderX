@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">나는 이해한다</string>
     <string name="dialog_overlay_permission_title">오버레이 권한이 필요합니다</string>
     <string name="dialog_overlay_permission_message">플로팅 컨트롤러 버블을 표시하려면 Screen RecorderX에 다른 앱 위에 표시할 수 있는 권한이 필요합니다. 다음 화면에서 승인해 주세요.</string>
-    <string name="btn_grant">그랜트</string>
+    <string name="btn_grant">허용</string>
     <string name="btn_cancel">취소</string>
     <string name="dialog_av1_software_title">⚠ AV1 소프트웨어 인코딩</string>
     <string name="dialog_av1_software_message">이 장치에서는 하드웨어 AV1 인코딩이 지원되지 않습니다.\n\n녹화는 소프트웨어 AV1(CPU 인코딩)을 사용하여 수행됩니다. 이로 인해 CPU 사용량이 증가하고 배터리 소모가 증가하며 더 높은 해상도에서 잠재적인 프레임 저하가 발생할 수 있습니다.</string>

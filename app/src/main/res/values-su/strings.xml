@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Abdi ngartos</string>
     <string name="dialog_overlay_permission_title">Idin Overlay Diperlukeun</string>
     <string name="dialog_overlay_permission_message">Pikeun mintonkeun gelembung controller ngambang, Screen RecorderX perlu idin pikeun nembongkeun leuwih aktip séjén. Mangga nyanggakeun dina layar salajengna.</string>
-    <string name="btn_grant">Hibah</string>
+    <string name="btn_grant">Idinan</string>
     <string name="btn_cancel">Ngabolaykeun</string>
     <string name="dialog_av1_software_title">⚠ Encoding Parangkat Lunak AV1</string>
     <string name="dialog_av1_software_message">Encoding hardware AV1 henteu dirojong dina alat ieu.\n\nNgarékam bakal dilakukeun nganggo Software AV1 (encoding CPU). Ieu tiasa nyababkeun paningkatan pamakean CPU, pamakean batre langkung luhur, sareng kamungkinan pigura turun dina resolusi anu langkung luhur.</string>

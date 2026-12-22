@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Ես հասկանում եմ</string>
     <string name="dialog_overlay_permission_title">Պահանջվում է ծածկույթի թույլտվություն</string>
     <string name="dialog_overlay_permission_message">Լողացող կարգավորիչի պղպջակը ցուցադրելու համար Screen RecorderX-ին անհրաժեշտ է այլ հավելվածների վրա ցուցադրելու թույլտվություն: Խնդրում ենք տրամադրել այն հաջորդ էկրանին:</string>
-    <string name="btn_grant">Դրամաշնորհ</string>
+    <string name="btn_grant">Թույլատրել</string>
     <string name="btn_cancel">Չեղարկել</string>
     <string name="dialog_av1_software_title">⚠ AV1 Ծրագրային կոդավորում</string>
     <string name="dialog_av1_software_message">Սարքավորումների AV1 կոդավորումը չի աջակցվում այս սարքում:\n\nՁայնագրումը կկատարվի AV1 ծրագրաշարի միջոցով (CPU կոդավորում): Սա կարող է հանգեցնել պրոցեսորի օգտագործման ավելացման, մարտկոցի սպառման և ավելի բարձր լուծաչափերի դեպքում շրջանակի պոտենցիալ անկման:</string>

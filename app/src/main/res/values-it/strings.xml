@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Capisco</string>
     <string name="dialog_overlay_permission_title">È richiesta l\'autorizzazione per la sovrapposizione</string>
     <string name="dialog_overlay_permission_message">Per visualizzare la bolla del controller mobile, Screen RecorderX necessita dell\'autorizzazione per la visualizzazione su altre app. Per favore, concedilo nella schermata successiva.</string>
-    <string name="btn_grant">Concedere</string>
+    <string name="btn_grant">Consenti</string>
     <string name="btn_cancel">Annulla</string>
     <string name="dialog_av1_software_title">⚠ Codifica software AV1</string>
     <string name="dialog_av1_software_message">La codifica hardware AV1 non è supportata su questo dispositivo.\n\nLa registrazione verrà eseguita utilizzando il software AV1 (codifica CPU). Ciò potrebbe causare un maggiore utilizzo della CPU, un maggiore consumo della batteria e potenziali cali di frame su risoluzioni più elevate.</string>

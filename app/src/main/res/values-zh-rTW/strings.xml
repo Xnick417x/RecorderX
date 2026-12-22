@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">我明白</string>
     <string name="dialog_overlay_permission_title">需要疊加權限</string>
     <string name="dialog_overlay_permission_message">若要顯示浮動控制器氣泡，Screen RecorderX 需要在其他應用程式上顯示的權限。請在下一個畫面上授予它。</string>
-    <string name="btn_grant">格蘭特</string>
+    <string name="btn_grant">授權</string>
     <string name="btn_cancel">取消</string>
     <string name="dialog_av1_software_title">⚠ AV1 軟體編碼</string>
     <string name="dialog_av1_software_message">此設備不支援硬體 AV1 編碼。 \n\n將使用軟體 AV1（CPU 編碼）進行錄製。這可能會導致 CPU 使用率增加、電池消耗增加以及在高解析度下可能出現幀丟失。</string>

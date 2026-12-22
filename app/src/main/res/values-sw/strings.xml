@@ -27,7 +27,7 @@
     <string name="audio_source_label">CHANZO CHA SAUTI</string>
     <string name="audio_quality_label">UBORA WA SAUTI</string>
     
-    <string name="naming_template_label">VIONGOZI VYA JINA</string>
+    <string name="naming_template_label">KIOLEZO CHA JINA</string>
     <string name="save_location_label">MAHALI PA KUREKODI</string>
 
     <string-array name="resolution_options">

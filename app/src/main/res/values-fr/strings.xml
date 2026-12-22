@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Je comprends</string>
     <string name="dialog_overlay_permission_title">Autorisation de superposition requise</string>
     <string name="dialog_overlay_permission_message">Pour afficher la bulle du contrôleur flottant, Screen RecorderX a besoin de l\'autorisation de s\'afficher sur d\'autres applications. Veuillez l\'accorder sur l\'écran suivant.</string>
-    <string name="btn_grant">Subvention</string>
+    <string name="btn_grant">Autoriser</string>
     <string name="btn_cancel">Annuler</string>
     <string name="dialog_av1_software_title">⚠ Encodage logiciel AV1</string>
     <string name="dialog_av1_software_message">L\'encodage matériel AV1 n\'est pas pris en charge sur cet appareil.\n\nL\'enregistrement sera effectué à l\'aide du logiciel AV1 (encodage CPU). Cela peut entraîner une utilisation accrue du processeur, une consommation de batterie plus élevée et des pertes d\'images potentielles sur des résolutions plus élevées.</string>

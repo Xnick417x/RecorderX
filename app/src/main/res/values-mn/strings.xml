@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Би ойлгож байна</string>
     <string name="dialog_overlay_permission_title">Давхардсан зөвшөөрөл шаардлагатай</string>
     <string name="dialog_overlay_permission_message">Хөвөгч хянагчийн бөмбөлгийг харуулахын тулд Screen RecorderX-д бусад аппликешн дээр харуулах зөвшөөрөл шаардлагатай. Дараагийн дэлгэцэн дээр зөвшөөрнө үү.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Зөвшөөрөх</string>
     <string name="btn_cancel">Цуцлах</string>
     <string name="dialog_av1_software_title">⚠ AV1 програм хангамжийн кодчилол</string>
     <string name="dialog_av1_software_message">Техник хангамжийн AV1 кодчилолыг энэ төхөөрөмжид дэмждэггүй.\n\nБичлэгийг AV1 программ (CPU кодчилол) ашиглан гүйцэтгэнэ. Энэ нь CPU-ийн хэрэглээ нэмэгдэж, батерейны зарцуулалт ихсэж, өндөр нягтралтай үед фрэймийн уналт үүсч болзошгүй.</string>

@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">နားလည်ပါတယ်။</string>
     <string name="dialog_overlay_permission_title">ထပ်ဆင့်ခွင့်ပြုချက် လိုအပ်ပါသည်။</string>
     <string name="dialog_overlay_permission_message">Floating Controller bubble ကိုပြသရန် Screen RecorderX သည် အခြားအက်ပ်များပေါ်တွင်ပြသရန် ခွင့်ပြုချက်လိုအပ်သည်။ ကျေးဇူးပြု၍ နောက်မျက်နှာပြင်တွင် ၎င်းကိုခွင့်ပြုပါ။</string>
-    <string name="btn_grant">ပြုသည်။</string>
+    <string name="btn_grant">ခွင့်ပြုရန်</string>
     <string name="btn_cancel">မလုပ်တော့</string>
     <string name="dialog_av1_software_title">⚠ AV1 ဆော့ဖ်ဝဲလ် ကုဒ်လုပ်ခြင်း။</string>
     <string name="dialog_av1_software_message">ဟာ့ဒ်ဝဲ AV1 ကုဒ်နံပါတ်ကို ဤစက်ပစ္စည်းတွင် ပံ့ပိုးမထားပါ။\n\nဆော့ဝဲလ် AV1 (CPU ကုဒ်သွင်းခြင်း) ကို အသုံးပြု၍ အသံဖမ်းခြင်းကို လုပ်ဆောင်ပါမည်။ ၎င်းသည် CPU အသုံးပြုမှု တိုးလာခြင်း၊ ဘက်ထရီ သုံးစွဲမှု မြင့်မားခြင်းနှင့် ပိုမိုမြင့်မားသော ရုပ်ထွက်များတွင် ဖြစ်နိုင်ခြေရှိသော ဖရိန်များ ကျဆင်းသွားခြင်းတို့ကို ဖြစ်စေနိုင်သည်။</string>

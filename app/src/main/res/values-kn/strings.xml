@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ನಾನು ಅರ್ಥಮಾಡಿಕೊಂಡಿದ್ದೇನೆ</string>
     <string name="dialog_overlay_permission_title">ಓವರ್‌ಲೇ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
     <string name="dialog_overlay_permission_message">ತೇಲುವ ನಿಯಂತ್ರಕ ಬಬಲ್ ಅನ್ನು ಪ್ರದರ್ಶಿಸಲು, ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಲ್ಲಿ ಪ್ರದರ್ಶಿಸಲು Screen RecorderX ಗೆ ಅನುಮತಿಯ ಅಗತ್ಯವಿದೆ. ದಯವಿಟ್ಟು ಅದನ್ನು ಮುಂದಿನ ಪರದೆಯಲ್ಲಿ ನೀಡಿ.</string>
-    <string name="btn_grant">ಅನುದಾನ</string>
+    <string name="btn_grant">ಅನುಮತಿಸಿ</string>
     <string name="btn_cancel">ರದ್ದುಮಾಡು</string>
     <string name="dialog_av1_software_title">⚠ AV1 ಸಾಫ್ಟ್‌ವೇರ್ ಎನ್‌ಕೋಡಿಂಗ್</string>
     <string name="dialog_av1_software_message">ಈ ಸಾಧನದಲ್ಲಿ ಹಾರ್ಡ್‌ವೇರ್ AV1 ಎನ್‌ಕೋಡಿಂಗ್ ಬೆಂಬಲಿಸುವುದಿಲ್ಲ.\n\nಸಾಫ್ಟ್‌ವೇರ್ AV1 (CPU ಎನ್‌ಕೋಡಿಂಗ್) ಬಳಸಿಕೊಂಡು ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ. ಇದು ಹೆಚ್ಚಿದ CPU ಬಳಕೆ, ಹೆಚ್ಚಿನ ಬ್ಯಾಟರಿ ಬಳಕೆ ಮತ್ತು ಹೆಚ್ಚಿನ ರೆಸಲ್ಯೂಶನ್‌ಗಳಲ್ಲಿ ಸಂಭಾವ್ಯ ಫ್ರೇಮ್ ಡ್ರಾಪ್‌ಗಳಿಗೆ ಕಾರಣವಾಗಬಹುದು.</string>

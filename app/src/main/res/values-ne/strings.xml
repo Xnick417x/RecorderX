@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">मैले बुझें</string>
     <string name="dialog_overlay_permission_title">ओभरले अनुमति आवश्यक छ</string>
     <string name="dialog_overlay_permission_message">फ्लोटिंग कन्ट्रोलर बबल प्रदर्शन गर्न, Screen RecorderX लाई अन्य एपहरूमा प्रदर्शन गर्न अनुमति चाहिन्छ। कृपया यसलाई अर्को स्क्रिनमा दिनुहोस्।</string>
-    <string name="btn_grant">अनुदान</string>
+    <string name="btn_grant">अनुमति दिनुहोस्</string>
     <string name="btn_cancel">रद्द गर्नुहोस्</string>
     <string name="dialog_av1_software_title">⚠ AV1 सफ्टवेयर एन्कोडिङ</string>
     <string name="dialog_av1_software_message">हार्डवेयर AV1 इन्कोडिङ यस यन्त्रमा समर्थित छैन।\n\nरेकर्डिङ सफ्टवेयर AV1 (CPU एन्कोडिङ) को प्रयोग गरी गरिने छ। यसले CPU को बढि प्रयोग, उच्च ब्याट्री खपत, र उच्च रिजोल्युसनहरूमा सम्भावित फ्रेम ड्रप हुन सक्छ।</string>

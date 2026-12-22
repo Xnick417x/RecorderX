@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ខ្ញុំយល់</string>
     <string name="dialog_overlay_permission_title">តម្រូវឱ្យមានការអនុញ្ញាតលើការលាប</string>
     <string name="dialog_overlay_permission_message">ដើម្បីបង្ហាញពពុះឧបករណ៍បញ្ជាអណ្តែតនោះ Screen RecorderX ត្រូវការការអនុញ្ញាតដើម្បីបង្ហាញលើកម្មវិធីផ្សេងទៀត។ សូមផ្តល់វានៅលើអេក្រង់បន្ទាប់។</string>
-    <string name="btn_grant">ជំនួយ</string>
+    <string name="btn_grant">អនុញ្ញាត</string>
     <string name="btn_cancel">បោះបង់</string>
     <string name="dialog_av1_software_title">⚠ ការអ៊ិនកូដកម្មវិធី AV1</string>
     <string name="dialog_av1_software_message">ការអ៊ិនកូដផ្នែករឹង AV1 មិនត្រូវបានគាំទ្រនៅលើឧបករណ៍នេះទេ។\n\nការថតនឹងត្រូវបានអនុវត្តដោយប្រើកម្មវិធី AV1 (ការអ៊ិនកូដ CPU) ។ វាអាចបណ្តាលឱ្យមានការកើនឡើងនៃការប្រើប្រាស់ស៊ីភីយូ ការប្រើប្រាស់ថ្មកាន់តែខ្ពស់ និងការធ្លាក់ចុះនៃស៊ុមដែលមានសក្តានុពលលើគុណភាពបង្ហាញខ្ពស់។</string>

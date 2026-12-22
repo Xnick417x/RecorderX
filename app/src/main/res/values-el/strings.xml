@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Καταλαβαίνω</string>
     <string name="dialog_overlay_permission_title">Απαιτείται άδεια επικάλυψης</string>
     <string name="dialog_overlay_permission_message">Για να εμφανιστεί η αιωρούμενη φούσκα ελεγκτή, το Screen RecorderX χρειάζεται άδεια για προβολή σε άλλες εφαρμογές. Παρακαλώ χορηγήστε το στην επόμενη οθόνη.</string>
-    <string name="btn_grant">Επιχορήγηση</string>
+    <string name="btn_grant">Επιτρέψτε</string>
     <string name="btn_cancel">Ακύρωση</string>
     <string name="dialog_av1_software_title">⚠ Κωδικοποίηση λογισμικού AV1</string>
     <string name="dialog_av1_software_message">Η κωδικοποίηση AV1 υλικού δεν υποστηρίζεται σε αυτήν τη συσκευή.\n\nΗ εγγραφή θα πραγματοποιηθεί με χρήση λογισμικού AV1 (κωδικοποίηση CPU). Αυτό μπορεί να προκαλέσει αυξημένη χρήση της CPU, υψηλότερη κατανάλωση μπαταρίας και πιθανή πτώση καρέ σε υψηλότερες αναλύσεις.</string>

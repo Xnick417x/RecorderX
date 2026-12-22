@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Я понимаю</string>
     <string name="dialog_overlay_permission_title">Требуется разрешение на наложение</string>
     <string name="dialog_overlay_permission_message">Чтобы отобразить плавающий пузырь контроллера, Screen RecorderX необходимо разрешение на его отображение поверх других приложений. Пожалуйста, предоставьте его на следующем экране.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Разрешить</string>
     <string name="btn_cancel">Отмена</string>
     <string name="dialog_av1_software_title">⚠ Программное кодирование AV1</string>
     <string name="dialog_av1_software_message">Аппаратное кодирование AV1 не поддерживается на этом устройстве.\n\nЗапись будет выполняться с использованием программного обеспечения AV1 (кодирование ЦП). Это может привести к увеличению использования ЦП, увеличению расхода заряда батареи и потенциальному падению кадров при более высоких разрешениях.</string>

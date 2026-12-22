@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">أنا أفهم</string>
     <string name="dialog_overlay_permission_title">مطلوب إذن تراكب</string>
     <string name="dialog_overlay_permission_message">لعرض فقاعة وحدة التحكم العائمة، يحتاج Screen RecorderX إلى إذن للعرض فوق التطبيقات الأخرى. يرجى منحها على الشاشة التالية.</string>
-    <string name="btn_grant">جرانت</string>
+    <string name="btn_grant">منح الإذن</string>
     <string name="btn_cancel">إلغاء</string>
     <string name="dialog_av1_software_title">⚠ ترميز البرامج AV1</string>
     <string name="dialog_av1_software_message">ترميز الأجهزة AV1 غير معتمد على هذا الجهاز.\n\nسيتم إجراء التسجيل باستخدام برنامج AV1 (ترميز وحدة المعالجة المركزية). قد يتسبب هذا في زيادة استخدام وحدة المعالجة المركزية (CPU)، وزيادة استهلاك البطارية، وانخفاض الإطار المحتمل عند الدقة الأعلى.</string>

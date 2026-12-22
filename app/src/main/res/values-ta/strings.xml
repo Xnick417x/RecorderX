@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">எனக்கு புரிகிறது</string>
     <string name="dialog_overlay_permission_title">மேலடுக்கு அனுமதி தேவை</string>
     <string name="dialog_overlay_permission_message">மிதக்கும் கன்ட்ரோலர் குமிழியைக் காட்ட, Screen RecorderX க்கு மற்ற பயன்பாடுகளில் காட்ட அனுமதி தேவை. அடுத்த திரையில் அதை வழங்கவும்.</string>
-    <string name="btn_grant">மானியம்</string>
+    <string name="btn_grant">அனுமதி</string>
     <string name="btn_cancel">ரத்து செய்</string>
     <string name="dialog_av1_software_title">⚠ AV1 மென்பொருள் குறியாக்கம்</string>
     <string name="dialog_av1_software_message">வன்பொருள் AV1 குறியாக்கம் இந்தச் சாதனத்தில் ஆதரிக்கப்படவில்லை.\n\nசாப்ட்வேர் AV1 (CPU என்கோடிங்) பயன்படுத்தி ரெக்கார்டிங் செய்யப்படும். இது அதிகரித்த CPU பயன்பாடு, அதிக பேட்டரி நுகர்வு மற்றும் அதிக தெளிவுத்திறனில் சாத்தியமான சட்ட வீழ்ச்சியை ஏற்படுத்தலாம்.</string>

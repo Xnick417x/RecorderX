@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ਮੈਂ ਸਮਝਦਾ ਹਾਂ</string>
     <string name="dialog_overlay_permission_title">ਓਵਰਲੇਅ ਅਨੁਮਤੀ ਦੀ ਲੋੜ ਹੈ</string>
     <string name="dialog_overlay_permission_message">ਫਲੋਟਿੰਗ ਕੰਟਰੋਲਰ ਬਬਲ ਨੂੰ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਨ ਲਈ, Screen RecorderX ਨੂੰ ਹੋਰ ਐਪਾਂ \'ਤੇ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਨ ਲਈ ਇਜਾਜ਼ਤ ਦੀ ਲੋੜ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਅਗਲੀ ਸਕ੍ਰੀਨ \'ਤੇ ਦਿਓ।</string>
-    <string name="btn_grant">ਗ੍ਰਾਂਟ</string>
+    <string name="btn_grant">ਇਜਾਜ਼ਤ ਦਿਓ</string>
     <string name="btn_cancel">ਰੱਦ ਕਰੋ</string>
     <string name="dialog_av1_software_title">⚠ AV1 ਸੌਫਟਵੇਅਰ ਏਨਕੋਡਿੰਗ</string>
     <string name="dialog_av1_software_message">ਇਸ ਡਿਵਾਈਸ \'ਤੇ ਹਾਰਡਵੇਅਰ AV1 ਏਨਕੋਡਿੰਗ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ।\n\nਰਿਕਾਰਡਿੰਗ ਸੌਫਟਵੇਅਰ AV1 (CPU ਏਨਕੋਡਿੰਗ) ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਕੀਤੀ ਜਾਵੇਗੀ। ਇਹ ਵੱਧ CPU ਵਰਤੋਂ, ਉੱਚ ਬੈਟਰੀ ਦੀ ਖਪਤ, ਅਤੇ ਉੱਚ ਰੈਜ਼ੋਲਿਊਸ਼ਨ \'ਤੇ ਸੰਭਾਵੀ ਫ੍ਰੇਮ ਡ੍ਰੌਪ ਦਾ ਕਾਰਨ ਬਣ ਸਕਦਾ ਹੈ।</string>

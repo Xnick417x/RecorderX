@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">わかりました</string>
     <string name="dialog_overlay_permission_title">オーバーレイ許可が必要です</string>
     <string name="dialog_overlay_permission_message">フローティング コントローラー バブルを表示するには、Screen RecorderX に他のアプリの上に表示する権限が必要です。次の画面で許可してください。</string>
-    <string name="btn_grant">グラント</string>
+    <string name="btn_grant">許可する</string>
     <string name="btn_cancel">キャンセル</string>
     <string name="dialog_av1_software_title">⚠ AV1 ソフトウェアエンコーディング</string>
     <string name="dialog_av1_software_message">ハードウェア AV1 エンコードはこのデバイスではサポートされていません。\n\n録画はソフトウェア AV1 (CPU エンコード) を使用して実行されます。これにより、CPU 使用率が増加し、バッテリー消費量が増加し、高解像度ではフレームが低下する可能性があります。</string>

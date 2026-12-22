@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">می فهمم</string>
     <string name="dialog_overlay_permission_title">مجوز پوشش مورد نیاز است</string>
     <string name="dialog_overlay_permission_message">برای نمایش حباب کنترلر شناور، Screen RecorderX برای نمایش روی برنامه های دیگر به مجوز نیاز دارد. لطفاً آن را در صفحه بعدی اعطا کنید.</string>
-    <string name="btn_grant">گرانت</string>
+    <string name="btn_grant">اجازه دادن</string>
     <string name="btn_cancel">لغو کنید</string>
     <string name="dialog_av1_software_title">⚠ رمزگذاری نرم افزار AV1</string>
     <string name="dialog_av1_software_message">رمزگذاری سخت‌افزار AV1 در این دستگاه پشتیبانی نمی‌شود.\n\nضبط با استفاده از نرم‌افزار AV1 (کدگذاری CPU) انجام می‌شود. این ممکن است باعث افزایش مصرف CPU، مصرف باتری بیشتر و افت احتمالی فریم در وضوح بالاتر شود.</string>

@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">მესმის</string>
     <string name="dialog_overlay_permission_title">საჭიროა გადაფარვის ნებართვა</string>
     <string name="dialog_overlay_permission_message">მცურავი კონტროლერის ბუშტის საჩვენებლად, Screen RecorderX საჭიროებს ნებართვას სხვა აპებზე გამოსატანად. გთხოვთ, მიაწოდოთ ის შემდეგ ეკრანზე.</string>
-    <string name="btn_grant">გრანტი</string>
+    <string name="btn_grant">დაშვება</string>
     <string name="btn_cancel">გაუქმება</string>
     <string name="dialog_av1_software_title">⚠ AV1 პროგრამული კოდირება</string>
     <string name="dialog_av1_software_message">აპარატურის AV1 კოდირება არ არის მხარდაჭერილი ამ მოწყობილობაზე.\n\nჩაწერა განხორციელდება პროგრამული უზრუნველყოფის AV1 (CPU კოდირება) გამოყენებით. ამან შეიძლება გამოიწვიოს CPU-ს მოხმარების გაზრდა, ბატარეის უფრო მაღალი მოხმარება და კადრის პოტენციური ვარდნა მაღალ გარჩევადობაზე.</string>

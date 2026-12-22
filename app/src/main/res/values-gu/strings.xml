@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">આઈ અન્ડરસ્ટેન્ડ</string>
     <string name="dialog_overlay_permission_title">ઓવરલે પરવાનગી જરૂરી છે</string>
     <string name="dialog_overlay_permission_message">ફ્લોટિંગ કંટ્રોલર બબલ પ્રદર્શિત કરવા માટે, Screen RecorderX ને અન્ય એપ્લિકેશનો પર પ્રદર્શિત કરવા માટે પરવાનગીની જરૂર છે. કૃપા કરીને તેને આગલી સ્ક્રીન પર આપો.</string>
-    <string name="btn_grant">ગ્રાન્ટ</string>
+    <string name="btn_grant">મંજૂરી આપો</string>
     <string name="btn_cancel">રદ કરો</string>
     <string name="dialog_av1_software_title">⚠ AV1 સૉફ્ટવેર એન્કોડિંગ</string>
     <string name="dialog_av1_software_message">આ ઉપકરણ પર હાર્ડવેર AV1 એન્કોડિંગ સમર્થિત નથી.\n\nસોફ્ટવેર AV1 (CPU એન્કોડિંગ) નો ઉપયોગ કરીને રેકોર્ડિંગ કરવામાં આવશે. આનાથી CPU વપરાશમાં વધારો, વધુ બેટરી વપરાશ અને ઉચ્ચ રીઝોલ્યુશન પર સંભવિત ફ્રેમ ડ્રોપ થઈ શકે છે.</string>

@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ഞാൻ മനസ്സിലാക്കുന്നു</string>
     <string name="dialog_overlay_permission_title">ഓവർലേ അനുമതി ആവശ്യമാണ്</string>
     <string name="dialog_overlay_permission_message">ഫ്ലോട്ടിംഗ് കൺട്രോളർ ബബിൾ പ്രദർശിപ്പിക്കാൻ, മറ്റ് ആപ്പുകളിൽ പ്രദർശിപ്പിക്കാൻ Screen RecorderX-ന് അനുമതി ആവശ്യമാണ്. ദയവായി അത് അടുത്ത സ്ക്രീനിൽ അനുവദിക്കുക.</string>
-    <string name="btn_grant">ഗ്രാൻ്റ്</string>
+    <string name="btn_grant">അനുവദിക്കുക</string>
     <string name="btn_cancel">റദ്ദാക്കുക</string>
     <string name="dialog_av1_software_title">⚠ AV1 സോഫ്റ്റ്‌വെയർ എൻകോഡിംഗ്</string>
     <string name="dialog_av1_software_message">ഈ ഉപകരണത്തിൽ ഹാർഡ്‌വെയർ AV1 എൻകോഡിംഗ് പിന്തുണയ്‌ക്കുന്നില്ല.\n\nസോഫ്റ്റ്‌വെയർ AV1 (സിപിയു എൻകോഡിംഗ്) ഉപയോഗിച്ച് റെക്കോർഡിംഗ് നിർവഹിക്കും. ഇത് വർദ്ധിച്ച സിപിയു ഉപയോഗം, ഉയർന്ന ബാറ്ററി ഉപഭോഗം, ഉയർന്ന റെസല്യൂഷനിൽ ഫ്രെയിം ഡ്രോപ്പ് എന്നിവയ്ക്ക് കാരണമായേക്കാം.</string>

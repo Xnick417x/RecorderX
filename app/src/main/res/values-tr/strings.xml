@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">anlıyorum</string>
     <string name="dialog_overlay_permission_title">Kaplama İzni Gerekli</string>
     <string name="dialog_overlay_permission_message">Kayan denetleyici balonunu görüntülemek için Screen RecorderX\'in diğer uygulamalar üzerinde görüntüleme iznine ihtiyacı var. Lütfen bir sonraki ekranda izin verin.</string>
-    <string name="btn_grant">Hibe</string>
+    <string name="btn_grant">İzin ver</string>
     <string name="btn_cancel">İptal</string>
     <string name="dialog_av1_software_title">⚠ AV1 Yazılım Kodlaması</string>
     <string name="dialog_av1_software_message">Donanım AV1 kodlaması bu cihazda desteklenmiyor.\n\nKayıt, Yazılım AV1 (CPU kodlaması) kullanılarak gerçekleştirilecektir. Bu, CPU kullanımının artmasına, pil tüketiminin artmasına ve yüksek çözünürlüklerde olası kare düşüşlerine neden olabilir.</string>

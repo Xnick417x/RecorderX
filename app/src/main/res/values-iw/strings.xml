@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">אני מבין</string>
     <string name="dialog_overlay_permission_title">נדרשת הרשאת שכבת-על</string>
     <string name="dialog_overlay_permission_message">כדי להציג את בועת הבקר הצפה, Screen RecorderX זקוק להרשאה להציג מעל אפליקציות אחרות. אנא הענק זאת במסך הבא.</string>
-    <string name="btn_grant">גרנט</string>
+    <string name="btn_grant">מתן הרשאה</string>
     <string name="btn_cancel">בטל</string>
     <string name="dialog_av1_software_title">⚠ קידוד תוכנה AV1</string>
     <string name="dialog_av1_software_message">קידוד AV1 של חומרה אינו נתמך במכשיר זה.\n\nההקלטה תתבצע באמצעות תוכנת AV1 (קידוד מעבד). זה עלול לגרום לשימוש מוגבר ב-CPU, לצריכת סוללה גבוהה יותר ולירידה אפשרית בפריים ברזולוציות גבוהות יותר.</string>

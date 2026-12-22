@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Мен түсінемін</string>
     <string name="dialog_overlay_permission_title">Қабаттасу рұқсаты қажет</string>
     <string name="dialog_overlay_permission_message">Қалқымалы контроллердің көпіршігін көрсету үшін Screen RecorderX басқа қолданбалардың үстінен көрсетуге рұқсат қажет. Оны келесі экранда беріңіз.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Рұқсат беру</string>
     <string name="btn_cancel">Болдырмау</string>
     <string name="dialog_av1_software_title">⚠ AV1 бағдарламалық құралды кодтау</string>
     <string name="dialog_av1_software_message">Бұл құрылғыда аппараттық AV1 кодтауына қолдау көрсетілмейді.\n\nЖазу AV1 бағдарламалық құралының (CPU кодтауы) көмегімен орындалады. Бұл процессорды пайдаланудың жоғарылауына, батареяның көп тұтынылуына және жоғары ажыратымдылықтағы кадрдың төмендеуіне әкелуі мүмкін.</string>

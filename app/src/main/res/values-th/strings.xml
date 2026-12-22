@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">ฉันเข้าใจ</string>
     <string name="dialog_overlay_permission_title">จำเป็นต้องได้รับอนุญาตซ้อนทับ</string>
     <string name="dialog_overlay_permission_message">หากต้องการแสดงฟองตัวควบคุมแบบลอย Screen RecorderX ต้องได้รับอนุญาตจึงจะแสดงเหนือแอปอื่นๆ โปรดอนุญาตในหน้าจอถัดไป</string>
-    <string name="btn_grant">แกรนท์</string>
+    <string name="btn_grant">อนุญาต</string>
     <string name="btn_cancel">ยกเลิก</string>
     <string name="dialog_av1_software_title">⚠ การเข้ารหัสซอฟต์แวร์ AV1</string>
     <string name="dialog_av1_software_message">อุปกรณ์นี้ไม่รองรับการเข้ารหัส AV1 ของฮาร์ดแวร์\n\nการบันทึกจะดำเนินการโดยใช้ซอฟต์แวร์ AV1 (การเข้ารหัส CPU) สิ่งนี้อาจทำให้การใช้งาน CPU เพิ่มขึ้น การใช้แบตเตอรี่ที่สูงขึ้น และเฟรมที่อาจเกิดขึ้นลดลงเมื่อมีความละเอียดสูงขึ้น</string>

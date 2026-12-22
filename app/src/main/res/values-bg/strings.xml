@@ -84,7 +84,7 @@
     <string name="dialog_auto_orientation_button">Разбирам</string>
     <string name="dialog_overlay_permission_title">Изисква се разрешение за наслагване</string>
     <string name="dialog_overlay_permission_message">За да покаже балончето на плаващия контролер, Screen RecorderX се нуждае от разрешение за показване над други приложения. Моля, дайте го на следващия екран.</string>
-    <string name="btn_grant">Грант</string>
+    <string name="btn_grant">Разреши</string>
     <string name="btn_cancel">Отказ</string>
     <string name="dialog_av1_software_title">⚠ Софтуерно кодиране AV1</string>
     <string name="dialog_av1_software_message">Хардуерното AV1 кодиране не се поддържа на това устройство.\n\nЗаписът ще се извърши с помощта на софтуерен AV1 (CPU кодиране). Това може да доведе до увеличено използване на процесора, по-висока консумация на батерия и потенциални спадове на рамката при по-високи разделителни способности.</string>

@@ -11,7 +11,7 @@
 
     <string name="btn_language">SPRACHE</string>
     <string name="btn_view_source">QUELLCODE</string>
-    <string name="btn_guide">ANLEITUNG</string>
+    <string name="btn_guide">HILFE</string>
     <string name="btn_open_recordings">LETZTE\nAUFNAHME</string>
     <string name="floating_controls_label">SCHWEBENDE STEUERUNG</string>
     <string name="header_video_subsystem">VIDEO-SUBSYSTEM</string>

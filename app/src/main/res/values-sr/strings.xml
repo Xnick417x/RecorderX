@@ -144,7 +144,7 @@
     <string name="widget_control_center_title">Контролни центар</string>
     <string name="widget_btn_rec">СНИМ</string>
     <string name="widget_btn_stop">СТОП</string>
-    <string name="widget_btn_last">ПОСЛЕДЊЕ</string>
+    <string name="widget_btn_last">ЗАДЊЕ</string>
     <string name="widget_btn_app">АПЛ</string>
     <string name="widget_btn_bubble">МЕХУР</string>
     <string name="widget_btn_cam">КАМ</string>
@@ -260,7 +260,7 @@
     <string name="notif_screen_off_saved_title">Снимак сачуван (екран угашен)</string>
     <string name="header_brand_title">Снимач екрана X</string>
     <string name="naming_token_timestamp">временска ознака</string>
-    <string name="btn_about">О АПЛИКАЦИЈИ</string>
+    <string name="btn_about">ИНФО</string>
     <string name="about_title">О АПЛИКАЦИЈИ</string>
     <string name="about_body">Поуздана Rust верзија отвореног кода за Android снимач екрана snap24/RecorderX, покретана нативним Rust NDK погоном за снимање, лаганим муксером од чистог Rust-а за Fragmented MP4 (fMP4) отпорним на SIGKILL, уз 4K снимање и снимање области, са обједињеним Rust интерфејсом и живим темама AMOLED, Мраз и Шкриљац у једном APK-у — без телеметрије, без огласа, без праћења.</string>
     <string name="about_thanks">Хвала вам пуно што користите Screen RecorderX! Ако вам је помогао, размислите о Ko-fi донацији. То нам значи све на свету и хвала вам на подршци.</string>

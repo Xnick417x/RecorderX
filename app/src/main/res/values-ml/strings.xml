@@ -11,7 +11,7 @@
 
     <string name="btn_language">ഭാഷ</string>
     <string name="btn_view_source">ഉറവിടം</string>
-    <string name="btn_guide">മാർഗ്ഗനിർദ്ദേശം</string>
+    <string name="btn_guide">ഗൈഡ്</string>
     <string name="btn_open_recordings">അവസാന റെക്കോർഡിംഗ്\nതുറക്കുക</string>
     <string name="floating_controls_label">ഫ്ലോട്ടിംഗ് കൺട്രോളുകൾ</string>
     <string name="header_video_subsystem">വീഡിയോ സബ്സിസ്റ്റം</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">ബബിളിലെ ക്രമീകരണ ബട്ടൺ</string>
     <string name="saved_in_path_format">സംരക്ഷിച്ചത്: %1$s</string>
     <string name="btn_change_location">മാറ്റുക</string>
-    <string name="btn_reset">പുനഃസജ്ജമാക്കുക</string>
+    <string name="btn_reset">റീസെറ്റ്</string>
     <string name="channel_floating_controls">ഫ്ലോട്ടിംഗ് നിയന്ത്രണങ്ങൾ</string>
     <string name="notification_idle_title">Screen RecorderX നിയന്ത്രണങ്ങൾ തയ്യാറാണ്</string>
     <string name="notification_saved_text_format">%1$s-ൽ നിങ്ങളുടെ റെക്കോർഡിംഗ് കാണാൻ ടാപ്പ് ചെയ്യുക</string>
@@ -212,7 +212,7 @@
     <string name="camera_shape_portrait">3:4</string>
     <string name="camera_shape_landscape">4:3</string>
     <string name="facecam_customize_label">ഫേസ്ക്യാം ശൈലി</string>
-    <string name="facecam_customize_btn">ഇഷ്ടാനുസൃതമാക്കുക</string>
+    <string name="facecam_customize_btn">മാറ്റുക</string>
     <string name="facecam_dialog_title">ഫേസ്ക്യാം ഇഷ്ടാനുസൃതമാക്കുക</string>
     <string name="facecam_shape_label">ആകൃതി</string>
     <string name="facecam_lens_label">ക്യാമറ ലെൻസ്</string>
@@ -226,7 +226,7 @@
     <string name="stats_overlay_label">തത്സമയ FPS / CPU / GPU ഓവർലേ</string>
     <string name="toast_stats_overlay_permission">സ്ഥിതിവിവരക്കണക്ക് ഓവർലേ കാണിക്കാൻ മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ പ്രദർശിപ്പിക്കുക എന്ന അനുമതി നൽകുക</string>
     <string name="capture_mode_label">ക്യാപ്ചർ മോഡ്</string>
-    <string name="crop_area_btn_select">ഏരിയ തിരഞ്ഞെടുക്കുക</string>
+    <string name="crop_area_btn_select">ഏരിയ</string>
     <string name="crop_btn_save">ഏരിയ സംരക്ഷിക്കുക</string>
     <string name="crop_live_handle">ഏരിയ നീക്കുക</string>
     <string name="crop_live_handle_locked">ഏരിയ ലോക്ക് ചെയ്തു</string>
@@ -258,7 +258,7 @@
     <string name="toast_low_storage_start">റെക്കോർഡിംഗ് ആരംഭിക്കാൻ ആവശ്യത്തിന് സ്റ്റോറേജ് സ്ഥലമില്ല</string>
     <string name="notif_low_storage_saved_title">റെക്കോർഡിംഗ് സ്വയമേവ സംരക്ഷിച്ചു (കുറഞ്ഞ സ്റ്റോറേജ്)</string>
     <string name="notif_screen_off_saved_title">റെക്കോർഡിംഗ് സംരക്ഷിച്ചു (സ്ക്രീൻ ഓഫ്)</string>
-    <string name="header_brand_title">സ്ക്രീൻ റെക്കോർഡർ X</string>
+    <string name="header_brand_title">സ്ക്രീൻ റെക്കോർഡ് X</string>
     <string name="naming_token_timestamp">ടൈംസ്റ്റാമ്പ്</string>
     <string name="btn_about">വിവരണം</string>
     <string name="about_title">ആപ്പിനെക്കുറിച്ച്</string>

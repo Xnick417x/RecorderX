@@ -258,7 +258,7 @@
     <string name="toast_low_storage_start">Hindi sapat ang libreng storage upang simulan ang pag-record</string>
     <string name="notif_low_storage_saved_title">Awtomatikong Na-save ang Recording (Mababang Storage)</string>
     <string name="notif_screen_off_saved_title">Na-save ang Recording (Naka-off ang Screen)</string>
-    <string name="header_brand_title">Tagarekord ng Screen X</string>
+    <string name="header_brand_title">Recorder ng Screen X</string>
     <string name="naming_token_timestamp">petsa at oras</string>
     <string name="btn_about">TUNGKOL</string>
     <string name="about_title">TUNGKOL</string>

@@ -14,8 +14,8 @@
     <string name="btn_guide">வழிகாட்டி</string>
     <string name="btn_open_recordings">கடைசிப் பதிவை\nதிற</string>
     <string name="floating_controls_label">மிதக்கும் பட்டன்கள்</string>
-    <string name="header_video_subsystem">வீடியோ உட்சርዓமைப்பு</string>
-    <string name="header_audio_subsystem">ஆடியோ உட்சርዓமைப்பு</string>
+    <string name="header_video_subsystem">வீடியோ துணை அமைப்பு</string>
+    <string name="header_audio_subsystem">ஆடியோ துணை அமைப்பு</string>
 
     <string name="resolution_label">தெளிவுத்திறன்</string>
     <string name="bitrate_label">பிட்ரேட்</string>
@@ -226,7 +226,7 @@
     <string name="stats_overlay_label">நிகழ்நேர FPS / CPU / GPU மேலடுக்கு</string>
     <string name="toast_stats_overlay_permission">புள்ளிவிவர மேலடுக்கைக் காட்ட மற்ற செயலிகளுக்கு மேல் காட்டு அனுமதியை வழங்கவும்</string>
     <string name="capture_mode_label">பதிவு முறை</string>
-    <string name="crop_area_btn_select">பகுதியைத் தேர்ந்தெடு</string>
+    <string name="crop_area_btn_select">பகுதி தேர்வு</string>
     <string name="crop_btn_save">பகுதியைச் சேமி</string>
     <string name="crop_live_handle">பகுதியை நகர்த்து</string>
     <string name="crop_live_handle_locked">பகுதி பூட்டப்பட்டது</string>

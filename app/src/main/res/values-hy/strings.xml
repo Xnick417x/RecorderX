@@ -155,10 +155,10 @@
     <string name="widget_btn_audio_mic">ՄԻԿ</string>
     <string name="widget_btn_audio_off">ԱՆՋ</string>
     <string name="toast_audio_sys">Աուդիո: Համակարգ (SYS)</string>
-    <string name="toast_audio_sys_mic">Աուդիո: Համակարգ + Խոਸափող (SYS+MIC)</string>
-    <string name="toast_audio_mic">Աուդիո: Խոਸափող (MIC)</string>
+    <string name="toast_audio_sys_mic">Աուդիո: Համակարգ + Խոսափող (SYS+MIC)</string>
+    <string name="toast_audio_mic">Աուդիո: Խոսափող (MIC)</string>
     <string name="toast_orientation_portrait">Ուղղվածություն: Դիմանկար</string>
-    <string name="toast_orientation_landscape">Ուղղվածություն: Լանդշաফտ</string>
+    <string name="toast_orientation_landscape">Ուղղվածություն: Լանդշաֆտ</string>
     <string name="toast_bubble_on">Լողացող պղպջակ: ՄԻԱՑՎԱԾ</string>
     <string name="toast_bubble_off">Լողացող պղպջակ: ԱՆՋԱՏՎԱԾ</string>
     <string name="toast_camera_on">Տեսախցիկի շերտ: ՄԻԱՑՎԱԾ</string>

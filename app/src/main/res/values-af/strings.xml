@@ -31,7 +31,7 @@
     <string name="save_location_label">OPNAMELIGGING</string>
 
     <string-array name="resolution_options">
-        <item>OORSPRONKLIK</item>
+        <item>OORSPR.</item>
         <item>4K</item>
         <item>2K</item>
         <item>FHD</item>

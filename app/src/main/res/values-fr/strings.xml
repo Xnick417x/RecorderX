@@ -226,7 +226,7 @@
     <string name="stats_overlay_label">SUPERPOSITION FPS / CPU / GPU EN TEMPS RÉEL</string>
     <string name="toast_stats_overlay_permission">Accordez l\'autorisation Afficher par-dessus d\'autres applications pour afficher les statistiques</string>
     <string name="capture_mode_label">MODE DE CAPTURE</string>
-    <string name="crop_area_btn_select">SÉLECTIONNER LA ZONE</string>
+    <string name="crop_area_btn_select">CHOISIR ZONE</string>
     <string name="crop_btn_save">ENREGISTRER LA ZONE</string>
     <string name="crop_live_handle">DÉPLACER LA ZONE</string>
     <string name="crop_live_handle_locked">ZONE VERROUILLÉE</string>

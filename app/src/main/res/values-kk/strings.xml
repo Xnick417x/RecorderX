@@ -11,7 +11,7 @@
 
     <string name="btn_language">ТІЛ</string>
     <string name="btn_view_source">КӨЗІ</string>
-    <string name="btn_guide">НҰСҚАУЛЫҚ</string>
+    <string name="btn_guide">КӨМЕК</string>
     <string name="btn_open_recordings">СОҢҒЫ ЖАЗБАНЫ\nАШУ</string>
     <string name="floating_controls_label">КҮТПЕГЕН ТҮЙМЕЛЕР</string>
     <string name="header_video_subsystem">ВИДЕО ИШКІ ЖҮЙЕСІ</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">КӨПІРШІКТЕГІ БАПТАУЛАР ТҮЙМЕСІ</string>
     <string name="saved_in_path_format">Сақталған орны: %1$s</string>
     <string name="btn_change_location">ӨЗГЕРТУ</string>
-    <string name="btn_reset">ҚАЛПЫНА КЕЛТІРУ</string>
+    <string name="btn_reset">БАСТАПҚЫ</string>
     <string name="channel_floating_controls">Қалқымалы басқару элементтері</string>
     <string name="notification_idle_title">Screen RecorderX басқару элементтері дайын</string>
     <string name="notification_saved_text_format">Жазбаңызды %1$s ішінде көру үшін түртіңіз</string>

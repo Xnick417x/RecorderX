@@ -260,7 +260,7 @@
     <string name="notif_screen_off_saved_title">Grabazioa gorde da (pantaila itzalita)</string>
     <string name="header_brand_title">Pantaila-grabagailua X</string>
     <string name="naming_token_timestamp">denbora-zigilua</string>
-    <string name="btn_about">HONI BURUZ</string>
+    <string name="btn_about">INFO</string>
     <string name="about_title">HONI BURUZ</string>
     <string name="about_body">snap24/RecorderX Android pantaila-grabagailuaren Rust berridazketa erresiliente eta kode irekikoa, Rust NDK grabazio-motor natibo batek, SIGKILL-ekiko erresistentea den Rust hutsezko Fragmented MP4 (fMP4) muxer arin batek, 4K eta eremu-grabazioak bultzatua, eta APK bakar batean AMOLED, Izotz eta Arbel gai bizidun Rust interfaze bateratua duena — zero telemetria, zero iragarki, zero jarraipen.</string>
     <string name="about_thanks">Mila esker Screen RecorderX erabiltzeagatik! Lagungarria izan bazaizu, mesedez kontuan hartu Ko-fi dohaintza bat egitea. Mundu bat esan nahi du guretzat, eta eskerrik asko zure laguntzagatik.</string>

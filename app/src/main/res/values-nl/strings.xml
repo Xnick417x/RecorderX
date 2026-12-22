@@ -11,7 +11,7 @@
 
     <string name="btn_language">TAAL</string>
     <string name="btn_view_source">BRONCODE</string>
-    <string name="btn_guide">HANDLEIDING</string>
+    <string name="btn_guide">GIDS</string>
     <string name="btn_open_recordings">OPEN LAATSTE\nOPNAME</string>
     <string name="floating_controls_label">ZWEVENDE BEDIENING</string>
     <string name="header_video_subsystem">VIDEO SUBSYSTEEM</string>

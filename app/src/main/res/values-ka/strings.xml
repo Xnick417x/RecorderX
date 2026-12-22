@@ -11,7 +11,7 @@
 
     <string name="btn_language">ენა</string>
     <string name="btn_view_source">წყარო</string>
-    <string name="btn_guide">ინსტრუქცია</string>
+    <string name="btn_guide">გიდი</string>
     <string name="btn_open_recordings">ბოლო ჩანაწერის\nგახსნა</string>
     <string name="floating_controls_label">მცურავი ღილაკები</string>
     <string name="header_video_subsystem">ვიდეო ქვესისტემა</string>

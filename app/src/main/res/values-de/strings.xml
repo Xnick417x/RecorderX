@@ -19,7 +19,7 @@
 
     <string name="resolution_label">AUFLÖSUNG</string>
     <string name="bitrate_label">BITRATE</string>
-    <string name="fps_label">BILDWRODERHOLRATE (FPS)</string>
+    <string name="fps_label">BILDWIEDERHOLRATE (FPS)</string>
     <string name="video_codec_label">VIDEO-CODEC</string>
     <string name="bitrate_mode_label">BITRATEN-MODUS</string>
     <string name="orientation_label">AUSRICHTUNG</string>
@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">EINSTELLUNGEN-TASTE IN DER BLASE</string>
     <string name="saved_in_path_format">Gespeichert in: %1$s</string>
     <string name="btn_change_location">ÄNDERN</string>
-    <string name="btn_reset">ZURÜCKSETZEN</string>
+    <string name="btn_reset">RESET</string>
     <string name="channel_floating_controls">Schwebende Steuerung</string>
     <string name="notification_idle_title">Screen RecorderX-Steuerung bereit</string>
     <string name="notification_saved_text_format">Tippen, um die Aufnahme in %1$s anzusehen</string>

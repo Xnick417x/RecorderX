@@ -144,7 +144,7 @@
     <string name="widget_control_center_title">Pusat Kontrol</string>
     <string name="widget_btn_rec">REKAM</string>
     <string name="widget_btn_stop">LERENI</string>
-    <string name="widget_btn_last">PUNGKASAN</string>
+    <string name="widget_btn_last">AKHIR</string>
     <string name="widget_btn_app">APLIKASI</string>
     <string name="widget_btn_bubble">GELEMBUNG</string>
     <string name="widget_btn_cam">KAMERA</string>

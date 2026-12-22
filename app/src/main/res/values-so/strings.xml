@@ -258,9 +258,9 @@
     <string name="toast_low_storage_start">Meel banaan oo ku filan ma jirto si loo bilaabo duubista</string>
     <string name="notif_low_storage_saved_title">Duubista Si Toos Ah Ayaa Loo Keydiyay (Meel Yar)</string>
     <string name="notif_screen_off_saved_title">Duubista Waa La Keydiyay (Shaashaddu Way Dantay)</string>
-    <string name="header_brand_title">Duubaha Shaashadda X</string>
+    <string name="header_brand_title">Duube Shaashad X</string>
     <string name="naming_token_timestamp">waqtiga</string>
-    <string name="btn_about">KU SAABSAN</string>
+    <string name="btn_about">INFO</string>
     <string name="about_title">KU SAABSAN</string>
     <string name="about_body">Dib-u-qoris adkeysi leh oo il-furan oo Rust ah oo loogu talagalay duubaha shaashadda Android snap24/RecorderX, oo uu wado matoor duubis Rust NDK oo dhalad ah, isku-dare fudud oo Rust saafi ah Fragmented MP4 (fMP4) oo u adkeysta SIGKILL, duubista 4K iyo duubista aagga, lehna isdhexgal Rust oo midaysan oo leh mawduucyo AMOLED, Baraf, iyo Boor toos ah oo ku jira hal APK — eber xog-ururin, eber xayeysiis, eber raad-raac.</string>
     <string name="about_thanks">Aad baad ugu mahadsan tahay isticmaalka Screen RecorderX! Haddii uu ku caawiyay, fadlan tixgeli deeqda Ko-fi. Macno weyn bay noo leedahay waana ku mahadsan tahay taageeradaada.</string>

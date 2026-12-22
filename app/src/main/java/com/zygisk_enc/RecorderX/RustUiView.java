@@ -15,6 +15,7 @@ import android.os.Bundle;
 import android.os.SystemClock;
 import android.text.Layout;
 import android.text.StaticLayout;
+import android.text.TextDirectionHeuristics;
 import android.text.TextPaint;
 import android.text.TextUtils;
 import android.view.KeyEvent;
@@ -454,6 +455,10 @@ public class RustUiView extends View {
 
         // Shrink long translations up to 30% before cutting them off
         float textW = maxW > 0f ? textPaint.measureText(text) : 0f;
+        if (maxW > 0f && textW * 0.7f > maxW && align != RustUiBridge.ALIGN_CENTER && text.indexOf(' ') > 0) {
+            drawTwoLineText(canvas, text, x, y, maxW, sizePx, align);
+            return;
+        }
         if (maxW > 0f && textW > maxW) {
             textPaint.setTextSize(sizePx * Math.max(0.7f, maxW / textW * 0.99f));
         }
@@ -461,6 +466,26 @@ public class RustUiView extends View {
                 ? TextUtils.ellipsize(text, textPaint, maxW, TextUtils.TruncateAt.END)
                 : text;
         canvas.drawText(ellipsized, 0, ellipsized.length(), x, y, textPaint);
+    }
+
+    // Fit long row labels on two smaller lines centred on the original line
+    private void drawTwoLineText(
+            Canvas canvas, String text, float x, float y, float maxW, float sizePx, int align) {
+        boolean right = align == RustUiBridge.ALIGN_RIGHT;
+        textPaint.setTextSize(sizePx * 0.8f);
+        textPaint.setTextAlign(Paint.Align.LEFT);
+        StaticLayout layout = StaticLayout.Builder
+                .obtain(text, 0, text.length(), textPaint, Math.max(1, Math.round(maxW)))
+                .setAlignment(Layout.Alignment.ALIGN_NORMAL)
+                .setTextDirection(right ? TextDirectionHeuristics.RTL : TextDirectionHeuristics.LTR)
+                .setIncludePad(false)
+                .setMaxLines(2)
+                .setEllipsize(TextUtils.TruncateAt.END)
+                .build();
+        canvas.save();
+        canvas.translate(right ? x - maxW : x, y - sizePx * 0.35f - layout.getHeight() * 0.5f);
+        layout.draw(canvas);
+        canvas.restore();
     }
 
     private void drawWrappedText(

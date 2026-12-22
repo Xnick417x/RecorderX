@@ -176,7 +176,7 @@
     <string name="bubble_gear_label">BEÁLLÍTÁSOK GOMB A BUBORÉKBAN</string>
     <string name="saved_in_path_format">Mentve ide: %1$s</string>
     <string name="btn_change_location">MÓDOSÍTÁS</string>
-    <string name="btn_reset">VISSZAÁLLÍTÁS</string>
+    <string name="btn_reset">ALAPÉRT.</string>
     <string name="channel_floating_controls">Lebegő vezérlők</string>
     <string name="notification_idle_title">A Screen RecorderX vezérlői készen állnak</string>
     <string name="notification_saved_text_format">Koppintson a felvétel megtekintéséhez itt: %1$s</string>

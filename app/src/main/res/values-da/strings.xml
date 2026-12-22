@@ -11,7 +11,7 @@
 
     <string name="btn_language">SPROG</string>
     <string name="btn_view_source">KILDE</string>
-    <string name="btn_guide">VEJLEDNING</string>
+    <string name="btn_guide">GUIDE</string>
     <string name="btn_open_recordings">ÅBN SENESTE\nOPTAGELSE</string>
     <string name="floating_controls_label">FLYDENDE KNAPPER</string>
     <string name="header_video_subsystem">VIDEO-UNDERSYSTEM</string>

@@ -11,7 +11,7 @@
 
     <string name="btn_language">JĘZYK</string>
     <string name="btn_view_source">ŹRÓDŁO</string>
-    <string name="btn_guide">PRZEWODNIK</string>
+    <string name="btn_guide">POMOC</string>
     <string name="btn_open_recordings">OTWÓRZ OSTATNIE\nNAGRANIE</string>
     <string name="floating_controls_label">PŁYWAJĄCE PRZYCISKI</string>
     <string name="header_video_subsystem">PODSYSTEM WIDEO</string>

@@ -11,7 +11,7 @@
 
     <string name="btn_language">ЕЗИК</string>
     <string name="btn_view_source">ИЗТОЧНИК</string>
-    <string name="btn_guide">РЪКОВОДСТВО</string>
+    <string name="btn_guide">ПОМОЩ</string>
     <string name="btn_open_recordings">ОТВОРИ ПОСЛЕДНИЯ\nЗАПИС</string>
     <string name="floating_controls_label">ПЛАВАЩИ БУТОНИ</string>
     <string name="header_video_subsystem">ВИДЕО ПОДСИСТЕМА</string>

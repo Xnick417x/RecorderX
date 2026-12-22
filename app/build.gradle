@@ -8,6 +8,10 @@ android {
     def envNdk = System.getenv("ANDROID_NDK_LATEST_HOME") ?: System.getenv("ANDROID_NDK_HOME")
     if (envNdk) {
         ndkPath envNdk
+        // Must match ndkPath, or Gradle leaves debug symbols inside the packaged engine
+        def ndkProps = new Properties()
+        new File(envNdk, "source.properties").withInputStream { ndkProps.load(it) }
+        ndkVersion ndkProps.getProperty("Pkg.Revision").trim()
     }
 
     defaultConfig {

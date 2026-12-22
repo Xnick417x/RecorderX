@@ -142,6 +142,19 @@ jobs:
           APKSIGNER=$(find "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/build-tools" -name apksigner | sort -V | tail -n 1)
           "${APKSIGNER}" verify --print-certs "${APK_SRC}"
           jarsigner -verify "${AAB_SRC}"
+          for PKG in "${APK_SRC}" "${AAB_SRC}"; do
+            SO_DIR=$(mktemp -d)
+            unzip -q "${PKG}" '*librecorderx_engine.so' -d "${SO_DIR}"
+            find "${SO_DIR}" -name 'librecorderx_engine.so' > "${SO_DIR}/list"
+            test "$(wc -l < "${SO_DIR}/list")" -eq 2
+            while read -r SO; do
+              if readelf -SW "${SO}" | grep -q '\.debug_info'; then
+                echo "ERROR: debug symbols left in ${PKG}: ${SO}"
+                exit 1
+              fi
+              echo "Stripped OK: ${SO##*/lib/} $(stat -c %s "${SO}") bytes"
+            done < "${SO_DIR}/list"
+          done
           unzip -l "${AAB_SRC}" | grep -i "debugsymbols" || echo "Note: standalone native-debug-symbols zip exported in release-out"
           mkdir -p release-out
           cp "${APK_SRC}" "release-out/Screen-RecorderX-${INPUT_TAG}.apk"

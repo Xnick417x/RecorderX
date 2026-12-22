@@ -329,6 +329,8 @@ pub struct EncoderAttempt {
     pub is_software: bool,
 }
 
+pub const SW_AV1_MAX_LONG_SIDE: u32 = 1920;
+
 /// Builds the ordered fallback ladder preserving RecorderX's rules:
 /// - Explicit `Av1Software` tries aspect-fitted `c2.android.av1.encoder` rungs (<=1080p short edge, <=60fps) first.
 /// - Hardware codecs try requested resolution + FPS first (PR #9 fix), then CBR->VBR, then AVC fallback.
@@ -349,8 +351,13 @@ pub fn build_encoder_fallback_ladder(cfg: &EngineConfig) -> Vec<EncoderAttempt> 
         let landscape = req_w >= req_h;
         let sw_fps = req_fps.min(60);
         for &cap_short in &[1080_u32, 720, 480] {
-            let s = short_side.min(cap_short);
-            let l = (((s as f64) * (long_side as f64)) / (short_side.max(1) as f64)).round() as u32;
+            let mut s = short_side.min(cap_short);
+            let mut l = (((s as f64) * (long_side as f64)) / (short_side.max(1) as f64)).round() as u32;
+            // The software encoder refuses anything over 1920 on either side
+            if l > SW_AV1_MAX_LONG_SIDE {
+                l = SW_AV1_MAX_LONG_SIDE;
+                s = (((l as f64) * (short_side as f64)) / (long_side as f64)).round() as u32;
+            }
             let (w, h) = if landscape {
                 (align_down(l, 2), align_down(s, 2))
             } else {
@@ -512,7 +519,7 @@ mod tests {
         };
         let ladder = build_encoder_fallback_ladder(&cfg);
         assert_eq!(ladder[0].codec_name, Some("c2.android.av1.encoder"));
-        assert_eq!(ladder[0].width, 1080);
+        assert_eq!((ladder[0].width, ladder[0].height), (872, 1920));
         assert_eq!(ladder[0].fps, 60);
         assert_eq!(ladder.last().unwrap().mime, "video/avc");
     }

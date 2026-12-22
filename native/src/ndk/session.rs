@@ -474,10 +474,17 @@ impl NativeRecordingSession {
             let _ = h.join();
         }
 
+        // Map the stop time onto the file's clock (pauses removed) for the last video frame
+        let end_pts_us = self.shared.muxer_lock.lock().ok().and_then(|mut st| {
+            st.coord
+                .muxer_started
+                .then(|| st.coord.timeline.finalize_muxer_pts(stop_now, true))
+        });
+
         // Explicitly stop and drop fMP4 muxer so final fragment & mfra index are synced
         if let Ok(mut io) = self.shared.muxer_io.lock() {
             if let Some(mut muxer) = io.take() {
-                if let Err(e) = muxer.stop() {
+                if let Err(e) = muxer.stop_at(end_pts_us) {
                     log_w!("fMP4 stop warning: {e}");
                 } else {
                     log_i!("fMP4 finalized cleanly ({} fragments)", muxer.flushed_fragments());

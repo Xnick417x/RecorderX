@@ -62,6 +62,7 @@ public class CameraOverlayController {
         }
     }
 
+    private static final int DEFAULT_X_DP = 24;
     public static final int SHAPE_CIRCLE = 0;
     public static final int SHAPE_ROUNDED_RECT = 1;
     public static final int SHAPE_SQUARE = 2;
@@ -223,8 +224,8 @@ public class CameraOverlayController {
         }
 
         params.gravity = Gravity.TOP | Gravity.START;
-        params.x = clampX(prefs.getInt("cam_x", dpToPx(24)), widthPx);
-        params.y = clampY(prefs.getInt("cam_y", dpToPx(120)), heightPx);
+        params.x = clampX(prefs.getInt("cam_x", dpToPx(DEFAULT_X_DP)), widthPx);
+        params.y = clampY(prefs.getInt("cam_y", defaultY(heightPx)), heightPx);
 
         rootLayout = new FrameLayout(context);
         rootLayout.setLayoutParams(new ViewGroup.LayoutParams(widthPx, heightPx));
@@ -527,8 +528,8 @@ public class CameraOverlayController {
         if (rootLayout != null) {
             rootLayout.setAlpha(1f);
             if (params != null) {
-                params.x = dpToPx(20);
-                params.y = dpToPx(100);
+                params.x = dpToPx(DEFAULT_X_DP);
+                params.y = defaultY(getOverlayHeightPx());
             }
         }
         applyDimensionsAndStyle();
@@ -904,6 +905,13 @@ public class CameraOverlayController {
         Point size = new Point();
         windowManager.getDefaultDisplay().getRealSize(size);
         return Math.max(0, Math.min(x, size.x - width));
+    }
+
+    // Halfway down the screen, clear of the widgets and app bars at the top
+    private int defaultY(int height) {
+        Point size = new Point();
+        windowManager.getDefaultDisplay().getRealSize(size);
+        return (size.y - height) / 2;
     }
 
     private int clampY(int y, int height) {

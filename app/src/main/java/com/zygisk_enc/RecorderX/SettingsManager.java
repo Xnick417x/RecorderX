@@ -5,6 +5,8 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.graphics.RectF;
 import android.hardware.display.DisplayManager;
+import android.media.MediaCodecInfo;
+import android.media.MediaCodecList;
 import android.media.MediaFormat;
 import android.media.projection.MediaProjectionConfig;
 import android.media.projection.MediaProjectionManager;
@@ -32,6 +34,7 @@ public class SettingsManager {
     private static final String KEY_SAVE_DISPLAY_PATH = "save_display_path";
     public static final int FPS_DYNAMIC_INDEX = 5;
     public static final int BITRATE_DYNAMIC_INDEX = 6;
+    private static Boolean hardwareAv1Encoder;
     public static final int BUBBLE_REC_VISIBLE = 0;
     public static final int BUBBLE_REC_AUTO_HIDE = 1;
     public static final int BUBBLE_REC_INVISIBLE_TAP = 2;
@@ -320,6 +323,37 @@ public class SettingsManager {
         int alignedW = alignDimension(rawWidth, Math.max(2, widthAlignment));
         int alignedH = alignDimension(rawHeight, Math.max(2, heightAlignment));
         return new int[]{alignedW, alignedH};
+    }
+
+    // Shrinks a size to what software AV1 accepts when no hardware AV1 encoder will be used
+    public int[] fitToSelectedCodec(int[] dims) {
+        int codec = getCodec();
+        if (codec != 3 && (codec != 2 || hasHardwareAv1Encoder())) {
+            return dims;
+        }
+        int shortSide = Math.min(dims[0], dims[1]);
+        int longSide = Math.max(dims[0], dims[1]);
+        double scale = Math.min(1.0, Math.min(1080.0 / shortSide, 1920.0 / longSide));
+        if (scale >= 1.0) {
+            return dims;
+        }
+        return new int[]{
+                (int) Math.round(dims[0] * scale) / 2 * 2,
+                (int) Math.round(dims[1] * scale) / 2 * 2};
+    }
+
+    private static boolean hasHardwareAv1Encoder() {
+        if (hardwareAv1Encoder == null) {
+            boolean found = false;
+            for (MediaCodecInfo info : new MediaCodecList(MediaCodecList.REGULAR_CODECS).getCodecInfos()) {
+                if (!info.isEncoder() || !info.isHardwareAccelerated()) continue;
+                for (String type : info.getSupportedTypes()) {
+                    found |= MediaFormat.MIMETYPE_VIDEO_AV1.equalsIgnoreCase(type);
+                }
+            }
+            hardwareAv1Encoder = found;
+        }
+        return hardwareAv1Encoder;
     }
 
     private boolean isLandscapeSelected() {

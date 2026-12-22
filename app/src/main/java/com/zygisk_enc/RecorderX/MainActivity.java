@@ -397,6 +397,7 @@ public class MainActivity extends AppCompatActivity {
         int[] dims = settings.getCaptureMode() == SettingsManager.CAPTURE_MODE_CUSTOM_AREA
                 ? settings.getCropAreaDimensions(16, 16)
                 : settings.getResolutionDimensions(settings.getResolution(), 2, 2);
+        dims = settings.fitToSelectedCodec(dims);
         String fpsStr = settings.isDynamicFps()
                 ? (dynLabel + "(" + settings.getDynamicMaxFps() + ")")
                 : String.valueOf(settings.getFpsValue());

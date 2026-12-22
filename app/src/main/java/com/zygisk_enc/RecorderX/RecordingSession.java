@@ -243,6 +243,7 @@ public class RecordingSession {
                     dims = settings.getResolutionDimensions(resIdx, 2, 2);
                 }
 
+                dims = settings.fitToSelectedCodec(dims);
                 requestedWidth = dims[0];
                 requestedHeight = dims[1];
                 requestedFps = settings.getFpsValue();

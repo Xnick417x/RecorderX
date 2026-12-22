@@ -391,7 +391,7 @@ public class RecordingSession {
     }
 
     private String buildOutputFilename() {
-        String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss", Locale.getDefault()).format(new Date());
+        String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(new Date());
         String rawTemplate = settings.getNamingTemplate();
         String nativeName = NativeRecordingEngine.formatRecordingFilename(rawTemplate, timestamp);
         if (nativeName != null && !nativeName.isEmpty()) {
@@ -824,7 +824,7 @@ public class RecordingSession {
 
     private void saveScreenshotToDisk(Bitmap bitmap) {
         if (bitmap == null || bitmap.isRecycled()) return;
-        String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss", Locale.getDefault()).format(new Date());
+        String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(new Date());
         String fileName = "Screenshot_" + timestamp + ".png";
 
         Uri insertedUri = null;

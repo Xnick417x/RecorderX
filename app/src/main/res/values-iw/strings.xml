@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">החלק שמאלה או ימינה לכל מקום מעל אזור הכותרת של Screen RecorderX כדי לעבור בין 12 צבעי הדגשה מדהימים של נושא!</string>
     <string name="btn_got_it">הבנתי</string>
     <string name="camera_front">חזית</string>
-    <string name="camera_back">חזרה</string>
+    <string name="camera_back">אחורית</string>
     <string name="toast_front_camera">מצלמה קדמית</string>
     <string name="toast_back_camera">מצלמה אחורית</string>
     <string name="camera_shape_circle">מעגל</string>

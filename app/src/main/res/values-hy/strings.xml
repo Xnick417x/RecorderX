@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Սահեցրեք ձախ կամ աջ Screen RecorderX վերնագրի տարածքի վրա ցանկացած վայրում՝ թեմայի շեշտադրման 12 շքեղ գույների միջև:</string>
     <string name="btn_got_it">Հասկացա</string>
     <string name="camera_front">Ճակատ</string>
-    <string name="camera_back">Ետ</string>
+    <string name="camera_back">Հետևի</string>
     <string name="toast_front_camera">Առջևի տեսախցիկ</string>
     <string name="toast_back_camera">Հետևի տեսախցիկ</string>
     <string name="camera_shape_circle">Շրջանակ</string>

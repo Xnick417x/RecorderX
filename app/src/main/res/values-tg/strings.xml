@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Дар майдони сарлавҳаи Screen RecorderX дар ҳама ҷо ба чап ё рост лағжед, то дар байни 12 ранги аксенти зебои мавзӯъ гузаред!</string>
     <string name="btn_got_it">Фаҳмидам</string>
     <string name="camera_front">Пеш</string>
-    <string name="camera_back">Бозгашт</string>
+    <string name="camera_back">Қафо</string>
     <string name="toast_front_camera">Камераи пеши</string>
     <string name="toast_back_camera">Камераи қафо</string>
     <string name="camera_shape_circle">Доира</string>

@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Screen RecorderX 제목 영역 어디에서나 왼쪽이나 오른쪽으로 스와이프하면 12가지 멋진 테마 강조 색상이 순환됩니다!</string>
     <string name="btn_got_it">알았어</string>
     <string name="camera_front">전면</string>
-    <string name="camera_back">뒤로</string>
+    <string name="camera_back">후면</string>
     <string name="toast_front_camera">전면 카메라</string>
     <string name="toast_back_camera">후면 카메라</string>
     <string name="camera_shape_circle">서클</string>

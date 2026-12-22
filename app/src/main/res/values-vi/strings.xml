@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Vuốt sang trái hoặc phải ở bất kỳ đâu trên khu vực tiêu đề Screen RecorderX để chuyển đổi giữa 12 màu nhấn chủ đề tuyệt đẹp!</string>
     <string name="btn_got_it">hiểu rồi</string>
     <string name="camera_front">phía trước</string>
-    <string name="camera_back">Quay lại</string>
+    <string name="camera_back">phía sau</string>
     <string name="toast_front_camera">Camera trước</string>
     <string name="toast_back_camera">Camera lùi</string>
     <string name="camera_shape_circle">vòng tròn</string>

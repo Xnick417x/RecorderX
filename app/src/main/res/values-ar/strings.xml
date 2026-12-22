@@ -96,8 +96,8 @@
     <string name="onboarding_swipe_title">🎨 اسحب لإعادة التلوين</string>
     <string name="onboarding_swipe_description">اسحب لليسار أو لليمين في أي مكان فوق منطقة عنوان Screen RecorderX للتنقل بين 12 لونًا رائعًا للموضوع!</string>
     <string name="btn_got_it">حصلت عليه</string>
-    <string name="camera_front">الجبهة</string>
-    <string name="camera_back">العودة</string>
+    <string name="camera_front">الأمامية</string>
+    <string name="camera_back">الخلفية</string>
     <string name="toast_front_camera">الكاميرا الأمامية</string>
     <string name="toast_back_camera">الكاميرا الخلفية</string>
     <string name="camera_shape_circle">دائرة</string>

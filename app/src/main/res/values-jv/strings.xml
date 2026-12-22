@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Gesek ngiwa utawa nengen ing ngendi wae ing area judhul Screen RecorderX kanggo muter ing antarane 12 warna aksen tema sing apik banget!</string>
     <string name="btn_got_it">Wis</string>
     <string name="camera_front">Ngarep</string>
-    <string name="camera_back">Mbalik</string>
+    <string name="camera_back">Mburi</string>
     <string name="toast_front_camera">Kamera ngarep</string>
     <string name="toast_back_camera">Kamera mburi</string>
     <string name="camera_shape_circle">Lingkaran</string>

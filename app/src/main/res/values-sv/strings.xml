@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Svep åt vänster eller höger var som helst över Screen RecorderX-titelområdet för att växla mellan 12 underbara temaaccentfärger!</string>
     <string name="btn_got_it">Jag förstår</string>
     <string name="camera_front">Framsida</string>
-    <string name="camera_back">Tillbaka</string>
+    <string name="camera_back">Baksida</string>
     <string name="toast_front_camera">Främre kamera</string>
     <string name="toast_back_camera">Bakre kamera</string>
     <string name="camera_shape_circle">Cirkel</string>

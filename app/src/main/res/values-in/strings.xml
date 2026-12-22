@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Gesek ke kiri atau kanan di mana saja pada area judul Screen RecorderX untuk beralih di antara 12 warna aksen tema yang menawan!</string>
     <string name="btn_got_it">Mengerti</string>
     <string name="camera_front">Depan</string>
-    <string name="camera_back">Kembali</string>
+    <string name="camera_back">Belakang</string>
     <string name="toast_front_camera">Kamera Depan</string>
     <string name="toast_back_camera">Kamera Belakang</string>
     <string name="camera_shape_circle">Lingkaran</string>

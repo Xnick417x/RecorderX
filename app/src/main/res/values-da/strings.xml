@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Stryg til venstre eller højre hvor som helst over Screen RecorderX-titelområdet for at skifte mellem 12 smukke temaaccentfarver!</string>
     <string name="btn_got_it">Fik det</string>
     <string name="camera_front">Foran</string>
-    <string name="camera_back">Tilbage</string>
+    <string name="camera_back">Bagpå</string>
     <string name="toast_front_camera">Forreste kamera</string>
     <string name="toast_back_camera">Bagside kamera</string>
     <string name="camera_shape_circle">Cirkel</string>

@@ -171,7 +171,7 @@ public class FeatureSettingsUiHelper {
             boolean topRow = i < 3;
             int colIdx = topRow ? i : (i - 3);
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
-            lp.setMargins(colIdx == 0 ? 0 : Math.round(6 * d), 0, 0, 0);
+            lp.setMarginStart(colIdx == 0 ? 0 : Math.round(6 * d));
             chip.setOnClickListener(v -> {
                 cam.setShape(shapeVal);
                 for (int j = 0; j < shapeButtons.length; j++) {
@@ -196,9 +196,11 @@ public class FeatureSettingsUiHelper {
         TextView btnFront = makeChipButton(activity.getString(R.string.camera_front), cam.isFrontCamera(), accent, isFrost);
         TextView btnBack = makeChipButton(activity.getString(R.string.camera_back), !cam.isFrontCamera(), accent, isFrost);
         LinearLayout.LayoutParams frontLp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
-        frontLp.setMargins(0, 0, Math.round(6 * d), Math.round(12 * d));
+        frontLp.setMarginEnd(Math.round(6 * d));
+        frontLp.bottomMargin = Math.round(12 * d);
         LinearLayout.LayoutParams backLp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
-        backLp.setMargins(Math.round(6 * d), 0, 0, Math.round(12 * d));
+        backLp.setMarginStart(Math.round(6 * d));
+        backLp.bottomMargin = Math.round(12 * d);
         btnFront.setOnClickListener(v -> {
             cam.setFrontCamera(true);
             styleChipButton(btnFront, true, accent, isFrost);
@@ -276,7 +278,7 @@ public class FeatureSettingsUiHelper {
             if (onUpdated != null) onUpdated.run();
         });
         LinearLayout.LayoutParams resetLp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
-        resetLp.rightMargin = Math.round(8 * d);
+        resetLp.setMarginEnd(Math.round(8 * d));
         footerRow.addView(btnReset, resetLp);
 
         TextView btnDone = makeChipButton(activity.getString(R.string.btn_done).toUpperCase(), true, accent, isFrost);

@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">在 Screen RecorderX 标题区域的任意位置向左或向右滑动即可在 12 种华丽的主题强调色之间循环！</string>
     <string name="btn_got_it">明白了</string>
     <string name="camera_front">正面</string>
-    <string name="camera_back">返回</string>
+    <string name="camera_back">背面</string>
     <string name="toast_front_camera">前置摄像头</string>
     <string name="toast_back_camera">后置摄像头</string>
     <string name="camera_shape_circle">圆</string>

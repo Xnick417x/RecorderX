@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Screen RecorderX タイトル領域上の任意の場所を左または右にスワイプして、12 個の豪華なテーマのアクセント カラーを切り替えます。</string>
     <string name="btn_got_it">わかりました</string>
     <string name="camera_front">フロント</string>
-    <string name="camera_back">戻る</string>
+    <string name="camera_back">リア</string>
     <string name="toast_front_camera">フロントカメラ</string>
     <string name="toast_back_camera">バックカメラ</string>
     <string name="camera_shape_circle">サークル</string>

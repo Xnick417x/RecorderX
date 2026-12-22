@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">អូសទៅឆ្វេង ឬទៅស្តាំកន្លែងណាក៏បានលើផ្ទៃចំណងជើង Screen RecorderX ដើម្បីរង្វង់រវាងពណ៌សង្កត់សំឡេងប្រធានបទដ៏ស្រស់ស្អាតចំនួន 12!</string>
     <string name="btn_got_it">យល់ហើយ។</string>
     <string name="camera_front">ខាងមុខ</string>
-    <string name="camera_back">ត្រឡប់មកវិញ</string>
+    <string name="camera_back">ខាងក្រោយ</string>
     <string name="toast_front_camera">កាមេរ៉ាខាងមុខ</string>
     <string name="toast_back_camera">កាមេរ៉ាខាងក្រោយ</string>
     <string name="camera_shape_circle">រង្វង់</string>

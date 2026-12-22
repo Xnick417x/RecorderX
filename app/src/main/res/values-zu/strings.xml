@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Swayiphela kwesokunxele noma kwesokudla noma yikuphi endaweni yesihloko se-Screen RecorderX ukuze ujikeleze phakathi kwemibala ye-accent yetimu engu-12 emihle!</string>
     <string name="btn_got_it">Ngiyitholile</string>
     <string name="camera_front">Ngaphambili</string>
-    <string name="camera_back">Emuva</string>
+    <string name="camera_back">Ngemuva</string>
     <string name="toast_front_camera">Ikhamera yangaphambili</string>
     <string name="toast_back_camera">Ikhamera Emuva</string>
     <string name="camera_shape_circle">Umbuthano</string>

@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Pühkige vasakule või paremale kõikjal üle Screen RecorderX pealkirja ala, et liikuda 12 suurepärase teemaaktsentvärvi vahel!</string>
     <string name="btn_got_it">Sain aru</string>
     <string name="camera_front">Esiosa</string>
-    <string name="camera_back">Tagasi</string>
+    <string name="camera_back">Tagaosa</string>
     <string name="toast_front_camera">Esikaamera</string>
     <string name="toast_back_camera">Tagakaamera</string>
     <string name="camera_shape_circle">Ring</string>

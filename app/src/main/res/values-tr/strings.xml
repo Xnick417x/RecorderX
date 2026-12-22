@@ -13,7 +13,7 @@
     <string name="btn_view_source">KAYNAK</string>
     <string name="btn_guide">REHBER</string>
     <string name="btn_open_recordings">SON KAYDI\nAÇ</string>
-    <string name="floating_controls_label">YÜZEN BUTEONLAR</string>
+    <string name="floating_controls_label">YÜZEN BUTONLAR</string>
     <string name="header_video_subsystem">VİDEO ALT SİSTEMİ</string>
     <string name="header_audio_subsystem">SES ALT SİSTEMİ</string>
 
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 muhteşem tema vurgu rengi arasında geçiş yapmak için Screen RecorderX başlık alanının herhangi bir yerinde sola veya sağa kaydırın!</string>
     <string name="btn_got_it">anladım</string>
     <string name="camera_front">Ön</string>
-    <string name="camera_back">Geri</string>
+    <string name="camera_back">Arka</string>
     <string name="toast_front_camera">Ön Kamera</string>
     <string name="toast_back_camera">Arka Kamera</string>
     <string name="camera_shape_circle">daire</string>

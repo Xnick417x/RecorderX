@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Scorri verso sinistra o destra in qualsiasi punto dell\'area del titolo di Screen RecorderX per scorrere tra 12 splendidi colori di accento del tema!</string>
     <string name="btn_got_it">Capito</string>
     <string name="camera_front">Fronte</string>
-    <string name="camera_back">Indietro</string>
+    <string name="camera_back">Retro</string>
     <string name="toast_front_camera">Fotocamera frontale</string>
     <string name="toast_back_camera">Fotocamera posteriore</string>
     <string name="camera_shape_circle">Cerchio</string>

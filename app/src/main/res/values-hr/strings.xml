@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Prijeđite prstom ulijevo ili udesno bilo gdje preko područja naslova Screen RecorderX da biste kružili između 12 prekrasnih tematskih boja!</string>
     <string name="btn_got_it">Shvaćam</string>
     <string name="camera_front">Prednja strana</string>
-    <string name="camera_back">natrag</string>
+    <string name="camera_back">Stražnja strana</string>
     <string name="toast_front_camera">Prednja kamera</string>
     <string name="toast_back_camera">Stražnja kamera</string>
     <string name="camera_shape_circle">krug</string>

@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 भव्य थीम उच्चारण रंगों के बीच चक्र करने के लिए Screen RecorderX शीर्षक क्षेत्र पर कहीं भी बाएं या दाएं स्वाइप करें!</string>
     <string name="btn_got_it">समझ गया</string>
     <string name="camera_front">सामने</string>
-    <string name="camera_back">वापस</string>
+    <string name="camera_back">पीछे</string>
     <string name="toast_front_camera">फ्रंट कैमरा</string>
     <string name="toast_back_camera">पिछला कैमरा</string>
     <string name="camera_shape_circle">घेरा</string>

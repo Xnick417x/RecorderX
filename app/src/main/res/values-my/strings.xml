@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Screen RecorderX ခေါင်းစဉ်ဧရိယာပေါ်မှ ဘယ် သို့မဟုတ် ညာသို့ ပွတ်ဆွဲပြီး လှပသော အပြင်အဆင် လေယူလေသိမ်းအရောင် 12 ခုကြားတွင် လည်ပတ်ပါ။</string>
     <string name="btn_got_it">ရပြီ။</string>
     <string name="camera_front">ရှေ့</string>
-    <string name="camera_back">ကျော</string>
+    <string name="camera_back">နောက်</string>
     <string name="toast_front_camera">ရှေ့ကင်မရာ</string>
     <string name="toast_back_camera">နောက်ကင်မရာ</string>
     <string name="camera_shape_circle">စက်ဝိုင်း</string>

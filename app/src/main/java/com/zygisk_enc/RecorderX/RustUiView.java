@@ -455,7 +455,7 @@ public class RustUiView extends View {
 
         // Shrink long translations up to 30% before cutting them off
         float textW = maxW > 0f ? textPaint.measureText(text) : 0f;
-        if (maxW > 0f && textW * 0.7f > maxW && align != RustUiBridge.ALIGN_CENTER && text.indexOf(' ') > 0) {
+        if (maxW > 0f && textW * 0.7f > maxW * 0.99f && align != RustUiBridge.ALIGN_CENTER && text.indexOf(' ') > 0) {
             drawTwoLineText(canvas, text, x, y, maxW, sizePx, align);
             return;
         }

@@ -402,7 +402,8 @@ public class MainActivity extends AppCompatActivity {
                 ? dynLabel
                 : ((settings.getBitrateValue() / 1_000_000) + "M");
         String modeStr = settings.getBitrateMode() == 1 ? "CBR" : "VBR";
-        return String.format(Locale.US, "%s • %d×%d • %s FPS • %s %s",
+        // Isolate translated parts so Arabic text cannot reorder the numbers
+        return String.format(Locale.US, "\u2068%s\u2069 • %d×%d • \u2068%s\u2069 FPS • \u2068%s\u2069 %s",
                 codecs[cIdx], dims[0], dims[1], fpsStr, brStr, modeStr);
     }
 
@@ -871,7 +872,7 @@ public class MainActivity extends AppCompatActivity {
         btn.setBackground(bg);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
-        lp.rightMargin = GlassStyleHelper.dpToPx(this, 8f);
+        lp.setMarginEnd(GlassStyleHelper.dpToPx(this, 8f));
         btn.setLayoutParams(lp);
         btn.setOnClickListener(onClick);
         return btn;
@@ -965,7 +966,7 @@ public class MainActivity extends AppCompatActivity {
         if (negativeRes != 0) {
             TextView neg = createDialogActionButton(getString(negativeRes), accent, false, v -> dlg.dismiss());
             LinearLayout.LayoutParams nlp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
-            nlp.rightMargin = GlassStyleHelper.dpToPx(this, 8f);
+            nlp.setMarginEnd(GlassStyleHelper.dpToPx(this, 8f));
             btnRow.addView(neg, nlp);
         }
         TextView pos = createDialogActionButton(getString(positiveRes), accent, true, v -> {
@@ -1048,7 +1049,7 @@ public class MainActivity extends AppCompatActivity {
         btnRow.setOrientation(LinearLayout.HORIZONTAL);
         TextView btnCancel = createDialogActionButton(getString(R.string.btn_cancel), accent, false, v -> dlg.dismiss());
         LinearLayout.LayoutParams clp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
-        clp.rightMargin = GlassStyleHelper.dpToPx(this, 8f);
+        clp.setMarginEnd(GlassStyleHelper.dpToPx(this, 8f));
         btnRow.addView(btnCancel, clp);
 
         TextView btnSave = createDialogActionButton(getString(R.string.btn_done), accent, true, v -> {

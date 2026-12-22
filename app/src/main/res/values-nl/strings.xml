@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Veeg ergens naar links of rechts over het Screen RecorderX-titelgebied om te schakelen tussen 12 prachtige thema-accentkleuren!</string>
     <string name="btn_got_it">Ik heb het</string>
     <string name="camera_front">Voorkant</string>
-    <string name="camera_back">Terug</string>
+    <string name="camera_back">Achterkant</string>
     <string name="toast_front_camera">Camera aan de voorkant</string>
     <string name="toast_back_camera">Achtercamera</string>
     <string name="camera_shape_circle">Cirkel</string>

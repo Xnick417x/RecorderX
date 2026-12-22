@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">انگشت خود را به سمت چپ یا راست در هر جایی روی ناحیه عنوان Screen RecorderX بکشید تا بین 12 رنگ برجسته تم زیبا حرکت کنید!</string>
     <string name="btn_got_it">متوجه شدم</string>
     <string name="camera_front">جلو</string>
-    <string name="camera_back">برگشت</string>
+    <string name="camera_back">پشت</string>
     <string name="toast_front_camera">دوربین جلو</string>
     <string name="toast_back_camera">دوربین پشت</string>
     <string name="camera_shape_circle">دایره</string>

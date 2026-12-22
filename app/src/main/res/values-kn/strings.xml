@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 ಬಹುಕಾಂತೀಯ ಥೀಮ್ ಉಚ್ಚಾರಣಾ ಬಣ್ಣಗಳ ನಡುವೆ ಸೈಕಲ್ ಮಾಡಲು Screen RecorderX ಶೀರ್ಷಿಕೆ ಪ್ರದೇಶದ ಮೇಲೆ ಎಲ್ಲಿಯಾದರೂ ಎಡಕ್ಕೆ ಅಥವಾ ಬಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ!</string>
     <string name="btn_got_it">ಅರ್ಥವಾಯಿತು</string>
     <string name="camera_front">ಮುಂಭಾಗ</string>
-    <string name="camera_back">ಹಿಂದೆ</string>
+    <string name="camera_back">ಹಿಂಭಾಗ</string>
     <string name="toast_front_camera">ಮುಂಭಾಗದ ಕ್ಯಾಮರಾ</string>
     <string name="toast_back_camera">ಹಿಂದಿನ ಕ್ಯಾಮೆರಾ</string>
     <string name="camera_shape_circle">ವೃತ್ತ</string>

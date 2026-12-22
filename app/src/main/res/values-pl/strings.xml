@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Przesuń palcem w lewo lub w prawo w dowolnym miejscu obszaru tytułu Screen RecorderX, aby przełączać się pomiędzy 12 wspaniałymi kolorami akcentów motywu!</string>
     <string name="btn_got_it">Rozumiem</string>
     <string name="camera_front">Przód</string>
-    <string name="camera_back">Powrót</string>
+    <string name="camera_back">Tył</string>
     <string name="toast_front_camera">Kamera przednia</string>
     <string name="toast_back_camera">Kamera tylna</string>
     <string name="camera_shape_circle">Okrąg</string>
@@ -223,7 +223,7 @@
     <string name="btn_done">GOTOWE</string>
     <string name="bubble_rec_mode_label">DYMEK PODCZAS NAGRYWANIA</string>
     <string name="bubble_rec_mode_hint">Tryb UKRYJ usuwa dymek podczas nagrywania; tryb DUCH sprawia, że zwinięty dymek jest niewidoczny na filmie, ale reaguje na dotyk. Przechwytywanie pojedynczej aplikacji ukrywa nakładki natywnie.</string>
-    <string name="stats_overlay_label">NAKŁADKA FPS / CPU / GPU W CZASIE RZECZYWISTYM</string>
+    <string name="stats_overlay_label">NAKŁADKA FPS / CPU / GPU NA ŻYWO</string>
     <string name="toast_stats_overlay_permission">Przyznaj uprawnienie „Wyświetlaj nad innymi aplikacjami”, aby pokazać nakładkę statystyk</string>
     <string name="capture_mode_label">TRYB PRZECHWYTYWANIA</string>
     <string name="crop_area_btn_select">WYBIERZ OBSZAR</string>

@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 sany ajaýyp mowzuk aksent reňkiniň arasynda aýlanmak üçin “Screen RecorderX” adynyň çäginden çepe ýa-da saga süýşüriň!</string>
     <string name="btn_got_it">Düşündim</string>
     <string name="camera_front">Öň tarapy</string>
-    <string name="camera_back">Yzyna</string>
+    <string name="camera_back">Yzky</string>
     <string name="toast_front_camera">Öň kamera</string>
     <string name="toast_back_camera">Yzky kamera</string>
     <string name="camera_shape_circle">Tegelek</string>

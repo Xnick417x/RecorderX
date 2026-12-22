@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Sveip til venstre eller høyre hvor som helst over Screen RecorderX-tittelområdet for å sykle mellom 12 nydelige temaaksentfarger!</string>
     <string name="btn_got_it">Skjønner det</string>
     <string name="camera_front">Foran</string>
-    <string name="camera_back">Tilbake</string>
+    <string name="camera_back">Bak</string>
     <string name="toast_front_camera">Frontkamera</string>
     <string name="toast_back_camera">Bakre kamera</string>
     <string name="camera_shape_circle">Sirkel</string>

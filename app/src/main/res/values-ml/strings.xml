@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 അതിമനോഹരമായ തീം ആക്സൻ്റ് നിറങ്ങൾക്കിടയിൽ സൈക്കിൾ ചെയ്യാൻ Screen RecorderX ടൈറ്റിൽ ഏരിയയിൽ എവിടെയും ഇടത്തോട്ടോ വലത്തോട്ടോ സ്വൈപ്പ് ചെയ്യുക!</string>
     <string name="btn_got_it">മനസ്സിലായി</string>
     <string name="camera_front">ഫ്രണ്ട്</string>
-    <string name="camera_back">തിരികെ</string>
+    <string name="camera_back">പിൻഭാഗം</string>
     <string name="toast_front_camera">മുൻ ക്യാമറ</string>
     <string name="toast_back_camera">പിൻ ക്യാമറ</string>
     <string name="camera_shape_circle">വൃത്തം</string>

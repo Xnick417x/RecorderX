@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 ta ajoyib mavzu aksan ranglari o‘rtasida aylanish uchun Screen RecorderX sarlavhasi maydonining istalgan joyida chap yoki o‘ngga suring!</string>
     <string name="btn_got_it">Tushundim</string>
     <string name="camera_front">Old</string>
-    <string name="camera_back">Orqaga</string>
+    <string name="camera_back">Orqa</string>
     <string name="toast_front_camera">Old kamera</string>
     <string name="toast_back_camera">Orqa kamera</string>
     <string name="camera_shape_circle">Doira</string>

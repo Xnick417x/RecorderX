@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Přejeďte prstem doleva nebo doprava kdekoli přes oblast názvu Screen RecorderX a přepínejte mezi 12 nádhernými barvami motivu!</string>
     <string name="btn_got_it">Rozumím</string>
     <string name="camera_front">Přední</string>
-    <string name="camera_back">Zpět</string>
+    <string name="camera_back">Zadní</string>
     <string name="toast_front_camera">Přední kamera</string>
     <string name="toast_back_camera">Zadní kamera</string>
     <string name="camera_shape_circle">Kruh</string>

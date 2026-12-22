@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Screen RecorderX гарчгийн талбарыг зүүн эсвэл баруун тийш шударна уу, 12 гоёмсог загварын өргөлтийн өнгө хооронд эргэлдэнэ!</string>
     <string name="btn_got_it">Ойлголоо</string>
     <string name="camera_front">Урд</string>
-    <string name="camera_back">Буцах</string>
+    <string name="camera_back">Ард</string>
     <string name="toast_front_camera">Урд камер</string>
     <string name="toast_back_camera">Арын камер</string>
     <string name="camera_shape_circle">Тойрог</string>

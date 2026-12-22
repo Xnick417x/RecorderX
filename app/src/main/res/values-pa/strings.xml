@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 ਸ਼ਾਨਦਾਰ ਥੀਮ ਐਕਸੈਂਟ ਰੰਗਾਂ ਦੇ ਵਿਚਕਾਰ ਚੱਕਰ ਲਗਾਉਣ ਲਈ Screen RecorderX ਸਿਰਲੇਖ ਖੇਤਰ ਵਿੱਚ ਕਿਤੇ ਵੀ ਖੱਬੇ ਜਾਂ ਸੱਜੇ ਸਵਾਈਪ ਕਰੋ!</string>
     <string name="btn_got_it">ਸਮਝ ਲਿਆ</string>
     <string name="camera_front">ਸਾਹਮਣੇ</string>
-    <string name="camera_back">ਵਾਪਸ</string>
+    <string name="camera_back">ਪਿੱਛੇ</string>
     <string name="toast_front_camera">ਫਰੰਟ ਕੈਮਰਾ</string>
     <string name="toast_back_camera">ਪਿਛਲਾ ਕੈਮਰਾ</string>
     <string name="camera_shape_circle">ਚੱਕਰ</string>

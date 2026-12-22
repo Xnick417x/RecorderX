@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Pyyhkäise vasemmalle tai oikealle missä tahansa Screen RecorderX-otsikkoalueen päällä vaihtaaksesi 12 upean teeman korostusvärin välillä!</string>
     <string name="btn_got_it">Selvä</string>
     <string name="camera_front">Edessä</string>
-    <string name="camera_back">Takaisin</string>
+    <string name="camera_back">Takana</string>
     <string name="toast_front_camera">Etukamera</string>
     <string name="toast_back_camera">Takakamera</string>
     <string name="camera_shape_circle">Ympyrä</string>

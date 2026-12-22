@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">ปัดไปทางซ้ายหรือขวาที่ใดก็ได้เหนือพื้นที่ชื่อ Screen RecorderX เพื่อวนไปมาระหว่างสีเน้นธีมอันงดงาม 12 สี!</string>
     <string name="btn_got_it">เข้าใจแล้ว</string>
     <string name="camera_front">ด้านหน้า</string>
-    <string name="camera_back">กลับ</string>
+    <string name="camera_back">ด้านหลัง</string>
     <string name="toast_front_camera">กล้องหน้า</string>
     <string name="toast_back_camera">กล้องหลัง</string>
     <string name="camera_shape_circle">วงกลม</string>

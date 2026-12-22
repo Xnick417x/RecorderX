@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Braukite kairėn arba dešinėn bet kur per Screen RecorderX pavadinimo sritį, kad pasirinktumėte 12 nuostabių temos akcentų spalvų!</string>
     <string name="btn_got_it">Supratau</string>
     <string name="camera_front">Priekyje</string>
-    <string name="camera_back">Atgal</string>
+    <string name="camera_back">Gale</string>
     <string name="toast_front_camera">Priekinė kamera</string>
     <string name="toast_back_camera">Galinė kamera</string>
     <string name="camera_shape_circle">Apskritimas</string>

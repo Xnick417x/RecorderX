@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 тамаша тақырып екпіні түстері арасында айналу үшін Screen RecorderX тақырып аймағының кез келген жерінде солға немесе оңға сырғытыңыз!</string>
     <string name="btn_got_it">Түсіндім</string>
     <string name="camera_front">Алдыңғы</string>
-    <string name="camera_back">Артқа</string>
+    <string name="camera_back">Артқы</string>
     <string name="toast_front_camera">Алдыңғы камера</string>
     <string name="toast_back_camera">Артқы камера</string>
     <string name="camera_shape_circle">Шеңбер</string>

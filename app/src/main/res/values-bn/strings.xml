@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12টি জমকালো থিম অ্যাকসেন্ট রঙের মধ্যে সাইকেল করতে Screen RecorderX শিরোনাম এলাকার যে কোনো জায়গায় বাম বা ডানদিকে সোয়াইপ করুন!</string>
     <string name="btn_got_it">বুঝেছি</string>
     <string name="camera_front">সামনে</string>
-    <string name="camera_back">ফিরে</string>
+    <string name="camera_back">পিছনে</string>
     <string name="toast_front_camera">সামনের ক্যামেরা</string>
     <string name="toast_back_camera">পিছনের ক্যামেরা</string>
     <string name="camera_shape_circle">বৃত্ত</string>

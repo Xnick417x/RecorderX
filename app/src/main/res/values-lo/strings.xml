@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">ປັດຊ້າຍ ຫຼືຂວາບ່ອນໃດກໍໄດ້ໃນພື້ນທີ່ຫົວຂໍ້ Screen RecorderX ເພື່ອວົງຮອບລະຫວ່າງ 12 ສີທີ່ເນັ້ນໃສ່ຫົວຂໍ້ທີ່ສວຍງາມ!</string>
     <string name="btn_got_it">ເຂົ້າໃຈແລ້ວ</string>
     <string name="camera_front">ດ້ານໜ້າ</string>
-    <string name="camera_back">ກັບຄືນໄປບ່ອນ</string>
+    <string name="camera_back">ດ້ານຫຼັງ</string>
     <string name="toast_front_camera">ກ້ອງໜ້າ</string>
     <string name="toast_back_camera">ກ້ອງຫຼັງ</string>
     <string name="camera_shape_circle">ວົງ</string>

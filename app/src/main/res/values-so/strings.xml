@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">U leexo bidix ama midig meel kasta oo ka sarreeya aagga ciwaanka ee Screen RecorderX si aad u wareegto inta u dhaxaysa 12 midab mawduuc oo qurux badan!</string>
     <string name="btn_got_it">Helay</string>
     <string name="camera_front">Hore</string>
-    <string name="camera_back">Dib u noqo</string>
+    <string name="camera_back">Gadaal</string>
     <string name="toast_front_camera">Kamarada hore</string>
     <string name="toast_back_camera">Kamarada danbe</string>
     <string name="camera_shape_circle">Goobaabin</string>

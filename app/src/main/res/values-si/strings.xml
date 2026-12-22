@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">අලංකාර තේමා උච්චාරණ වර්ණ 12ක් අතර චක්‍රය කිරීමට Screen RecorderX මාතෘකා ප්‍රදේශය හරහා ඕනෑම තැනක වමට හෝ දකුණට ස්වයිප් කරන්න!</string>
     <string name="btn_got_it">තේරුනා</string>
     <string name="camera_front">ඉදිරිපස</string>
-    <string name="camera_back">ආපසු</string>
+    <string name="camera_back">පසුපස</string>
     <string name="toast_front_camera">ඉදිරිපස කැමරාව</string>
     <string name="toast_back_camera">පසුපස කැමරාව</string>
     <string name="camera_shape_circle">කවය</string>

@@ -97,10 +97,10 @@
     <string name="onboarding_swipe_description">¡Desliza hacia la izquierda o hacia la derecha en cualquier lugar sobre el área de título de Screen RecorderX para alternar entre 12 magníficos colores de acento del tema!</string>
     <string name="btn_got_it">Lo tengo</string>
     <string name="camera_front">Frente</string>
-    <string name="camera_back">Atrás</string>
+    <string name="camera_back">Trasera</string>
     <string name="toast_front_camera">Cámara frontal</string>
     <string name="toast_back_camera">Cámara trasera</string>
-    <string name="camera_shape_circle">circulo</string>
+    <string name="camera_shape_circle">Círculo</string>
     <string name="camera_shape_rect">Rectángulo</string>
     <string name="camera_size_small">Pequeño</string>
     <string name="camera_size_medium">Medio</string>

@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Povlecite levo ali desno kjer koli nad območjem naslova Screen RecorderX, da preklapljate med 12 čudovitimi barvami poudarkov teme!</string>
     <string name="btn_got_it">Razumem</string>
     <string name="camera_front">Spredaj</string>
-    <string name="camera_back">Nazaj</string>
+    <string name="camera_back">Zadaj</string>
     <string name="toast_front_camera">Sprednja kamera</string>
     <string name="toast_back_camera">Zadnja kamera</string>
     <string name="camera_shape_circle">krog</string>

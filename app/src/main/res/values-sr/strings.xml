@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Превуците налево или надесно било где преко Screen RecorderX подручја наслова да бисте се пребацивали између 12 прекрасних боја акцента теме!</string>
     <string name="btn_got_it">Схватио сам</string>
     <string name="camera_front">Фронт</string>
-    <string name="camera_back">Назад</string>
+    <string name="camera_back">Задња</string>
     <string name="toast_front_camera">Предња камера</string>
     <string name="toast_back_camera">Задња камера</string>
     <string name="camera_shape_circle">Цирцле</string>

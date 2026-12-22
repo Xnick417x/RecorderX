@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Sleep links of regs enige plek oor die Screen RecorderX-titelarea om tussen 12 pragtige tema-aksentkleure te wissel!</string>
     <string name="btn_got_it">Het dit</string>
     <string name="camera_front">Voorkant</string>
-    <string name="camera_back">Terug</string>
+    <string name="camera_back">Agterkant</string>
     <string name="toast_front_camera">Voorste kamera</string>
     <string name="toast_back_camera">Agterste kamera</string>
     <string name="camera_shape_circle">Sirkel</string>

@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 అందమైన థీమ్ యాస రంగుల మధ్య సైకిల్ చేయడానికి Screen RecorderX టైటిల్ ఏరియాపై ఎక్కడైనా ఎడమ లేదా కుడికి స్వైప్ చేయండి!</string>
     <string name="btn_got_it">అర్థమైంది</string>
     <string name="camera_front">ముందు</string>
-    <string name="camera_back">వెనుకకు</string>
+    <string name="camera_back">వెనుక</string>
     <string name="toast_front_camera">ఫ్రంట్ కెమెరా</string>
     <string name="toast_back_camera">వెనుక కెమెరా</string>
     <string name="camera_shape_circle">సర్కిల్</string>

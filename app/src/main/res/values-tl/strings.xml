@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Mag-swipe pakaliwa o pakanan saanman sa lugar ng pamagat ng Screen RecorderX upang umikot sa pagitan ng 12 napakarilag na kulay ng accent ng tema!</string>
     <string name="btn_got_it">Nakuha ko</string>
     <string name="camera_front">harap</string>
-    <string name="camera_back">Bumalik</string>
+    <string name="camera_back">Likod</string>
     <string name="toast_front_camera">Harapang Kamera</string>
     <string name="toast_back_camera">Camera sa likod</string>
     <string name="camera_shape_circle">Bilog</string>

@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Csúsztassa az ujját balra vagy jobbra bárhol a Screen RecorderX címterületén, hogy váltson a 12 gyönyörű téma kiemelő szín között!</string>
     <string name="btn_got_it">Megvan</string>
     <string name="camera_front">Elöl</string>
-    <string name="camera_back">Vissza</string>
+    <string name="camera_back">Hátul</string>
     <string name="toast_front_camera">Elülső kamera</string>
     <string name="toast_back_camera">Hátsó kamera</string>
     <string name="camera_shape_circle">Kör</string>

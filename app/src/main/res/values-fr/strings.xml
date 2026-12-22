@@ -19,7 +19,7 @@
 
     <string name="resolution_label">RÉSOLUTION</string>
     <string name="bitrate_label">DÉBIT DE DONNÉES</string>
-    <string name="fps_label">IMAGES PAR SECONDES (FPS)</string>
+    <string name="fps_label">IMAGES PAR SECONDE (FPS)</string>
     <string name="video_codec_label">CODEC VIDÉO</string>
     <string name="bitrate_mode_label">MODE DÉBIT</string>
     <string name="orientation_label">ORIENTATION</string>
@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Faites glisser votre doigt vers la gauche ou la droite n\'importe où sur la zone de titre Screen RecorderX pour parcourir entre 12 superbes couleurs d\'accent de thème !</string>
     <string name="btn_got_it">Je l\'ai compris</string>
     <string name="camera_front">Avant</string>
-    <string name="camera_back">Retour</string>
+    <string name="camera_back">Arrière</string>
     <string name="toast_front_camera">Caméra frontale</string>
     <string name="toast_back_camera">Caméra arrière</string>
     <string name="camera_shape_circle">Cercle</string>

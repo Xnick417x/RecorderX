@@ -158,7 +158,7 @@ public class RequestCaptureActivity extends Activity {
             finish();
         });
         LinearLayout.LayoutParams dlp = new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
-        dlp.rightMargin = GlassStyleHelper.dpToPx(this, 8f);
+        dlp.setMarginEnd(GlassStyleHelper.dpToPx(this, 8f));
         btnRow.addView(btnDecline, dlp);
 
         TextView btnAccept = createDisclosureButton(getString(R.string.btn_accept), accent, true, v -> {

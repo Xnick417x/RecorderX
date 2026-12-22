@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Плъзнете наляво или надясно където и да е над областта за заглавие на Screen RecorderX, за да превключвате между 12 прекрасни цвята за акценти на темата!</string>
     <string name="btn_got_it">Разбрах</string>
     <string name="camera_front">Преден</string>
-    <string name="camera_back">Назад</string>
+    <string name="camera_back">Задна</string>
     <string name="toast_front_camera">Предна камера</string>
     <string name="toast_back_camera">Задна камера</string>
     <string name="camera_shape_circle">кръг</string>

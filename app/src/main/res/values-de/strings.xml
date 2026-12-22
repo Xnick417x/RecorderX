@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Wischen Sie irgendwo nach links oder rechts über den Screen RecorderX-Titelbereich, um zwischen 12 wunderschönen Themenakzentfarben zu wechseln!</string>
     <string name="btn_got_it">Verstanden</string>
     <string name="camera_front">Vorne</string>
-    <string name="camera_back">Zurück</string>
+    <string name="camera_back">Hinten</string>
     <string name="toast_front_camera">Frontkamera</string>
     <string name="toast_back_camera">Rückkamera</string>
     <string name="camera_shape_circle">Kreis</string>

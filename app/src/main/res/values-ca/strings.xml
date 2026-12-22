@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Fes lliscar el dit cap a l\'esquerra o cap a qualsevol part de l\'àrea del títol de Screen RecorderX per passar entre 12 colors d\'accent temàtics magnífics!</string>
     <string name="btn_got_it">Entenc</string>
     <string name="camera_front">Davant</string>
-    <string name="camera_back">Enrere</string>
+    <string name="camera_back">Darrere</string>
     <string name="toast_front_camera">Càmera frontal</string>
     <string name="toast_back_camera">Càmera posterior</string>
     <string name="camera_shape_circle">Cercle</string>

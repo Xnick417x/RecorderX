@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">በ12 የሚያማምሩ የገጽታ ማድመቂያ ቀለሞች መካከል ለመሽከርከር ከScreen RecorderX አርእስት በላይ ወደ ግራ ወይም ቀኝ ያንሸራትቱ።</string>
     <string name="btn_got_it">ገባኝ</string>
     <string name="camera_front">ፊት ለፊት</string>
-    <string name="camera_back">ተመለስ</string>
+    <string name="camera_back">የኋላ</string>
     <string name="toast_front_camera">የፊት ካሜራ</string>
     <string name="toast_back_camera">የኋላ ካሜራ</string>
     <string name="camera_shape_circle">ክብ</string>

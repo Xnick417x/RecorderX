@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Deslize para a esquerda ou para a direita em qualquer lugar na área de título do Screen RecorderX para alternar entre 12 lindas cores de destaque do tema!</string>
     <string name="btn_got_it">Entendi</string>
     <string name="camera_front">Frente</string>
-    <string name="camera_back">Voltar</string>
+    <string name="camera_back">Traseira</string>
     <string name="toast_front_camera">Câmera frontal</string>
     <string name="toast_back_camera">Câmera traseira</string>
     <string name="camera_shape_circle">Círculo</string>

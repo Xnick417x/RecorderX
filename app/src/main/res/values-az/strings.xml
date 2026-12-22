@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 möhtəşəm tema vurğu rəngləri arasında hərəkət etmək üçün Screen RecorderX başlıq sahəsinin istənilən yerinə sola və ya sağa sürüşdürün!</string>
     <string name="btn_got_it">Anladım</string>
     <string name="camera_front">Ön</string>
-    <string name="camera_back">Geri</string>
+    <string name="camera_back">Arxa</string>
     <string name="toast_front_camera">Ön kamera</string>
     <string name="toast_back_camera">Arxa Kamera</string>
     <string name="camera_shape_circle">Dairə</string>

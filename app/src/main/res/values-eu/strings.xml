@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Irristatu hatza ezkerrera edo eskuinera edonondik Screen RecorderX izenburuaren eremuan 12 gaiaren azentu kolore ederren artean ibiltzeko!</string>
     <string name="btn_got_it">Lortu</string>
     <string name="camera_front">Aurrealdea</string>
-    <string name="camera_back">Itzuli</string>
+    <string name="camera_back">Atzealdea</string>
     <string name="toast_front_camera">Aurrealdeko kamera</string>
     <string name="toast_back_camera">Atzeko kamera</string>
     <string name="camera_shape_circle">Zirkulua</string>

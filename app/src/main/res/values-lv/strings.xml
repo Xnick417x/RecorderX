@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Velciet pa kreisi vai pa labi jebkurā vietā virs Screen RecorderX virsraksta apgabala, lai pārvietotos starp 12 krāšņām motīvu akcenta krāsām!</string>
     <string name="btn_got_it">Sapratu</string>
     <string name="camera_front">Priekšpuse</string>
-    <string name="camera_back">Atpakaļ</string>
+    <string name="camera_back">Aizmugure</string>
     <string name="toast_front_camera">Priekšējā kamera</string>
     <string name="toast_back_camera">Aizmugurējā kamera</string>
     <string name="camera_shape_circle">Aplis</string>

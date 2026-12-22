@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">გადაფურცლეთ მარცხნივ ან მარჯვნივ სადმე Screen RecorderX სათაურის არეზე, რომ გადაიტანოთ ციკლი 12 მშვენიერი თემის აქცენტის ფერს შორის!</string>
     <string name="btn_got_it">გავიგე</string>
     <string name="camera_front">წინა</string>
-    <string name="camera_back">უკან</string>
+    <string name="camera_back">უკანა</string>
     <string name="toast_front_camera">წინა კამერა</string>
     <string name="toast_back_camera">უკანა კამერა</string>
     <string name="camera_shape_circle">წრე</string>

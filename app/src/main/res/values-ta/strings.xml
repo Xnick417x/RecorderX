@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">12 அழகான தீம் உச்சரிப்பு வண்ணங்களுக்கு இடையில் சுழற்சி செய்ய, Screen RecorderX தலைப்பு பகுதியில் எங்கும் இடது அல்லது வலதுபுறமாக ஸ்வைப் செய்யவும்!</string>
     <string name="btn_got_it">கிடைத்தது</string>
     <string name="camera_front">முன்</string>
-    <string name="camera_back">மீண்டும்</string>
+    <string name="camera_back">பின்</string>
     <string name="toast_front_camera">முன் கேமரா</string>
     <string name="toast_back_camera">பின் கேமரா</string>
     <string name="camera_shape_circle">வட்டம்</string>

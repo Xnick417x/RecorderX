@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Li ser qada sernavê Screen RecorderX li her deverek çep an rast bizivirin da ku di navbera 12 rengên devoka mijarê yên spehî de bizivirin!</string>
     <string name="btn_got_it">Fêm kir</string>
     <string name="camera_front">Pêşî</string>
-    <string name="camera_back">Vegere</string>
+    <string name="camera_back">Paş</string>
     <string name="toast_front_camera">Kamera pêş</string>
     <string name="toast_back_camera">Kamera Paşê</string>
     <string name="camera_shape_circle">Xelek</string>

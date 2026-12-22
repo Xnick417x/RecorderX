@@ -97,7 +97,7 @@
     <string name="onboarding_swipe_description">Glisați la stânga sau la dreapta oriunde peste zona de titlu al Screen RecorderX pentru a comuta între 12 culori de accent minunate ale temei!</string>
     <string name="btn_got_it">Am înțeles</string>
     <string name="camera_front">Față</string>
-    <string name="camera_back">Înapoi</string>
+    <string name="camera_back">Spate</string>
     <string name="toast_front_camera">Camera frontală</string>
     <string name="toast_back_camera">Camera din spate</string>
     <string name="camera_shape_circle">Cercul</string>

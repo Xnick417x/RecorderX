@@ -70,24 +70,13 @@ public class ControlCenterWidgetProvider extends AppWidgetProvider {
             } else {
                 boolean nextState = !settingsManager.isCameraOverlayEnabled();
                 settingsManager.setCameraOverlayEnabled(nextState);
-
-                if (RecorderService.isRecording()) {
-                    if (nextState) {
-                        CameraOverlayController.getInstance(localizedContext).show();
-                    } else {
-                        CameraOverlayController.getInstance(localizedContext).dismiss();
-                    }
-                    RecorderService service = RecorderService.getInstance();
-                    if (service != null) {
-                        service.updateCameraState();
-                    }
-                    Toast.makeText(localizedContext, nextState ? R.string.toast_camera_on : R.string.toast_camera_off, Toast.LENGTH_SHORT).show();
-                } else {
-                    if (CameraOverlayController.isOverlayShowing()) {
-                        CameraOverlayController.getInstance(localizedContext).dismiss();
-                    }
-                    Toast.makeText(localizedContext, nextState ? R.string.toast_camera_armed : R.string.toast_camera_off, Toast.LENGTH_SHORT).show();
+                RecorderService service = RecorderService.getInstance();
+                if (service != null) {
+                    service.setFacecamEnabled(nextState);
                 }
+                int onToast = CameraOverlayController.isOverlayShowing()
+                        ? R.string.toast_camera_on : R.string.toast_camera_armed;
+                Toast.makeText(localizedContext, nextState ? onToast : R.string.toast_camera_off, Toast.LENGTH_SHORT).show();
             }
             updateAllWidgets(localizedContext);
         } else if (ACTION_TOGGLE_ORIENT.equals(action)) {

@@ -87,6 +87,7 @@ public class RecorderService extends Service {
     private android.media.projection.MediaProjection pendingProjection;
     private android.media.projection.MediaProjection.Callback pendingProjectionCallback;
     private android.content.BroadcastReceiver screenOffReceiver;
+    private android.content.BroadcastReceiver standbyScreenReceiver;
     private Object thermalListener;
     private int baselineVideoBitrateBps = 0;
     private int activeThermalScalePct = 100;
@@ -242,9 +243,97 @@ public class RecorderService extends Service {
             manager.cancel(NOTIFICATION_ID);
         }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-            startForeground(IDLE_NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
+            int type = resolveStandbyForegroundServiceTypes(this, isStandbyFacecamArmed());
+            try {
+                startForeground(IDLE_NOTIFICATION_ID, notification, type);
+            } catch (RuntimeException e) {
+                if (type == ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE) throw e;
+                Log.w(TAG, "Standby camera access denied: " + e.getMessage());
+                startForeground(IDLE_NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE);
+            }
         } else {
             startForeground(IDLE_NOTIFICATION_ID, notification);
+        }
+    }
+
+    // Android 14+ blocks background camera use unless the service type includes it
+    @androidx.annotation.VisibleForTesting
+    static int resolveStandbyForegroundServiceTypes(Context context, boolean facecamArmed) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            return 0;
+        }
+        int type = ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE;
+        if (facecamArmed && hasCameraPermission(context)) {
+            type |= ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA;
+        }
+        return type;
+    }
+
+    private static boolean hasCameraPermission(Context context) {
+        return androidx.core.content.ContextCompat.checkSelfPermission(context, android.Manifest.permission.CAMERA)
+                == android.content.pm.PackageManager.PERMISSION_GRANTED;
+    }
+
+    private boolean isStandbyFacecamArmed() {
+        return floatingController != null && !isBubbleHidden
+                && new SettingsManager(this).isCameraOverlayEnabled()
+                && hasOverlayPermission() && hasCameraPermission(this);
+    }
+
+    private boolean isScreenOnAndUnlocked() {
+        android.os.PowerManager pm = (android.os.PowerManager) getSystemService(Context.POWER_SERVICE);
+        android.app.KeyguardManager km = (android.app.KeyguardManager) getSystemService(Context.KEYGUARD_SERVICE);
+        return (pm == null || pm.isInteractive()) && (km == null || !km.isKeyguardLocked());
+    }
+
+    // Facecam stays visible in standby while enabled, except when screen is off
+    private void syncStandbyFacecam() {
+        if (isRecording || recordingSession != null || pendingStartRunnable != null) return;
+        if (isStandbyFacecamArmed() && isScreenOnAndUnlocked()) {
+            CameraOverlayController.getInstance(this).show();
+        } else if (CameraOverlayController.isOverlayShowing()) {
+            CameraOverlayController.getInstance(this).dismiss();
+        }
+    }
+
+    public void setFacecamEnabled(boolean enabled) {
+        new SettingsManager(this).setCameraOverlayEnabled(enabled);
+        if (isRecording || recordingSession != null || pendingStartRunnable != null) {
+            if (enabled && hasOverlayPermission() && hasCameraPermission(this)) {
+                CameraOverlayController.getInstance(this).show();
+            } else {
+                CameraOverlayController.getInstance(this).dismiss();
+            }
+        } else {
+            if (floatingController != null) {
+                createNotificationChannels();
+                startStandbyForeground(createStandbyNotification());
+            }
+            syncStandbyFacecam();
+        }
+        updateCameraState();
+        ControlCenterWidgetProvider.updateAllWidgets(this);
+    }
+
+    private void registerStandbyScreenReceiver() {
+        standbyScreenReceiver = new android.content.BroadcastReceiver() {
+            @Override
+            public void onReceive(Context ctx, Intent intent) {
+                syncStandbyFacecam();
+            }
+        };
+        android.content.IntentFilter filter = new android.content.IntentFilter(Intent.ACTION_SCREEN_OFF);
+        filter.addAction(Intent.ACTION_SCREEN_ON);
+        filter.addAction(Intent.ACTION_USER_PRESENT);
+        try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                registerReceiver(standbyScreenReceiver, filter, Context.RECEIVER_NOT_EXPORTED);
+            } else {
+                registerReceiver(standbyScreenReceiver, filter);
+            }
+        } catch (Exception e) {
+            Log.w(TAG, "Standby screen receiver registration skipped: " + e.getMessage());
+            standbyScreenReceiver = null;
         }
     }
 
@@ -309,6 +398,10 @@ public class RecorderService extends Service {
             createNotificationChannels();
             startStandbyForeground(createStandbyNotification());
             showOrEnsureFloatingController(false, true);
+            if (isStandbyFacecamArmed() && !CameraOverlayController.isOverlayShowing()) {
+                startStandbyForeground(createStandbyNotification());
+            }
+            syncStandbyFacecam();
         } else {
             dismissFloatingController();
             stopForeground(true);
@@ -326,7 +419,11 @@ public class RecorderService extends Service {
             showOrEnsureFloatingController(false, true);
             createNotificationChannels();
             startStandbyForeground(createStandbyNotification());
+            syncStandbyFacecam();
         } else {
+            if (CameraOverlayController.isOverlayShowing()) {
+                CameraOverlayController.getInstance(this).dismiss();
+            }
             dismissFloatingController();
             stopForeground(true);
             stopSelf();
@@ -375,6 +472,7 @@ public class RecorderService extends Service {
     public void onCreate() {
         super.onCreate();
         activeInstance = this;
+        registerStandbyScreenReceiver();
         RecordingRecoveryHelper.recoverIfNeeded(this);
     }
 
@@ -473,6 +571,7 @@ public class RecorderService extends Service {
         } else {
             createNotificationChannels();
             startStandbyForeground(createStandbyNotification());
+            syncStandbyFacecam();
         }
     }
 
@@ -820,9 +919,8 @@ public class RecorderService extends Service {
         Log.i(TAG, "Stopping recording service...");
         unregisterRecordingGuards();
 
-        if (CameraOverlayController.isOverlayShowing()) {
-            CameraOverlayController.getInstance(this).dismiss();
-        }
+        // Facecam closes with the recording and stays off until tapped on again
+        setFacecamEnabled(false);
         if (StatsOverlayController.isOverlayShowing()) {
             StatsOverlayController.getInstance(this).dismiss();
         }
@@ -1232,6 +1330,10 @@ public class RecorderService extends Service {
     public void onDestroy() {
         cancelPendingStart();
         unregisterRecordingGuards();
+        if (standbyScreenReceiver != null) {
+            try { unregisterReceiver(standbyScreenReceiver); } catch (Exception ignored) {}
+            standbyScreenReceiver = null;
+        }
         activeInstance = null;
         mainHandler.removeCallbacksAndMessages(null);
         projectionData = null;

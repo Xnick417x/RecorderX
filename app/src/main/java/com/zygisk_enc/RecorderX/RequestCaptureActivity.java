@@ -284,16 +284,12 @@ public class RequestCaptureActivity extends Activity {
         SettingsManager settingsManager = new SettingsManager(appContext);
         settingsManager.setCameraOverlayEnabled(true);
 
-        if (RecorderService.isRecording()) {
-            CameraOverlayController.getInstance(appContext).show();
-            RecorderService service = RecorderService.getInstance();
-            if (service != null) {
-                service.updateCameraState();
-            }
-            Toast.makeText(appContext, R.string.toast_camera_on, Toast.LENGTH_SHORT).show();
-        } else {
-            Toast.makeText(appContext, R.string.toast_camera_armed, Toast.LENGTH_SHORT).show();
+        RecorderService service = RecorderService.getInstance();
+        if (service != null) {
+            service.setFacecamEnabled(true);
         }
+        Toast.makeText(appContext, CameraOverlayController.isOverlayShowing()
+                ? R.string.toast_camera_on : R.string.toast_camera_armed, Toast.LENGTH_SHORT).show();
         ControlCenterWidgetProvider.updateAllWidgets(appContext);
     }
 

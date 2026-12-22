@@ -80,6 +80,18 @@ public class ServiceAndReceiversTest {
     }
 
     @Test
+    public void standbyForegroundTypesIncludeCameraOnlyWhenArmedAndGranted() {
+        int camera = ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA;
+        assertEquals(0, RecorderService.resolveStandbyForegroundServiceTypes(app, true) & camera);
+
+        Shadows.shadowOf(app).grantPermissions(Manifest.permission.CAMERA);
+        assertEquals(0, RecorderService.resolveStandbyForegroundServiceTypes(app, false) & camera);
+        int armed = RecorderService.resolveStandbyForegroundServiceTypes(app, true);
+        assertTrue((armed & camera) != 0);
+        assertTrue((armed & ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE) != 0);
+    }
+
+    @Test
     public void stateListenerRegistrationReceivesInitialAndUnregisteredStopsUpdates() {
         List<Boolean> events = new ArrayList<>();
         RecorderService.setRecordingForTesting(true);

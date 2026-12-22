@@ -356,15 +356,9 @@ public class FloatingController {
                     cameraController = CameraOverlayController.getInstance(context);
                 }
 
-                if (cameraController.isShowing()) {
-                    cameraController.dismiss();
-                    ((ImageView) v).setImageDrawable(new CameraIconDrawable(false, getAccentColor()));
-                } else {
-                    cameraController.show();
-                    ((ImageView) v).setImageDrawable(new CameraIconDrawable(true, getAccentColor()));
-                }
-                settings.setCameraOverlayEnabled(cameraController.isShowing());
-                ControlCenterWidgetProvider.updateAllWidgets(context);
+                // Toggle the saved state so a blocked camera can still be turned off
+                boolean enable = !settings.isCameraOverlayEnabled() && !cameraController.isShowing();
+                service.setFacecamEnabled(enable);
             });
 
             btnCamera.setOnLongClickListener(v -> {
@@ -385,10 +379,7 @@ public class FloatingController {
                     cameraController = CameraOverlayController.getInstance(context);
                 }
                 if (!cameraController.isShowing()) {
-                    cameraController.show();
-                    btnCamera.setImageDrawable(new CameraIconDrawable(true, getAccentColor()));
-                    settings.setCameraOverlayEnabled(true);
-                    ControlCenterWidgetProvider.updateAllWidgets(context);
+                    service.setFacecamEnabled(true);
                 }
                 showFacecamPopup();
                 return true;

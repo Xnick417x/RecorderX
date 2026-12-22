@@ -151,7 +151,7 @@
     <string name="widget_btn_portrait">БОСОО</string>
     <string name="widget_btn_landscape">ХЭВТЭЭ</string>
     <string name="widget_btn_audio_sys">СИСТЕМ</string>
-    <string name="widget_btn_audio_mix">СИСТЕМ+МИК</string>
+    <string name="widget_btn_audio_mix">СИС+МИК</string>
     <string name="widget_btn_audio_mic">МИК</string>
     <string name="widget_btn_audio_off">ХААХ</string>
     <string name="toast_audio_sys">Аудио: Систем (SYS)</string>

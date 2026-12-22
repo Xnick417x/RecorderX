@@ -1,6 +1,6 @@
 [package]
 name = "recorderx_engine"
-version = "3.2.3"
+version = "3.2.3-a"
 edition = "2021"
 description = "Zero-dependency Rust native NDK recording engine for Screen RecorderX (AMediaCodec, fMP4/MP4, AAudio, Zero-EGL Crop)"
 publish = false

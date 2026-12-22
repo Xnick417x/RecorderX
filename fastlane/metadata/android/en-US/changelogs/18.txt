@@ -1,0 +1,6 @@
+- Recordings appear by themselves after a crash, without reopening the app
+- Video now lasts as long as the sound on a still screen
+- Software AV1 records sharper and shows its real size
+- Facecam can be turned on and off without recording
+- Widget buttons are no longer cut off
+- More complete translations, with Hebrew and Indonesian fixed

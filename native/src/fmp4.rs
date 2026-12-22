@@ -371,6 +371,11 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
             frag_span_us >= MIN_FRAGMENT_DURATION_US
         } else if is_video && has_pending_video {
             frag_span_us >= MAX_FRAGMENT_DURATION_US
+        } else if self.tracks.iter().any(|t| t.config.is_video()) {
+            // A still screen yields no video, so audio alone must keep saving to disk.
+            !is_video
+                && frag_span_us >= MAX_FRAGMENT_DURATION_US
+                && self.tracks.iter().any(|t| !t.pending.is_empty())
         } else {
             !self.tracks.iter().any(|t| t.config.is_video())
                 && frag_span_us >= MIN_FRAGMENT_DURATION_US
@@ -392,12 +397,21 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
     }
 
     pub fn stop(&mut self) -> Result<(), String> {
+        self.stop_at(None)
+    }
+
+    /// Finalizes the file, holding the last video frame until `end_pts_us`. Android stops
+    /// repeating a still frame after about 10 repeats, so video can end long before audio.
+    pub fn stop_at(&mut self, end_pts_us: Option<i64>) -> Result<(), String> {
         if !self.started || self.stopped {
             return Ok(());
         }
         self.stopped = true;
         if self.tracks.iter().any(|t| !t.pending.is_empty()) {
             self.flush_fragment(None)?;
+        }
+        if let (Some(end), Some(first)) = (end_pts_us, self.first_pts_us) {
+            self.hold_last_video_frame((end - first).max(0));
         }
         if self.flushed_fragments > 0 && !self.finalize_as_standard_mp4() {
             // Fallback for non-seekable sinks: keep valid fMP4 with mfra seek index.
@@ -409,6 +423,19 @@ impl<S: Fmp4Sink> FragmentedMp4Muxer<S> {
             .sync_final()
             .map_err(|e| format!("fMP4 final sync failed: {e}"))?;
         Ok(())
+    }
+
+    fn hold_last_video_frame(&mut self, end_us: i64) {
+        for trk in self.tracks.iter_mut().filter(|t| t.config.is_video()) {
+            let end_ticks = us_to_ticks(end_us, trk.config.timescale() as u64);
+            let track_end = trk.first_decode_time.unwrap_or(0) + trk.total_media_duration;
+            if let Some(last) = trk.sample_durations.last_mut() {
+                let room = (u32::MAX - *last) as u64;
+                let extra = end_ticks.saturating_sub(track_end).min(room);
+                *last += extra as u32;
+                trk.total_media_duration += extra;
+            }
+        }
     }
 
     /// Zero-copy conversion from crash-safe fMP4 to a 100% standard non-fragmented MP4.
@@ -1741,6 +1768,77 @@ mod tests {
         assert_eq!(hvcc10[16] & 0x03, 1); // 4:2:0
         assert_eq!(hvcc10[17] & 0x07, 2); // 10-bit luma (minus8 = 2)
         assert_eq!(hvcc10[18] & 0x07, 2); // 10-bit chroma (minus8 = 2)
+    }
+
+    fn still_screen_muxer() -> (FragmentedMp4Muxer<Vec<u8>>, i32, i32) {
+        let mut muxer = FragmentedMp4Muxer::with_sink(Vec::<u8>::new());
+        let sps = [0, 0, 0, 1, 0x67, 0x64, 0x00, 0x2A, 0xAC, 0xD9];
+        let pps = [0, 0, 0, 1, 0x68, 0xEE, 0x3C, 0xB0];
+        let v = muxer
+            .add_track_config(TrackConfig::H264 {
+                width: 1080,
+                height: 2340,
+                fps: 60,
+                avcc: build_avcc_from_csd(&sps, Some(&pps)).unwrap(),
+                color: ColorMeta::bt709_sdr(),
+            })
+            .unwrap();
+        let a = muxer
+            .add_track_config(TrackConfig::Aac {
+                sample_rate: 44_100,
+                channels: 2,
+                bitrate_bps: 128_000,
+                asc: build_aac_asc(None, 44_100, 2),
+            })
+            .unwrap();
+        muxer.start().unwrap();
+        // Ten video frames, then only audio up to 10 seconds
+        for i in 0..10i64 {
+            let nal = [0, 0, 0, 1, if i == 0 { 0x65 } else { 0x41 }, 0x88, i as u8];
+            let flags = if i == 0 { BUFFER_FLAG_KEY_FRAME } else { 0 };
+            muxer.write_sample(v, &nal, i * 16_667, flags).unwrap();
+        }
+        for i in 0..430i64 {
+            muxer.write_sample(a, &[0x21, 0x10, 0x04], i * 23_220, 0).unwrap();
+        }
+        (muxer, v, a)
+    }
+
+    fn video_end_us(muxer: &FragmentedMp4Muxer<Vec<u8>>, v: i32) -> i64 {
+        let t = &muxer.tracks[v as usize];
+        let ticks = t.first_decode_time.unwrap() + t.total_media_duration;
+        assert_eq!(t.total_media_duration, t.sample_durations.iter().map(|&d| d as u64).sum::<u64>());
+        (ticks * 1_000_000 / t.config.timescale() as u64) as i64
+    }
+
+    #[test]
+    fn still_screen_video_lasts_until_stop() {
+        let (mut muxer, v, _) = still_screen_muxer();
+        muxer.stop_at(Some(10_000_000)).unwrap();
+        assert!((video_end_us(&muxer, v) - 10_000_000).abs() < 1_000);
+    }
+
+    #[test]
+    fn stop_time_before_the_last_frame_never_shortens_video() {
+        let (mut early, v, _) = still_screen_muxer();
+        early.stop_at(Some(50_000)).unwrap();
+        let (mut plain, _, _) = still_screen_muxer();
+        plain.stop().unwrap();
+        assert_eq!(video_end_us(&early, v), video_end_us(&plain, v));
+    }
+
+    #[test]
+    fn still_screen_keeps_saving_audio_and_resumes_in_sync() {
+        let (mut muxer, v, _) = still_screen_muxer();
+        assert!(muxer.flushed_fragments() >= 3);
+        let key = [0, 0, 0, 1, 0x65, 0x88, 0x01];
+        muxer.write_sample(v, &key, 10_000_000, BUFFER_FLAG_KEY_FRAME).unwrap();
+        muxer.stop_at(Some(12_000_000)).unwrap();
+        let t = &muxer.tracks[v as usize];
+        let before: u64 = t.sample_durations[..10].iter().map(|&d| d as u64).sum();
+        let start_us = (before * 1_000_000 / t.config.timescale() as u64) as i64;
+        assert!((start_us - 10_000_000).abs() < 1_000);
+        assert!((video_end_us(&muxer, v) - 12_000_000).abs() < 1_000);
     }
 
     #[test]

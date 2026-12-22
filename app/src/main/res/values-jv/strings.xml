@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">SWIPE kene</string>
     <string name="title_recorder">REKAMAN</string>
-    <string name="saved_in_path">Disimpen ing: /Film/RecorderX</string>
+    <string name="saved_in_path">Disimpen ing: /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (Paling kompatibel karo pemain liyane), H.265 (Highly komprèsi efisien), utawa AV1 (Sabanjure-generasi kualitas dhuwur).</string>
     <string name="guide_orientation_desc">Kunci rasio aspek video sing direkam dadi Otomatis, Potret (vertikal), utawa Lanskap (horizontal).</string>
     <string name="guide_resolution_desc">NATIVE njupuk ing resolusi pas layar. Jupuk kunci 4K, 2K, FHD, HD, lan SD menyang ukuran standar.</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Panyimpenan kosong ora cukup kanggo miwiti ngrekam</string>
     <string name="notif_low_storage_saved_title">Rekaman Disimpen Otomatis (Panyimpenan Kurang)</string>
     <string name="notif_screen_off_saved_title">Rekaman Disimpen (Layar Mati)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Perekam Layar X</string>
+    <string name="naming_token_timestamp">cap wektu</string>
     <string name="btn_about">BABAGAN</string>
     <string name="about_title">BABAGAN</string>
     <string name="about_body">Tulis ulang Rust open-source sing tangguh saka pangrekam layar Android snap24/RecorderX, didhukung dening mesin pangrekaman Rust NDK asli, muxer Fragmented MP4 (fMP4) murni Rust sing entheng lan tahan SIGKILL, pangrekaman 4K lan pangrekaman area, kanthi UI Rust terpadu mawa tema langsung AMOLED, Salju, lan Sabak ing siji APK — tanpa telemetri, tanpa iklan, tanpa pelacakan.</string>

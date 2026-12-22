@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Rohangan kosong teu cukup pikeun ngamimitian ngarékam</string>
     <string name="notif_low_storage_saved_title">Rékaman Disimpen Otomatis (Panyimpenan Lemah)</string>
     <string name="notif_screen_off_saved_title">Rékaman Disimpen (Layar Pareum)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Perekam Layar X</string>
+    <string name="naming_token_timestamp">cap waktu</string>
     <string name="btn_about">NGEUNAAN</string>
     <string name="about_title">NGEUNAAN</string>
     <string name="about_body">Tulis ulang Rust open-source anu tangguh tina parékam layar Android snap24/RecorderX, didayakeun ku mesin rékaman Rust NDK asli, muxer Fragmented MP4 (fMP4) Rust murni anu hampang tur tahan SIGKILL, rékaman 4K jeung rékaman aréa, kalawan antarmuka Rust ngahiji nu ngawengku téma AMOLED, Frost, jeung Slate langsung dina hiji APK — tanpa télémétri, tanpa iklan, tanpa palacakan.</string>

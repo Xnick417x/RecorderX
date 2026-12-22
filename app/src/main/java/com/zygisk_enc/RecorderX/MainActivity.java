@@ -376,7 +376,7 @@ public class MainActivity extends AppCompatActivity {
         rustUiView.setString(1, buildLiveSpecText());
         int[] cropDims = settings.getCropAreaDimensions(2, 2);
         rustUiView.setString(16, cropDims[0] + " × " + cropDims[1] + " px");
-        rustUiView.setString(67, settings.getNamingTemplate());
+        rustUiView.setString(67, localizeNamingToken(settings.getNamingTemplate()));
         rustUiView.setString(70, settings.getSaveDirectoryDisplayPath());
         rustUiView.setString(75, ShizukuHelper.getStatusText(this));
         rustUiView.setString(76, getString(ShizukuHelper.isActive(this)
@@ -1004,6 +1004,19 @@ public class MainActivity extends AppCompatActivity {
                 0);
     }
 
+    // Show the placeholder translated, but always store the fixed English token
+    private String localizeNamingToken(String template) {
+        return template.replace(SettingsManager.TIMESTAMP_TOKEN, getLocalizedNamingToken());
+    }
+
+    private String canonicalizeNamingToken(String template) {
+        return template.replace(getLocalizedNamingToken(), SettingsManager.TIMESTAMP_TOKEN);
+    }
+
+    private String getLocalizedNamingToken() {
+        return "{" + getString(R.string.naming_token_timestamp) + "}";
+    }
+
     private void showNamingTemplateDialog() {
         int accent = GlassStyleHelper.getActiveAccentColor(this);
         int pad = GlassStyleHelper.dpToPx(this, 12f);
@@ -1011,15 +1024,15 @@ public class MainActivity extends AppCompatActivity {
         Dialog dlg = createThemedDialog(getString(R.string.naming_template_label), card);
 
         TextView helper = new TextView(this);
-        helper.setText(R.string.naming_template_helper);
+        helper.setText(localizeNamingToken(getString(R.string.naming_template_helper)));
         helper.setTextColor(0xFFB4C0D0);
         helper.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f);
         helper.setPadding(0, 0, 0, GlassStyleHelper.dpToPx(this, 10f));
         card.addView(helper);
 
         EditText input = new EditText(this);
-        input.setText(settings.getRawNamingTemplate());
-        input.setHint("RecorderX_{timestamp}");
+        input.setText(localizeNamingToken(settings.getRawNamingTemplate()));
+        input.setHint(localizeNamingToken("RecorderX_" + SettingsManager.TIMESTAMP_TOKEN));
         input.setTextColor(Color.WHITE);
         input.setHintTextColor(0xFF7B8798);
         input.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f);
@@ -1039,7 +1052,7 @@ public class MainActivity extends AppCompatActivity {
         btnRow.addView(btnCancel, clp);
 
         TextView btnSave = createDialogActionButton(getString(R.string.btn_done), accent, true, v -> {
-            settings.setNamingTemplate(input.getText().toString().trim());
+            settings.setNamingTemplate(canonicalizeNamingToken(input.getText().toString().trim()));
             syncRustUi();
             dlg.dismiss();
         });

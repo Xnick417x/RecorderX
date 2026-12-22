@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Ձայնագրումը սկսելու համար ազատ տեղը բավարար չէ</string>
     <string name="notif_low_storage_saved_title">Ձայնագրությունն ավտոմատ պահպանվեց (քիչ տեղ)</string>
     <string name="notif_screen_off_saved_title">Ձայնագրությունը պահպանվեց (էկրանն անջատվել է)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Էկրանի ձայնագրիչ X</string>
+    <string name="naming_token_timestamp">ժամանակի դրոշմ</string>
     <string name="btn_about">ՄԱՍԻՆ</string>
     <string name="about_title">ՀԱՎԵԼՎԱԾԻ ՄԱՍԻՆ</string>
     <string name="about_body">Android-ի համար նախատեսված snap24/RecorderX էկրանի ձայնագրիչի հուսալի, բաց կոդով Rust վերագրում՝ սնուցվող Rust NDK բնիկ ձայնագրման շարժիչով, թեթև և SIGKILL-ակայուն մաքուր Rust Fragmented MP4 (fMP4) մուքսերով, 4K և տիրույթի ձայնագրմամբ, ինչպես նաև միասնական Rust միջերեսով՝ կենդանի AMOLED, Եղյամ և Գրաֆիտ թեմաներով մեկ APK-ում — զրո տելեմետրիա, զրո գովազդ, զրո հետևում։</string>

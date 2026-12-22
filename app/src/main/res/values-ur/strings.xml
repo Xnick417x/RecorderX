@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ریکارڈنگ شروع کرنے کے لیے کافی خالی جگہ نہیں ہے</string>
     <string name="notif_low_storage_saved_title">ریکارڈنگ خودکار محفوظ ہو گئی (کم اسٹوریج)</string>
     <string name="notif_screen_off_saved_title">ریکارڈنگ محفوظ ہو گئی (اسکرین بند)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">اسکرین ریکارڈر X</string>
+    <string name="naming_token_timestamp">ٹائم اسٹیمپ</string>
     <string name="btn_about">تعارف</string>
     <string name="about_title">تعارف</string>
     <string name="about_body">اینڈرائیڈ اسکرین ریکارڈر snap24/RecorderX کا ایک مضبوط، اوپن سورس Rust ورژن، جو مقامی Rust NDK ریکارڈنگ انجن، ہلکے پھلکے اور SIGKILL سے محفوظ خالص Rust Fragmented MP4 (fMP4) مَکسر، 4K کیپچر اور ایریا کیپچر سے لیس ہے، اور ایک ہی APK میں AMOLED، فراسٹ اور سلیٹ تھیمز کے ساتھ متحد Rust UI فراہم کرتا ہے — صفر ٹیلی میٹری، صفر اشتہارات، صفر ٹریکنگ۔</string>

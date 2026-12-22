@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">녹화를 시작할 여유 저장 공간이 부족합니다</string>
     <string name="notif_low_storage_saved_title">녹화 자동 저장됨 (저장 공간 부족)</string>
     <string name="notif_screen_off_saved_title">녹화 저장됨 (화면 꺼짐)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">화면 녹화 X</string>
+    <string name="naming_token_timestamp">날짜시간</string>
     <string name="btn_about">정보</string>
     <string name="about_title">정보</string>
     <string name="about_body">네이티브 Rust NDK 녹화 엔진, 가볍고 SIGKILL에도 안전한 순수 Rust 기반 조각화 MP4(fMP4) 먹서, 4K 캡처 및 영역 캡처를 탑재하고, 단일 APK 내에서 실시간 AMOLED, Frost, Slate 테마를 갖춘 통합 Rust UI를 제공하는 안정적인 오픈소스 Rust 재작성 Android 화면 녹화 앱 snap24/RecorderX입니다. 텔레메트리, 광고, 추적은 전혀 없습니다.</string>

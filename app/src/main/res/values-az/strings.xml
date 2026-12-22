@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Yazıya başlamaq üçün kifayət qədər boş yer yoxdur</string>
     <string name="notif_low_storage_saved_title">Yazı avtomatik saxlanıldı (Az saxlama yeri)</string>
     <string name="notif_screen_off_saved_title">Yazı saxlanıldı (Ekran söndü)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Ekran Yazıcısı X</string>
+    <string name="naming_token_timestamp">vaxt damğası</string>
     <string name="btn_about">HAQQINDA</string>
     <string name="about_title">HAQQINDA</string>
     <string name="about_body">Android ekran yazıcısı snap24/RecorderX-in dözümlü, açıq mənbəli Rust yenidən yazımı: yerli Rust NDK yazı mühərriki, yüngül və SIGKILL-ə davamlı xalis Rust Fragmented MP4 (fMP4) mukseri, 4K çəkiliş və sahə çəkilişi, tək APK-də canlı AMOLED, Şaxta və Şifer mövzuları ilə vahid Rust interfeysi — sıfır telemetriya, sıfır reklam, sıfır izləmə.</string>

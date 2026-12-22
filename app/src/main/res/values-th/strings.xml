@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">พื้นที่จัดเก็บว่างไม่เพียงพอที่จะเริ่มบันทึก</string>
     <string name="notif_low_storage_saved_title">บันทึกอัตโนมัติแล้ว (พื้นที่จัดเก็บเหลือน้อย)</string>
     <string name="notif_screen_off_saved_title">บันทึกวิดีโอแล้ว (หน้าจอดับ)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">บันทึกหน้าจอ X</string>
+    <string name="naming_token_timestamp">วันเวลา</string>
     <string name="btn_about">เกี่ยวกับ</string>
     <string name="about_title">เกี่ยวกับ</string>
     <string name="about_body">การเขียนโปรแกรมบันทึกหน้าจอ Android snap24/RecorderX ขึ้นใหม่ด้วย Rust ที่ทนทานและเป็นโอเพนซอร์ส ขับเคลื่อนด้วยเอ็นจินบันทึก Rust NDK เนทีฟ ตัวรวมไฟล์ Fragmented MP4 (fMP4) ด้วย Rust ล้วนที่เบาและทนต่อ SIGKILL การบันทึก 4K และการบันทึกเฉพาะพื้นที่ พร้อม UI Rust แบบรวมที่มีธีม AMOLED, ฟรอสต์ และสเลตแบบสดใน APK เดียว — ไร้การเก็บข้อมูล ไร้โฆษณา ไร้การติดตาม</string>

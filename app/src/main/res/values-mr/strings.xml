@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">रेकॉर्डिंग सुरू करण्यासाठी पुरेशी मोकळी जागा नाही</string>
     <string name="notif_low_storage_saved_title">रेकॉर्डिंग आपोआप सेव्ह केले (कमी स्टोरेज)</string>
     <string name="notif_screen_off_saved_title">रेकॉर्डिंग सेव्ह केले (स्क्रीन बंद)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">स्क्रीन रेकॉर्डर X</string>
+    <string name="naming_token_timestamp">टाइमस्टॅम्प</string>
     <string name="btn_about">माहिती</string>
     <string name="about_title">माहिती</string>
     <string name="about_body">नेटिव्ह Rust NDK रेकॉर्डिंग इंजिन, हलका आणि SIGKILL-प्रतिरोधक शुद्ध Rust फ्रॅगमेंटेड MP4 (fMP4) मक्सर, 4K कॅप्चर आणि क्षेत्र कॅप्चर यासह एकाच APK मध्ये लाइव्ह AMOLED, फ्रॉस्ट आणि स्लेट थीम्ससह एकसंध Rust UI असलेले Android स्क्रीन रेकॉर्डर snap24/RecorderX चे भक्कम, मुक्त-स्रोत Rust पुनर्लेखन — कोणतीही टेलिमेट्री नाही, जाहिराती नाहीत, ट्रॅकिंग नाही.</string>

@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Ààyè ọ̀fẹ́ kò tó láti bẹ̀rẹ̀ ìgbàsílẹ̀</string>
     <string name="notif_low_storage_saved_title">Ìgbàsílẹ̀ fipamọ́ fúnra rẹ̀ (Ààyè kéré)</string>
     <string name="notif_screen_off_saved_title">Ìgbàsílẹ̀ Fipamọ́ (Ìbòjú Pa)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Agbohunsilẹ Iboju X</string>
+    <string name="naming_token_timestamp">àmì àkókò</string>
     <string name="btn_about">NÍPA RẸ̀</string>
     <string name="about_title">NÍPA RẸ̀</string>
     <string name="about_body">Àtúnkọ Rust tó lágbára, tó ṣí sílẹ̀ ti agbohùn ìbòjú Android snap24/RecorderX, tí ẹ̀rọ ìgbàsílẹ̀ Rust NDK abínibí ń ṣiṣẹ́ rẹ̀, olùdàpọ̀ Fragmented MP4 (fMP4) Rust mímọ́ tó fúyẹ́ tí kò sì ṣeé pa pẹ̀lú SIGKILL, ìgbàsílẹ̀ 4K àti ìgbàsílẹ̀ agbègbè, pẹ̀lú ìrísí Rust kan ṣoṣo tó ní àkòrí AMOLED, Frost, àti Slate láàyè nínú APK kan ṣoṣo — kò sí ìtọ́pinpin dátà, kò sí ìpolówó, kò sí ìṣọ́ni.</string>

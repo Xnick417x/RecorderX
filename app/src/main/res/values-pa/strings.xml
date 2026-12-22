@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ਰਿਕਾਰਡਿੰਗ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਲੋੜੀਂਦੀ ਖਾਲੀ ਸਟੋਰੇਜ ਨਹੀਂ ਹੈ</string>
     <string name="notif_low_storage_saved_title">ਰਿਕਾਰਡਿੰਗ ਆਪਣੇ-ਆਪ ਸੇਵ ਹੋਈ (ਘੱਟ ਸਟੋਰੇਜ)</string>
     <string name="notif_screen_off_saved_title">ਰਿਕਾਰਡਿੰਗ ਸੇਵ ਹੋਈ (ਸਕ੍ਰੀਨ ਬੰਦ)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ਸਕ੍ਰੀਨ ਰਿਕਾਰਡਰ X</string>
+    <string name="naming_token_timestamp">ਟਾਈਮਸਟੈਂਪ</string>
     <string name="btn_about">ਬਾਰੇ</string>
     <string name="about_title">ਬਾਰੇ</string>
     <string name="about_body">Android ਸਕ੍ਰੀਨ ਰਿਕਾਰਡਰ snap24/RecorderX ਦਾ ਇੱਕ ਭਰੋਸੇਮੰਦ, ਓਪਨ-ਸੋਰਸ Rust ਪੁਨਰ-ਲੇਖਣ, ਜੋ ਨੇਟਿਵ Rust NDK ਰਿਕਾਰਡਿੰਗ ਇੰਜਣ, ਇੱਕ ਹਲਕੇ ਅਤੇ SIGKILL-ਸੁਰੱਖਿਅਤ ਸ਼ੁੱਧ Rust Fragmented MP4 (fMP4) ਮਕਸਰ, 4K ਕੈਪਚਰ ਅਤੇ ਖੇਤਰ ਕੈਪਚਰ ਦੁਆਰਾ ਸੰਚਾਲਿਤ ਹੈ, ਅਤੇ ਇੱਕੋ APK ਵਿੱਚ ਲਾਈਵ AMOLED, ਫ੍ਰੌਸਟ, ਅਤੇ ਸਲੇਟ ਥੀਮਾਂ ਦੇ ਨਾਲ ਇੱਕ ਏਕੀਕ੍ਰਿਤ Rust UI ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ — ਜ਼ੀਰੋ ਟੈਲੀਮੈਟਰੀ, ਜ਼ੀਰੋ ਵਿਗਿਆਪਨ, ਜ਼ੀਰੋ ਟਰੈਕਿੰਗ।</string>

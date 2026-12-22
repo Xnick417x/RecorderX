@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Kaydı başlatmak için yeterli boş depolama alanı yok</string>
     <string name="notif_low_storage_saved_title">Kayıt Otomatik Kaydedildi (Düşük Depolama)</string>
     <string name="notif_screen_off_saved_title">Kayıt Kaydedildi (Ekran Kapalı)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Ekran Kaydedici X</string>
+    <string name="naming_token_timestamp">zaman damgası</string>
     <string name="btn_about">HAKKINDA</string>
     <string name="about_title">HAKKINDA</string>
     <string name="about_body">Android ekran kaydedici snap24/RecorderX\'in dayanıklı, açık kaynaklı bir Rust yeniden yazımı; yerel Rust NDK kayıt motoru, hafif ve SIGKILL\'e dayanıklı saf Rust Fragmented MP4 (fMP4) birleştirici, 4K yakalama ve alan yakalama ile tek bir APK\'da canlı AMOLED, Buz ve Arduvaz temalarına sahip birleşik Rust arayüzüyle güçlendirilmiştir — sıfır telemetri, sıfır reklam, sıfır izleme.</string>

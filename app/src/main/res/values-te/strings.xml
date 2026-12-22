@@ -138,7 +138,7 @@
     <string name="toast_hardware_av1_not_found">హార్డ్‌వేర్ AV1 కనుగొనబడలేదు. సాఫ్ట్‌వేర్ AV1 మోడ్‌లో రికార్డ్ చేస్తోంది…</string>
     <string name="toast_codec_fallback">%1$sకి ఇక్కడ హార్డ్‌వేర్ ఎన్‌కోడర్ లేదు, బదులుగా %2$sలో రికార్డ్ చేస్తోంది.</string>
     <string name="toast_hardware_overloaded">హార్డ్‌వేర్ ఓవర్‌లోడ్ చేయబడింది. ఆటో-డౌన్‌గ్రేడ్ చేస్తోంది…</string>
-    <string name="toast_screenshot_saved">స్క్రీన్‌షాట్ పిక్చర్స్/రికార్డర్‌ఎక్స్‌లో సేవ్ చేయబడింది</string>
+    <string name="toast_screenshot_saved">స్క్రీన్‌షాట్ Pictures/RecorderX లో సేవ్ చేయబడింది</string>
     <string name="accessibility_desc">వీడియో క్యాప్చర్‌కు అంతరాయం కలగకుండా స్క్రీన్ రికార్డింగ్ సెషన్‌ల సమయంలో స్థానిక సిస్టమ్ స్క్రీన్‌షాట్‌లను ట్రిగ్గర్ చేయడానికి మాత్రమే ఉపయోగించబడుతుంది.</string>
     <string name="widget_quick_record_title">త్వరిత రికార్డ్</string>
     <string name="widget_control_center_title">కంట్రోల్ సెంటర్</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">రికార్డింగ్ ప్రారంభించడానికి తగినంత ఖాళీ నిల్వ లేదు</string>
     <string name="notif_low_storage_saved_title">రికార్డింగ్ స్వయంచాలకంగా సేవ్ చేయబడింది (తక్కువ నిల్వ)</string>
     <string name="notif_screen_off_saved_title">రికార్డింగ్ సేవ్ చేయబడింది (స్క్రీన్ ఆఫ్)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">స్క్రీన్ రికార్డర్ X</string>
+    <string name="naming_token_timestamp">టైమ్‌స్టాంప్</string>
     <string name="btn_about">గురించి</string>
     <string name="about_title">గురించి</string>
     <string name="about_body">Android స్క్రీన్ రికార్డర్ snap24/RecorderX యొక్క దృఢమైన, ఓపెన్-సోర్స్ Rust పునర్నిర్మాణం; స్థానిక Rust NDK రికార్డింగ్ ఇంజిన్, తేలికైన మరియు SIGKILL-రక్షిత స్వచ్ఛమైన-Rust Fragmented MP4 (fMP4) మక్సర్, 4K రికార్డింగ్ మరియు ప్రాంత రికార్డింగ్‌తో పాటు, ఒకే APKలో ప్రత్యక్ష AMOLED, Frost మరియు Slate థీమ్‌లతో కూడిన ఏకీకృత Rust UI — టెలిమెట్రీ లేదు, ప్రకటనలు లేవు, ట్రాకింగ్ లేదు.</string>

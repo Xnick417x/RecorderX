@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Недостаточно свободного места для начала записи</string>
     <string name="notif_low_storage_saved_title">Запись автосохранена (мало места)</string>
     <string name="notif_screen_off_saved_title">Запись сохранена (экран выключен)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Запись экрана X</string>
+    <string name="naming_token_timestamp">дата и время</string>
     <string name="btn_about">О ПРОГРАММЕ</string>
     <string name="about_title">О ПРОГРАММЕ</string>
     <string name="about_body">Отказоустойчивая версия Android-рекордера экрана snap24/RecorderX с открытым исходным кодом, переписанная на Rust. Работает на нативном движке записи Rust NDK, использует лёгкий и устойчивый к SIGKILL мультиплексор Fragmented MP4 (fMP4) на чистом Rust, поддерживает запись в 4K и запись области, а также единый интерфейс на Rust с живыми темами AMOLED, Иней и Сланец в одном APK — без телеметрии, без рекламы и без отслеживания.</string>

@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">འདིར་གཡུག་རོགས།</string>
     <string name="title_recorder">སྒྲ་འཇུག་བྱེད་མཁན།</string>
-    <string name="saved_in_path">ནང་དུ་ཉར་ཚགས་བྱས། /གློག་བརྙན།/བརྙན་ཕབ་ཆས་X</string>
+    <string name="saved_in_path">ནང་དུ་ཉར་ཚགས་བྱས། /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (རྩེད་མོ་བ་གཞན་དང་མཉམ་དུ་མཐུན་སྒྲིལ་ཆེ་ཤོས) དང་། ​​H.265 (བསྡམས་སྒྲིག ཕན་ནུས་མཐོ་པོ) ཡང་ན་ AV1 (མི་རབས་རྗེས་མའི་སྤུས་ཚད་མཐོ་པོ) བཅས་ཡིན།</string>
     <string name="guide_orientation_desc">སྒྲ་ཕབ་བྱས་པའི་བརྙན་འཕྲིན་གྱི་ཆ་ཚད་དེ་རང་འགུལ་དང་འདྲ་པར་(ལངས་པ)ཡང་ན་ཡུལ་ལྗོངས་(འཕྲེད་ལ་)ལ་བཀག་དགོས།</string>
     <string name="guide_resolution_desc">NATIVE ཡིས་ཁྱེད་ཀྱི་གློག་བརྙན་གྱི་གསལ་ཆ་ངེས་ཅན་ལ་འཛིན་ཐུབ། 4K, 2K, FHD, HD, དང་SD བཀག་སྡོམ་གྱི་པར་ཆས་ཚད་གཞི་ལྟར་འཛིན་ཐུབ།</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">སྒྲ་ཕབ་འགོ་འཛུགས་པར་ཉར་ཚགས་སྟོང་པ་འདང་ངེས་མེད།</string>
     <string name="notif_low_storage_saved_title">སྒྲ་ཕབ་རང་འགུལ་གྱིས་ཉར་ཟིན (ཉར་ཚགས་ཉུང་བ།)</string>
     <string name="notif_screen_off_saved_title">སྒྲ་ཕབ་ཉར་ཟིན (བརྙན་ཡོལ་བསད་ཟིན།)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">བརྙན་ཡོལ་སྒྲ་བརྙན་འཕབ་ཆས། X</string>
+    <string name="naming_token_timestamp">དུས་ཚོད་རྟགས།</string>
     <string name="btn_about">སྐོར།</string>
     <string name="about_title">སྐོར།</string>
     <string name="about_body">Android བརྙན་ཡོལ་སྒྲ་ཕབ་མཁན་ snap24/RecorderX ཡི་སྒུལ་ཤུགས་ཅན་དང་ཁ་ཕྱེ་བའི་འབྱུང་ཁུངས་ Rust བསྐྱར་འབྲི་ཞིག་སྟེ། རང་སའི་ Rust NDK སྒྲ་ཕབ་འཕྲུལ་འཁོར་དང་། ཡང་ཞིང་ SIGKILL ལ་འགོག་ཐུབ་པའི་ Rust གཙང་མའི་ Fragmented MP4 (fMP4) མཉམ་སྡེབ་ཆས། 4K འཛིན་ལེན་དང་ས་ཁོངས་འཛིན་ལེན་བཅས་ཀྱིས་ནུས་པ་སྤྲད་ཡོད་པ་དང་། APK གཅིག་གི་ནང་དུ་ AMOLED, Frost དང་ Slate བརྗོད་གཞི་གསོན་པོ་ལྡན་པའི་གཅིག་གྱུར་ Rust UI མཁོ་འདོན་བྱེད་ཀྱི་ཡོད། — གཞི་གྲངས་འཚོལ་བསྡུ་མེད་པ་དང་། ཁྱབ་བསྒྲགས་མེད་པ། རྗེས་འདེད་མེད་པ་བཅས་ཡིན།</string>

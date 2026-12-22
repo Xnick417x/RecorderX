@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nuk ka hapësirë të lirë të mjaftueshme për të nisur regjistrimin</string>
     <string name="notif_low_storage_saved_title">Regjistrimi u ruajt automatikisht (hapësirë e ulët)</string>
     <string name="notif_screen_off_saved_title">Regjistrimi u ruajt (ekrani u fik)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Regjistruesi i ekranit X</string>
+    <string name="naming_token_timestamp">vula kohore</string>
     <string name="btn_about">RRETH</string>
     <string name="about_title">RRETH</string>
     <string name="about_body">Një rishkrim i qëndrueshëm me burim të hapur në Rust i regjistruesit të ekranit Android snap24/RecorderX, i mundësuar nga një motor nativ regjistrimi Rust NDK, një mukser i lehtë Fragmented MP4 (fMP4) në Rust të pastër rezistent ndaj SIGKILL, regjistrim 4K dhe regjistrim zone, me një ndërfaqe të unifikuar Rust me temat AMOLED, Brymë dhe Rrasë në një APK të vetme — zero telemetri, zero reklama, zero gjurmim.</string>

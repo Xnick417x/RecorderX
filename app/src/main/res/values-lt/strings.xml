@@ -138,7 +138,7 @@
     <string name="toast_hardware_av1_not_found">Aparatinė įranga AV1 nerasta. Įrašymas programinės įrangos AV1 režimu…</string>
     <string name="toast_codec_fallback">%1$s neturi aparatinės įrangos koduotuvo, o įrašymas yra %2$s.</string>
     <string name="toast_hardware_overloaded">Perkrauta aparatūra. Automatinis ankstesnės versijos grąžinimas…</string>
-    <string name="toast_screenshot_saved">Ekrano kopija išsaugota „Pictures“ / „RecorderX“.</string>
+    <string name="toast_screenshot_saved">Ekrano kopija išsaugota Pictures/RecorderX.</string>
     <string name="accessibility_desc">Naudojama tik norint suaktyvinti savosios sistemos ekrano kopijas ekrano įrašymo seansų metu, nepertraukiant vaizdo įrašymo.</string>
     <string name="widget_quick_record_title">Greitas įrašymas</string>
     <string name="widget_control_center_title">Valdymo centras</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nepakanka laisvos vietos saugykloje įrašymui pradėti</string>
     <string name="notif_low_storage_saved_title">Įrašas automatiškai išsaugotas (mažai vietos)</string>
     <string name="notif_screen_off_saved_title">Įrašas išsaugotas (ekranas išjungtas)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Ekrano įrašymas X</string>
+    <string name="naming_token_timestamp">laiko žyma</string>
     <string name="btn_about">APIE</string>
     <string name="about_title">APIE</string>
     <string name="about_body">Atsparus atvirojo kodo Rust perrašytas Android ekrano įrašymo įrankis snap24/RecorderX su vietiniu Rust NDK įrašymo varikliu, lengvu ir SIGKILL atspariu grynu Rust Fragmented MP4 (fMP4) tankintuvu, 4K ir srities įrašymu bei vieninga Rust sąsaja su dinamiškomis AMOLED, Frost ir Slate temomis viename APK — jokios telemetrijos, jokių reklamų, jokio sekimo.</string>

@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">ПРЕВЛАЧИТЕ ОВДЕ</string>
     <string name="title_recorder">РЕЦОРДЕР</string>
-    <string name="saved_in_path">Сачувано у: /Мовиес/Screen RecorderX</string>
+    <string name="saved_in_path">Сачувано у: /Movies/RecorderX</string>
     <string name="guide_codec_desc">Х.264 (Најкомпатибилнији са другим плејерима), Х.265 (високо ефикасна компресија) или АВ1 (висок квалитет следеће генерације).</string>
     <string name="guide_orientation_desc">Закључајте размере снимљеног видеа на Аутоматски, Портрет (вертикално) или Пејзаж (хоризонтално).</string>
     <string name="guide_resolution_desc">НАТИВЕ снима у тачној резолуцији вашег екрана. 4К, 2К, ФХД, ХД и СД закључавање снимања до стандардних димензија.</string>
@@ -112,7 +112,7 @@
     <string name="channel_recorder_service">Сервис за снимање</string>
     <string name="channel_recording_saved">Снимак је сачуван</string>
     <string name="notification_saved_title">Снимак је сачуван</string>
-    <string name="notification_saved_text">Додирните да видите свој снимак у /Мовиес/Screen RecorderX</string>
+    <string name="notification_saved_text">Додирните да видите свој снимак у /Movies/RecorderX</string>
     <string name="notification_action_delete">Избриши</string>
     <string name="notification_active_title">Screen RecorderX је активан</string>
     <string name="notification_paused_title">Screen RecorderX је паузиран</string>
@@ -138,7 +138,7 @@
     <string name="toast_hardware_av1_not_found">Хардвер АВ1 није пронађен. Снимање у софтверском АВ1 режиму…</string>
     <string name="toast_codec_fallback">%1$s овде нема хардверски енкодер, већ снима у %2$s.</string>
     <string name="toast_hardware_overloaded">Хардвер је преоптерећен. Аутоматско враћање на старију верзију…</string>
-    <string name="toast_screenshot_saved">Снимак екрана сачуван у Пицтурес/Screen RecorderX</string>
+    <string name="toast_screenshot_saved">Снимак екрана сачуван у Pictures/RecorderX</string>
     <string name="accessibility_desc">Користи се искључиво за покретање матичних системских снимака екрана током сесија снимања екрана без прекидања снимања видео записа.</string>
     <string name="widget_quick_record_title">Брзо снимање</string>
     <string name="widget_control_center_title">Контролни центар</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Нема довољно слободног простора за почетак снимања</string>
     <string name="notif_low_storage_saved_title">Снимак аутоматски сачуван (мало простора)</string>
     <string name="notif_screen_off_saved_title">Снимак сачуван (екран угашен)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Снимач екрана X</string>
+    <string name="naming_token_timestamp">временска ознака</string>
     <string name="btn_about">О АПЛИКАЦИЈИ</string>
     <string name="about_title">О АПЛИКАЦИЈИ</string>
     <string name="about_body">Поуздана Rust верзија отвореног кода за Android снимач екрана snap24/RecorderX, покретана нативним Rust NDK погоном за снимање, лаганим муксером од чистог Rust-а за Fragmented MP4 (fMP4) отпорним на SIGKILL, уз 4K снимање и снимање области, са обједињеним Rust интерфејсом и живим темама AMOLED, Мраз и Шкриљац у једном APK-у — без телеметрије, без огласа, без праћења.</string>

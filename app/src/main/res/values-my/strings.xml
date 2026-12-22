@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">စတင်ရိုက်ကူးရန် လွတ်နေသော သိုလှောင်မှုနေရာ မလုံလောက်ပါ</string>
     <string name="notif_low_storage_saved_title">ရိုက်ကူးမှုကို အလိုအလျောက် သိမ်းဆည်းပြီး (သိုလှောင်မှုနည်းပါး)</string>
     <string name="notif_screen_off_saved_title">ရိုက်ကူးမှုကို သိမ်းဆည်းပြီး (ဖန်သားပြင်ပိတ်)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">မျက်နှာပြင် ရိုက်ကူးစက် X</string>
+    <string name="naming_token_timestamp">အချိန်တံဆိပ်</string>
     <string name="btn_about">အကြောင်းအရာ</string>
     <string name="about_title">အကြောင်းအရာ</string>
     <string name="about_body">Android ဖန်သားပြင်ရိုက်ကူးသည့် snap24/RecorderX အက်ပ်ကို Rust ဖြင့် ခိုင်ခံ့စွာ အသစ်ပြန်လည်ရေးသားထားသော Open-Source အက်ပ်ဖြစ်ပြီး၊ မူလ Rust NDK ရိုက်ကူးရေးအင်ဂျင်၊ ပေါ့ပါးပြီး SIGKILL ဒဏ်ခံနိုင်သော Rust စစ်စစ် Fragmented MP4 (fMP4) muxer၊ 4K ရိုက်ကူးမှုနှင့် ဧရိယာရွေးချယ်ရိုက်ကူးမှုတို့အပြင် APK တစ်ခုတည်းတွင် AMOLED၊ Frost နှင့် Slate အပြင်အဆင်များပါဝင်သော ပေါင်းစည်း Rust UI တို့ဖြင့် ပံ့ပိုးထားသည် — ဒေတာကောက်ယူမှု လုံးဝမရှိ၊ ကြော်ငြာ လုံးဝမရှိ၊ ခြေရာခံမှု လုံးဝမရှိပါ။</string>

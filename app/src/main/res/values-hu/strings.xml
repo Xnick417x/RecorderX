@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nincs elég szabad tárhely a felvétel elindításához</string>
     <string name="notif_low_storage_saved_title">Felvétel automatikusan mentve (kevés tárhely)</string>
     <string name="notif_screen_off_saved_title">Felvétel mentve (képernyő kikapcsolva)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Képernyőfelvevő X</string>
+    <string name="naming_token_timestamp">időbélyeg</string>
     <string name="btn_about">NÉVJEGY</string>
     <string name="about_title">NÉVJEGY</string>
     <string name="about_body">A snap24/RecorderX Android képernyőrögzítő strapabíró, nyílt forráskódú Rust újraírása, amelyet natív Rust NDK rögzítőmotor, pehelykönnyű, SIGKILL-álló tisztán Rust Fragmented MP4 (fMP4) muxer, 4K rögzítés és terület-rögzítés hajt, egységes Rust felhasználói felülettel és élő AMOLED, Fagy és Pala témákkal egyetlen APK-ban — nulla telemetria, nulla hirdetés, nulla nyomkövetés.</string>

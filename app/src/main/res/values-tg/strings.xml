@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Барои оғози сабт фазои озоди хотира кофӣ нест</string>
     <string name="notif_low_storage_saved_title">Сабт худкор захира шуд (Хотираи пур)</string>
     <string name="notif_screen_off_saved_title">Сабт захира шуд (Экран хомӯш шуд)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Сабти экран X</string>
+    <string name="naming_token_timestamp">тамғаи вақт</string>
     <string name="btn_about">ДАР БОРА</string>
     <string name="about_title">ДАР БОРА</string>
     <string name="about_body">Бознависии устувор ва кушодаасоси Rust-и барномаи сабти экрани Android snap24/RecorderX, бо муҳаррики аслии сабти Rust NDK, мултиплексори сабук ва ба SIGKILL устувори холиси Rust Fragmented MP4 (fMP4), сабти 4K ва сабти минтақа, инчунин интерфейси ягонаи Rust бо мавзӯъҳои зиндаи AMOLED, Яхин ва Хокистарӣ дар як APK — сифр телеметрия, сифр таблиғ, сифр пайгирӣ.</string>

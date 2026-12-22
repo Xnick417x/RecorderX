@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Ohere nchekwa ezughị iji malite ndekọ</string>
     <string name="notif_low_storage_saved_title">Echekwara Ndekọ na Akpaghị Aka (Nchekwa Dị Ala)</string>
     <string name="notif_screen_off_saved_title">Echekwara Ndekọ (Ihuenyo Gbanyụrụ)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Ihe Ndekọ Ihuenyo X</string>
+    <string name="naming_token_timestamp">akara oge</string>
     <string name="btn_about">BANYERE</string>
     <string name="about_title">BANYERE</string>
     <string name="about_body">Ntugharị Rust siri ike nke mepere emepe nke ngwa ndekọ ihuenyo Android snap24/RecorderX, nke injịn ndekọ Rust NDK dị n\'ime na-akwado, ihe njikọ Fragmented MP4 (fMP4) Rust dị mfe ma guzogide SIGKILL, ndekọ 4K na ndekọ ebe, nwere ihu Rust dị n\'otu nke nwere isiokwu AMOLED, Frost, na Slate na otu APK — enweghị telemetry, enweghị mgbasa ozi, enweghị nsochi.</string>

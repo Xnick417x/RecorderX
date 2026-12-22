@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ទំហំផ្ទុកទំនេរមិនគ្រប់គ្រាន់ដើម្បីចាប់ផ្តើមថតទេ</string>
     <string name="notif_low_storage_saved_title">បានរក្សាទុកការថតដោយស្វ័យប្រវត្តិ (ទំហំផ្ទុកទាប)</string>
     <string name="notif_screen_off_saved_title">បានរក្សាទុកការថត (បិទអេក្រង់)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">កម្មវិធីថតអេក្រង់ X</string>
+    <string name="naming_token_timestamp">ត្រាពេលវេលា</string>
     <string name="btn_about">អំពី</string>
     <string name="about_title">អំពីកម្មវិធី</string>
     <string name="about_body">កម្មវិធីថតអេក្រង់ Android snap24/RecorderX ដែលត្រូវបានសរសេរឡើងវិញដោយប្រើ Rust កូដបើកចំហដ៏រឹងមាំ ដំណើរការដោយម៉ាស៊ីនថត Rust NDK ដើម, កម្មវិធីបញ្ចូល Fragmented MP4 (fMP4) ជា Rust សុទ្ធដែលស្រាល និងធន់នឹង SIGKILL, ការថតកម្រិត 4K និងការថតតំបន់ ជាមួយចំណុចប្រទាក់ Rust រួមបញ្ចូលគ្នាដែលមានរចនាប័ទ្មផ្ទាល់ AMOLED, ទឹកកក និង ថ្មខៀវ នៅក្នុង APK តែមួយ — គ្មានតេឡេម៉ែត្រី គ្មានការផ្សាយពាណិជ្ជកម្ម គ្មានការតាមដាន។</string>

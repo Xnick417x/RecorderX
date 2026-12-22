@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Storan bebas tidak mencukupi untuk memulakan rakaman</string>
     <string name="notif_low_storage_saved_title">Rakaman Disimpan Automatik (Storan Rendah)</string>
     <string name="notif_screen_off_saved_title">Rakaman Disimpan (Skrin Padam)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Perakam Skrin X</string>
+    <string name="naming_token_timestamp">cap masa</string>
     <string name="btn_about">PERIHAL</string>
     <string name="about_title">PERIHAL</string>
     <string name="about_body">Penulisan semula Rust sumber terbuka yang berdaya tahan bagi perakam skrin Android snap24/RecorderX, dikuasakan oleh enjin rakaman Rust NDK asli, pemultipleks Fragmented MP4 (fMP4) Rust tulen yang ringan dan kalis SIGKILL, rakaman 4K serta rakaman kawasan, dengan UI Rust bersepadu bersama tema AMOLED, Frost, dan Slate secara langsung dalam satu APK — sifar telemetri, sifar iklan, sifar penjejakan.</string>

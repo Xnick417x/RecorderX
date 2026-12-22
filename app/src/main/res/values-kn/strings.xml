@@ -138,7 +138,7 @@
     <string name="toast_hardware_av1_not_found">ಹಾರ್ಡ್‌ವೇರ್ AV1 ಕಂಡುಬಂದಿಲ್ಲ. ಸಾಫ್ಟ್‌ವೇರ್ AV1 ಮೋಡ್‌ನಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
     <string name="toast_codec_fallback">%1$s ಇಲ್ಲಿ ಯಾವುದೇ ಹಾರ್ಡ್‌ವೇರ್ ಎನ್‌ಕೋಡರ್ ಅನ್ನು ಹೊಂದಿಲ್ಲ, ಬದಲಿಗೆ %2$s ನಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ.</string>
     <string name="toast_hardware_overloaded">ಹಾರ್ಡ್‌ವೇರ್ ಓವರ್‌ಲೋಡ್ ಆಗಿದೆ. ಸ್ವಯಂ ಡೌನ್‌ಗ್ರೇಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
-    <string name="toast_screenshot_saved">ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು ಪಿಕ್ಚರ್ಸ್/Screen RecorderX‌ಗೆ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="toast_screenshot_saved">ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು Pictures/RecorderX‌ಗೆ ಉಳಿಸಲಾಗಿದೆ</string>
     <string name="accessibility_desc">ವೀಡಿಯೊ ಸೆರೆಹಿಡಿಯುವಿಕೆಯನ್ನು ಅಡ್ಡಿಪಡಿಸದೆಯೇ ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ ಸೆಷನ್‌ಗಳಲ್ಲಿ ಸ್ಥಳೀಯ ಸಿಸ್ಟಮ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳನ್ನು ಪ್ರಚೋದಿಸಲು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ.</string>
     <string name="widget_quick_record_title">ತ್ವರಿತ ರೆಕಾರ್ಡ್</string>
     <string name="widget_control_center_title">ನಿಯಂತ್ರಣ ಕೇಂದ್ರ</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಲು ಸಾಕಷ್ಟು ಉಚಿತ ಸಂಗ್ರಹಣೆ ಇಲ್ಲ</string>
     <string name="notif_low_storage_saved_title">ರೆಕಾರ್ಡಿಂಗ್ ಸ್ವಯಂ-ಉಳಿಸಲಾಗಿದೆ (ಕಡಿಮೆ ಸಂಗ್ರಹಣೆ)</string>
     <string name="notif_screen_off_saved_title">ರೆಕಾರ್ಡಿಂಗ್ ಉಳಿಸಲಾಗಿದೆ (ಸ್ಕ್ರೀನ್ ಆಫ್)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡರ್ X</string>
+    <string name="naming_token_timestamp">ಸಮಯಮುದ್ರೆ</string>
     <string name="btn_about">ಕುರಿತು</string>
     <string name="about_title">ಕುರಿತು</string>
     <string name="about_body">Android ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡರ್ snap24/RecorderX ನ ಸ್ಥಿತಿಸ್ಥಾಪಕ, ಮುಕ್ತ-ಮೂಲ Rust ಮರುಬರಹ, ಇದು ಸ್ಥಳೀಯ Rust NDK ರೆಕಾರ್ಡಿಂಗ್ ಎಂಜಿನ್, ಹಗುರವಾದ ಮತ್ತು SIGKILL-ನಿರೋಧಕ ಶುದ್ಧ-Rust Fragmented MP4 (fMP4) ಮಕ್ಸರ್, 4K ಕ್ಯಾಪ್ಚರ್ ಮತ್ತು ಪ್ರದೇಶ ಕ್ಯಾಪ್ಚರ್‌ನಿಂದ ಚಾಲಿತವಾಗಿದೆ, ಒಂದೇ APK ನಲ್ಲಿ ನೇರ AMOLED, ಹಿಮ ಮತ್ತು ಸ್ಲೇಟ್ ಥೀಮ್‌ಗಳೊಂದಿಗೆ ಏಕೀಕೃತ Rust UI ಹೊಂದಿದೆ — ಶೂನ್ಯ ಟೆಲಿಮೆಟ್ರಿ, ಶೂನ್ಯ ಜಾಹೀರಾತುಗಳು, ಶೂನ್ಯ ಟ್ರ್ಯಾಕಿಂಗ್.</string>

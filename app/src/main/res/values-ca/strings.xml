@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">No hi ha prou espai lliure per iniciar la gravació</string>
     <string name="notif_low_storage_saved_title">Gravació desada automàticament (Poc espai)</string>
     <string name="notif_screen_off_saved_title">Gravació desada (Pantalla apagada)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Gravador de pantalla X</string>
+    <string name="naming_token_timestamp">marca de temps</string>
     <string name="btn_about">QUANT A</string>
     <string name="about_title">QUANT A</string>
     <string name="about_body">Una reescriptura en Rust resilient i de codi obert del gravador de pantalla d\'Android snap24/RecorderX, impulsada per un motor de gravació natiu Rust NDK, un multiplexor Fragmented MP4 (fMP4) en Rust pur, lleuger i a prova de SIGKILL, captura en 4K i captura d\'àrea, amb una interfície Rust unificada amb temes en viu AMOLED, Frost i Slate en un sol APK — sense telemetria, sense anuncis, sense seguiment.</string>

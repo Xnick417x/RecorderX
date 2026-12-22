@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nedostatok voľného miesta na spustenie nahrávania</string>
     <string name="notif_low_storage_saved_title">Nahrávka automaticky uložená (málo miesta)</string>
     <string name="notif_screen_off_saved_title">Nahrávka uložená (obrazovka vypnutá)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Záznam obrazovky X</string>
+    <string name="naming_token_timestamp">časová pečiatka</string>
     <string name="btn_about">O APLIKÁCII</string>
     <string name="about_title">O APLIKÁCII</string>
     <string name="about_body">Odolný open-source prepis nahrávača obrazovky Android snap24/RecorderX v jazyku Rust, poháňaný natívnym nahrávacím enginom Rust NDK, ľahkým čistým Rust Fragmented MP4 (fMP4) muxerom odolným voči SIGKILL, zachytávaním v 4K a zachytávaním oblasti, s jednotným Rust rozhraním so živými témami AMOLED, Mráz a Bridlica v jedinom APK — nulová telemetria, žiadne reklamy, žiadne sledovanie.</string>

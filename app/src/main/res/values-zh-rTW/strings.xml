@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">可用儲存空間不足，無法開始錄影</string>
     <string name="notif_low_storage_saved_title">錄影已自動儲存（儲存空間不足）</string>
     <string name="notif_screen_off_saved_title">錄影已儲存（螢幕已關閉）</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">螢幕錄影 X</string>
+    <string name="naming_token_timestamp">時間戳記</string>
     <string name="btn_about">關於</string>
     <string name="about_title">關於</string>
     <string name="about_body">這是 Android 螢幕錄影程式 snap24/RecorderX 的高穩定性開源 Rust 重寫版本，搭載原生 Rust NDK 錄影引擎、輕量且抗 SIGKILL 的純 Rust 分段 MP4 (fMP4) 封裝器、4K 錄影與區域擷取，並在單一 APK 內整合支援即時 AMOLED、冰霜與岩灰主題的統一 Rust 介面——零遙測、零廣告、零追蹤。</string>

@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">HALKAN KU DHACO</string>
     <string name="title_recorder">duubitaan</string>
-    <string name="saved_in_path">Lagu kaydiyay: /Filimooyin/RecorderX</string>
+    <string name="saved_in_path">Lagu kaydiyay: /Movies/RecorderX</string>
     <string name="guide_codec_desc">H.264 (Inta badan la jaan qaadaya ciyaartoyda kale), H.265 (cadaadis aad u hufan), ama AV1 (jiilka soo socda tayo sare leh).</string>
     <string name="guide_orientation_desc">Quful dhinaca saamiga muuqaalka duuban ee Auto, Portrait (toos ah), ama muuqaal muuqaal (horizontal).</string>
     <string name="guide_resolution_desc">HALKAAN HOOSE waxay ku sawirtaa xalka saxda ah ee shaashaddaada. 4K, 2K, FHD, HD, iyo qabashada qufulka SD ilaa cabbirada caadiga ah.</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Meel banaan oo ku filan ma jirto si loo bilaabo duubista</string>
     <string name="notif_low_storage_saved_title">Duubista Si Toos Ah Ayaa Loo Keydiyay (Meel Yar)</string>
     <string name="notif_screen_off_saved_title">Duubista Waa La Keydiyay (Shaashaddu Way Dantay)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Duubaha Shaashadda X</string>
+    <string name="naming_token_timestamp">waqtiga</string>
     <string name="btn_about">KU SAABSAN</string>
     <string name="about_title">KU SAABSAN</string>
     <string name="about_body">Dib-u-qoris adkeysi leh oo il-furan oo Rust ah oo loogu talagalay duubaha shaashadda Android snap24/RecorderX, oo uu wado matoor duubis Rust NDK oo dhalad ah, isku-dare fudud oo Rust saafi ah Fragmented MP4 (fMP4) oo u adkeysta SIGKILL, duubista 4K iyo duubista aagga, lehna isdhexgal Rust oo midaysan oo leh mawduucyo AMOLED, Baraf, iyo Boor toos ah oo ku jira hal APK — eber xog-ururin, eber xayeysiis, eber raad-raac.</string>

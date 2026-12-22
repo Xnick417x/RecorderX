@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Penyimpanan kosong tidak cukup untuk mulai merekam</string>
     <string name="notif_low_storage_saved_title">Rekaman Disimpan Otomatis (Penyimpanan Rendah)</string>
     <string name="notif_screen_off_saved_title">Rekaman Disimpan (Layar Mati)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Perekam Layar X</string>
+    <string name="naming_token_timestamp">stempel waktu</string>
     <string name="btn_about">TENTANG</string>
     <string name="about_title">TENTANG</string>
     <string name="about_body">Penulisan ulang Rust sumber terbuka yang tangguh dari perekam layar Android snap24/RecorderX, ditenagai mesin perekaman Rust NDK bawaan, muxer Fragmented MP4 (fMP4) Rust murni yang ringan dan tahan SIGKILL, perekaman 4K dan perekaman area, dengan UI Rust terpadu bertema AMOLED, Frost, dan Slate langsung dalam satu APK — tanpa telemetri, tanpa iklan, tanpa pelacakan.</string>

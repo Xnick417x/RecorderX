@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Salvestamise alustamiseks pole piisavalt vaba ruumi</string>
     <string name="notif_low_storage_saved_title">Salvestis salvestati automaatselt (vähe ruumi)</string>
     <string name="notif_screen_off_saved_title">Salvestis salvestati (ekraan väljas)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Ekraanisalvesti X</string>
+    <string name="naming_token_timestamp">ajatempel</string>
     <string name="btn_about">TEAVE</string>
     <string name="about_title">TEAVE</string>
     <string name="about_body">Vastupidav, avatud lähtekoodiga Rustis ümber kirjutatud Androidi ekraanisalvesti snap24/RecorderX, mida käitab natiivne Rust NDK salvestusmootor, kerge ja SIGKILL-kindel puhtas Rustis Fragmented MP4 (fMP4) mukser, 4K- ja alasalvestus ning ühtne Rust-kasutajaliides reaalajas AMOLED-, Härmatise- ja Kildateemadega ühesainsas APK-s — null telemeetriat, null reklaami, null jälgimist.</string>

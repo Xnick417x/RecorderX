@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Inte tillräckligt med ledigt lagringsutrymme för att starta inspelning</string>
     <string name="notif_low_storage_saved_title">Inspelning sparades automatiskt (lite lagring)</string>
     <string name="notif_screen_off_saved_title">Inspelning sparad (skärm av)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Skärminspelare X</string>
+    <string name="naming_token_timestamp">tidsstämpel</string>
     <string name="btn_about">OM</string>
     <string name="about_title">OM</string>
     <string name="about_body">En robust, öppen källkods-omskrivning i Rust av Android-skärminspelaren snap24/RecorderX, driven av en inbyggd Rust NDK-inspelningsmotor, en lättviktig och SIGKILL-säker ren Rust-muxer för Fragmented MP4 (fMP4), 4K-inspelning och områdesinspelning, med ett enhetligt Rust-gränssnitt med direkta teman för AMOLED, Frost och Skifer i en enda APK — noll telemetri, noll annonser, noll spårning.</string>

@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nie genoeg vrye berging om opname te begin nie</string>
     <string name="notif_low_storage_saved_title">Opname outomaties gestoor (lae berging)</string>
     <string name="notif_screen_off_saved_title">Opname gestoor (skerm af)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Skermopnemer X</string>
+    <string name="naming_token_timestamp">tydstempel</string>
     <string name="btn_about">OOR</string>
     <string name="about_title">OOR</string>
     <string name="about_body">\'n Veerkragtige, oopbron-Rust-herskrywing van die Android-skermopnemer snap24/RecorderX, aangedryf deur \'n inheemse Rust NDK-opname-enjin, \'n liggewig, SIGKILL-bestande suiwer-Rust Fragmented MP4 (fMP4)-mukser, 4K-opname en area-opname, met \'n verenigde Rust-gebruikerskoppelvlak met lewendige AMOLED-, Ryp- en Leiklip-temas in \'n enkele APK — geen telemetrie, geen advertensies, geen nasporing nie.</string>

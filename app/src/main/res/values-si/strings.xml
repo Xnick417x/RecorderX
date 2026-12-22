@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">පටිගත කිරීම ඇරඹීමට ප්‍රමාණවත් නිදහස් ඉඩක් නොමැත</string>
     <string name="notif_low_storage_saved_title">පටිගත කිරීම ස්වයං-සුරකින ලදී (ඉඩ අඩුයි)</string>
     <string name="notif_screen_off_saved_title">පටිගත කිරීම සුරකින ලදී (තිරය නිවුණි)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">තිර පටිගත කරනය X</string>
+    <string name="naming_token_timestamp">වේලා මුද්‍රාව</string>
     <string name="btn_about">පිළිබඳව</string>
     <string name="about_title">පිළිබඳව</string>
     <string name="about_body">ස්වදේශීය Rust NDK පටිගත කිරීමේ එන්ජිමක්, සැහැල්ලු සහ SIGKILL-ප්‍රතිරෝධී පිරිසිදු-Rust Fragmented MP4 (fMP4) මක්සරයක්, 4K ග්‍රහණය සහ ප්‍රදේශ ග්‍රහණය සමඟින්, තනි APK ගොනුවක සජීවී AMOLED, හිම සහ ස්ලේට් තේමා සහිත ඒකාබද්ධ Rust UI එකක් මඟින් බලගැන්වෙන, Android තිර පටිගත කරන snap24/RecorderX හි ඔරොත්තු දෙන විවෘත-මූලාශ්‍ර Rust නැවත ලිවීමකි — ටෙලිමෙට්‍රි නැත, දැන්වීම් නැත, ලුහුබැඳීම් නැත.</string>

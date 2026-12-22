@@ -69,7 +69,7 @@
     <!-- Auto-generated translations for all UI & guides -->
     <string name="title_swipe_here">LI VIR BIKIN</string>
     <string name="title_recorder">TOMARKER</string>
-    <string name="saved_in_path">Li: /Fîlm/RecorderX hatiye tomarkirin</string>
+    <string name="saved_in_path">Li: /Movies/RecorderX hatiye tomarkirin</string>
     <string name="guide_codec_desc">H.264 (Piraniya bi lîstikvanên din re lihevhatî), H.265 (Pêşkêşkirina pir bikêrhatî), an AV1 (Nifşa pêş-kalîteya bilind).</string>
     <string name="guide_orientation_desc">Rêjeyên dîmendera vîdyoya tomarkirî li Otomotîk, Portrait (vertikal), an Pergalê (horizontal) kilît bikin.</string>
     <string name="guide_resolution_desc">NATIVE bi çareseriya tam a dîmendera we digire. Girtina 4K, 2K, FHD, HD, û SD bi pîvanên standard.</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Ji bo destpêkirina tomarkirinê valahiya hilanînê têrê nake</string>
     <string name="notif_low_storage_saved_title">Tomar Bixweber Hate Tomarkirin (Hilanîn Kêm e)</string>
     <string name="notif_screen_off_saved_title">Tomar Hate Tomarkirin (Dîmender Girtî)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Tomarkera Ekranê X</string>
+    <string name="naming_token_timestamp">mora demê</string>
     <string name="btn_about">DERBAR</string>
     <string name="about_title">DERBAR</string>
     <string name="about_body">Nûjenkirineke Rust a çavkaniya vekirî û xurt a tomarvanê dîmenderê ya Androidê snap24/RecorderX, ku bi motoreke tomarkirinê ya Rust NDK ya xwecihî, mukserê Fragmented MP4 (fMP4) yê Rust a sivik û li hember SIGKILL parastî, girtina 4K û girtina qadê, û navrûyeke Rust a yekgirtî bi mijarên zindî yên AMOLED, Frost û Slate di yek APK de dixebite — bê telemetrî, bê reklam, bê şopandin.</string>

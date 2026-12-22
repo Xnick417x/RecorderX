@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ພື້ນທີ່ຈັດເກັບຂໍ້ມູນວ່າງບໍ່ພຽງພໍສຳລັບເລີ່ມການບັນທຶກ</string>
     <string name="notif_low_storage_saved_title">ບັນທຶກອັດຕະໂນມັດແລ້ວ (ພື້ນທີ່ຈັດເກັບຕ່ຳ)</string>
     <string name="notif_screen_off_saved_title">ບັນທຶກແລ້ວ (ໜ້າຈໍດັບ)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ຕົວບັນທຶກໜ້າຈໍ X</string>
+    <string name="naming_token_timestamp">ເວລາປະທັບ</string>
     <string name="btn_about">ກ່ຽວກັບ</string>
     <string name="about_title">ກ່ຽວກັບ</string>
     <string name="about_body">ການຂຽນໃໝ່ດ້ວຍ Rust ແບບໂອເພັນຊອສທີ່ທົນທານຂອງແອັບບັນທຶກໜ້າຈໍ Android snap24/RecorderX, ຂັບເຄື່ອນດ້ວຍເອນຈິນການບັນທຶກ Rust NDK ແບບເນທິບ, ມັກເຊີ Fragmented MP4 (fMP4) ທີ່ຂຽນດ້ວຍ Rust ລ້ວນທີ່ເບົາ ແລະ ປ້ອງກັນ SIGKILL, ການຈັບພາບ 4K ແລະ ການຈັບພາບພື້ນທີ່, ພ້ອມ UI Rust ແບບລວມສູນທີ່ມີທີມ AMOLED, Frost ແລະ Slate ແບບສົດໃນ APK ດຽວ — ບໍ່ມີການເກັບຂໍ້ມູນທາງໄກ, ບໍ່ມີໂຄສະນາ, ບໍ່ມີການຕິດຕາມ.</string>

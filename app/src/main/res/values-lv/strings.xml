@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nepietiek brīvas vietas krātuvē, lai sāktu ierakstīšanu</string>
     <string name="notif_low_storage_saved_title">Ieraksts automātiski saglabāts (maz krātuves vietas)</string>
     <string name="notif_screen_off_saved_title">Ieraksts saglabāts (ekrāns izslēgts)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Ekrāna ierakstītājs X</string>
+    <string name="naming_token_timestamp">laika zīmogs</string>
     <string name="btn_about">PAR LIETOTNI</string>
     <string name="about_title">PAR LIETOTNI</string>
     <string name="about_body">Izturīga, atvērtā pirmkoda Android ekrāna ierakstītāja snap24/RecorderX pārrakstīšana valodā Rust, ko darbina dabisks Rust NDK ierakstīšanas dzinējs, viegls, pret SIGKILL drošs tīras Rust valodas fragmentētā MP4 (fMP4) multipleksors, 4K tveršana un apgabala tveršana ar vienotu Rust saskarni un reāllaika AMOLED, Sarma un Slāneklis motīviem vienā APK — bez telemetrijas, bez reklāmām, bez izsekošanas.</string>

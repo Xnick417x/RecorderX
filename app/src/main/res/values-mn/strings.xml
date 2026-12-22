@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Бичлэг эхлүүлэхэд хангалттай сул зай байхгүй байна</string>
     <string name="notif_low_storage_saved_title">Бичлэг автоматаар хадгалагдлаа (Зай бага)</string>
     <string name="notif_screen_off_saved_title">Бичлэг хадгалагдлаа (Дэлгэц унтарсан)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Дэлгэц бичигч X</string>
+    <string name="naming_token_timestamp">цагийн тэмдэг</string>
     <string name="btn_about">ТУХАЙ</string>
     <string name="about_title">ТУХАЙ</string>
     <string name="about_body">Уугуул Rust NDK бичлэгийн хөдөлгүүр, хөнгөн бөгөөд SIGKILL-д тэсвэртэй цэвэр Rust хэлний Fragmented MP4 (fMP4) муксер, 4K бичлэг болон бүсчлэн бичих чадвартай, мөн нэг APK дотор бодит цагийн AMOLED, Цан, Занар загварууд бүхий нэгдсэн Rust интерфэйстэй Android дэлгэц бичигч snap24/RecorderX-ийн найдвартай, нээлттэй эхийн Rust дахин бичилт — телеметр байхгүй, зар сурталчилгаа байхгүй, хяналт байхгүй.</string>

@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">ჩაწერის დასაწყებად არასაკმარისი თავისუფალი ადგილია</string>
     <string name="notif_low_storage_saved_title">ჩანაწერი ავტომატურად შეინახა (მცირე მეხსიერება)</string>
     <string name="notif_screen_off_saved_title">ჩანაწერი შენახულია (ეკრანი გამოირთო)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ეკრანის ჩამწერი X</string>
+    <string name="naming_token_timestamp">დროის ნიშნული</string>
     <string name="btn_about">შესახებ</string>
     <string name="about_title">შესახებ</string>
     <string name="about_body">Android ეკრანის ჩამწერი snap24/RecorderX-ის გამძლე, ღია კოდის Rust-ზე გადაწერილი ვერსია, რომელიც მუშაობს ადგილობრივ Rust NDK ჩაწერის ძრავაზე, მსუბუქ და SIGKILL-გამძლე სუფთა Rust Fragmented MP4 (fMP4) მუქსერზე, 4K და არის ჩაწერით, ერთიანი Rust ინტერფეისით ცოცხალი AMOLED, ყინვის და ფიქალის თემებით ერთ APK-ში — ტელემეტრიის, რეკლამების და თვალთვალის გარეშე.</string>

@@ -261,7 +261,8 @@
     <string name="toast_low_storage_start">Δεν υπάρχει αρκετός ελεύθερος χώρος για έναρξη της εγγραφής</string>
     <string name="notif_low_storage_saved_title">Αυτόματη αποθήκευση εγγραφής (Χαμηλός χώρος)</string>
     <string name="notif_screen_off_saved_title">Η εγγραφή αποθηκεύτηκε (Οθόνη ανενεργή)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Εγγραφή οθόνης X</string>
+    <string name="naming_token_timestamp">χρονοσήμανση</string>
     <string name="btn_about">ΣΧΕΤΙΚΑ</string>
     <string name="about_title">ΣΧΕΤΙΚΑ</string>
     <string name="about_body">Μια ανθεκτική, ανοιχτού κώδικα επανασυγγραφή σε Rust της εφαρμογής εγγραφής οθόνης Android snap24/RecorderX, με εγγενή μηχανή εγγραφής Rust NDK, έναν ελαφρύ, ανθεκτικό σε SIGKILL πολυπλέκτη Fragmented MP4 (fMP4) εξ ολοκλήρου σε Rust, καταγραφή 4K και περιοχής, και ενιαίο περιβάλλον Rust με ζωντανά θέματα AMOLED, Πάγος και Σχιστόλιθος σε ένα μόνο APK — μηδέν τηλεμετρία, μηδέν διαφημίσεις, μηδέν παρακολούθηση.</string>

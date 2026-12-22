@@ -452,6 +452,11 @@ public class RustUiView extends View {
             textPaint.setTextAlign(Paint.Align.LEFT);
         }
 
+        // Shrink long translations up to 30% before cutting them off
+        float textW = maxW > 0f ? textPaint.measureText(text) : 0f;
+        if (maxW > 0f && textW > maxW) {
+            textPaint.setTextSize(sizePx * Math.max(0.7f, maxW / textW * 0.99f));
+        }
         CharSequence ellipsized = maxW > 0f
                 ? TextUtils.ellipsize(text, textPaint, maxW, TextUtils.TruncateAt.END)
                 : text;

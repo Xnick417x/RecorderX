@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">אין מספיק שטח אחסון פנוי להתחלת הקלטה</string>
     <string name="notif_low_storage_saved_title">ההקלטה נשמרה אוטומטית (אחסון נמוך)</string>
     <string name="notif_screen_off_saved_title">ההקלטה נשמרה (המסך כובה)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">מקליט מסך X</string>
+    <string name="naming_token_timestamp">חותמת זמן</string>
     <string name="btn_about">אודות</string>
     <string name="about_title">אודות</string>
     <string name="about_body">שכתוב עמיד בקוד פתוח בשפת Rust של מקליט המסך ל-Android ‏snap24/RecorderX, המופעל על ידי מנוע הקלטה טבעי מבוסס Rust NDK, מרבב Fragmented MP4 (fMP4) קל משקל ב-Rust טהור העמיד בפני SIGKILL, לכידה ב-4K ולכידת אזור, עם ממשק Rust אחיד הכולל ערכות נושא חיות של AMOLED, כפור וצפחה ב-APK יחיד — ללא טלמטריה, ללא פרסומות וללא מעקב.</string>

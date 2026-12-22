@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Nema dovoljno slobodne pohrane za početak snimanja</string>
     <string name="notif_low_storage_saved_title">Snimka automatski spremljena (malo prostora)</string>
     <string name="notif_screen_off_saved_title">Snimka spremljena (zaslon isključen)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Snimač zaslona X</string>
+    <string name="naming_token_timestamp">vremenska oznaka</string>
     <string name="btn_about">O APLIKACIJI</string>
     <string name="about_title">O APLIKACIJI</string>
     <string name="about_body">Izdržljiva, otvorena Rust prerada Android snimača zaslona snap24/RecorderX, koju pokreće izvorni Rust NDK pogon za snimanje, lagani pure-Rust Fragmented MP4 (fMP4) multiplekser otporan na SIGKILL, snimanje u 4K rezoluciji i snimanje područja, uz jedinstveno Rust sučelje s AMOLED, Mraz i Škriljevac temama uživo u jednom APK-u — bez telemetrije, bez oglasa, bez praćenja.</string>

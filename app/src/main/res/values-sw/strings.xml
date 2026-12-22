@@ -138,7 +138,7 @@
     <string name="toast_hardware_av1_not_found">Maunzi AV1 hayajapatikana. Inarekodi katika hali ya Programu ya AV1...</string>
     <string name="toast_codec_fallback">%1$s haina kisimbaji maunzi hapa, inarekodi katika %2$s badala yake.</string>
     <string name="toast_hardware_overloaded">Maunzi yamejaa kupita kiasi. Inashusha daraja kiotomatiki...</string>
-    <string name="toast_screenshot_saved">Picha ya skrini imehifadhiwa kwa Picha/RekodaX</string>
+    <string name="toast_screenshot_saved">Picha ya skrini imehifadhiwa kwa Pictures/RecorderX</string>
     <string name="accessibility_desc">Inatumika tu kuanzisha picha za skrini za mfumo asili wakati wa vipindi vya kurekodi skrini bila kukatiza upigaji picha wa video.</string>
     <string name="widget_quick_record_title">Rekodi ya Haraka</string>
     <string name="widget_control_center_title">Kituo cha Kudhibiti</string>
@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Hakuna nafasi ya kutosha ya kuhifadhi ili kuanza kurekodi</string>
     <string name="notif_low_storage_saved_title">Rekodi Imehifadhiwa Kiotomatiki (Hifadhi Ndogo)</string>
     <string name="notif_screen_off_saved_title">Rekodi Imehifadhiwa (Skrini Imezimwa)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Kinasa Skrini X</string>
+    <string name="naming_token_timestamp">muhuri wa muda</string>
     <string name="btn_about">KUHUSU</string>
     <string name="about_title">KUHUSU</string>
     <string name="about_body">Uandishi upya thabiti wa chanzo huria katika Rust wa kirekodi skrini cha Android snap24/RecorderX, unaoendeshwa na injini asilia ya kurekodi ya Rust NDK, kichanganya cha Fragmented MP4 (fMP4) cha Rust halisi chepesi na kisichoweza kuzimwa na SIGKILL, kurekodi kwa 4K na kurekodi eneo, pamoja na kiolesura kimoja cha Rust chenye mandhari hai za AMOLED, Frost, na Slate katika APK moja — bila telemetri, bila matangazo, bila ufuatiliaji.</string>

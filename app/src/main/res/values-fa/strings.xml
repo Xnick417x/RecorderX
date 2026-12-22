@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">فضای ذخیره آزاد کافی برای شروع ضبط وجود ندارد</string>
     <string name="notif_low_storage_saved_title">ضبط خودکار ذخیره شد (فضای کم)</string>
     <string name="notif_screen_off_saved_title">ضبط ذخیره شد (خاموشی صفحه)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">ضبط صفحه X</string>
+    <string name="naming_token_timestamp">مهر زمانی</string>
     <string name="btn_about">درباره</string>
     <string name="about_title">درباره</string>
     <string name="about_body">بازنویسی مقاوم و متن‌باز ضبط‌کننده صفحه اندروید snap24/RecorderX به زبان Rust، با موتور ضبط بومی Rust NDK، ترکیب‌کننده سبک و مقاوم در برابر SIGKILL با فرمت Fragmented MP4 (fMP4) تماماً به زبان Rust، ضبط 4K و ضبط ناحیه، همراه با رابط کاربری یکپارچه Rust و پوسته‌های زنده AMOLED، یخ‌زده و سربی در یک فایل APK — بدون تله‌متری، بدون تبلیغات و بدون ردیابی.</string>

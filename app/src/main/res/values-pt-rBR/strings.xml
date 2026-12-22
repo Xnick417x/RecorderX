@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Sem espaço livre suficiente para iniciar a gravação</string>
     <string name="notif_low_storage_saved_title">Gravação Salva Automaticamente (Pouco Espaço)</string>
     <string name="notif_screen_off_saved_title">Gravação Salva (Tela Desligada)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Gravador de tela X</string>
+    <string name="naming_token_timestamp">data e hora</string>
     <string name="btn_about">SOBRE</string>
     <string name="about_title">SOBRE</string>
     <string name="about_body">Uma reescrita resiliente e de código aberto em Rust do gravador de tela Android snap24/RecorderX, com motor de gravação nativo Rust NDK, muxer Fragmented MP4 (fMP4) leve e à prova de SIGKILL em Rust puro, captura em 4K e captura de área, com interface unificada em Rust e temas ao vivo AMOLED, Gelo e Ardósia em um único APK — zero telemetria, zero anúncios, zero rastreamento.</string>

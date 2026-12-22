@@ -17,6 +17,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 public class SettingsManager {
+    static final String TIMESTAMP_TOKEN = "{timestamp}";
     private static final String PREFS_NAME = "recorderx_settings";
     private static final String KEY_RESOLUTION = "resolution";
     private static final String KEY_BITRATE = "bitrate";
@@ -273,7 +274,7 @@ public class SettingsManager {
     public String getNamingTemplate() { 
         String template = prefs.getString(KEY_NAMING_TEMPLATE, ""); 
         if (template == null || template.trim().isEmpty()) {
-            return "RecorderX_{timestamp}";
+            return "RecorderX_" + TIMESTAMP_TOKEN;
         }
         return template;
     }

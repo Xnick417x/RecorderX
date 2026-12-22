@@ -258,7 +258,8 @@
     <string name="toast_low_storage_start">Isitori esikhululekile asanele ukuze kuqalwe ukurekhoda</string>
     <string name="notif_low_storage_saved_title">Okurekhodiwe Kulondolozwe Ngokuzenzakalelayo (Isitori Siphansi)</string>
     <string name="notif_screen_off_saved_title">Okurekhodiwe Kulondoloziwe (Isikrini Sicimile)</string>
-    <string name="header_brand_title">Screen RecorderX</string>
+    <string name="header_brand_title">Isirekhodi Sesikrini X</string>
+    <string name="naming_token_timestamp">isitembu sesikhathi</string>
     <string name="btn_about">MAYELANA</string>
     <string name="about_title">MAYELANA</string>
     <string name="about_body">Uguquko oluqinile noluvulekile ngokwe-Rust lwesirekhoda sesikrini se-Android i-snap24/RecorderX, esiqhutshwa yinjini yokurekhoda yendabuko ye-Rust NDK, i-muxer ye-Fragmented MP4 (fMP4) ye-Rust engasindi futhi engaphazanyiswa yi-SIGKILL, ukuthwebula kwe-4K nokuthwebula kwendawo, ene-UI ehlangene ye-Rust enezindikimba ezibukhoma ze-AMOLED, iQhwa, neSilethi ku-APK eyodwa — akukho telemetry, akukho zikhangiso, akukho kulandelela.</string>

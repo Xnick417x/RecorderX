@@ -110,9 +110,10 @@ jobs:
           cargo test --manifest-path native/Cargo.toml
           NDK_BIN="${ANDROID_NDK_LATEST_HOME}/toolchains/llvm/prebuilt/linux-x86_64/bin"
           CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="${NDK_BIN}/aarch64-linux-android29-clang" \
-          CARGO_TARGET_AARCH64_LINUX_ANDROID_RUSTFLAGS="-C link-arg=-Wl,-z,max-page-size=16384" \
+          CARGO_TARGET_AARCH64_LINUX_ANDROID_RUSTFLAGS="-C link-arg=-Wl,-z,max-page-size=16384 -C link-arg=-Wl,--build-id=sha1" \
             cargo build --release --manifest-path native/Cargo.toml --target aarch64-linux-android
           CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER="${NDK_BIN}/armv7a-linux-androideabi29-clang" \
+          CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_RUSTFLAGS="-C link-arg=-Wl,--build-id=sha1" \
             cargo build --release --manifest-path native/Cargo.toml --target armv7-linux-androideabi
           mkdir -p app/src/main/jniLibs/arm64-v8a app/src/main/jniLibs/armeabi-v7a release-out
           cp native/target/aarch64-linux-android/release/librecorderx_engine.so app/src/main/jniLibs/arm64-v8a/
@@ -142,18 +143,28 @@ jobs:
           APKSIGNER=$(find "${ANDROID_SDK_ROOT:-$ANDROID_HOME}/build-tools" -name apksigner | sort -V | tail -n 1)
           "${APKSIGNER}" verify --print-certs "${APK_SRC}"
           jarsigner -verify "${AAB_SRC}"
+          # Packaged engines must be stripped, and the AAB must carry symbols with the same build ID
+          build_id() { readelf -n "$1" 2>/dev/null | sed -n 's/.*Build ID: *//p' | head -n 1; }
+          SYM_DIR=$(mktemp -d)
+          unzip -q "${AAB_SRC}" 'BUNDLE-METADATA/com.android.tools.build.debugsymbols/*' -d "${SYM_DIR}"
           for PKG in "${APK_SRC}" "${AAB_SRC}"; do
             SO_DIR=$(mktemp -d)
             unzip -q "${PKG}" '*librecorderx_engine.so' -d "${SO_DIR}"
-            find "${SO_DIR}" -name 'librecorderx_engine.so' > "${SO_DIR}/list"
-            test "$(wc -l < "${SO_DIR}/list")" -eq 2
-            while read -r SO; do
+            for ABI in arm64-v8a armeabi-v7a; do
+              SO=$(find "${SO_DIR}" -path "*lib/${ABI}/librecorderx_engine.so")
+              SYM=$(find "${SYM_DIR}" -path "*/${ABI}/librecorderx_engine.so*")
+              test -f "${SO}" || { echo "ERROR: ${ABI} engine missing in ${PKG}"; exit 1; }
+              test -f "${SYM}" || { echo "ERROR: ${ABI} symbols missing in the AAB"; exit 1; }
               if readelf -SW "${SO}" | grep -q '\.debug_info'; then
-                echo "ERROR: debug symbols left in ${PKG}: ${SO}"
-                exit 1
+                echo "ERROR: debug symbols left in ${PKG} (${ABI})"; exit 1
               fi
-              echo "Stripped OK: ${SO##*/lib/} $(stat -c %s "${SO}") bytes"
-            done < "${SO_DIR}/list"
+              readelf -SW "${SYM}" | grep -q '\.debug_info' || { echo "ERROR: ${ABI} symbols file has no debug info"; exit 1; }
+              ID=$(build_id "${SO}")
+              if [ -z "${ID}" ] || [ "${ID}" != "$(build_id "${SYM}")" ]; then
+                echo "ERROR: ${ABI} build ID missing or different from its symbols"; exit 1
+              fi
+              echo "Engine OK: ${PKG##*.} ${ABI} $(stat -c %s "${SO}") bytes, build ID ${ID}"
+            done
           done
           unzip -l "${AAB_SRC}" | grep -i "debugsymbols" || echo "Note: standalone native-debug-symbols zip exported in release-out"
           mkdir -p release-out

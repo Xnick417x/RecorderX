@@ -310,4 +310,6 @@
         <item>120</item>
         <item>డైన్</item>
     </string-array>
+    <string name="update_banner_title">అప్‌డేట్ అందుబాటులో ఉంది</string>
+    <string name="update_banner_hint">Google Play లో పొందడానికి నొక్కండి</string>
 </resources>

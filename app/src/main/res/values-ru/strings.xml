@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ДИН</item>
     </string-array>
+    <string name="update_banner_title">Доступно обновление</string>
+    <string name="update_banner_hint">Нажмите, чтобы открыть Google Play</string>
 </resources>

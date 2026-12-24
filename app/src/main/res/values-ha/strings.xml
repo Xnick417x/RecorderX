@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Akwai sabuntawa</string>
+    <string name="update_banner_hint">Taɓa don samunta a Google Play</string>
 </resources>

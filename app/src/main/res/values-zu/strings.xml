@@ -310,4 +310,6 @@
         <item>120</item>
         <item>GUQU</item>
     </string-array>
+    <string name="update_banner_title">Kukhona isibuyekezo</string>
+    <string name="update_banner_hint">Thepha ukuze usithole ku-Google Play</string>
 </resources>

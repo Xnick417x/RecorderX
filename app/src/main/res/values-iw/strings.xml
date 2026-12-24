@@ -310,4 +310,6 @@
         <item>120</item>
         <item>דינמי</item>
     </string-array>
+    <string name="update_banner_title">יש עדכון זמין</string>
+    <string name="update_banner_hint">יש להקיש כדי להוריד אותו מ-Google Play</string>
 </resources>

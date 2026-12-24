@@ -310,4 +310,6 @@
         <item>120</item>
         <item>پویا</item>
     </string-array>
+    <string name="update_banner_title">به‌روزرسانی موجود است</string>
+    <string name="update_banner_hint">برای دریافت از Google Play ضربه بزنید</string>
 </resources>

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>動的</item>
     </string-array>
+    <string name="update_banner_title">アップデートがあります</string>
+    <string name="update_banner_hint">タップして Google Play で入手できます</string>
 </resources>

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Yra naujinys</string>
+    <string name="update_banner_hint">Palieskite, kad gautumėte jį iš „Google Play“</string>
 </resources>

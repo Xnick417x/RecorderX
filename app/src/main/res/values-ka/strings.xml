@@ -310,4 +310,6 @@
         <item>120</item>
         <item>დინ</item>
     </string-array>
+    <string name="update_banner_title">განახლება ხელმისაწვდომია</string>
+    <string name="update_banner_hint">შეეხეთ Google Play-დან მისაღებად</string>
 </resources>

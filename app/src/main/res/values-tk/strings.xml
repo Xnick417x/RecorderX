@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Täzelenme bar</string>
+    <string name="update_banner_hint">Google Play-den almak üçin basyň</string>
 </resources>

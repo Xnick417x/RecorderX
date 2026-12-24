@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ໄດນາ</item>
     </string-array>
+    <string name="update_banner_title">ມີອັບເດດໃໝ່</string>
+    <string name="update_banner_hint">ແຕະເພື່ອຮັບຈາກ Google Play</string>
 </resources>

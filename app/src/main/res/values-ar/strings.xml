@@ -310,4 +310,6 @@
         <item>120</item>
         <item>تلقائي</item>
     </string-array>
+    <string name="update_banner_title">يتوفر تحديث</string>
+    <string name="update_banner_hint">اضغط للحصول عليه من Google Play</string>
 </resources>

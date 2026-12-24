@@ -100,6 +100,7 @@ dependencies {
     implementation "androidx.constraintlayout:constraintlayout:2.1.4"
     implementation "dev.rikka.shizuku:api:13.1.5"
     implementation "dev.rikka.shizuku:provider:13.1.5"
+    implementation "com.google.android.play:app-update:2.1.0"
 
     testImplementation "junit:junit:4.13.2"
     testImplementation "androidx.test:core:1.6.1"

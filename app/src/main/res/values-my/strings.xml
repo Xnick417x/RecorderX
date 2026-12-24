@@ -310,4 +310,6 @@
         <item>120</item>
         <item>အော်တို</item>
     </string-array>
+    <string name="update_banner_title">အပ်ဒိတ် ရနိုင်ပါပြီ</string>
+    <string name="update_banner_hint">Google Play မှ ရယူရန် တို့ပါ</string>
 </resources>

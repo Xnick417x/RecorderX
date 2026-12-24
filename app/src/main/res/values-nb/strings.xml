@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DYN</item>
     </string-array>
+    <string name="update_banner_title">Oppdatering tilgjengelig</string>
+    <string name="update_banner_hint">Trykk for å hente den på Google Play</string>
 </resources>

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ไดน.</item>
     </string-array>
+    <string name="update_banner_title">มีอัปเดตใหม่</string>
+    <string name="update_banner_hint">แตะเพื่อรับจาก Google Play</string>
 </resources>

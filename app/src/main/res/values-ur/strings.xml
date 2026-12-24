@@ -310,4 +310,6 @@
         <item>120</item>
         <item>متحرک</item>
     </string-array>
+    <string name="update_banner_title">اپ ڈیٹ دستیاب ہے</string>
+    <string name="update_banner_hint">Google Play سے حاصل کرنے کے لیے تھپتھپائیں</string>
 </resources>

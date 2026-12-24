@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DÜN</item>
     </string-array>
+    <string name="update_banner_title">Värskendus on saadaval</string>
+    <string name="update_banner_hint">Puudutage, et hankida see Google Playst</string>
 </resources>

@@ -313,4 +313,6 @@
         <item>120</item>
         <item>ΔΥΝ</item>
     </string-array>
+    <string name="update_banner_title">Διαθέσιμη ενημέρωση</string>
+    <string name="update_banner_hint">Πατήστε για λήψη από το Google Play</string>
 </resources>

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>YÍYÍ</item>
     </string-array>
+    <string name="update_banner_title">Ìmúdójúìwọ̀n wà</string>
+    <string name="update_banner_hint">Tẹ̀ ẹ́ láti gbà á ní Google Play</string>
 </resources>

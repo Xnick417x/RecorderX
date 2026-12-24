@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Aya apdet</string>
+    <string name="update_banner_hint">Toél pikeun meunangkeunana di Google Play</string>
 </resources>

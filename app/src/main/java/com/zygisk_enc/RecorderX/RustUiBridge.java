@@ -60,8 +60,10 @@ public final class RustUiBridge {
     public static final int ACT_SET_STOP_SCREEN_OFF = 31;
     public static final int ACT_TAP_ABOUT_GITHUB = 32;
     public static final int ACT_TAP_ABOUT_KOFI = 33;
+    public static final int ACT_TAP_UPDATE = 34;
+    public static final int ACT_DISMISS_UPDATE = 35;
 
-    public static final int STR_COUNT = 108;
+    public static final int STR_COUNT = 110;
 
     private long handle = 0L;
 

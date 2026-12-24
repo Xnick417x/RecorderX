@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DYN</item>
     </string-array>
+    <string name="update_banner_title">K dispozícii je aktualizácia</string>
+    <string name="update_banner_hint">Klepnutím ju získate v službe Google Play</string>
 </resources>

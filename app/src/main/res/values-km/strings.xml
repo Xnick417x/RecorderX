@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ស្វ័យ</item>
     </string-array>
+    <string name="update_banner_title">មានបច្ចុប្បន្នភាព</string>
+    <string name="update_banner_hint">ចុចដើម្បីយកពី Google Play</string>
 </resources>

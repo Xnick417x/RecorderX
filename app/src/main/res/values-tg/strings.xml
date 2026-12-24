@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ДИН</item>
     </string-array>
+    <string name="update_banner_title">Навсозӣ дастрас аст</string>
+    <string name="update_banner_hint">Барои гирифтан аз Google Play ламс кунед</string>
 </resources>

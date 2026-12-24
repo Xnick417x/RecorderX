@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Actualización disponible</string>
+    <string name="update_banner_hint">Toca para obtenerla en Google Play</string>
 </resources>

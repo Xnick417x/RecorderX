@@ -341,4 +341,6 @@
     <string name="dialog_accessibility_disclosure_message">Screen RecorderX uses Android\'s Accessibility Service API solely to trigger native system screenshots when you tap the Screenshot button in the floating controls, without interrupting your recording.\n\nScreen RecorderX does NOT read, collect, store, or transmit screen content, keystrokes, or personal data, and works completely offline with zero internet access.\n\nTap ACCEPT to open Android Accessibility Settings and enable Screen RecorderX, or DECLINE to cancel.</string>
     <string name="btn_accept">ACCEPT</string>
     <string name="btn_decline">DECLINE</string>
+    <string name="update_banner_title">Update available</string>
+    <string name="update_banner_hint">Tap to get it on Google Play</string>
 </resources>

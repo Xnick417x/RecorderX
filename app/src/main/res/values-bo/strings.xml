@@ -310,4 +310,6 @@
         <item>120</item>
         <item>འགྱུར</item>
     </string-array>
+    <string name="update_banner_title">གསར་བསྒྱུར་ཡོད</string>
+    <string name="update_banner_hint">Google Play ནས་ལེན་པར་མནན་རོགས</string>
 </resources>

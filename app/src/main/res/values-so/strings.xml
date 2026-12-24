@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ISBED</item>
     </string-array>
+    <string name="update_banner_title">Cusboonaysiin ayaa diyaar ah</string>
+    <string name="update_banner_hint">Taabo si aad uga hesho Google Play</string>
 </resources>

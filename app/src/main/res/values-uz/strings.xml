@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Yangilanish mavjud</string>
+    <string name="update_banner_hint">Google Play orqali olish uchun bosing</string>
 </resources>

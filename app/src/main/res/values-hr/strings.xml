@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Dostupno je ažuriranje</string>
+    <string name="update_banner_hint">Dodirnite da biste ga preuzeli na Google Playu</string>
 </resources>

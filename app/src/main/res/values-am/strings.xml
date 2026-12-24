@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ተለዋ</item>
     </string-array>
+    <string name="update_banner_title">ዝማኔ አለ</string>
+    <string name="update_banner_hint">ከGoogle Play ለማግኘት መታ ያድርጉ</string>
 </resources>

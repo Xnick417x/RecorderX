@@ -4,7 +4,7 @@
   <img src=".github/assets/iconz.png" width="256" height="256" />
   <br>
 
-  [![Latest Version](https://img.shields.io/badge/Version-v3.2.3a-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
+  [![Latest Version](https://img.shields.io/badge/Version-v3.2.3b-10B981?style=flat&logo=github&logoColor=white)](https://github.com/Xnick417x/RecorderX/releases)
   ![Rust Rewrite](https://img.shields.io/badge/Rust-Rewrite-DEA584?style=flat&logo=rust&logoColor=black)
   ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat&logo=openjdk&logoColor=white)
   ![Android](https://img.shields.io/badge/API-29%2B-3DDC84?style=flat&logo=android&logoColor=white)
@@ -19,7 +19,7 @@
 
 **Screen RecorderX** (maintained by **Xnick417x**) installs side-by-side (`com.zygisk_enc.RecorderX.xnick`) alongside upstream [`snap24/RecorderX`](https://github.com/snap24/RecorderX) releases. Starting with **v3.2.2a (Rust Rewrite)**, the core recording engine, muxer, audio mixer, area crop, telemetry, and main UI are rewritten in native **Rust**, shipping **AMOLED**, **Frost**, and **Slate** together in **one unified APK** with live theme switching.
 
-## Core Features (v3.2.3a — Rust Rewrite)
+## Core Features (v3.2.3b — Rust Rewrite)
 
 - **Native Rust NDK Recording Engine (`librecorderx_engine.so`):** Zero-dependency Rust core driving `AMediaCodec`, `AAudio` on-demand mic capture & lock-free PCM mixing, Zero-EGL `AImageReader` custom-area cropping, hardware-first codec fallback, realtime CPU/GPU/FPS telemetry, and filename templating (~470 KB `arm64-v8a` / ~341 KB `armeabi-v7a`).
 - **SIGKILL, Low-RAM, Low-Storage & Thermal Safeguards (Pure-Rust fMP4):** Replaces Android's `AMediaMuxer` with a custom pure-Rust Fragmented MP4 (`fMP4`) muxer supporting **H.264, H.265/HEVC, AV1, and AAC-LC**. Self-contained `moof + mdat` fragments flush to flash every ~2 seconds with `fdatasync` so videos survive `lmkd` `SIGKILL` with automatic startup recovery; `onTrimMemory` and a `StatFs` storage guard auto-save cleanly under critical RAM or low disk space (`< 150 MB`); thermal listeners dynamically step down bitrate on `SEVERE`/`CRITICAL` thermals; plus optional **Pre-Record Countdown (`OFF`/`3s`/`5s`)** and **Auto-Stop on Screen Off**.
@@ -39,6 +39,7 @@
 - **Enhanced Standby Floating Bubble & Brush Tool:** Compact `40dp` bubble backed by a silent, lock-screen-hidden idle channel (`IMPORTANCE_MIN`, `VISIBILITY_SECRET`), combined Record/Stop toggle, draggable expanded menu, optional Settings button, Screenshot button (Android 14+), Facecam quick popup, and interactive on-screen Brush with Move/Cursor modes.
 - **Native Notification Controls & Swipe-to-Stop:** Standard Android notification action buttons (`Pause`/`Resume`, `Stop`, `Hide`/`Show`) plus Android 14+ swipe-away-to-stop (`deleteIntent`), and a single unified saved/low-memory/recovered notification with video preview thumbnail and Delete action.
 - **In-App Recordings Browser, Custom Save Location & Naming Templates:** Tap the top-right `LAST` pill to browse up to 15 recent clips with one-tap **PLAY**, **SHARE**, and **DELETE** across `/Movies/RecorderX` or any custom Storage Access Framework (SAF) folder, with customizable filename templates (`RecorderX_{timestamp}` default).
+- **Google Play Update Banner:** A small banner above the record button tells you when a newer version is on Google Play. It asks the Play Store app at most once a day, so Screen RecorderX still needs no `INTERNET` permission.
 - **80-Language Localization & Complete Privacy:** Full in-app searchable 80-language picker with zero `INTERNET` permission, zero telemetry, and zero ads.
 
 <details>

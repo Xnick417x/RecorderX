@@ -1,0 +1,2 @@
+- Fixed a crash when opening the app or turning the floating bubble on or off
+- A small banner now tells you when an update is ready on Google Play

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Pieejams atjauninājums</string>
+    <string name="update_banner_hint">Pieskarieties, lai to iegūtu pakalpojumā Google Play</string>
 </resources>

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DYN</item>
     </string-array>
+    <string name="update_banner_title">Päivitys saatavilla</string>
+    <string name="update_banner_hint">Hanki se Google Playsta napauttamalla</string>
 </resources>

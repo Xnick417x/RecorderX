@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Frissítés érhető el</string>
+    <string name="update_banner_hint">Koppintson a letöltéshez a Google Playen</string>
 </resources>

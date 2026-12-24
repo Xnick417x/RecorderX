@@ -310,4 +310,6 @@
         <item>120</item>
         <item>സ്വയം</item>
     </string-array>
+    <string name="update_banner_title">അപ്‌ഡേറ്റ് ലഭ്യമാണ്</string>
+    <string name="update_banner_hint">Google Play-യിൽ നിന്ന് നേടാൻ ടാപ്പ് ചെയ്യുക</string>
 </resources>

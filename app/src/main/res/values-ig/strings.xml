@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ONWE</item>
     </string-array>
+    <string name="update_banner_title">Mmelite dị</string>
+    <string name="update_banner_hint">Pịa ka ị nweta ya na Google Play</string>
 </resources>

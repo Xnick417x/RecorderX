@@ -4,3 +4,4 @@ pub mod commands;
 pub mod layout;
 pub mod state;
 pub mod theme;
+mod update_banner;

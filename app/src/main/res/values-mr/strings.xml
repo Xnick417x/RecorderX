@@ -310,4 +310,6 @@
         <item>120</item>
         <item>स्वयं</item>
     </string-array>
+    <string name="update_banner_title">अपडेट उपलब्ध आहे</string>
+    <string name="update_banner_hint">Google Play वरून मिळवण्यासाठी टॅप करा</string>
 </resources>

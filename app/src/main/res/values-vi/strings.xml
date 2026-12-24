@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ĐỘNG</item>
     </string-array>
+    <string name="update_banner_title">Có bản cập nhật</string>
+    <string name="update_banner_hint">Nhấn để tải trên Google Play</string>
 </resources>

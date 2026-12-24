@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ගතික</item>
     </string-array>
+    <string name="update_banner_title">යාවත්කාලීනයක් තිබේ</string>
+    <string name="update_banner_hint">Google Play වෙතින් ලබා ගැනීමට තට්ටු කරන්න</string>
 </resources>

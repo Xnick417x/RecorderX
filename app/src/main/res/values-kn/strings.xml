@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ಡೈನ</item>
     </string-array>
+    <string name="update_banner_title">ಅಪ್‌ಡೇಟ್ ಲಭ್ಯವಿದೆ</string>
+    <string name="update_banner_hint">Google Play ನಲ್ಲಿ ಪಡೆಯಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
 </resources>

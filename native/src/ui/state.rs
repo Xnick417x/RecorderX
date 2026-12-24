@@ -45,6 +45,8 @@ pub enum UiActionId {
     SetStopOnScreenOff = 31,
     TapAboutGithub = 32,
     TapAboutKofi = 33,
+    TapUpdate = 34,
+    DismissUpdate = 35,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -66,6 +68,8 @@ pub enum ControlId {
     BtnAboutGithub,
     BtnAboutKofi,
     BtnAboutClose,
+    BtnUpdate,
+    BtnUpdateClose,
     ThemeCard(i32),
     AccentSwatch(i32),
     CaptureModeSeg,
@@ -182,6 +186,8 @@ impl ControlId {
             Self::BtnAboutGithub => 67,
             Self::BtnAboutKofi => 68,
             Self::BtnAboutClose => 69,
+            Self::BtnUpdate => 70,
+            Self::BtnUpdateClose => 71,
         }
     }
 }
@@ -219,6 +225,7 @@ pub struct UiSettingsSnapshot {
     pub hdr_enabled: bool,
     pub countdown_mode: i32,
     pub stop_on_screen_off: bool,
+    pub update_available: bool,
 }
 
 impl Default for UiSettingsSnapshot {
@@ -247,6 +254,7 @@ impl Default for UiSettingsSnapshot {
             hdr_enabled: false,
             countdown_mode: 0,
             stop_on_screen_off: false,
+            update_available: false,
         }
     }
 }
@@ -289,6 +297,9 @@ impl UiSettingsSnapshot {
         }
         if arr.len() >= 23 {
             self.stop_on_screen_off = arr[22] != 0;
+        }
+        if arr.len() >= 24 {
+            self.update_available = arr[23] != 0;
         }
     }
 }
@@ -674,6 +685,8 @@ impl UiEngine {
             ControlId::BtnShizuku => Some(UiAction { id: UiActionId::TapShizukuAction, arg: 0 }),
             ControlId::BtnCustomizeFacecam => Some(UiAction { id: UiActionId::TapFacecamCustomize, arg: 0 }),
             ControlId::BtnRecordStop => Some(UiAction { id: UiActionId::TapRecordStop, arg: 0 }),
+            ControlId::BtnUpdate => Some(UiAction { id: UiActionId::TapUpdate, arg: 0 }),
+            ControlId::BtnUpdateClose => Some(UiAction { id: UiActionId::DismissUpdate, arg: 0 }),
 
             // Sliders map linearly by stop center
             ControlId::ResolutionSlider | ControlId::FpsSlider | ControlId::BitrateSlider => {

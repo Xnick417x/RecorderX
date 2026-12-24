@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ডাইনা</item>
     </string-array>
+    <string name="update_banner_title">আপডেট পাওয়া যাচ্ছে</string>
+    <string name="update_banner_hint">Google Play থেকে পেতে ট্যাপ করুন</string>
 </resources>

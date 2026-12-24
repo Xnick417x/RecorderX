@@ -77,6 +77,7 @@ public class RecorderService extends Service {
     private RecordingSession recordingSession;
     private FloatingController floatingController;
     private boolean isBubbleHidden = false;
+    private int latestStartId = 0;
     private android.os.PowerManager.WakeLock wakeLock;
     private boolean isTaskRemovedFromRecents = false;
     private volatile int activeSessionAudioSource = -1;
@@ -404,8 +405,7 @@ public class RecorderService extends Service {
             syncStandbyFacecam();
         } else {
             dismissFloatingController();
-            stopForeground(true);
-            stopSelf();
+            stopStandby();
         }
     }
 
@@ -425,8 +425,7 @@ public class RecorderService extends Service {
                 CameraOverlayController.getInstance(this).dismiss();
             }
             dismissFloatingController();
-            stopForeground(true);
-            stopSelf();
+            stopStandby();
             if (isTaskRemovedFromRecents || !MainActivity.isActivityVisible()) {
                 MainActivity.finishIfOpen();
             }
@@ -459,8 +458,7 @@ public class RecorderService extends Service {
             return;
         }
         isBubbleHidden = false;
-        stopForeground(true);
-        stopSelf();
+        stopStandby();
     }
 
     public static void setProjectionData(int code, Intent data) {
@@ -483,6 +481,7 @@ public class RecorderService extends Service {
 
     @Override
     public int onStartCommand(Intent intent, int flags, int startId) {
+        latestStartId = startId;
         String action = intent != null ? intent.getAction() : null;
         Log.d(TAG, "onStartCommand: Action = " + action);
 
@@ -520,8 +519,7 @@ public class RecorderService extends Service {
                 manager.cancel(SAVED_NOTIFICATION_ID);
             }
             if (!isRecording && (!new SettingsManager(this).isFloatingControlEnabled() || !hasOverlayPermission() || floatingController == null)) {
-                stopForeground(true);
-                stopSelf();
+                stopStandby();
             }
         } else {
             stopIdleServiceIfNoStandby();
@@ -532,6 +530,23 @@ public class RecorderService extends Service {
         return sessionActive ? START_STICKY : START_NOT_STICKY;
     }
 
+    private void stopStandby() {
+        completePendingForegroundStart();
+        stopForeground(true);
+        stopSelf(latestStartId);
+    }
+
+    // Android crashes the app when a service stops before its requested foreground start
+    private void completePendingForegroundStart() {
+        if (getForegroundServiceType() != ServiceInfo.FOREGROUND_SERVICE_TYPE_NONE) return;
+        try {
+            createNotificationChannels();
+            startStandbyForeground(createStandbyNotification());
+        } catch (RuntimeException e) {
+            Log.w(TAG, "No foreground start to complete: " + e.getMessage());
+        }
+    }
+
     private void stopIdleServiceIfNoStandby() {
         if (isRecording || recordingSession != null) return;
         SettingsManager settings = new SettingsManager(this);
@@ -540,8 +555,7 @@ public class RecorderService extends Service {
             startStandbyForeground(createStandbyNotification());
         } else {
             dismissFloatingController();
-            stopForeground(true);
-            stopSelf();
+            stopStandby();
         }
     }
 
@@ -1389,8 +1403,7 @@ public class RecorderService extends Service {
             Log.i(TAG, "onTaskRemoved: Keeping standby floating bubble active.");
         } else {
             Log.i(TAG, "onTaskRemoved: Not recording, stopping service.");
-            stopForeground(true);
-            stopSelf();
+            stopStandby();
         }
     }
 

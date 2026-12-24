@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ડાયન</item>
     </string-array>
+    <string name="update_banner_title">અપડેટ ઉપલબ્ધ છે</string>
+    <string name="update_banner_hint">Google Play પરથી મેળવવા માટે ટૅપ કરો</string>
 </resources>

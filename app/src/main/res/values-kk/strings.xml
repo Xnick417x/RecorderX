@@ -310,4 +310,6 @@
         <item>120</item>
         <item>ДИН</item>
     </string-array>
+    <string name="update_banner_title">Жаңарту бар</string>
+    <string name="update_banner_hint">Google Play-ден алу үшін түртіңіз</string>
 </resources>

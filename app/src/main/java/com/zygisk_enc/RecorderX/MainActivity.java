@@ -76,10 +76,11 @@ public class MainActivity extends AppCompatActivity {
     private MediaProjectionManager projectionManager;
     private FeatureSettingsUiHelper featureHelper;
     private RustUiView rustUiView;
+    private UpdateBanner updateBanner;
 
     private final Handler mainHandler = new Handler(Looper.getMainLooper());
     private final List<Dialog> openDialogs = new ArrayList<>();
-    private final int[] stateInts = new int[23];
+    private final int[] stateInts = new int[24];
 
     private boolean isRecordingState = false;
     private final RecorderService.RecordingStateListener stateListener = recording -> {
@@ -127,6 +128,7 @@ public class MainActivity extends AppCompatActivity {
         projectionManager = (MediaProjectionManager) getSystemService(Context.MEDIA_PROJECTION_SERVICE);
         featureHelper = new FeatureSettingsUiHelper(this, settings);
         featureHelper.init(this::syncRustUi);
+        updateBanner = new UpdateBanner(this, this::syncRustUi);
 
         rustUiView = new RustUiView(this);
         rustUiView.setId(View.generateViewId());
@@ -177,6 +179,7 @@ public class MainActivity extends AppCompatActivity {
         if (isRecordingState) {
             startTimerTicker();
         }
+        updateBanner.askWhenDue();
     }
 
     @Override
@@ -192,6 +195,7 @@ public class MainActivity extends AppCompatActivity {
         stopTimerTicker();
         RecorderService.unregisterStateListener(stateListener);
         featureHelper.onDestroy();
+        updateBanner.cancelTimer();
         dismissAllDialogs();
         if (rustUiView != null) {
             rustUiView.release();
@@ -346,6 +350,8 @@ public class MainActivity extends AppCompatActivity {
         rustUiView.setString(105, getString(R.string.about_btn_github));
         rustUiView.setString(106, getString(R.string.about_btn_kofi));
         rustUiView.setString(107, getString(R.string.about_btn_close));
+        rustUiView.setString(108, getString(R.string.update_banner_title));
+        rustUiView.setString(109, getString(R.string.update_banner_hint));
     }
 
     private void syncRustUi() {
@@ -374,6 +380,7 @@ public class MainActivity extends AppCompatActivity {
         stateInts[20] = settings.isHdrEnabled() ? 1 : 0;
         stateInts[21] = settings.getCountdownMode();
         stateInts[22] = settings.isStopOnScreenOff() ? 1 : 0;
+        stateInts[23] = updateBanner.isShown() ? 1 : 0;
 
         rustUiView.setString(1, buildLiveSpecText());
         int[] cropDims = settings.getCropAreaDimensions(2, 2);
@@ -522,6 +529,12 @@ public class MainActivity extends AppCompatActivity {
                 return;
             case RustUiBridge.ACT_TAP_ABOUT_KOFI:
                 openExternalUrl(URL_KOFI);
+                return;
+            case RustUiBridge.ACT_TAP_UPDATE:
+                updateBanner.openStore();
+                return;
+            case RustUiBridge.ACT_DISMISS_UPDATE:
+                updateBanner.hide();
                 return;
             default:
                 break;

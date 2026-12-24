@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DIN</item>
     </string-array>
+    <string name="update_banner_title">Kemas kini tersedia</string>
+    <string name="update_banner_hint">Ketik untuk mendapatkannya di Google Play</string>
 </resources>

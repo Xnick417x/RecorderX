@@ -310,4 +310,6 @@
         <item>120</item>
         <item>動態</item>
     </string-array>
+    <string name="update_banner_title">有可用更新</string>
+    <string name="update_banner_hint">輕觸即可前往 Google Play 取得</string>
 </resources>

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>डायन</item>
     </string-array>
+    <string name="update_banner_title">अपडेट उपलब्ध है</string>
+    <string name="update_banner_hint">Google Play से पाने के लिए टैप करें</string>
 </resources>

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>동적</item>
     </string-array>
+    <string name="update_banner_title">업데이트가 있습니다</string>
+    <string name="update_banner_hint">탭하여 Google Play에서 받으세요</string>
 </resources>

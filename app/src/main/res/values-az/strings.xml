@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DİN</item>
     </string-array>
+    <string name="update_banner_title">Yeniləmə mövcuddur</string>
+    <string name="update_banner_hint">Google Play-dən əldə etmək üçün toxunun</string>
 </resources>

@@ -310,4 +310,6 @@
         <item>120</item>
         <item>DÎN</item>
     </string-array>
+    <string name="update_banner_title">Nûvekirin heye</string>
+    <string name="update_banner_hint">Ji bo wergirtina ji Google Play bitikîne</string>
 </resources>

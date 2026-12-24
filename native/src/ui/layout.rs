@@ -67,7 +67,7 @@ impl UiEngine {
 
         // Compute pinned header & bottom dock geometry
         let header_h = self.top_inset + self.dp(108.0);
-        let dock_h = self.bottom_inset + self.dp(82.0);
+        let dock_h = self.bottom_inset + self.dp(82.0) + self.update_banner_space();
         self.body_top = header_h;
         self.body_bottom = (h - dock_h).max(header_h + self.dp(100.0));
 
@@ -107,6 +107,7 @@ impl UiEngine {
 
         // 4. Pinned Bottom Action Dock (START / STOP RECORDING)
         self.draw_bottom_dock(pad, content_w, dock_h, &pal);
+        self.draw_update_banner(h - dock_h, &pal);
 
         // 5. Optional Theme-Coordinated About Modal Overlay
         if self.about_open {
@@ -577,7 +578,7 @@ impl UiEngine {
             self.dp(1.0),
         );
 
-        let btn_y = dock_y + self.dp(12.0);
+        let btn_y = dock_y + self.update_banner_space() + self.dp(12.0);
         let btn_h = self.dp(56.0);
         let pressed = self.pressed_control == Some(ControlId::BtnRecordStop);
 

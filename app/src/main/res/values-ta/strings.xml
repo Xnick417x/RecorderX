@@ -310,4 +310,6 @@
         <item>120</item>
         <item>மாறு</item>
     </string-array>
+    <string name="update_banner_title">புதுப்பிப்பு கிடைக்கிறது</string>
+    <string name="update_banner_hint">Google Play இல் பெற தட்டவும்</string>
 </resources>

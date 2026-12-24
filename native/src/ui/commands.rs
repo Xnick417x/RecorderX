@@ -143,6 +143,8 @@ pub enum StrId {
     AboutBtnGithub = 105,
     AboutBtnKofi = 106,
     AboutBtnClose = 107,
+    UpdateTitle = 108,
+    UpdateHint = 109,
 }
 
 #[derive(Debug, Default)]

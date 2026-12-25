@@ -99,7 +99,8 @@ Low-latency AAudio streams use Android's **MMAP NOIRQ** fast path, which sends a
 
 **How to avoid muted audio:**
 - **Start Screen RecorderX before launching the game** — when `AudioPlaybackCapture` is already active, Android automatically falls AAudio back to the capturable software mixer path and audio records normally.
-- **Or switch audio modes in your emulator** — use **PulseAudio** or set DirectAudio performance mode to **Normal (`PERF=0`)** if you need to start/stop recordings mid-game.
+- **Or switch audio modes in your emulator** — set DirectAudio performance mode to **Normal (`PERF=0`)** if you need to start/stop recordings mid-game.
+- **Using PulseAudio in Bannerlator?** Start recording before the game too. Starting mid-game can silence the game itself, including through your speakers. Plugging in headphones or connecting Bluetooth should bring the sound back.
 - *(If you already started recording mid-game, briefly toggling Bluetooth/headphones or nudging DirectAudio's live buffer/`PERF` setting forces the stream to reopen onto the capturable path.)*
 
 ## Support

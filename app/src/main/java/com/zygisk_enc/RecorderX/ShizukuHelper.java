@@ -1,5 +1,6 @@
 package com.zygisk_enc.RecorderX;
 
+import android.app.AppOpsManager;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.ServiceConnection;
@@ -9,7 +10,9 @@ import android.os.Build;
 import android.os.Handler;
 import android.os.IBinder;
 import android.os.Looper;
+import android.os.Process;
 import android.util.Log;
+import androidx.annotation.VisibleForTesting;
 import java.util.Set;
 import java.util.concurrent.CopyOnWriteArraySet;
 import java.util.concurrent.CountDownLatch;
@@ -22,6 +25,7 @@ public final class ShizukuHelper {
     private static final String TAG = "RecorderX_Shizuku";
     private static final String SERVICE_TAG = "recorderx_shizuku";
     private static final int REQUEST_CODE = 4170;
+    private static final String OP_PROJECT_MEDIA = "android:project_media";
 
     public interface StatusListener {
         void onShizukuStatusChanged();
@@ -320,7 +324,7 @@ public final class ShizukuHelper {
         if (context == null) return;
         Context ctx = context.getApplicationContext();
         autoEnableIfPermitted(ctx);
-        if (!isActive(ctx)) return;
+        if (!isActive(ctx) || isProjectMediaSynced(ctx, captureMode)) return;
         final String pkg = ctx.getPackageName();
         final String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
                 ? "default"
@@ -329,6 +333,16 @@ public final class ShizukuHelper {
             IO_EXECUTOR.submit(() -> exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + mode))
                     .get(450L, TimeUnit.MILLISECONDS);
         } catch (Exception ignored) {}
+    }
+
+    @VisibleForTesting
+    static boolean isProjectMediaSynced(Context context, int captureMode) {
+        AppOpsManager appOps = context.getSystemService(AppOpsManager.class);
+        if (appOps == null) return false;
+        int mode = appOps.unsafeCheckOpRawNoThrow(
+                OP_PROJECT_MEDIA, Process.myUid(), context.getPackageName());
+        boolean needsPrompt = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP;
+        return (mode == AppOpsManager.MODE_ALLOWED) != needsPrompt;
     }
 
     public static String getStatusText(Context context) {

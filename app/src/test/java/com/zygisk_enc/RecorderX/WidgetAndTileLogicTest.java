@@ -1,6 +1,7 @@
 package com.zygisk_enc.RecorderX;
 
 import android.Manifest;
+import android.app.AppOpsManager;
 import android.app.Application;
 import android.appwidget.AppWidgetManager;
 import android.content.Context;
@@ -22,6 +23,8 @@ import org.robolectric.Shadows;
 import org.robolectric.annotation.Config;
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertTrue;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
@@ -121,5 +124,21 @@ public class WidgetAndTileLogicTest {
         tileService.onStartListening();
         verify(mockTile).setState(Tile.STATE_ACTIVE);
         verify(mockTile).setLabel(context.getString(R.string.stop_recording));
+    }
+
+    @Test
+    public void projectMediaSyncIsSkippedOnlyWhenModeAlreadyMatches() {
+        setProjectMediaMode(AppOpsManager.MODE_ALLOWED);
+        assertTrue(ShizukuHelper.isProjectMediaSynced(context, SettingsManager.CAPTURE_MODE_FULL));
+        assertFalse(ShizukuHelper.isProjectMediaSynced(context, SettingsManager.CAPTURE_MODE_SINGLE_APP));
+
+        setProjectMediaMode(AppOpsManager.MODE_DEFAULT);
+        assertFalse(ShizukuHelper.isProjectMediaSynced(context, SettingsManager.CAPTURE_MODE_FULL));
+        assertTrue(ShizukuHelper.isProjectMediaSynced(context, SettingsManager.CAPTURE_MODE_SINGLE_APP));
+    }
+
+    private void setProjectMediaMode(int mode) {
+        Shadows.shadowOf(context.getSystemService(AppOpsManager.class)).setMode(
+                "android:project_media", android.os.Process.myUid(), context.getPackageName(), mode);
     }
 }

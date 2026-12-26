@@ -18,7 +18,9 @@ import java.util.concurrent.CopyOnWriteArraySet;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicInteger;
 import rikka.shizuku.Shizuku;
 
 public final class ShizukuHelper {
@@ -34,6 +36,7 @@ public final class ShizukuHelper {
     private static final Object LOCK = new Object();
     private static final Handler MAIN_HANDLER = new Handler(Looper.getMainLooper());
     private static final ExecutorService IO_EXECUTOR = Executors.newSingleThreadExecutor();
+    private static final AtomicInteger PENDING_PROJECT_MEDIA_SYNCS = new AtomicInteger();
     private static final Set<StatusListener> LISTENERS = new CopyOnWriteArraySet<>();
 
     private static volatile IShizukuShellService shellService;
@@ -299,40 +302,49 @@ public final class ShizukuHelper {
         if (context == null || !hasPermission()) return;
         final Context ctx = context.getApplicationContext();
         final String pkg = ctx.getPackageName();
-        final int captureMode = new SettingsManager(ctx).getCaptureMode();
-        final String projectMediaMode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
-                ? "default"
-                : "allow";
-        IO_EXECUTOR.execute(() -> {
-            exec(ctx, "pm grant " + pkg + " android.permission.WRITE_SECURE_SETTINGS");
-            exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + projectMediaMode);
-        });
+        IO_EXECUTOR.execute(() ->
+                exec(ctx, "pm grant " + pkg + " android.permission.WRITE_SECURE_SETTINGS"));
+        if (!isProjectMediaSettled(ctx)) queueProjectMediaSync(ctx);
     }
 
-    public static void syncProjectMediaForCaptureMode(Context context, int captureMode) {
+    public static void syncProjectMediaAsync(Context context) {
         if (context == null || !isActive(context)) return;
-        final Context ctx = context.getApplicationContext();
-        final String pkg = ctx.getPackageName();
-        final String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
-                ? "default"
-                : "allow";
-        IO_EXECUTOR.execute(() -> exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + mode));
+        queueProjectMediaSync(context.getApplicationContext());
     }
 
     // Ensures PROJECT_MEDIA matches capture mode right before launching capture intent
-    public static void syncProjectMediaNow(Context context, int captureMode) {
+    public static void syncProjectMediaNow(Context context) {
         if (context == null) return;
         Context ctx = context.getApplicationContext();
         autoEnableIfPermitted(ctx);
-        if (!isActive(ctx) || isProjectMediaSynced(ctx, captureMode)) return;
-        final String pkg = ctx.getPackageName();
-        final String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
-                ? "default"
-                : "allow";
+        if (!isActive(ctx) || isProjectMediaSettled(ctx)) return;
         try {
-            IO_EXECUTOR.submit(() -> exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + mode))
-                    .get(450L, TimeUnit.MILLISECONDS);
+            queueProjectMediaSync(ctx).get(450L, TimeUnit.MILLISECONDS);
         } catch (Exception ignored) {}
+    }
+
+    private static Future<?> queueProjectMediaSync(Context ctx) {
+        PENDING_PROJECT_MEDIA_SYNCS.incrementAndGet();
+        return IO_EXECUTOR.submit(() -> {
+            try {
+                applyProjectMediaMode(ctx);
+            } finally {
+                PENDING_PROJECT_MEDIA_SYNCS.decrementAndGet();
+            }
+        });
+    }
+
+    // Reads the mode when it runs, so an older queued sync never restores an old mode
+    private static void applyProjectMediaMode(Context ctx) {
+        int captureMode = new SettingsManager(ctx).getCaptureMode();
+        if (isProjectMediaSynced(ctx, captureMode)) return;
+        String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP ? "default" : "allow";
+        exec(ctx, "appops set " + ctx.getPackageName() + " PROJECT_MEDIA " + mode);
+    }
+
+    private static boolean isProjectMediaSettled(Context ctx) {
+        return PENDING_PROJECT_MEDIA_SYNCS.get() == 0
+                && isProjectMediaSynced(ctx, new SettingsManager(ctx).getCaptureMode());
     }
 
     @VisibleForTesting

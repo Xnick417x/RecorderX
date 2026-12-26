@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BURBULLA AO GRAVAR</string>
     <string name="bubble_rec_mode_hint">HIDE oculta a burbulla durante a captura; GHOST fai invisible no vídeo a burbulla recollida mantendo o toque. A captura dunha soa aplicación oculta as superposicións nativamente.</string>
     <string name="stats_overlay_label">SUPERPOSICIÓN FPS / CPU / GPU EN TEMPO REAL</string>
+    <string name="stats_overlay_note">Funciona sen Shizuku na maioría dos teléfonos. Se no teu non funciona, activa Shizuku abaixo.</string>
     <string name="toast_stats_overlay_permission">Concede o permiso Amosar sobre outras aplicacións para ver as estatísticas</string>
     <string name="capture_mode_label">MODO DE CAPTURA</string>
     <string name="crop_area_btn_select">SELECCIONAR ÁREA</string>

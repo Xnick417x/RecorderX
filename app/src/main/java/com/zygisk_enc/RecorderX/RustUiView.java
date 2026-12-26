@@ -95,6 +95,8 @@ public class RustUiView extends View {
             stringTable[strId] = value != null ? value : "";
             if (strId == 103 || strId == 104) {
                 updateAboutMetrics();
+            } else if (strId == 110) {
+                updateOverlayNoteHeight();
             }
         }
     }
@@ -152,6 +154,7 @@ public class RustUiView extends View {
             float density = getResources().getDisplayMetrics().density;
             bridge.setViewport(w, h, density, topInsetPx, bottomInsetPx);
             updateAboutMetrics();
+            updateOverlayNoteHeight();
         }
     }
 
@@ -168,6 +171,18 @@ public class RustUiView extends View {
         float bodyH = measureWrappedTextHeight(stringTable[103], innerW, sizePx, RustUiBridge.WEIGHT_REGULAR);
         float thanksH = measureWrappedTextHeight(stringTable[104], innerW, sizePx, RustUiBridge.WEIGHT_REGULAR);
         bridge.setAboutMetrics(bodyH, thanksH);
+    }
+
+    private void updateOverlayNoteHeight() {
+        int w = contentWidth();
+        if (w <= 0 || !bridge.isReady()) {
+            return;
+        }
+        float density = getResources().getDisplayMetrics().density;
+        float contentW = Math.max(w - 32f * density, 240f * density);
+        float noteW = contentW - 28f * density;
+        bridge.setOverlayNoteHeight(measureWrappedTextHeight(
+                stringTable[110], noteW, 11.5f * density, RustUiBridge.WEIGHT_REGULAR));
     }
 
     private float measureWrappedTextHeight(String text, float maxW, float sizePx, int weight) {

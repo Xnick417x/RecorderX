@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">БУЛЬБАШКА ПІД ЧАС ЗАПИСУ</string>
     <string name="bubble_rec_mode_hint">ПРИХОВАТИ прибирає бульбашку під час запису; ПРИВИД робить згорнуту бульбашку невидимою на відео, але доступною для натискання. Захоплення одного додатка приховує накладання системно.</string>
     <string name="stats_overlay_label">НАКЛАДАННЯ FPS / CPU / GPU В РЕАЛЬНОМУ ЧАСІ</string>
+    <string name="stats_overlay_note">На більшості телефонів працює без Shizuku. Якщо на вашому не працює, увімкніть Shizuku нижче.</string>
     <string name="toast_stats_overlay_permission">Надайте дозвіл на показ поверх інших додатків для відображення статистики</string>
     <string name="capture_mode_label">РЕЖИМ ЗАХОПЛЕННЯ</string>
     <string name="crop_area_btn_select">ВИБРАТИ ОБЛАСТЬ</string>

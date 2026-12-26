@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">റെക്കോർഡിംഗ് സമയത്തെ ബബിൾ</string>
     <string name="bubble_rec_mode_hint">മറയ്ക്കുക (HIDE) ക്യാപ്ചർ സമയത്ത് ബബിൾ നീക്കം ചെയ്യുന്നു; ഗോസ്റ്റ് (GHOST) ചുരുക്കിയ ബബിളിനെ വീഡിയോയിൽ അദൃശ്യമാക്കുന്നു, എന്നാൽ ടാപ്പ് ചെയ്യാൻ കഴിയും. സിംഗിൾ-ആപ്പ് ക്യാപ്ചർ ഓവർലേകളെ സ്വാഭാവികമായി മറയ്ക്കുന്നു.</string>
     <string name="stats_overlay_label">തത്സമയ FPS / CPU / GPU ഓവർലേ</string>
+    <string name="stats_overlay_note">മിക്ക ഫോണുകളിലും Shizuku ഇല്ലാതെ പ്രവർത്തിക്കും. നിങ്ങളുടേതിൽ പ്രവർത്തിക്കുന്നില്ലെങ്കിൽ, താഴെ Shizuku പ്രവർത്തനക്ഷമമാക്കുക.</string>
     <string name="toast_stats_overlay_permission">സ്ഥിതിവിവരക്കണക്ക് ഓവർലേ കാണിക്കാൻ മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ പ്രദർശിപ്പിക്കുക എന്ന അനുമതി നൽകുക</string>
     <string name="capture_mode_label">ക്യാപ്ചർ മോഡ്</string>
     <string name="crop_area_btn_select">ഏരിയ</string>

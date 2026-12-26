@@ -289,6 +289,7 @@
         <item>GHOST</item>
     </string-array>
     <string name="stats_overlay_label">REALTIME FPS / CPU / GPU OVERLAY</string>
+    <string name="stats_overlay_note">Works without Shizuku on most phones. If it doesn’t on yours, enable Shizuku below.</string>
     <string name="toast_stats_overlay_permission">Grant Display Over Other Apps permission to show stats overlay</string>
     <string name="capture_mode_label">CAPTURE MODE</string>
     <string-array name="capture_mode_options">

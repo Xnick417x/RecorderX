@@ -352,6 +352,7 @@ public class MainActivity extends AppCompatActivity {
         rustUiView.setString(107, getString(R.string.about_btn_close));
         rustUiView.setString(108, getString(R.string.update_banner_title));
         rustUiView.setString(109, getString(R.string.update_banner_hint));
+        rustUiView.setString(110, getString(R.string.stats_overlay_note));
     }
 
     private void syncRustUi() {

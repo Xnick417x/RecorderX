@@ -261,3 +261,15 @@ pub unsafe extern "C" fn Java_com_zygisk_1enc_RecorderX_RustUiBridge_nativeUiSet
         ui.about_thanks_h = thanks_h.max(0.0);
     }
 }
+
+#[no_mangle]
+pub unsafe extern "C" fn Java_com_zygisk_1enc_RecorderX_RustUiBridge_nativeUiSetOverlayNoteHeight(
+    _env: JniEnvPtr,
+    _cls: JClass,
+    handle: JLong,
+    note_h: JFloat,
+) {
+    if let Some(ui) = ui_mut(handle) {
+        ui.overlay_note_h = note_h.max(0.0);
+    }
+}

@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ពពុះអណ្តែតពេលកំពុងថត</string>
     <string name="bubble_rec_mode_hint">លាក់ នឹងដកពពុះអណ្តែតចេញពេលកំពុងថត; ខ្មោច ធ្វើឱ្យពពុះអណ្តែតដែលបានបង្រួមមើលមិនឃើញក្នុងវីដេអូ ប៉ុន្តែនៅតែអាចប៉ះបាន។ ការថតកម្មវិធីតែមួយលាក់ការត្រួតលើគ្នាដោយស្វ័យប្រវត្តិ។</string>
     <string name="stats_overlay_label">ការត្រួត FPS / CPU / GPU ពេលវេលាជាក់ស្តែង</string>
+    <string name="stats_overlay_note">ដំណើរការដោយមិនចាំបាច់មាន Shizuku លើទូរសព្ទភាគច្រើន។ បើមិនដំណើរការលើទូរសព្ទរបស់អ្នក សូមបើក Shizuku ខាងក្រោម។</string>
     <string name="toast_stats_overlay_permission">សូមផ្តល់សិទ្ធិ បង្ហាញលើកម្មវិធីផ្សេងទៀត ដើម្បីបង្ហាញផ្ទាំងស្ថិតិ</string>
     <string name="capture_mode_label">របៀបថត</string>
     <string name="crop_area_btn_select">ជ្រើសរើសតំបន់</string>

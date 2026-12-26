@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">حباب هنگام ضبط</string>
     <string name="bubble_rec_mode_hint">گزینه HIDE حباب را هنگام ضبط مخفی می‌کند؛ گزینه GHOST حباب جمع‌شده را در ویدیو نامرئی نگه می‌دارد اما همچنان قابل لمس است. ضبط تک‌برنامه به‌طور بومی هم‌پوشانی‌ها را مخفی می‌کند.</string>
     <string name="stats_overlay_label">هم‌پوشانی بلادرنگ FPS / CPU / GPU</string>
+    <string name="stats_overlay_note">در بیشتر گوشی‌ها بدون Shizuku کار می‌کند. اگر در گوشی شما کار نکرد، Shizuku را در پایین فعال کنید.</string>
     <string name="toast_stats_overlay_permission">برای نمایش هم‌پوشانی آمار، مجوز نمایش روی برنامه‌های دیگر را بدهید</string>
     <string name="capture_mode_label">حالت ضبط</string>
     <string name="crop_area_btn_select">انتخاب ناحیه</string>

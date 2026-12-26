@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ÝAZGY WAGTYNDA KÖPÜRJIK</string>
     <string name="bubble_rec_mode_hint">GIZLE ýazgy wagtynda köpürjigi aýyrýar; ARWAH ýygnalan köpürjigi wideoda görünmeýän edýär, ýöne basyp bolýar. Ýeke programma ýazgysy gatnaklary awtomatik gizleýär.</string>
     <string name="stats_overlay_label">HAKYKY WAGTLY FPS / CPU / GPU GATNAGY</string>
+    <string name="stats_overlay_note">Telefonlaryň köpüsinde Shizuku bolmazdan işleýär. Siziňkide işlemese, aşakda Shizuku-ny işjeňleşdiriň.</string>
     <string name="toast_stats_overlay_permission">Statistika gatnagyny görkezmek üçin «Beýleki programmalaryň üstünde görkez» rugsadyny beriň</string>
     <string name="capture_mode_label">ÝAZGY REŽIMI</string>
     <string name="crop_area_btn_select">MEÝDANY SAÝLA</string>

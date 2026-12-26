@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">रिकॉर्डिंग के दौरान बबल</string>
     <string name="bubble_rec_mode_hint">छुपाएँ कैप्चर के दौरान बबल हटाता है; घोस्ट सिकुड़े हुए बबल को वीडियो में अदृश्य रखता है जबकि वह टैप करने योग्य रहता है। सिंगल-ऐप कैप्चर ओवरले को स्वाभाविक रूप से छुपाता है।</string>
     <string name="stats_overlay_label">रियलटाइम FPS / CPU / GPU ओवरले</string>
+    <string name="stats_overlay_note">ज़्यादातर फ़ोन पर Shizuku के बिना काम करता है। अगर आपके फ़ोन पर काम न करे, तो नीचे Shizuku चालू करें।</string>
     <string name="toast_stats_overlay_permission">आँकड़े ओवरले दिखाने के लिए अन्य ऐप्स के ऊपर दिखाएँ अनुमति दें</string>
     <string name="capture_mode_label">कैप्चर मोड</string>
     <string name="crop_area_btn_select">क्षेत्र चुनें</string>

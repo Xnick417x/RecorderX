@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">રેકોર્ડિંગ દરમિયાન બબલ</string>
     <string name="bubble_rec_mode_hint">HIDE કૅપ્ચર દરમિયાન બબલ છુપાવે છે; GHOST સંકુચિત બબલને વિડિયોમાં અદૃશ્ય રાખે છે જ્યારે ટૅપ કરી શકાય તેવું રહે છે. સિંગલ-ઍપ કૅપ્ચર ઓવરલેને મૂળભૂત રીતે છુપાવે છે.</string>
     <string name="stats_overlay_label">રીઅલટાઇમ FPS / CPU / GPU ઓવરલે</string>
+    <string name="stats_overlay_note">મોટાભાગના ફોન પર Shizuku વિના કામ કરે છે. જો તમારા ફોન પર કામ ન કરે, તો નીચે Shizuku ચાલુ કરો.</string>
     <string name="toast_stats_overlay_permission">આંકડા ઓવરલે બતાવવા માટે અન્ય ઍપ્સ પર બતાવો પરવાનગી આપો</string>
     <string name="capture_mode_label">કૅપ્ચર મોડ</string>
     <string name="crop_area_btn_select">વિસ્તાર પસંદ કરો</string>

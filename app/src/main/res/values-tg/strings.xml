@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ҲУБОБЧА ҲАНГОМИ САБТ</string>
     <string name="bubble_rec_mode_hint">ПИНҲОН ҳангоми сабт ҳубобчаро нест мекунад; ШАБАНГ ҳубобчаи ҷамъшударо дар видео ноаён карда, ламспазир нигоҳ медорад. Сабти як барнома қабатҳоро худкорона пинҳон мекунад.</string>
     <string name="stats_overlay_label">ҚАБАТИ ОМОРИ FPS / CPU / GPU ДАР ВАҚТИ ВОҚЕӢ</string>
+    <string name="stats_overlay_note">Дар аксари телефонҳо бе Shizuku кор мекунад. Агар дар телефони шумо кор накунад, Shizuku-ро дар поён фаъол кунед.</string>
     <string name="toast_stats_overlay_permission">Барои намоиши қабати омор иҷозати «Намоиш болои барномаҳои дигар»-ро диҳед</string>
     <string name="capture_mode_label">РЕҶАИ САБТ</string>
     <string name="crop_area_btn_select">ИНТИХОБИ МИНТАҚА</string>

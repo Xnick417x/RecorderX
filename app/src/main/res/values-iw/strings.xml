@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">בועה בזמן הקלטה</string>
     <string name="bubble_rec_mode_hint">הסתר מסיר את הבועה בזמן לכידה; רוח רפאים הופך את הבועה המצומצמת לבלתי נראית בווידאו אך עדיין ניתנת ללחיצה. לכידת אפליקציה בודדת מסתירה שכבות-על באופן טבעי.</string>
     <string name="stats_overlay_label">שכבת-על בזמן אמת: FPS / CPU / GPU</string>
+    <string name="stats_overlay_note">פועל ללא Shizuku ברוב הטלפונים. אם זה לא פועל בטלפון שלך, יש להפעיל את Shizuku למטה.</string>
     <string name="toast_stats_overlay_permission">הענק הרשאת הצגה מעל אפליקציות אחרות כדי להציג שכבת נתונים</string>
     <string name="capture_mode_label">מצב לכידה</string>
     <string name="crop_area_btn_select">בחר אזור</string>

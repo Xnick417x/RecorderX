@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ریکارڈنگ کے دوران ببل</string>
     <string name="bubble_rec_mode_hint">چھپائیں ریکارڈنگ کے دوران ببل کو ہٹا دیتا ہے؛ بھوت سمیٹے ہوئے ببل کو ویڈیو میں غائب رکھتا ہے جبکہ اسے ٹیپ کیا جا سکتا ہے۔ سنگل ایپ کیپچر اوورلیز کو فطری طور پر چھپاتا ہے۔</string>
     <string name="stats_overlay_label">ریئل ٹائم FPS / CPU / GPU اوورلے</string>
+    <string name="stats_overlay_note">زیادہ تر فونز پر Shizuku کے بغیر کام کرتا ہے۔ اگر آپ کے فون پر کام نہ کرے تو نیچے Shizuku فعال کریں۔</string>
     <string name="toast_stats_overlay_permission">اعدادوشمار اوورلے دکھانے کے لیے دیگر ایپس پر دکھانے کی اجازت دیں</string>
     <string name="capture_mode_label">کیپچر موڈ</string>
     <string name="crop_area_btn_select">علاقہ منتخب کریں</string>

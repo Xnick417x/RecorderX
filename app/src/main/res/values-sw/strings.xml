@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">KIPUTO WAKATI WA KUREKODI</string>
     <string name="bubble_rec_mode_hint">FICHA huondoa kiputo wakati wa kurekodi; MZUKA hufanya kiputo kilichokunjwa kisionekane kwenye video huku kikiendelea kugusika. Kurekodi Programu Moja huficha vifuniko moja kwa moja.</string>
     <string name="stats_overlay_label">KIFUNIKO CHA FPS / CPU / GPU CHA MOJA KWA MOJA</string>
+    <string name="stats_overlay_note">Hufanya kazi bila Shizuku kwenye simu nyingi. Isipofanya kazi kwenye yako, washa Shizuku hapa chini.</string>
     <string name="toast_stats_overlay_permission">Toa ruhusa ya Onyesha Juu ya Programu Zingine ili kuonyesha kifuniko cha takwimu</string>
     <string name="capture_mode_label">HALI YA KUREKODI</string>
     <string name="crop_area_btn_select">CHAGUA ENEO</string>

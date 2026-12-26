@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">रेकर्डिङ गर्दा बबल</string>
     <string name="bubble_rec_mode_hint">HIDE ले रेकर्डिङको समयमा बबल हटाउँछ; GHOST ले संकुचित बबललाई भिडियोमा अदृश्य बनाउँछ तर ट्याप गर्न मिल्ने राख्छ। एकल-एप रेकर्डिङले ओभरलेहरूलाई स्वतः लुकाउँछ।</string>
     <string name="stats_overlay_label">वास्तविक-समय FPS / CPU / GPU ओभरले</string>
+    <string name="stats_overlay_note">धेरैजसो फोनमा Shizuku बिना नै काम गर्छ। तपाईंको फोनमा काम नगरे, तल Shizuku सक्षम गर्नुहोस्।</string>
     <string name="toast_stats_overlay_permission">तथ्याङ्क ओभरले देखाउन अन्य एपहरूमाथि प्रदर्शन गर्ने अनुमति दिनुहोस्</string>
     <string name="capture_mode_label">रेकर्डिङ मोड</string>
     <string name="crop_area_btn_select">क्षेत्र छान्नुहोस्</string>

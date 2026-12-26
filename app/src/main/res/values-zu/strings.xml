@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">IBHAMUZA NGENKATHI UREKHODA</string>
     <string name="bubble_rec_mode_hint">I-HIDE isusa ibhamuza ngenkathi kuthwetshulwa; i-GHOST yenza ibhamuza eligoqiwe lingabonakali kuvidiyo kodwa libe lisathepheka. Ukuthwebula Uhlelo Olulodwa kufihla izimbozo ngokwemvelo.</string>
     <string name="stats_overlay_label">ISIMBOZO SE-FPS / CPU / GPU YESIKHATHI SANGEMPELA</string>
+    <string name="stats_overlay_note">Isebenza ngaphandle kwe-Shizuku emafonini amaningi. Uma ingasebenzi kweyakho, nika amandla i-Shizuku ngezansi.</string>
     <string name="toast_stats_overlay_permission">Nikeza imvume yokuthi Bonisa Ngaphezu Kwezinye Izinhlelo ukuze ubonise isimbozo sezibalo</string>
     <string name="capture_mode_label">INDLELA YOKUTHWEBULA</string>
     <string name="crop_area_btn_select">KHETHA INDAWO</string>

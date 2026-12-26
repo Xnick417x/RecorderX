@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BỌBỤL MGBE A NA-EDEKỌ</string>
     <string name="bubble_rec_mode_hint">ZOO na-ewepụ bọbụl n\'oge ndekọ; MMỤỌ na-eme ka bọbụl apịakọtara ghara ịhụ anya na vidiyo ka ọ na-adị mfe ịpị. Ndekọ Otu Ngwa na-ezochi mgbechi n\'onwe ya.</string>
     <string name="stats_overlay_label">MGBECHI FPS / CPU / GPU N\'OGE DỊ UGBU A</string>
+    <string name="stats_overlay_note">Ọ na-arụ ọrụ na-enweghị Shizuku n’ọtụtụ ekwentị. Ọ bụrụ na ọ naghị arụ ọrụ na nke gị, gbanye Shizuku n’okpuru.</string>
     <string name="toast_stats_overlay_permission">Nye ikike Ngosi n\'Elu Ngwa Ndị Ọzọ ka i gosi mgbechi ọnụọgụ</string>
     <string name="capture_mode_label">ỌNỌDỤ NDEKỌ</string>
     <string name="crop_area_btn_select">HỌRỌ EBE</string>

@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BURBULAS ĮRAŠYMO METU</string>
     <string name="bubble_rec_mode_hint">SLĖPTI pašalina burbulą įrašymo metu; VAIDUOKLIS padaro sutrauktą burbulą nematomą vaizdo įraše, bet jis lieka paspaudžiamas. Vieno lango įrašymas perdangas paslepia automatiškai.</string>
     <string name="stats_overlay_label">REALIOJO LAIKO FPS / CPU / GPU PERDANGA</string>
+    <string name="stats_overlay_note">Daugumoje telefonų veikia be „Shizuku“. Jei jūsų telefone neveikia, toliau įjunkite „Shizuku“.</string>
     <string name="toast_stats_overlay_permission">Suteikite leidimą rodyti ant kitų programų, kad matytumėte statistikos perdangą</string>
     <string name="capture_mode_label">ĮRAŠYMO REŽIMAS</string>
     <string name="crop_area_btn_select">PASIRINKTI SRITĮ</string>

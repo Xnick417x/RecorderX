@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BOLHA DURANTE A GRAVAÇÃO</string>
     <string name="bubble_rec_mode_hint">OCULTAR remove a bolha durante a captura; FANTASMA deixa a bolha recolhida invisível no vídeo, mas tocável. A captura de app único oculta sobreposições nativamente.</string>
     <string name="stats_overlay_label">SOBREPOSIÇÃO FPS / CPU / GPU EM TEMPO REAL</string>
+    <string name="stats_overlay_note">Funciona sem o Shizuku na maioria dos celulares. Se não funcionar no seu, ative o Shizuku abaixo.</string>
     <string name="toast_stats_overlay_permission">Conceda a permissão Sobrepor a outros apps para exibir as estatísticas</string>
     <string name="capture_mode_label">MODO DE CAPTURA</string>
     <string name="crop_area_btn_select">SELECIONAR ÁREA</string>

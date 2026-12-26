@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BOLLA DURANTE LA REGISTRAZIONE</string>
     <string name="bubble_rec_mode_hint">NASCONDI rimuove la bolla durante la registrazione; FANTASMA rende la bolla ridotta invisibile nel video pur restando toccabile. L\'acquisizione app singola nasconde gli overlay nativamente.</string>
     <string name="stats_overlay_label">OVERLAY FPS / CPU / GPU IN TEMPO REALE</string>
+    <string name="stats_overlay_note">Funziona senza Shizuku sulla maggior parte dei telefoni. Se sul tuo non funziona, attiva Shizuku qui sotto.</string>
     <string name="toast_stats_overlay_permission">Concedi l\'autorizzazione Mostra sopra altre app per visualizzare l\'overlay statistiche</string>
     <string name="capture_mode_label">MODALITÀ DI ACQUISIZIONE</string>
     <string name="crop_area_btn_select">SELEZIONA AREA</string>

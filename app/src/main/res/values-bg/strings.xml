@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">БАЛОНЧЕ ПО ВРЕМЕ НА ЗАПИС</string>
     <string name="bubble_rec_mode_hint">СКРИЙ премахва балончето по време на запис; ПРИЗРАК прави свитото балонче невидимо във видеото, като остава достъпно за докосване. Записът на едно приложение скрива наслагванията системно.</string>
     <string name="stats_overlay_label">FPS / CPU / GPU СТАТИСТИКА В РЕАЛНО ВРЕМЕ</string>
+    <string name="stats_overlay_note">Работи без Shizuku на повечето телефони. Ако при вас не работи, активирайте Shizuku по-долу.</string>
     <string name="toast_stats_overlay_permission">Дайте разрешение за показване над други приложения, за да се вижда статистиката</string>
     <string name="capture_mode_label">РЕЖИМ НА ЗАПИС</string>
     <string name="crop_area_btn_select">ИЗБЕРИ ОБЛАСТ</string>

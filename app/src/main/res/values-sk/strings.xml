@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BUBLINA POČAS NAHRÁVANIA</string>
     <string name="bubble_rec_mode_hint">SKRYŤ odstráni bublinu počas zachytávania; DUCH skryje zbalenú bublinu vo videu, no zostane klikateľná. Zachytávanie jednej aplikácie skryje prekrytia natívne.</string>
     <string name="stats_overlay_label">PREKRYTIE FPS / CPU / GPU V REÁLNOM ČASE</string>
+    <string name="stats_overlay_note">Na väčšine telefónov funguje bez Shizuku. Ak na vašom nie, zapnite Shizuku nižšie.</string>
     <string name="toast_stats_overlay_permission">Udeľte povolenie Zobraziť nad inými aplikáciami na zobrazenie štatistík</string>
     <string name="capture_mode_label">REŽIM ZACHYTÁVANIA</string>
     <string name="crop_area_btn_select">VYBRAŤ OBLASŤ</string>

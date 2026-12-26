@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">녹화 중 플로팅 버튼</string>
     <string name="bubble_rec_mode_hint">숨기기(HIDE)는 녹화 중 버튼을 숨기며, 고스트(GHOST)는 축소된 버튼을 영상에서 보이지 않게 하면서 터치는 유지합니다. 단일 앱 캡처는 기본적으로 오버레이를 숨깁니다.</string>
     <string name="stats_overlay_label">실시간 FPS / CPU / GPU 오버레이</string>
+    <string name="stats_overlay_note">대부분의 휴대전화에서 Shizuku 없이 작동합니다. 작동하지 않으면 아래에서 Shizuku를 켜세요.</string>
     <string name="toast_stats_overlay_permission">통계 오버레이를 표시하려면 다른 앱 위에 표시 권한을 허용하세요</string>
     <string name="capture_mode_label">캡처 모드</string>
     <string name="crop_area_btn_select">영역 선택</string>

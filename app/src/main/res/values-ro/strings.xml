@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BULĂ ÎN TIMPUL ÎNREGISTRĂRII</string>
     <string name="bubble_rec_mode_hint">ASCUNDE elimină bula în timpul capturii; FANTOMĂ face bula restrânsă invizibilă în video, rămânând activă la atingere. Captura unei singure aplicații ascunde suprapunerile nativ.</string>
     <string name="stats_overlay_label">SUPRAPUNERE FPS / CPU / GPU ÎN TIMP REAL</string>
+    <string name="stats_overlay_note">Funcționează fără Shizuku pe majoritatea telefoanelor. Dacă pe al tău nu merge, activează Shizuku mai jos.</string>
     <string name="toast_stats_overlay_permission">Acordă permisiunea de afișare peste alte aplicații pentru a vedea statisticile</string>
     <string name="capture_mode_label">MOD DE CAPTURĂ</string>
     <string name="crop_area_btn_select">SELECTEAZĂ ZONA</string>

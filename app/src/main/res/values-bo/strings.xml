@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">སྒྲ་ཕབ་སྐབས་ཀྱི་ལྦུ་བ།</string>
     <string name="bubble_rec_mode_hint">སྦས་པ་ཡིས་འཛིན་ལེན་སྐབས་ལྦུ་བ་མེད་པ་བཟོ་ཞིང་། གྲིབ་གཟུགས་ཀྱིས་བསྡུས་པའི་ལྦུ་བ་བརྙན་ནང་མི་མཐོང་ཡང་མནན་ཐུབ་པར་བཞག མཉེན་ཆས་གཅིག་གི་འཛིན་ལེན་གྱིས་སྟེང་བརྩེགས་རང་བཞིན་གྱིས་སྦེད་ཀྱི་ཡོད།</string>
     <string name="stats_overlay_label">དུས་ཐོག་ FPS / CPU / GPU སྟེང་བརྩེགས།</string>
+    <string name="stats_overlay_note">ཁ་པར་མང་ཆེ་བའི་སྟེང་ Shizuku མེད་པར་ལས་ཀ་བྱེད། ཁྱེད་ཀྱི་ཁ་པར་སྟེང་མ་བྱས་ན། གཤམ་དུ་ Shizuku སྒོ་འབྱེད་རོགས།</string>
     <string name="toast_stats_overlay_permission">གཞི་གྲངས་སྟེང་བརྩེགས་སྟོན་པར་མཉེན་ཆས་གཞན་གྱི་སྟེང་དུ་སྟོན་པའི་ཆོག་མཆན་སྤྲོད་རོགས།</string>
     <string name="capture_mode_label">འཛིན་ལེན་ཐབས་ལམ།</string>
     <string name="crop_area_btn_select">ས་ཁོངས་འདེམས་པ།</string>

@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">録画中のバブル表示</string>
     <string name="bubble_rec_mode_hint">「非表示」は録画中にバブルを消します。「ゴースト」は折りたたんだバブルをタップ可能なまま映像上では非表示にします。単一アプリ録画ではオーバーレイがネイティブに非表示になります。</string>
     <string name="stats_overlay_label">リアルタイム FPS / CPU / GPU オーバーレイ</string>
+    <string name="stats_overlay_note">ほとんどの端末ではShizukuなしで動作します。動作しない場合は、下のShizukuを有効にしてください。</string>
     <string name="toast_stats_overlay_permission">統計オーバーレイを表示するには「他のアプリの上に重ねて表示」権限を付与してください</string>
     <string name="capture_mode_label">キャプチャモード</string>
     <string name="crop_area_btn_select">範囲を選択</string>

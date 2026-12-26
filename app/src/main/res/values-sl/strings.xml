@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">MEHURČEK MED SNEMANJEM</string>
     <string name="bubble_rec_mode_hint">SKRIJ odstrani mehurček med zajemom; DUH naredi strnjen mehurček neviden v videu, a ostane odziven na dotik. Zajem ene aplikacije samodejno skrije prekritja.</string>
     <string name="stats_overlay_label">PREKRITJE FPS / CPU / GPU V REALNEM ČASU</string>
+    <string name="stats_overlay_note">V večini telefonov deluje brez Shizukuja. Če v vašem ne deluje, spodaj omogočite Shizuku.</string>
     <string name="toast_stats_overlay_permission">Dodelite dovoljenje za prikaz nad drugimi aplikacijami za prikaz statistike</string>
     <string name="capture_mode_label">NAČIN ZAJEMA</string>
     <string name="crop_area_btn_select">IZBERI OBMOČJE</string>

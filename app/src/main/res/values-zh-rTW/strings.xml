@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">錄影時懸浮球模式</string>
     <string name="bubble_rec_mode_hint">「隱藏」會在錄製期間移除懸浮球；「幽靈」會使收合的懸浮球在影片中隱藏但仍可輕觸。單一應用程式擷取會由系統原生隱藏懸浮視窗。</string>
     <string name="stats_overlay_label">即時 FPS / CPU / GPU 懸浮資訊</string>
+    <string name="stats_overlay_note">在大多數手機上不需 Shizuku 即可使用。如果在您的手機上無法使用，請在下方啟用 Shizuku。</string>
     <string name="toast_stats_overlay_permission">請授予「顯示在其他應用程式上層」權限以顯示效能懸浮資訊</string>
     <string name="capture_mode_label">擷取模式</string>
     <string name="crop_area_btn_select">選取區域</string>

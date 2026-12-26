@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BUBBEL TIJDENS OPNAME</string>
     <string name="bubble_rec_mode_hint">VERBERG verwijdert de bubbel tijdens de opname; GHOST maakt de ingeklapte bubbel onzichtbaar in de video terwijl hij tikbaar blijft. Opname van één app verbergt overlays automatisch.</string>
     <string name="stats_overlay_label">REALTIME FPS / CPU / GPU-OVERLAY</string>
+    <string name="stats_overlay_note">Werkt op de meeste telefoons zonder Shizuku. Werkt het niet op die van jou, schakel dan hieronder Shizuku in.</string>
     <string name="toast_stats_overlay_permission">Verleen toestemming om over andere apps weer te geven om de statistiekenoverlay te tonen</string>
     <string name="capture_mode_label">OPNAMEMODUS</string>
     <string name="crop_area_btn_select">GEBIED KIEZEN</string>

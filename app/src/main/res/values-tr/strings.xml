@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">KAYIT SIRASINDA BALONCUK</string>
     <string name="bubble_rec_mode_hint">GİZLE kayıt sırasında baloncuğu kaldırır; HAYALET daraltılmış baloncuğu videoda görünmez yaparken dokunulabilir bırakır. Tek Uygulama yakalama katmanları yerel olarak gizler.</string>
     <string name="stats_overlay_label">GERÇEK ZAMANLI FPS / CPU / GPU KATMANI</string>
+    <string name="stats_overlay_note">Çoğu telefonda Shizuku olmadan çalışır. Sizinkinde çalışmazsa aşağıdan Shizuku’yu etkinleştirin.</string>
     <string name="toast_stats_overlay_permission">İstatistik katmanını göstermek için Diğer Uygulamaların Üzerinde Göster izni verin</string>
     <string name="capture_mode_label">YAKALAMA MODU</string>
     <string name="crop_area_btn_select">ALAN SEÇ</string>

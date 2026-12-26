@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">रेकॉर्डिंगदरम्यान बबल</string>
     <string name="bubble_rec_mode_hint">लपवा (HIDE) कॅप्चर दरम्यान बबल काढून टाकतो; घोस्ट (GHOST) लहान केलेला बबल व्हिडिओमध्ये अदृश्य करतो पण टॅप करण्यायोग्य ठेवतो. सिंगल-ॲप कॅप्चर ओव्हरले आपोआप लपवतो.</string>
     <string name="stats_overlay_label">रिअलटाइम FPS / CPU / GPU ओव्हरले</string>
+    <string name="stats_overlay_note">बहुतेक फोनवर Shizuku शिवाय चालते. तुमच्या फोनवर चालत नसल्यास, खाली Shizuku सुरू करा.</string>
     <string name="toast_stats_overlay_permission">आकडेवारी ओव्हरले दाखवण्यासाठी इतर ॲप्सवर प्रदर्शित करा परवानगी द्या</string>
     <string name="capture_mode_label">कॅप्चर मोड</string>
     <string name="crop_area_btn_select">क्षेत्र निवडा</string>

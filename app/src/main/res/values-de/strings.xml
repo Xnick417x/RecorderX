@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BLASE WÄHREND DER AUFNAHME</string>
     <string name="bubble_rec_mode_hint">AUSBLENDEN entfernt die Blase während der Aufnahme; GEIST macht die eingeklappte Blase im Video unsichtbar, bleibt aber antippbar. Die Einzel-App-Aufnahme blendet Overlays systemseitig aus.</string>
     <string name="stats_overlay_label">ECHTZEIT-FPS / CPU / GPU-OVERLAY</string>
+    <string name="stats_overlay_note">Funktioniert auf den meisten Handys ohne Shizuku. Falls nicht, aktiviere unten Shizuku.</string>
     <string name="toast_stats_overlay_permission">Berechtigung „Über anderen Apps einblenden“ erteilen, um das Statistik-Overlay anzuzeigen</string>
     <string name="capture_mode_label">AUFNAHMEMODUS</string>
     <string name="crop_area_btn_select">BEREICH WÄHLEN</string>

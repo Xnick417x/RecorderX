@@ -145,6 +145,7 @@ pub enum StrId {
     AboutBtnClose = 107,
     UpdateTitle = 108,
     UpdateHint = 109,
+    StatsOverlayNote = 110,
 }
 
 #[derive(Debug, Default)]

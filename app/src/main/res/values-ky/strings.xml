@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ЖАЗДЫРУУ УЧУРУНДАГЫ КАЛКЫМА ТҮЙМӨ</string>
     <string name="bubble_rec_mode_hint">ЖАШЫРУУ жазуу учурунда түймөнү алып салат; ЭЛЕС жыйылган түймөнү видеодо көрүнбөс кылып, бирок басууга мүмкүн бойдон калтырат. Бир колдонмону жазуу каптамаларды автоматтык түрдө жашырат.</string>
     <string name="stats_overlay_label">РЕАЛДУУ УБАКЫТТАГЫ FPS / CPU / GPU КАПТАМАСЫ</string>
+    <string name="stats_overlay_note">Көпчүлүк телефондордо Shizuku’суз иштейт. Сиздикинде иштебесе, төмөндө Shizuku’ну иштетиңиз.</string>
     <string name="toast_stats_overlay_permission">Статистика каптамасын көрсөтүү үчүн башка колдонмолордун үстүнөн көрсөтүү уруксатын бериңиз</string>
     <string name="capture_mode_label">ЖАЗДЫРУУ РЕЖИМИ</string>
     <string name="crop_area_btn_select">АЙМАКТЫ ТАНДОО</string>

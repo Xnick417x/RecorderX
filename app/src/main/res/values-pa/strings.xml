@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ਰਿਕਾਰਡਿੰਗ ਦੌਰਾਨ ਬਬਲ</string>
     <string name="bubble_rec_mode_hint">HIDE ਰਿਕਾਰਡਿੰਗ ਦੌਰਾਨ ਬਬਲ ਨੂੰ ਹਟਾ ਦਿੰਦਾ ਹੈ; GHOST ਸੁੰਗੜੇ ਹੋਏ ਬਬਲ ਨੂੰ ਵੀਡੀਓ ਵਿੱਚ ਅਦਿੱਖ ਬਣਾਉਂਦਾ ਹੈ ਪਰ ਇਹ ਟੈਪ ਕਰਨ ਯੋਗ ਰਹਿੰਦਾ ਹੈ। ਸਿੰਗਲ-ਐਪ ਕੈਪਚਰ ਓਵਰਲੇ ਨੂੰ ਆਪਣੇ-ਆਪ ਲੁਕਾਉਂਦਾ ਹੈ।</string>
     <string name="stats_overlay_label">ਰੀਅਲਟਾਈਮ FPS / CPU / GPU ਓਵਰਲੇ</string>
+    <string name="stats_overlay_note">ਜ਼ਿਆਦਾਤਰ ਫ਼ੋਨਾਂ \'ਤੇ Shizuku ਤੋਂ ਬਿਨਾਂ ਕੰਮ ਕਰਦਾ ਹੈ। ਜੇ ਤੁਹਾਡੇ ਫ਼ੋਨ \'ਤੇ ਕੰਮ ਨਾ ਕਰੇ, ਤਾਂ ਹੇਠਾਂ Shizuku ਚਾਲੂ ਕਰੋ।</string>
     <string name="toast_stats_overlay_permission">ਅੰਕੜਿਆਂ ਦਾ ਓਵਰਲੇ ਦਿਖਾਉਣ ਲਈ ਹੋਰ ਐਪਾਂ ਉੱਤੇ ਦਿਖਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
     <string name="capture_mode_label">ਕੈਪਚਰ ਮੋਡ</string>
     <string name="crop_area_btn_select">ਖੇਤਰ ਚੁਣੋ</string>

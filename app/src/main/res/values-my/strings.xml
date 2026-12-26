@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ရိုက်ကူးနေစဉ် ရေပေါ်ဘောလုံး</string>
     <string name="bubble_rec_mode_hint">HIDE သည် ရိုက်ကူးနေစဉ် ဘောလုံးကို ဖျောက်ထားပေးသည်၊ GHOST သည် ခေါက်သိမ်းထားသော ဘောလုံးကို နှိပ်၍ရနေဆဲဖြစ်သော်လည်း ဗီဒီယိုတွင် မမြင်ရအောင် ပြုလုပ်ပေးသည်။ အက်ပ်တစ်ခုတည်းရိုက်ကူးမှုတွင် အပေါ်ထပ်ပြသမှုများကို အလိုအလျောက် ဖျောက်ပေးသည်။</string>
     <string name="stats_overlay_label">အချိန်နှင့်တစ်ပြေးညီ FPS / CPU / GPU ပြသမှု</string>
+    <string name="stats_overlay_note">ဖုန်းအများစုတွင် Shizuku မပါဘဲ အလုပ်လုပ်သည်။ သင့်ဖုန်းတွင် အလုပ်မလုပ်ပါက အောက်တွင် Shizuku ကို ဖွင့်ပါ။</string>
     <string name="toast_stats_overlay_permission">စာရင်းအင်းပြသမှုကို ပြသရန် အခြားအက်ပ်များအပေါ်တွင် ပြသခွင့် ပေးပါ</string>
     <string name="capture_mode_label">ရိုက်ကူးမှုပုံစံ</string>
     <string name="crop_area_btn_select">ဧရိယာရွေးမည်</string>

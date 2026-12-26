@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BURBULIS IERAKSTA LAIKĀ</string>
     <string name="bubble_rec_mode_hint">SLĒPT noņem burbuli tveršanas laikā; SPOKS padara sakļauto burbuli neredzamu video, saglabājot tā nospiežamību. Vienas lietotnes tveršana dabiski slēpj pārklājumus.</string>
     <string name="stats_overlay_label">REĀLLAIKA FPS / CPU / GPU PĀRKLĀJUMS</string>
+    <string name="stats_overlay_note">Lielākajā daļā tālruņu darbojas bez Shizuku. Ja jūsējā nedarbojas, tālāk iespējojiet Shizuku.</string>
     <string name="toast_stats_overlay_permission">Piešķiriet atļauju “Rādīt virs citām lietotnēm”, lai rādītu statistikas pārklājumu</string>
     <string name="capture_mode_label">TVERŠANAS REŽĪMS</string>
     <string name="crop_area_btn_select">ATLASĪT APGABALU</string>

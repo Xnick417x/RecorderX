@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">রেকর্ডিংয়ের সময় বাবল</string>
     <string name="bubble_rec_mode_hint">লুকান মোড ক্যাপচারের সময় বাবল সরিয়ে দেয়; ঘোস্ট মোড সংকুচিত বাবলকে ভিডিওতে অদৃশ্য রাখে কিন্তু ট্যাপযোগ্য থাকে। একক-অ্যাপ ক্যাপচার নেটিভভাবে ওভারলে লুকিয়ে রাখে।</string>
     <string name="stats_overlay_label">রিয়েলটাইম FPS / CPU / GPU ওভারলে</string>
+    <string name="stats_overlay_note">বেশিরভাগ ফোনে Shizuku ছাড়াই কাজ করে। আপনার ফোনে কাজ না করলে নিচে Shizuku চালু করুন।</string>
     <string name="toast_stats_overlay_permission">পরিসংখ্যান ওভারলে দেখাতে অন্য অ্যাপের ওপর প্রদর্শন অনুমতি দিন</string>
     <string name="capture_mode_label">ক্যাপচার মোড</string>
     <string name="crop_area_btn_select">এলাকা নির্বাচন করুন</string>

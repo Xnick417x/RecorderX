@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ՊՂՊՋԱԿԸ ՁԱՅՆԱԳՐՄԱՆ ԸՆԹԱՑՔՈՒՄ</string>
     <string name="bubble_rec_mode_hint">«ԹԱՔՑՆԵԼ»-ը հեռացնում է պղպջակը ձայնագրման ընթացքում. «ՈՒՐՎԱԿԱՆ»-ը ծալված պղպջակը դարձնում է անտեսանելի տեսանյութում՝ մնալով սեղմելի։ Մեկ հավելվածի ձայնագրումը բնականորեն թաքցնում է վերադրումները։</string>
     <string name="stats_overlay_label">ԻՐԱԿԱՆ ԺԱՄԱՆԱԿԻ FPS / CPU / GPU ՎԵՐԱԴՐՈՒՄ</string>
+    <string name="stats_overlay_note">Հեռախոսների մեծ մասում աշխատում է առանց Shizuku-ի։ Եթե ձերում չի աշխատում, ներքևում միացրեք Shizuku-ն։</string>
     <string name="toast_stats_overlay_permission">Վիճակագրության վերադրումը ցուցադրելու համար տրամադրեք «Ցուցադրել այլ հավելվածների վրա» թույլտվությունը</string>
     <string name="capture_mode_label">ՁԱՅՆԱԳՐՄԱՆ ՌԵԺԻՄ</string>
     <string name="crop_area_btn_select">ԸՆՏՐԵԼ ՏԻՐՈՒՅԹ</string>

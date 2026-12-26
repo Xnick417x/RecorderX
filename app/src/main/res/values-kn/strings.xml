@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ರೆಕಾರ್ಡಿಂಗ್ ಸಮಯದಲ್ಲಿ ಬಬಲ್</string>
     <string name="bubble_rec_mode_hint">ಮರೆಮಾಡು ಕ್ಯಾಪ್ಚರ್ ಸಮಯದಲ್ಲಿ ಬಬಲ್ ಅನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ; ಘೋಸ್ಟ್ ಕುಗ್ಗಿಸಿದ ಬಬಲ್ ಅನ್ನು ವೀಡಿಯೊದಲ್ಲಿ ಅದೃಶ್ಯವಾಗಿಸುತ್ತದೆ ಆದರೆ ಟ್ಯಾಪ್ ಮಾಡಲು ಸಾಧ್ಯವಿರುತ್ತದೆ. ಏಕ-ಅಪ್ಲಿಕೇಶನ್ ಕ್ಯಾಪ್ಚರ್ ಓವರ್‌ಲೇಗಳನ್ನು ಸಹಜವಾಗಿ ಮರೆಮಾಡುತ್ತದೆ.</string>
     <string name="stats_overlay_label">ನೈಜ-ಸಮಯದ FPS / CPU / GPU ಓವರ್‌ಲೇ</string>
+    <string name="stats_overlay_note">ಹೆಚ್ಚಿನ ಫೋನ್‌ಗಳಲ್ಲಿ Shizuku ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡದಿದ್ದರೆ, ಕೆಳಗೆ Shizuku ಸಕ್ರಿಯಗೊಳಿಸಿ.</string>
     <string name="toast_stats_overlay_permission">ಅಂಕಿಅಂಶಗಳ ಓವರ್‌ಲೇ ತೋರಿಸಲು ಇತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳ ಮೇಲೆ ಪ್ರದರ್ಶಿಸಿ ಅನುಮತಿಯನ್ನು ನೀಡಿ</string>
     <string name="capture_mode_label">ಕ್ಯಾಪ್ಚರ್ ಮೋಡ್</string>
     <string name="crop_area_btn_select">ಪ್ರದೇಶ ಆಯ್ಕೆಮಾಡಿ</string>

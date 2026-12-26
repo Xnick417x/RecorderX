@@ -1146,61 +1146,17 @@ impl UiEngine {
     }
 
     fn draw_tools_card(&mut self, x: f32, y: f32, w: f32, pal: &ThemePalette) -> f32 {
-        let card_h = self.dp(362.0);
+        let note_h = self.overlay_note_h.max(self.dp(14.0));
+        let card_h = self.dp(384.0) + note_h;
         let mut cy = self.begin_card(x, y, w, card_h, StrId::SecTools, pal);
         let ix = x + self.dp(14.0);
         let iw = w - self.dp(28.0);
 
-        self.draw_list.text(
-            ix,
-            cy + self.dp(10.0),
-            iw,
-            self.dp(10.5),
-            pal.text_muted,
-            ALIGN_LEFT,
-            WEIGHT_BOLD,
-            StrId::LblShizuku,
-        );
-        cy += self.dp(16.0);
-        cy = self.draw_action_row(
+        cy = self.draw_labeled_action(
             ix,
             cy,
             iw,
-            StrId::ValShizukuStatus,
-            StrId::BtnShizukuAction,
-            ControlId::BtnShizuku,
-            pal,
-        );
-
-        cy += self.dp(10.0);
-        cy = self.draw_switch_row(
-            ix,
-            cy,
-            iw,
-            StrId::LblShowTouches,
-            self.settings.show_touches,
-            ControlId::SwitchShowTouches,
-            pal,
-        );
-
-        cy += self.dp(8.0);
-        self.draw_list.text(
-            ix,
-            cy + self.dp(10.0),
-            iw,
-            self.dp(10.5),
-            pal.text_muted,
-            ALIGN_LEFT,
-            WEIGHT_BOLD,
-            StrId::LblFacecam,
-        );
-        cy += self.dp(16.0);
-        cy = self.draw_action_row(
-            ix,
-            cy,
-            iw,
-            StrId::ValFacecamSummary,
-            StrId::BtnCustomize,
+            [StrId::LblFacecam, StrId::ValFacecamSummary, StrId::BtnCustomize],
             ControlId::BtnCustomizeFacecam,
             pal,
         );
@@ -1218,7 +1174,7 @@ impl UiEngine {
         );
 
         cy += self.dp(12.0);
-        let _ = self.draw_switch_row(
+        cy = self.draw_switch_row(
             ix,
             cy,
             iw,
@@ -1228,7 +1184,65 @@ impl UiEngine {
             pal,
         );
 
+        cy += self.dp(2.0);
+        self.draw_list.text_wrap(
+            ix,
+            cy,
+            iw,
+            self.dp(11.5),
+            pal.text_muted,
+            ALIGN_LEFT,
+            WEIGHT_REGULAR,
+            StrId::StatsOverlayNote,
+        );
+
+        cy += note_h + self.dp(14.0);
+        self.draw_list.line(ix, cy, ix + iw, cy, pal.card_stroke, self.dp(1.0));
+
+        cy += self.dp(14.0);
+        cy = self.draw_labeled_action(
+            ix,
+            cy,
+            iw,
+            [StrId::LblShizuku, StrId::ValShizukuStatus, StrId::BtnShizukuAction],
+            ControlId::BtnShizuku,
+            pal,
+        );
+
+        cy += self.dp(10.0);
+        let _ = self.draw_switch_row(
+            ix,
+            cy,
+            iw,
+            StrId::LblShowTouches,
+            self.settings.show_touches,
+            ControlId::SwitchShowTouches,
+            pal,
+        );
+
         y + card_h
+    }
+
+    fn draw_labeled_action(
+        &mut self,
+        x: f32,
+        y: f32,
+        w: f32,
+        [label, summary, button]: [StrId; 3],
+        id: ControlId,
+        pal: &ThemePalette,
+    ) -> f32 {
+        self.draw_list.text(
+            x,
+            y + self.dp(10.0),
+            w,
+            self.dp(10.5),
+            pal.text_muted,
+            ALIGN_LEFT,
+            WEIGHT_BOLD,
+            label,
+        );
+        self.draw_action_row(x, y + self.dp(16.0), w, summary, button, id, pal)
     }
 
     #[allow(clippy::too_many_arguments)]
@@ -1609,6 +1623,26 @@ mod tests {
         let acts = ui.handle_touch(TOUCH_UP, cx, cy, 140);
         assert_eq!(acts.len(), 1);
         assert_eq!(acts[0].id, UiActionId::TapRecordStop);
+    }
+
+    #[test]
+    fn shizuku_and_touches_sit_below_the_overlay_and_make_room_for_its_note() {
+        let mut ui = UiEngine::new();
+        ui.set_viewport(1272.0, 2772.0, 3.0, 141.0, 131.0);
+        ui.overlay_note_h = 60.0;
+        ui.layout_and_draw();
+        let top = |ui: &UiEngine, id| ui.hit_boxes.iter().find(|h| h.id == id).unwrap().y;
+        let overlay = top(&ui, ControlId::SwitchStatsOverlay);
+        let shizuku = top(&ui, ControlId::BtnShizuku);
+        assert!(overlay < shizuku);
+        assert!(shizuku < top(&ui, ControlId::SwitchShowTouches));
+
+        let (gap, scroll) = (shizuku - overlay, ui.max_scroll_y);
+        ui.overlay_note_h = 160.0;
+        ui.layout_and_draw();
+        let new_gap = top(&ui, ControlId::BtnShizuku) - top(&ui, ControlId::SwitchStatsOverlay);
+        assert!((new_gap - gap - 100.0).abs() < 0.1);
+        assert!((ui.max_scroll_y - scroll - 100.0).abs() < 0.1);
     }
 
     #[test]

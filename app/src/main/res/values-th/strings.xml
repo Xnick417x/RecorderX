@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ฟองลอยขณะบันทึก</string>
     <string name="bubble_rec_mode_hint">ซ่อน จะนำฟองลอยออกระหว่างบันทึก; โหมดโปร่งใส จะทำให้ฟองลอยที่ยุบอยู่ไม่ปรากฏในวิดีโอแต่ยังแตะได้ การบันทึกเฉพาะแอปจะซ่อนโอเวอร์เลย์โดยอัตโนมัติ</string>
     <string name="stats_overlay_label">โอเวอร์เลย์ FPS / CPU / GPU แบบเรียลไทม์</string>
+    <string name="stats_overlay_note">ใช้งานได้โดยไม่ต้องมี Shizuku บนโทรศัพท์ส่วนใหญ่ หากใช้ไม่ได้บนเครื่องของคุณ ให้เปิดใช้ Shizuku ด้านล่าง</string>
     <string name="toast_stats_overlay_permission">ให้สิทธิ์แสดงทับแอปอื่นเพื่อแสดงโอเวอร์เลย์สถิติ</string>
     <string name="capture_mode_label">โหมดการบันทึก</string>
     <string name="crop_area_btn_select">เลือกพื้นที่</string>

@@ -331,6 +331,7 @@ pub struct UiEngine {
     pub about_open: bool,
     pub about_body_h: f32,
     pub about_thanks_h: f32,
+    pub overlay_note_h: f32,
     pub hit_boxes: Vec<HitBox>,
     pub draw_list: crate::ui::commands::DrawList,
 }
@@ -359,6 +360,7 @@ impl UiEngine {
             about_open: false,
             about_body_h: 0.0,
             about_thanks_h: 0.0,
+            overlay_note_h: 0.0,
             hit_boxes: Vec::with_capacity(64),
             draw_list: crate::ui::commands::DrawList::with_capacity(16_384),
         }

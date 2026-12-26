@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ປຸ່ມລອຍຂະນະບັນທຶກ</string>
     <string name="bubble_rec_mode_hint">ເຊື່ອງ (HIDE) ຈະເອົາປຸ່ມລອຍອອກລະຫວ່າງການບັນທຶກ; ຜີ (GHOST) ຈະເຮັດໃຫ້ປຸ່ມລອຍທີ່ຫຍໍ້ໄວ້ບໍ່ປາກົດໃນວິດີໂອແຕ່ຍັງແຕະໄດ້. ການບັນທຶກແອັບດຽວຈະເຊື່ອງໂອເວີເລໂດຍອັດຕະໂນມັດ.</string>
     <string name="stats_overlay_label">ໂອເວີເລ FPS / CPU / GPU ແບບສົດ</string>
+    <string name="stats_overlay_note">ໃຊ້ໄດ້ໂດຍບໍ່ຕ້ອງມີ Shizuku ໃນໂທລະສັບສ່ວນໃຫຍ່. ຖ້າໃຊ້ບໍ່ໄດ້ໃນເຄື່ອງຂອງທ່ານ, ໃຫ້ເປີດ Shizuku ຂ້າງລຸ່ມ.</string>
     <string name="toast_stats_overlay_permission">ກະລຸນາໃຫ້ສິດສະແດງທັບແອັບອື່ນເພື່ອສະແດງໂອເວີເລສະຖິຕິ</string>
     <string name="capture_mode_label">ໂໝດການຈັບພາບ</string>
     <string name="crop_area_btn_select">ເລືອກພື້ນທີ່</string>

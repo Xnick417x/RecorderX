@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">MJEHURIĆ TIJEKOM SNIMANJA</string>
     <string name="bubble_rec_mode_hint">SAKRIVENO uklanja mjehurić tijekom snimanja; DUH čini sažeti mjehurić nevidljivim u videu, ali i dalje osjetljivim na dodir. Snimanje jedne aplikacije izvorno skriva preklapanja.</string>
     <string name="stats_overlay_label">PREKLAPANJE FPS / CPU / GPU U STVARNOM VREMENU</string>
+    <string name="stats_overlay_note">Na većini telefona radi bez Shizukua. Ako na vašem ne radi, omogućite Shizuku u nastavku.</string>
     <string name="toast_stats_overlay_permission">Dodijelite dopuštenje Prikaz preko drugih aplikacija za prikaz statistike</string>
     <string name="capture_mode_label">NAČIN SNIMANJA</string>
     <string name="crop_area_btn_select">ODABERI PODRUČJE</string>

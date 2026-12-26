@@ -227,6 +227,7 @@
     <string name="bubble_rec_mode_label">ΦΥΣΑΛΙΔΑ ΚΑΤΑ ΤΗΝ ΕΓΓΡΑΦΗ</string>
     <string name="bubble_rec_mode_hint">Η ΑΠΟΚΡΥΨΗ αφαιρεί τη φυσαλίδα κατά την καταγραφή· το ΦΑΝΤΑΣΜΑ κάνει τη συνεπτυγμένη φυσαλίδα αόρατη στο βίντεο ενώ παραμένει πατήσιμη. Η καταγραφή μίας εφαρμογής αποκρύπτει εγγενώς τις επικαλύψεις.</string>
     <string name="stats_overlay_label">ΕΠΙΚΑΛΥΨΗ FPS / CPU / GPU ΣΕ ΠΡΑΓΜΑΤΙΚΟ ΧΡΟΝΟ</string>
+    <string name="stats_overlay_note">Λειτουργεί χωρίς Shizuku στα περισσότερα τηλέφωνα. Αν δεν λειτουργεί στο δικό σας, ενεργοποιήστε το Shizuku παρακάτω.</string>
     <string name="toast_stats_overlay_permission">Χορηγήστε άδεια εμφάνισης πάνω από άλλες εφαρμογές για προβολή των στατιστικών</string>
     <string name="capture_mode_label">ΛΕΙΤΟΥΡΓΙΑ ΚΑΤΑΓΡΑΦΗΣ</string>
     <string name="crop_area_btn_select">ΕΠΙΛΟΓΗ ΠΕΡΙΟΧΗΣ</string>

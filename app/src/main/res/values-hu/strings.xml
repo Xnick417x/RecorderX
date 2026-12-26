@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BUBORÉK FELVÉTEL KÖZBEN</string>
     <string name="bubble_rec_mode_hint">Az ELREJTÉS eltávolítja a buborékot felvétel közben; a SZELLEM láthatatlanná teszi az összecsukott buborékot a videóban, miközben érinthető marad. Az egyalkalmazásos felvétel natívan elrejti az átfedéseket.</string>
     <string name="stats_overlay_label">VALÓS IDEJŰ FPS / CPU / GPU ÁTFEDÉS</string>
+    <string name="stats_overlay_note">A legtöbb telefonon Shizuku nélkül is működik. Ha a tiéden nem, kapcsold be lent a Shizukut.</string>
     <string name="toast_stats_overlay_permission">Adja meg a Megjelenítés más alkalmazások felett engedélyt a statisztika megjelenítéséhez</string>
     <string name="capture_mode_label">RÖGZÍTÉSI MÓD</string>
     <string name="crop_area_btn_select">TERÜLET KIJELÖLÉSE</string>

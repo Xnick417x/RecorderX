@@ -63,7 +63,7 @@ public final class RustUiBridge {
     public static final int ACT_TAP_UPDATE = 34;
     public static final int ACT_DISMISS_UPDATE = 35;
 
-    public static final int STR_COUNT = 110;
+    public static final int STR_COUNT = 111;
 
     private long handle = 0L;
 
@@ -135,6 +135,12 @@ public final class RustUiBridge {
         return handle != 0L && nativeUiDismissModal(handle);
     }
 
+    public void setOverlayNoteHeight(float noteH) {
+        if (handle != 0L) {
+            nativeUiSetOverlayNoteHeight(handle, noteH);
+        }
+    }
+
     public void setAboutMetrics(float bodyH, float thanksH) {
         if (handle != 0L) {
             nativeUiSetAboutMetrics(handle, bodyH, thanksH);
@@ -169,4 +175,5 @@ public final class RustUiBridge {
     private static native boolean nativeUiDismissModal(long handle);
 
     private static native void nativeUiSetAboutMetrics(long handle, float bodyH, float thanksH);
+    private static native void nativeUiSetOverlayNoteHeight(long handle, float noteH);
 }

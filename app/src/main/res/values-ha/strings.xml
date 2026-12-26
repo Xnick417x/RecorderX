@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">KUMFA YAYIN NAƊI</string>
     <string name="bubble_rec_mode_hint">ƁOYE yana cire kumfa yayin ɗauka; FATALWA yana sa kumfar da aka naɗe ba ta ganuwa a bidiyo yayin da za a iya taɓa ta. Ɗaukar Manhaja Ɗaya tana ɓoye fuskokin sama ta asali.</string>
     <string name="stats_overlay_label">NUNIN FPS / CPU / GPU KAI TSAYE</string>
+    <string name="stats_overlay_note">Yana aiki ba tare da Shizuku ba a yawancin wayoyi. Idan bai yi aiki a taka ba, kunna Shizuku a ƙasa.</string>
     <string name="toast_stats_overlay_permission">Ba da izinin Nunawa a Saman Sauran Manhajoji don nuna ƙididdiga</string>
     <string name="capture_mode_label">YANAYIN ƊAUKA</string>
     <string name="crop_area_btn_select">ZAƁI WURI</string>

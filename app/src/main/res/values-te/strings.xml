@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">రికార్డింగ్ సమయంలో బబుల్</string>
     <string name="bubble_rec_mode_hint">దాచు అనేది రికార్డింగ్ సమయంలో బబుల్‌ను తొలగిస్తుంది; గోస్ట్ అనేది కుదించిన బబుల్‌ను వీడియోలో కనిపించకుండా చేస్తూ తాకగలిగేలా ఉంచుతుంది. సింగిల్-యాప్ రికార్డింగ్ ఓవర్‌లేలను సహజంగానే దాచుతుంది.</string>
     <string name="stats_overlay_label">రియల్‌టైమ్ FPS / CPU / GPU ఓవర్‌లే</string>
+    <string name="stats_overlay_note">చాలా ఫోన్‌లలో Shizuku లేకుండా పనిచేస్తుంది. మీ ఫోన్‌లో పనిచేయకపోతే, కింద Shizukuను ఆన్ చేయండి.</string>
     <string name="toast_stats_overlay_permission">గణాంకాల ఓవర్‌లేను చూపడానికి ఇతర యాప్‌ల పైన ప్రదర్శించు అనుమతిని ఇవ్వండి</string>
     <string name="capture_mode_label">రికార్డింగ్ మోడ్</string>
     <string name="crop_area_btn_select">ప్రాంతాన్ని ఎంచుకోండి</string>

@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BUBBLA UNDER INSPELNING</string>
     <string name="bubble_rec_mode_hint">DÖLJ tar bort bubblan under inspelning; SPÖKE gör den ihopfällda bubblan osynlig i videon men fortfarande tryckbar. Inspelning av enskild app döljer överlägg inbyggt.</string>
     <string name="stats_overlay_label">REALTIDSÖVERLÄGG FÖR FPS / CPU / GPU</string>
+    <string name="stats_overlay_note">Fungerar utan Shizuku på de flesta telefoner. Om det inte fungerar på din, aktivera Shizuku nedan.</string>
     <string name="toast_stats_overlay_permission">Bevilja behörigheten Visa över andra appar för att visa statistiköverlägg</string>
     <string name="capture_mode_label">INSPELNINGSLÄGE</string>
     <string name="crop_area_btn_select">VÄLJ OMRÅDE</string>

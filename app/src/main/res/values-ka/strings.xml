@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">ბუშტი ჩაწერის დროს</string>
     <string name="bubble_rec_mode_hint">დამალვა აშორებს ბუშტს ჩაწერის დროს; მოჩვენება ჩაკეცილ ბუშტს ვიდეოში უხილავს ხდის, მაგრამ დაჭერა კვლავ შესაძლებელია. ერთი აპის ჩაწერა ავტომატურად მალავს ზედდებებს.</string>
     <string name="stats_overlay_label">რეალური დროის FPS / CPU / GPU ზედდება</string>
+    <string name="stats_overlay_note">უმეტეს ტელეფონზე Shizuku-ს გარეშე მუშაობს. თუ თქვენსაზე არ მუშაობს, ქვემოთ ჩართეთ Shizuku.</string>
     <string name="toast_stats_overlay_permission">სტატისტიკის ზედდების საჩვენებლად მიანიჭეთ სხვა აპების თავზე ჩვენების ნებართვა</string>
     <string name="capture_mode_label">ჩაწერის რეჟიმი</string>
     <string name="crop_area_btn_select">არის არჩევა</string>

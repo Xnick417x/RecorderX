@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">YOZISH PAYTIDA PUFAKCHA</string>
     <string name="bubble_rec_mode_hint">YASHIRISH yozish paytida pufakchani olib tashlaydi; ARVOH yigʻilgan pufakchani videoda koʻrinmas qiladi, lekin bosish mumkin boʻlib qoladi. Bitta ilovani yozish qatlamlarni tizim darajasida yashiradi.</string>
     <string name="stats_overlay_label">REAL VAQTDA FPS / CPU / GPU QATLAMI</string>
+    <string name="stats_overlay_note">Aksariyat telefonlarda Shizuku’siz ishlaydi. Sizniki ishlamasa, pastda Shizuku’ni yoqing.</string>
     <string name="toast_stats_overlay_permission">Statistika qatlamini koʻrsatish uchun boshqa ilovalar ustidan koʻrsatish ruxsatini bering</string>
     <string name="capture_mode_label">YOZISH REJIMI</string>
     <string name="crop_area_btn_select">HUDUDNI TANLASH</string>

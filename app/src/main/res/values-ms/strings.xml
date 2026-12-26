@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">GELEMBUNG SEMASA MERAKAM</string>
     <string name="bubble_rec_mode_hint">SEMBUNYI membuang gelembung semasa merakam; HALIMUNAN menjadikan gelembung yang dikuncup tidak kelihatan dalam video sambil kekal boleh diketik. Rakaman Satu Aplikasi menyembunyikan tindanan secara asli.</string>
     <string name="stats_overlay_label">TINDANAN FPS / CPU / GPU MASA NYATA</string>
+    <string name="stats_overlay_note">Berfungsi tanpa Shizuku pada kebanyakan telefon. Jika tidak berfungsi pada telefon anda, dayakan Shizuku di bawah.</string>
     <string name="toast_stats_overlay_permission">Berikan kebenaran Papar Di Atas Aplikasi Lain untuk memaparkan tindanan statistik</string>
     <string name="capture_mode_label">MOD RAKAMAN</string>
     <string name="crop_area_btn_select">PILIH KAWASAN</string>

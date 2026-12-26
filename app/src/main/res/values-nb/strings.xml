@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BOBLE UNDER OPPTAK</string>
     <string name="bubble_rec_mode_hint">SKJUL fjerner boblen under opptak; GHOST gjør den sammenfoldede boblen usynlig i videoen mens den fortsatt kan trykkes på. Opptak av én app skjuler overlegg automatisk.</string>
     <string name="stats_overlay_label">SANNTIDS FPS / CPU / GPU-OVERLEGG</string>
+    <string name="stats_overlay_note">Fungerer uten Shizuku på de fleste telefoner. Hvis det ikke virker på din, slå på Shizuku nedenfor.</string>
     <string name="toast_stats_overlay_permission">Gi tillatelse til å vise over andre apper for å vise statistikkoverlegget</string>
     <string name="capture_mode_label">OPPTAKSMODUS</string>
     <string name="crop_area_btn_select">VELG OMRÅDE</string>

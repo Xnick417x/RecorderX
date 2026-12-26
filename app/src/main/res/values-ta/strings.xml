@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">பதிவின்போது குமிழி</string>
     <string name="bubble_rec_mode_hint">மறை என்பது பதிவின்போது குமிழியை நீக்கும்; நிழல் என்பது சுருக்கப்பட்ட குமிழியை வீடியோவில் தெரியாமல் செய்து, தட்டக்கூடியதாக வைத்திருக்கும். ஒற்றை-செயலி பதிவு மேலடுக்குகளை இயல்பாகவே மறைக்கும்.</string>
     <string name="stats_overlay_label">நிகழ்நேர FPS / CPU / GPU மேலடுக்கு</string>
+    <string name="stats_overlay_note">பெரும்பாலான ஃபோன்களில் Shizuku இல்லாமல் வேலை செய்யும். உங்கள் ஃபோனில் வேலை செய்யவில்லை எனில், கீழே Shizuku-ஐ இயக்கவும்.</string>
     <string name="toast_stats_overlay_permission">புள்ளிவிவர மேலடுக்கைக் காட்ட மற்ற செயலிகளுக்கு மேல் காட்டு அனுமதியை வழங்கவும்</string>
     <string name="capture_mode_label">பதிவு முறை</string>
     <string name="crop_area_btn_select">பகுதி தேர்வு</string>

@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">БИЧЛЭГИЙН ҮЕИЙН БӨМБӨЛӨГ</string>
     <string name="bubble_rec_mode_hint">НУУХ горим нь бичлэг хийх үед бөмбөлгийг арилгана; СҮҮДЭР горим нь хураасан бөмбөлгийг видеонд үл үзэгдэх болгох ч товших боломжтой хэвээр үлдээнэ. Дан апп бичих горим нь давхаргуудыг автоматаар нууна.</string>
     <string name="stats_overlay_label">БОДИТ ЦАГИЙН FPS / CPU / GPU ДАВХАРГА</string>
+    <string name="stats_overlay_note">Ихэнх утсанд Shizuku-гүйгээр ажилладаг. Таны утсанд ажиллахгүй бол доор Shizuku-г идэвхжүүлнэ үү.</string>
     <string name="toast_stats_overlay_permission">Үзүүлэлтийн давхаргыг харуулахын тулд бусад апп дээр харуулах зөвшөөрөл олгоно уу</string>
     <string name="capture_mode_label">БИЧИХ ГОРИМ</string>
     <string name="crop_area_btn_select">БҮС СОНГОХ</string>

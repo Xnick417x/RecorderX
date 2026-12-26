@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">FLLUSKA GJATË REGJISTRIMIT</string>
     <string name="bubble_rec_mode_hint">FSHIH e heq flluskën gjatë regjistrimit; FANTAZMË e bën flluskën e palosur të padukshme në video duke mbetur e prekshme. Regjistrimi i një aplikacioni i fsheh mbivendosjet vetvetiu.</string>
     <string name="stats_overlay_label">MBIVENDOSJA NË KOHË REALE FPS / CPU / GPU</string>
+    <string name="stats_overlay_note">Funksionon pa Shizuku në shumicën e telefonave. Nëse në tuajin nuk funksionon, aktivizoni Shizuku më poshtë.</string>
     <string name="toast_stats_overlay_permission">Jepni lejen Shfaq mbi aplikacionet e tjera për të shfaqur mbivendosjen e statistikave</string>
     <string name="capture_mode_label">MËNYRA E REGJISTRIMIT</string>
     <string name="crop_area_btn_select">ZGJIDH ZONËN</string>

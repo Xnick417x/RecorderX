@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BỌ́BÙ NÍGBÀ ÌGBÀSÍLẸ̀</string>
     <string name="bubble_rec_mode_hint">FI PAMỌ́ máa ń yọ bọ́bù kúrò nígbà ìgbàsílẹ̀; Ẹ̀MÍ máa ń sọ bọ́bù tí a ká di àìrí nínú fídíò nígbà tó ṣì ṣeé tẹ̀. Ìgbàsílẹ̀ ohun èlò kan ṣoṣo máa ń fi àwọn àkọlé pamọ́ fúnra rẹ̀.</string>
     <string name="stats_overlay_label">ÀKỌLÉ FPS / CPU / GPU LÁÀYÈ</string>
+    <string name="stats_overlay_note">Ó ń ṣiṣẹ́ láìsí Shizuku lórí ọ̀pọ̀ fóònù. Bí kò bá ṣiṣẹ́ lórí tìrẹ, tan Shizuku nísàlẹ̀.</string>
     <string name="toast_stats_overlay_permission">Fún ní àṣẹ Fihàn Lórí Àwọn Ohun Èlò Mìíràn láti fi àkọlé àkójọ ìṣirò hàn</string>
     <string name="capture_mode_label">ÌṢẸ̀ ÌGBÀSÍLẸ̀</string>
     <string name="crop_area_btn_select">YAN AGBÈGBÈ</string>

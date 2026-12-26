@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">BONG BÓNG KHI QUAY</string>
     <string name="bubble_rec_mode_hint">ẨN sẽ bỏ bong bóng khi quay; BÓNG MA làm bong bóng thu gọn vô hình trong video nhưng vẫn chạm được. Chế độ Quay một ứng dụng tự ẩn các lớp phủ.</string>
     <string name="stats_overlay_label">LỚP PHỦ FPS / CPU / GPU THỜI GIAN THỰC</string>
+    <string name="stats_overlay_note">Hoạt động mà không cần Shizuku trên hầu hết điện thoại. Nếu máy bạn không chạy được, hãy bật Shizuku bên dưới.</string>
     <string name="toast_stats_overlay_permission">Hãy cấp quyền Hiển thị trên ứng dụng khác để hiển thị lớp phủ thông số</string>
     <string name="capture_mode_label">CHẾ ĐỘ QUAY</string>
     <string name="crop_area_btn_select">CHỌN VÙNG</string>

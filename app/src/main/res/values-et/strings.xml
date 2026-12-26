@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">MULL SALVESTAMISE AJAL</string>
     <string name="bubble_rec_mode_hint">PEIDA eemaldab mulli jäädvustamise ajaks; KUMMITUS muudab ahendatud mulli videos nähtamatuks, kuid puudutatavaks. Ühe rakenduse jäädvustamine peidab ülekatted süsteemselt.</string>
     <string name="stats_overlay_label">REAALAJAS FPS / CPU / GPU ÜLEKATE</string>
+    <string name="stats_overlay_note">Töötab enamikus telefonides ilma Shizukuta. Kui sinu omas ei tööta, luba Shizuku allpool.</string>
     <string name="toast_stats_overlay_permission">Statistika ülekatte kuvamiseks anna luba kuvada teiste rakenduste peal</string>
     <string name="capture_mode_label">JÄÄDVUSTAMISREŽIIM</string>
     <string name="crop_area_btn_select">VALI ALA</string>

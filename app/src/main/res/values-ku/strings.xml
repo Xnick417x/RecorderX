@@ -224,6 +224,7 @@
     <string name="bubble_rec_mode_label">PEQIK DI DEMA TOMARKIRINÊ DE</string>
     <string name="bubble_rec_mode_hint">VEŞÊRE di dema girtinê de peqikê radike; XEYALET peqika daketî di vîdyoyê de nedîtbar dike lê bikirtandin dimîne. Girtina Tek-Sepanê serpêşanan bi awayekî xwezayî vedişêre.</string>
     <string name="stats_overlay_label">SERPÊŞANA FPS / CPU / GPU YA ZINDÎ</string>
+    <string name="stats_overlay_note">Li ser piraniya telefonan bêyî Shizuku dixebite. Heke li ser ya te nexebite, li jêr Shizuku çalak bike.</string>
     <string name="toast_stats_overlay_permission">Ji bo nîşandana serpêşana statîstîkan destûra Nîşandana Li Ser Sepanên Din bide</string>
     <string name="capture_mode_label">MODA GIRTINÊ</string>
     <string name="crop_area_btn_select">QADÊ HILBIJÊRE</string>

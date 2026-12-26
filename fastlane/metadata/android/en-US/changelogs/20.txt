@@ -1,0 +1,4 @@
+- Fixed single app mode recording the whole screen when Shizuku was connected
+- Recording starts faster from the notification panel button
+- Shizuku and Show Touches now sit under the FPS / CPU / GPU overlay, with a note on when you need Shizuku
+- The overlay now shows GPU 0% instead of -- when the GPU is idle

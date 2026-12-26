@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Release tag matching v<versionName> (e.g. v3.2.3b)'
+        description: 'Release tag matching v<versionName> (e.g. v3.2.3c)'
         required: true
         type: string
       publish:

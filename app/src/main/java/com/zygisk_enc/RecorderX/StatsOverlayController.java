@@ -436,17 +436,18 @@ public class StatsOverlayController {
             }
         }
         String pair = readTextFile(GPU_PAIR_PATH);
-        if (pair != null && !pair.isEmpty()) {
-            String[] parts = pair.trim().split("\\s+");
-            if (parts.length >= 2) {
-                long busy = parseLongOrNeg(parts[0]);
-                long total = parseLongOrNeg(parts[1]);
-                if (busy >= 0L && total > 0L) {
-                    return (int) Math.max(0L, Math.min(100L, Math.round((busy * 100.0) / total)));
-                }
-            }
-        }
-        return -1;
+        return pair != null ? parseGpuBusyPair(pair) : -1;
+    }
+
+    // An idle GPU reports "0 0"
+    static int parseGpuBusyPair(String pair) {
+        String[] parts = pair.trim().split("\\s+");
+        if (parts.length < 2) return -1;
+        long busy = parseLongOrNeg(parts[0]);
+        long total = parseLongOrNeg(parts[1]);
+        if (busy < 0L || total < 0L) return -1;
+        if (total == 0L) return 0;
+        return (int) Math.min(100L, Math.round((busy * 100.0) / total));
     }
 
     private String readTextFile(String path) {
@@ -486,7 +487,7 @@ public class StatsOverlayController {
         }
     }
 
-    private long parseLongOrNeg(String raw) {
+    private static long parseLongOrNeg(String raw) {
         if (raw == null || raw.trim().isEmpty()) return -1L;
         try {
             return Long.parseLong(raw.trim());

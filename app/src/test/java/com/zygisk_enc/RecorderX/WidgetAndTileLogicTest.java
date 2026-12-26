@@ -141,4 +141,12 @@ public class WidgetAndTileLogicTest {
         Shadows.shadowOf(context.getSystemService(AppOpsManager.class)).setMode(
                 "android:project_media", android.os.Process.myUid(), context.getPackageName(), mode);
     }
+
+    @Test
+    public void idleGpuReadsAsZeroPercent() {
+        assertEquals(0, StatsOverlayController.parseGpuBusyPair("      0       0\n"));
+        assertEquals(4, StatsOverlayController.parseGpuBusyPair("  41229 1003933"));
+        assertEquals(-1, StatsOverlayController.parseGpuBusyPair(""));
+        assertEquals(-1, StatsOverlayController.parseGpuBusyPair("Permission denied"));
+    }
 }

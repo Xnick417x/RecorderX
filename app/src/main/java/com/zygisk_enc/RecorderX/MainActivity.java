@@ -481,7 +481,7 @@ public class MainActivity extends AppCompatActivity {
                     Toast.makeText(this, R.string.toast_single_app_android14, Toast.LENGTH_SHORT).show();
                 }
                 settings.setCaptureMode(arg);
-                ShizukuHelper.syncProjectMediaForCaptureMode(this, arg);
+                ShizukuHelper.syncProjectMediaAsync(this);
                 break;
             case RustUiBridge.ACT_SET_THEME:
                 GlassStyleHelper.setUiTheme(this, arg);
@@ -618,7 +618,7 @@ public class MainActivity extends AppCompatActivity {
     private void launchScreenCaptureConsent() {
         if (projectionManager == null) return;
         try {
-            ShizukuHelper.syncProjectMediaNow(this, settings.getCaptureMode());
+            ShizukuHelper.syncProjectMediaNow(this);
             startActivityForResult(settings.createCaptureIntent(projectionManager), SCREEN_CAPTURE_REQUEST_CODE);
         } catch (Exception e) {
             Log.e(TAG, "Failed to launch screen capture consent", e);

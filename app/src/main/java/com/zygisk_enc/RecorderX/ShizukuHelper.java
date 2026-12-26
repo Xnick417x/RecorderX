@@ -11,14 +11,21 @@ import android.os.Handler;
 import android.os.IBinder;
 import android.os.Looper;
 import android.os.Process;
+import android.os.SystemClock;
 import android.util.Log;
 import androidx.annotation.VisibleForTesting;
+import androidx.core.content.ContextCompat;
+import java.io.ByteArrayOutputStream;
+import java.io.InputStream;
+import java.lang.reflect.Method;
+import java.nio.charset.StandardCharsets;
 import java.util.Set;
 import java.util.concurrent.CopyOnWriteArraySet;
-import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicInteger;
 import rikka.shizuku.Shizuku;
 
 public final class ShizukuHelper {
@@ -26,6 +33,7 @@ public final class ShizukuHelper {
     private static final String SERVICE_TAG = "recorderx_shizuku";
     private static final int REQUEST_CODE = 4170;
     private static final String OP_PROJECT_MEDIA = "android:project_media";
+    private static final long BIND_RETRY_MS = 5000L;
 
     public interface StatusListener {
         void onShizukuStatusChanged();
@@ -34,12 +42,13 @@ public final class ShizukuHelper {
     private static final Object LOCK = new Object();
     private static final Handler MAIN_HANDLER = new Handler(Looper.getMainLooper());
     private static final ExecutorService IO_EXECUTOR = Executors.newSingleThreadExecutor();
+    private static final AtomicInteger PENDING_PROJECT_MEDIA_SYNCS = new AtomicInteger();
     private static final Set<StatusListener> LISTENERS = new CopyOnWriteArraySet<>();
 
     private static volatile IShizukuShellService shellService;
     private static volatile boolean listenersRegistered = false;
     private static volatile boolean isBinding = false;
-    private static volatile CountDownLatch bindLatch;
+    private static long bindStartedAt;
     private static Context appContext;
 
     private static final Shizuku.OnBinderReceivedListener BINDER_RECEIVED_LISTENER = () -> {
@@ -55,7 +64,6 @@ public final class ShizukuHelper {
         synchronized (LOCK) {
             shellService = null;
             isBinding = false;
-            releaseLatchLocked();
         }
         notifyListeners();
     };
@@ -77,20 +85,14 @@ public final class ShizukuHelper {
     private static final ServiceConnection SERVICE_CONNECTION = new ServiceConnection() {
         @Override
         public void onServiceConnected(ComponentName name, IBinder binder) {
-            boolean connected = false;
             synchronized (LOCK) {
                 if (binder != null && binder.pingBinder()) {
                     shellService = IShizukuShellService.Stub.asInterface(binder);
-                    connected = true;
                     Log.i(TAG, "Shizuku user service connected");
                 } else {
                     shellService = null;
                 }
                 isBinding = false;
-                releaseLatchLocked();
-            }
-            if (connected && appContext != null && new SettingsManager(appContext).isShizukuEnabled()) {
-                grantElevatedPermissionsAsync(appContext);
             }
             notifyListeners();
         }
@@ -100,7 +102,6 @@ public final class ShizukuHelper {
             synchronized (LOCK) {
                 shellService = null;
                 isBinding = false;
-                releaseLatchLocked();
             }
             Log.i(TAG, "Shizuku user service disconnected");
             notifyListeners();
@@ -116,12 +117,14 @@ public final class ShizukuHelper {
         if (listenersRegistered) return;
         synchronized (LOCK) {
             if (listenersRegistered) return;
+            // Set first: the sticky listener runs at once and calls init again
+            listenersRegistered = true;
             try {
                 Shizuku.addBinderReceivedListenerSticky(BINDER_RECEIVED_LISTENER);
                 Shizuku.addBinderDeadListener(BINDER_DEAD_LISTENER);
                 Shizuku.addRequestPermissionResultListener(PERMISSION_LISTENER);
-                listenersRegistered = true;
             } catch (Throwable t) {
+                listenersRegistered = false;
                 Log.w(TAG, "Shizuku listener init failed: " + t.getMessage());
             }
         }
@@ -224,9 +227,11 @@ public final class ShizukuHelper {
         init(context);
         if (!hasPermission()) return;
         synchronized (LOCK) {
-            if (isServiceConnected() || isBinding) return;
+            long now = SystemClock.elapsedRealtime();
+            boolean stillTrying = isBinding && now - bindStartedAt < BIND_RETRY_MS;
+            if (isServiceConnected() || stillTrying) return;
             isBinding = true;
-            bindLatch = new CountDownLatch(1);
+            bindStartedAt = now;
         }
         try {
             Shizuku.bindUserService(buildServiceArgs(context), SERVICE_CONNECTION);
@@ -234,7 +239,6 @@ public final class ShizukuHelper {
             Log.w(TAG, "Failed binding Shizuku user service", t);
             synchronized (LOCK) {
                 isBinding = false;
-                releaseLatchLocked();
             }
         }
     }
@@ -244,7 +248,6 @@ public final class ShizukuHelper {
         synchronized (LOCK) {
             shellService = null;
             isBinding = false;
-            releaseLatchLocked();
         }
         if (!isAvailable()) return;
         try {
@@ -253,31 +256,42 @@ public final class ShizukuHelper {
         notifyListeners();
     }
 
-    private static IShizukuShellService awaitService(Context context) {
-        if (context == null || !new SettingsManager(context).isShizukuEnabled()) return null;
-        if (isServiceConnected()) return shellService;
-        if (!hasPermission()) return null;
-        ensureBound(context);
-        CountDownLatch latch = bindLatch;
-        if (latch != null && Looper.myLooper() != Looper.getMainLooper()) {
-            try {
-                latch.await(2000L, TimeUnit.MILLISECONDS);
-            } catch (InterruptedException ignored) {
-                Thread.currentThread().interrupt();
-            }
-        }
-        return isServiceConnected() ? shellService : null;
-    }
-
+    // Runs through Shizuku itself, so it never waits for the bound service
     public static String exec(Context context, String command) {
-        IShizukuShellService svc = awaitService(context);
-        if (svc == null) return null;
+        if (!isActive(context)) return null;
+        java.lang.Process process = null;
         try {
-            return svc.exec(command);
+            process = startProcess(command);
+            String output = readAll(process.getInputStream());
+            process.waitFor();
+            return output;
         } catch (Throwable t) {
             Log.w(TAG, "Shizuku exec failed: " + t.getMessage());
             return null;
+        } finally {
+            destroyQuietly(process);
         }
+    }
+
+    private static java.lang.Process startProcess(String command) throws ReflectiveOperationException {
+        Method newProcess = Shizuku.class.getDeclaredMethod(
+                "newProcess", String[].class, String[].class, String.class);
+        newProcess.setAccessible(true);
+        String[] shell = {"sh", "-c", command + " 2>&1"};
+        return (java.lang.Process) newProcess.invoke(null, shell, null, null);
+    }
+
+    private static String readAll(InputStream input) throws java.io.IOException {
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        byte[] buffer = new byte[4096];
+        int read;
+        while ((read = input.read(buffer)) != -1) out.write(buffer, 0, read);
+        return new String(out.toByteArray(), StandardCharsets.UTF_8).trim();
+    }
+
+    private static void destroyQuietly(java.lang.Process process) {
+        if (process == null) return;
+        try { process.destroy(); } catch (Throwable ignored) {}
     }
 
     public static void execAsync(Context context, String command) {
@@ -286,8 +300,8 @@ public final class ShizukuHelper {
     }
 
     public static String readFile(Context context, String path) {
-        IShizukuShellService svc = awaitService(context);
-        if (svc == null) return null;
+        IShizukuShellService svc = shellService;
+        if (svc == null || !isActive(context)) return null;
         try {
             return svc.readFile(path);
         } catch (Throwable t) {
@@ -298,41 +312,51 @@ public final class ShizukuHelper {
     public static void grantElevatedPermissionsAsync(Context context) {
         if (context == null || !hasPermission()) return;
         final Context ctx = context.getApplicationContext();
-        final String pkg = ctx.getPackageName();
-        final int captureMode = new SettingsManager(ctx).getCaptureMode();
-        final String projectMediaMode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
-                ? "default"
-                : "allow";
-        IO_EXECUTOR.execute(() -> {
-            exec(ctx, "pm grant " + pkg + " android.permission.WRITE_SECURE_SETTINGS");
-            exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + projectMediaMode);
-        });
+        String permission = android.Manifest.permission.WRITE_SECURE_SETTINGS;
+        if (ContextCompat.checkSelfPermission(ctx, permission) != PackageManager.PERMISSION_GRANTED) {
+            execAsync(ctx, "pm grant " + ctx.getPackageName() + " " + permission);
+        }
+        if (!isProjectMediaSettled(ctx)) queueProjectMediaSync(ctx);
     }
 
-    public static void syncProjectMediaForCaptureMode(Context context, int captureMode) {
+    public static void syncProjectMediaAsync(Context context) {
         if (context == null || !isActive(context)) return;
-        final Context ctx = context.getApplicationContext();
-        final String pkg = ctx.getPackageName();
-        final String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
-                ? "default"
-                : "allow";
-        IO_EXECUTOR.execute(() -> exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + mode));
+        queueProjectMediaSync(context.getApplicationContext());
     }
 
     // Ensures PROJECT_MEDIA matches capture mode right before launching capture intent
-    public static void syncProjectMediaNow(Context context, int captureMode) {
+    public static void syncProjectMediaNow(Context context) {
         if (context == null) return;
         Context ctx = context.getApplicationContext();
         autoEnableIfPermitted(ctx);
-        if (!isActive(ctx) || isProjectMediaSynced(ctx, captureMode)) return;
-        final String pkg = ctx.getPackageName();
-        final String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP
-                ? "default"
-                : "allow";
+        if (!isActive(ctx) || isProjectMediaSettled(ctx)) return;
         try {
-            IO_EXECUTOR.submit(() -> exec(ctx, "appops set " + pkg + " PROJECT_MEDIA " + mode))
-                    .get(450L, TimeUnit.MILLISECONDS);
+            queueProjectMediaSync(ctx).get(450L, TimeUnit.MILLISECONDS);
         } catch (Exception ignored) {}
+    }
+
+    private static Future<?> queueProjectMediaSync(Context ctx) {
+        PENDING_PROJECT_MEDIA_SYNCS.incrementAndGet();
+        return IO_EXECUTOR.submit(() -> {
+            try {
+                applyProjectMediaMode(ctx);
+            } finally {
+                PENDING_PROJECT_MEDIA_SYNCS.decrementAndGet();
+            }
+        });
+    }
+
+    // Reads the mode when it runs, so an older queued sync never restores an old mode
+    private static void applyProjectMediaMode(Context ctx) {
+        int captureMode = new SettingsManager(ctx).getCaptureMode();
+        if (isProjectMediaSynced(ctx, captureMode)) return;
+        String mode = captureMode == SettingsManager.CAPTURE_MODE_SINGLE_APP ? "default" : "allow";
+        exec(ctx, "appops set " + ctx.getPackageName() + " PROJECT_MEDIA " + mode);
+    }
+
+    private static boolean isProjectMediaSettled(Context ctx) {
+        return PENDING_PROJECT_MEDIA_SYNCS.get() == 0
+                && isProjectMediaSynced(ctx, new SettingsManager(ctx).getCaptureMode());
     }
 
     @VisibleForTesting
@@ -381,13 +405,6 @@ public final class ShizukuHelper {
             return info.versionCode;
         } catch (Exception e) {
             return 1;
-        }
-    }
-
-    private static void releaseLatchLocked() {
-        if (bindLatch != null) {
-            bindLatch.countDown();
-            bindLatch = null;
         }
     }
 }

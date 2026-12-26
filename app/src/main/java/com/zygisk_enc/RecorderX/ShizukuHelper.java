@@ -119,12 +119,14 @@ public final class ShizukuHelper {
         if (listenersRegistered) return;
         synchronized (LOCK) {
             if (listenersRegistered) return;
+            // Set first: the sticky listener runs at once and calls init again
+            listenersRegistered = true;
             try {
                 Shizuku.addBinderReceivedListenerSticky(BINDER_RECEIVED_LISTENER);
                 Shizuku.addBinderDeadListener(BINDER_DEAD_LISTENER);
                 Shizuku.addRequestPermissionResultListener(PERMISSION_LISTENER);
-                listenersRegistered = true;
             } catch (Throwable t) {
+                listenersRegistered = false;
                 Log.w(TAG, "Shizuku listener init failed: " + t.getMessage());
             }
         }
